@@ -23627,7 +23627,18 @@
           "url": "https://www.2embed.cc/embedtv/tt32832648&s=1&e=1"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "",
+          "codec": "Dual Audio",
+          "server": "KM Cloud Fast",
+          "direct_url": "",
+          "multi_url": "",
+          "url": "https://zm1.kmmovies.bond/the-hunchback-soul-of-paris-2026/",
+          "color": "#c084fc"
+        }
+      ],
       "seasons": [
         {
           "seasonNumber": 1,
@@ -23665,7 +23676,7 @@
       "imdb_id": "tt32832648",
       "tmdb_id": "258035",
       "createdAt": "2026-10-10T20:25:12.752955+00:00",
-      "updatedAt": "2026-11-28T23:50:12.571208+00:00",
+      "updatedAt": "2026-11-29T07:46:25.525666+00:00",
       "torrent": {
         "name": "Tribhuvan Mishra CA Topper S01E05 1080p HEVC x265-MeGusta",
         "seeders": 6,
@@ -38174,7 +38185,18 @@
           "url": "https://autoembed.co/movie/imdb/tt0079221"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "",
+          "codec": "Dual Audio",
+          "server": "KM Cloud Fast",
+          "direct_url": "",
+          "multi_url": "",
+          "url": "https://zm1.kmmovies.bond/adarsha-kutumbam-house-no-47-ak47-2026/",
+          "color": "#c084fc"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Gol+Maal+1979+trailer",
       "description": "Gol Maal (1979) starring Amol Palekar, Utpal Dutt.",
@@ -38189,7 +38211,7 @@
       "imdb_id": "tt0079221",
       "tmdb_id": "30066",
       "createdAt": "2026-10-07T23:57:23.234557+00:00",
-      "updatedAt": "2026-11-28T17:48:46.989432+00:00"
+      "updatedAt": "2026-11-29T07:50:15.582338+00:00"
     },
     {
       "id": "1791417449266",
@@ -41247,7 +41269,18 @@
           "url": "https://www.2embed.cc/embedtv/tt11854694&s=1&e=1"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "",
+          "codec": "Dual Audio",
+          "server": "KM Cloud Fast",
+          "direct_url": "",
+          "multi_url": "",
+          "url": "https://zm1.kmmovies.bond/black-widow-2021/",
+          "color": "#c084fc"
+        }
+      ],
       "seasons": [
         {
           "seasonNumber": 1,
@@ -41285,7 +41318,7 @@
       "imdb_id": "tt11854694",
       "tmdb_id": "100612",
       "createdAt": "2026-10-07T19:38:34.580824+00:00",
-      "updatedAt": "2026-11-28T23:55:19.321345+00:00"
+      "updatedAt": "2026-11-29T07:50:41.453203+00:00"
     },
     {
       "id": "1791401919425",
@@ -41708,7 +41741,41 @@
           "url": "https://autoembed.co/movie/imdb/tt7838252"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "2GB",
+          "codec": "x264 • Dual Audio Hindi",
+          "server": "V-Cloud Direct",
+          "direct_url": "https://fastdl.beer/embed?download=jRlUSwD6gfraYZEuOMabFTlE5",
+          "multi_url": "https://nexdrive.beer/genxfm784776283751/",
+          "url": "https://fastdl.beer/embed?download=jRlUSwD6gfraYZEuOMabFTlE5",
+          "color": "#34d399",
+          "filename": "K.G.F.Chapter.1.2018.1080p.x264.Dual.Audio.Hindi.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "500MB",
+          "codec": "x265 HEVC • Dual Audio Hindi",
+          "server": "V-Cloud Direct",
+          "direct_url": "https://fastdl.beer/embed?download=1KPUr6oPoXKYiia5HsyyyK2PF",
+          "multi_url": "https://nexdrive.beer/genxfm784776283748/",
+          "url": "https://fastdl.beer/embed?download=1KPUr6oPoXKYiia5HsyyyK2PF",
+          "color": "#38bdf8",
+          "filename": "K.G.F.Chapter.1.2018.720p.x265.HEVC.Dual.Audio.Hindi.mkv"
+        },
+        {
+          "quality": "480p SD",
+          "size": "350MB",
+          "codec": "x264 • Dual Audio Hindi",
+          "server": "V-Cloud Direct",
+          "direct_url": "https://fastdl.beer/embed?download=HGGjvcBoGJwXuti24q6NsGcWP",
+          "multi_url": "https://nexdrive.beer/genxfm78477622259/",
+          "url": "https://fastdl.beer/embed?download=HGGjvcBoGJwXuti24q6NsGcWP",
+          "color": "#fbbf24",
+          "filename": "K.G.F.Chapter.1.2018.480p.x264.Dual.Audio.Hindi.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=K.G.F:+Chapter+1+2018+trailer",
       "description": "K.G.F: Chapter 1 (2018) starring Yash, Srinidhi Shetty.",
@@ -41723,7 +41790,7 @@
       "imdb_id": "tt7838252",
       "tmdb_id": "564147",
       "createdAt": "2026-10-07T19:35:34.030377+00:00",
-      "updatedAt": "2026-10-07T19:35:34.030377+00:00"
+      "updatedAt": "2026-11-29T07:50:48.683422+00:00"
     },
     {
       "id": "1791401739923",
@@ -41843,7 +41910,41 @@
           "url": "https://autoembed.co/movie/imdb/tt4679210"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "1.4GB",
+          "codec": "Dual Audio Hindi",
+          "server": "V-Cloud Direct",
+          "direct_url": "https://fastdl.beer/embed?download=CeKrgR5BcOrktOiEWVBeoOvdZ",
+          "multi_url": "https://nexdrive.beer/genxfm784776154687/",
+          "url": "https://fastdl.beer/embed?download=CeKrgR5BcOrktOiEWVBeoOvdZ",
+          "color": "#34d399",
+          "filename": "Premam.2015.1080p.Dual.Audio.Hindi.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "800MB",
+          "codec": "Dual Audio Hindi",
+          "server": "V-Cloud Direct",
+          "direct_url": "https://fastdl.beer/embed?download=o0bRMuaKD633fiVZtC4WczT7l",
+          "multi_url": "https://nexdrive.beer/genxfm784776154686/",
+          "url": "https://fastdl.beer/embed?download=o0bRMuaKD633fiVZtC4WczT7l",
+          "color": "#38bdf8",
+          "filename": "Premam.2015.720p.Dual.Audio.Hindi.mkv"
+        },
+        {
+          "quality": "480p SD",
+          "size": "350MB",
+          "codec": "Dual Audio Hindi",
+          "server": "V-Cloud Direct",
+          "direct_url": "https://fastdl.beer/embed?download=iufR7w5yS1VmdXy4wpOEyhj1a",
+          "multi_url": "https://nexdrive.beer/genxfm784776154685/",
+          "url": "https://fastdl.beer/embed?download=iufR7w5yS1VmdXy4wpOEyhj1a",
+          "color": "#fbbf24",
+          "filename": "Premam.2015.480p.Dual.Audio.Hindi.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Premam+2015+trailer",
       "description": "Premam (2015) starring Nivin Pauly, Sai Pallavi.",
@@ -41858,7 +41959,7 @@
       "imdb_id": "tt4679210",
       "tmdb_id": "341895",
       "createdAt": "2026-10-07T19:35:29.962416+00:00",
-      "updatedAt": "2026-10-07T19:35:29.962416+00:00"
+      "updatedAt": "2026-11-29T07:51:09.767300+00:00"
     },
     {
       "id": "1791401734338",
@@ -41933,7 +42034,48 @@
           "url": "https://autoembed.co/movie/imdb/tt15097216"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "5.6GB",
+          "codec": "WebRip Clean",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/02431754-2/",
+          "multi_url": "https://w3.magiclinks.lol/02431754-2/",
+          "url": "https://w3.magiclinks.lol/02431754-2/",
+          "color": "#c084fc"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "2.4GB",
+          "codec": "WebRip Clean",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/70278983-2/",
+          "multi_url": "https://w3.magiclinks.lol/70278983-2/",
+          "url": "https://w3.magiclinks.lol/70278983-2/",
+          "color": "#34d399"
+        },
+        {
+          "quality": "720p HD",
+          "size": "924.6MB",
+          "codec": "WebRip Clean",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/366043675092417-2/",
+          "multi_url": "https://w3.magiclinks.lol/366043675092417-2/",
+          "url": "https://w3.magiclinks.lol/366043675092417-2/",
+          "color": "#38bdf8"
+        },
+        {
+          "quality": "480p SD",
+          "size": "548.9MB",
+          "codec": "WebRip Clean",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/823131409707-2/",
+          "multi_url": "https://w3.magiclinks.lol/823131409707-2/",
+          "url": "https://w3.magiclinks.lol/823131409707-2/",
+          "color": "#fbbf24"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Jai+Bhim+2021+trailer",
       "description": "Jai Bhim (2021) starring Suriya, Lijo Mol Jose.",
@@ -41948,7 +42090,7 @@
       "imdb_id": "tt15097216",
       "tmdb_id": "855400",
       "createdAt": "2026-10-07T19:35:26.865193+00:00",
-      "updatedAt": "2026-10-07T19:35:26.865193+00:00"
+      "updatedAt": "2026-11-29T07:51:19.646838+00:00"
     },
     {
       "id": "1791401735409",
@@ -41978,7 +42120,48 @@
           "url": "https://autoembed.co/movie/imdb/tt10189514"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "16.97 GB",
+          "codec": "WebRip Clean",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/722969131071-2/",
+          "multi_url": "https://w3.magiclinks.lol/722969131071-2/",
+          "url": "https://w3.magiclinks.lol/722969131071-2/",
+          "color": "#c084fc"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "2.8GB",
+          "codec": "10-Bit",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/2440227488-2/",
+          "multi_url": "https://w3.magiclinks.lol/2440227488-2/",
+          "url": "https://w3.magiclinks.lol/2440227488-2/",
+          "color": "#34d399"
+        },
+        {
+          "quality": "720p HD",
+          "size": "879.5MB",
+          "codec": "10-Bit",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/748281986837-2/",
+          "multi_url": "https://w3.magiclinks.lol/748281986837-2/",
+          "url": "https://w3.magiclinks.lol/748281986837-2/",
+          "color": "#38bdf8"
+        },
+        {
+          "quality": "480p SD",
+          "size": "528.4MB",
+          "codec": "WebRip Clean",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/8549059753035-2/",
+          "multi_url": "https://w3.magiclinks.lol/8549059753035-2/",
+          "url": "https://w3.magiclinks.lol/8549059753035-2/",
+          "color": "#fbbf24"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Soorarai+Pottru+2020+trailer",
       "description": "Soorarai Pottru (2020) starring Suriya, Aparna Balamurali.",
@@ -41993,7 +42176,7 @@
       "imdb_id": "tt10189514",
       "tmdb_id": "595228",
       "createdAt": "2026-10-07T19:35:25.633044+00:00",
-      "updatedAt": "2026-10-07T19:35:25.633044+00:00"
+      "updatedAt": "2026-11-29T07:51:20.792562+00:00"
     },
     {
       "id": "1791401731822",
@@ -42139,7 +42322,30 @@
           "url": "https://autoembed.co/movie/imdb/tt7019942"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "500MB",
+          "codec": "10-Bit • x265 HEVC • Dual Audio Hindi",
+          "server": "V-Cloud Direct",
+          "direct_url": "https://fastdl.beer/embed.php?download=D13nCj3L3TNHwKRckLBYNpAja",
+          "multi_url": "https://nexdrive.beer/genxfm784776520738/",
+          "url": "https://fastdl.beer/embed.php?download=D13nCj3L3TNHwKRckLBYNpAja",
+          "color": "#34d399",
+          "filename": "Super.Deluxe.2019.1080p.10.Bit.x265.HEVC.Dual.Audio.Hindi.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "250MB",
+          "codec": "x264 • Dual Audio Hindi",
+          "server": "V-Cloud Direct",
+          "direct_url": "https://fastdl.beer/embed.php?download=QrYtpumfzpVojRMZEYKNEGJkm",
+          "multi_url": "https://nexdrive.beer/genxfm784776520725/",
+          "url": "https://fastdl.beer/embed.php?download=QrYtpumfzpVojRMZEYKNEGJkm",
+          "color": "#38bdf8",
+          "filename": "Super.Deluxe.2019.720p.x264.Dual.Audio.Hindi.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Super+Deluxe+2019+trailer",
       "description": "Super Deluxe (2019) starring Vijay Sethupathi, Fahadh Faasil.",
@@ -42154,7 +42360,7 @@
       "imdb_id": "tt7019942",
       "tmdb_id": "432011",
       "createdAt": "2026-10-07T19:35:21.360005+00:00",
-      "updatedAt": "2026-10-07T19:35:21.360005+00:00"
+      "updatedAt": "2026-11-29T07:51:27.741027+00:00"
     },
     {
       "id": "1791401729156",
@@ -42184,7 +42390,48 @@
           "url": "https://autoembed.co/movie/imdb/tt4052886"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "",
+          "codec": "Dual Audio",
+          "server": "KM Cloud Fast",
+          "direct_url": "",
+          "multi_url": "",
+          "url": "https://zm1.kmmovies.bond/drishyam-the-conclusion-2026/",
+          "color": "#c084fc"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "11.8GB",
+          "codec": "WebRip Clean",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/532031415-2/",
+          "multi_url": "https://w3.magiclinks.lol/532031415-2/",
+          "url": "https://w3.magiclinks.lol/532031415-2/",
+          "color": "#34d399"
+        },
+        {
+          "quality": "720p HD",
+          "size": "3.8GB",
+          "codec": "10-Bit",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/41484395-2/",
+          "multi_url": "https://w3.magiclinks.lol/065260922-2/",
+          "url": "https://w3.magiclinks.lol/41484395-2/",
+          "color": "#38bdf8"
+        },
+        {
+          "quality": "480p SD",
+          "size": "1.7GB",
+          "codec": "WebRip Clean",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/6665433-2/",
+          "multi_url": "https://w3.magiclinks.lol/167170240655-2/",
+          "url": "https://w3.magiclinks.lol/6665433-2/",
+          "color": "#fbbf24"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Lucifer+2016+trailer",
       "description": "Lucifer (2016) starring Tom Ellis, Lauren German.",
@@ -42199,7 +42446,7 @@
       "imdb_id": "tt4052886",
       "tmdb_id": "63174",
       "createdAt": "2026-10-07T19:35:19.313415+00:00",
-      "updatedAt": "2026-10-07T19:35:19.313415+00:00"
+      "updatedAt": "2026-11-29T07:51:29.171675+00:00"
     },
     {
       "id": "1791401720330",
@@ -42274,7 +42521,48 @@
           "url": "https://autoembed.co/movie/imdb/tt9900782"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "",
+          "codec": "Dual Audio",
+          "server": "KM Cloud Fast",
+          "direct_url": "",
+          "multi_url": "",
+          "url": "https://zm1.kmmovies.bond/street-fighter-2026/",
+          "color": "#c084fc"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "1.6GB",
+          "codec": "10-Bit",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/630166734052-2/",
+          "multi_url": "https://w3.magiclinks.lol/630166734052-2/",
+          "url": "https://w3.magiclinks.lol/630166734052-2/",
+          "color": "#34d399"
+        },
+        {
+          "quality": "720p HD",
+          "size": "841.1MB",
+          "codec": "10-Bit",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/59724594574957-2/",
+          "multi_url": "https://w3.magiclinks.lol/59724594574957-2/",
+          "url": "https://w3.magiclinks.lol/59724594574957-2/",
+          "color": "#38bdf8"
+        },
+        {
+          "quality": "480p SD",
+          "size": "497.9MB",
+          "codec": "WebRip Clean",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/8407838-2/",
+          "multi_url": "https://w3.magiclinks.lol/8407838-2/",
+          "url": "https://w3.magiclinks.lol/8407838-2/",
+          "color": "#fbbf24"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Kaithi+2019+trailer",
       "description": "Kaithi (2019) starring Karthi, Narain.",
@@ -42289,7 +42577,7 @@
       "imdb_id": "tt9900782",
       "tmdb_id": "587030",
       "createdAt": "2026-10-07T19:35:17.552348+00:00",
-      "updatedAt": "2026-10-07T19:35:17.552348+00:00"
+      "updatedAt": "2026-11-29T07:51:35.895744+00:00"
     },
     {
       "id": "1791401722621",
@@ -42364,7 +42652,48 @@
           "url": "https://autoembed.co/movie/imdb/tt6485666"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "",
+          "codec": "Dual Audio",
+          "server": "KM Cloud Fast",
+          "direct_url": "",
+          "multi_url": "",
+          "url": "https://zm1.kmmovies.bond/i-am-legend-2007/",
+          "color": "#c084fc"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "3.3GB",
+          "codec": "WebRip Clean",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/85438072896-2/",
+          "multi_url": "https://w3.magiclinks.lol/85438072896-2/",
+          "url": "https://w3.magiclinks.lol/85438072896-2/",
+          "color": "#34d399"
+        },
+        {
+          "quality": "720p HD",
+          "size": "902.6MB",
+          "codec": "10-Bit",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/923078928-2/",
+          "multi_url": "https://w3.magiclinks.lol/923078928-2/",
+          "url": "https://w3.magiclinks.lol/923078928-2/",
+          "color": "#38bdf8"
+        },
+        {
+          "quality": "480p SD",
+          "size": "560.3MB",
+          "codec": "WebRip Clean",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/9320825-2/",
+          "multi_url": "https://w3.magiclinks.lol/9320825-2/",
+          "url": "https://w3.magiclinks.lol/9320825-2/",
+          "color": "#fbbf24"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Mersal+2017+trailer",
       "description": "Mersal (2017) starring Joseph Vijay, Nithya Menen.",
@@ -42379,7 +42708,7 @@
       "imdb_id": "tt6485666",
       "tmdb_id": "456287",
       "createdAt": "2026-10-07T19:35:14.775473+00:00",
-      "updatedAt": "2026-10-07T19:35:14.775473+00:00"
+      "updatedAt": "2026-11-29T07:51:43.071170+00:00"
     },
     {
       "id": "1791401719130",
@@ -42409,7 +42738,48 @@
           "url": "https://autoembed.co/movie/imdb/tt7294534"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "",
+          "codec": "Dual Audio",
+          "server": "KM Cloud Fast",
+          "direct_url": "",
+          "multi_url": "",
+          "url": "https://zm1.kmmovies.bond/drishyam-the-conclusion-2026/",
+          "color": "#c084fc"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "3.1GB",
+          "codec": "10-Bit",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/74701419316-2/",
+          "multi_url": "https://w3.magiclinks.lol/438296005958-2/",
+          "url": "https://w3.magiclinks.lol/74701419316-2/",
+          "color": "#34d399"
+        },
+        {
+          "quality": "720p HD",
+          "size": "1.4GB",
+          "codec": "10-Bit",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/59309731067914-2/",
+          "multi_url": "https://w3.magiclinks.lol/59309731067914-2/",
+          "url": "https://w3.magiclinks.lol/59309731067914-2/",
+          "color": "#38bdf8"
+        },
+        {
+          "quality": "480p SD",
+          "size": "680.2MB",
+          "codec": "WebRip Clean",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/07737717446435-2/",
+          "multi_url": "https://w3.magiclinks.lol/07737717446435-2/",
+          "url": "https://w3.magiclinks.lol/07737717446435-2/",
+          "color": "#fbbf24"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Arjun+Reddy+2017+trailer",
       "description": "Arjun Reddy (2017) starring Vijay Deverakonda, Shalini Pandey.",
@@ -42424,7 +42794,7 @@
       "imdb_id": "tt7294534",
       "tmdb_id": "",
       "createdAt": "2026-10-07T19:35:13.523936+00:00",
-      "updatedAt": "2026-10-07T19:35:13.523936+00:00"
+      "updatedAt": "2026-11-29T07:51:43.978968+00:00"
     },
     {
       "id": "1791401716226",
@@ -42697,7 +43067,41 @@
           "url": "https://autoembed.co/movie/imdb/tt0075669"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "2.2GB",
+          "codec": "x264 • Dual Audio Hindi",
+          "server": "V-Cloud Direct",
+          "direct_url": "https://fastdl.beer/embed.php?download=Zr2LDuP0IkKW78uE0nuvcACBC",
+          "multi_url": "https://nexdrive.beer/genxfm784776478657/",
+          "url": "https://fastdl.beer/embed.php?download=Zr2LDuP0IkKW78uE0nuvcACBC",
+          "color": "#34d399",
+          "filename": "Amar.Akbar.Anthony.1977.1080p.x264.Dual.Audio.Hindi.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "850MB",
+          "codec": "x264 • Dual Audio Hindi",
+          "server": "V-Cloud Direct",
+          "direct_url": "https://fastdl.beer/embed.php?download=P23IvU4qINUyaH1TDvVwdb01L",
+          "multi_url": "https://nexdrive.beer/genxfm784776478656/",
+          "url": "https://fastdl.beer/embed.php?download=P23IvU4qINUyaH1TDvVwdb01L",
+          "color": "#38bdf8",
+          "filename": "Amar.Akbar.Anthony.1977.720p.x264.Dual.Audio.Hindi.mkv"
+        },
+        {
+          "quality": "480p SD",
+          "size": "240MB",
+          "codec": "x264 • Dual Audio Hindi",
+          "server": "V-Cloud Direct",
+          "direct_url": "https://fastdl.beer/embed.php?download=OEeMiJeaa5cpSFWTcey8vXJvi",
+          "multi_url": "https://nexdrive.beer/genxfm784776478655/",
+          "url": "https://fastdl.beer/embed.php?download=OEeMiJeaa5cpSFWTcey8vXJvi",
+          "color": "#fbbf24",
+          "filename": "Amar.Akbar.Anthony.1977.480p.x264.Dual.Audio.Hindi.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Amar+Akbar+Anthony+1977+trailer",
       "description": "Amar Akbar Anthony (1977) starring Vinod Khanna, Rishi Kapoor.",
@@ -42712,7 +43116,7 @@
       "imdb_id": "tt0075669",
       "tmdb_id": "38022",
       "createdAt": "2026-10-07T19:24:25.807782+00:00",
-      "updatedAt": "2026-10-07T19:24:25.807782+00:00"
+      "updatedAt": "2026-11-29T07:52:15.694061+00:00"
     },
     {
       "id": "1791401069900",
@@ -42742,7 +43146,38 @@
           "url": "https://autoembed.co/movie/imdb/tt2229499"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "1.2GB",
+          "codec": "10-Bit",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/738273697-2/",
+          "multi_url": "https://w3.magiclinks.lol/738273697-2/",
+          "url": "https://w3.magiclinks.lol/738273697-2/",
+          "color": "#34d399"
+        },
+        {
+          "quality": "720p HD",
+          "size": "631.6MB",
+          "codec": "10-Bit",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/789613370-2/",
+          "multi_url": "https://w3.magiclinks.lol/789613370-2/",
+          "url": "https://w3.magiclinks.lol/789613370-2/",
+          "color": "#38bdf8"
+        },
+        {
+          "quality": "480p SD",
+          "size": "373.4MB",
+          "codec": "WebRip Clean",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/519178301541-2/",
+          "multi_url": "https://w3.magiclinks.lol/519178301541-2/",
+          "url": "https://w3.magiclinks.lol/519178301541-2/",
+          "color": "#fbbf24"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Don+Jon+2013+trailer",
       "description": "Don Jon (2013) starring Joseph Gordon-Levitt, Scarlett Johansson.",
@@ -42757,7 +43192,7 @@
       "imdb_id": "tt2229499",
       "tmdb_id": "138697",
       "createdAt": "2026-10-07T19:24:24.412967+00:00",
-      "updatedAt": "2026-10-07T19:24:24.412967+00:00"
+      "updatedAt": "2026-11-29T07:52:16.731122+00:00"
     },
     {
       "id": "1791401064710",
@@ -42787,7 +43222,38 @@
           "url": "https://autoembed.co/movie/imdb/tt0072860"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "2.0GB",
+          "codec": "10-Bit",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/090070247044-2/",
+          "multi_url": "https://w3.magiclinks.lol/0218400-2/",
+          "url": "https://w3.magiclinks.lol/090070247044-2/",
+          "color": "#34d399"
+        },
+        {
+          "quality": "720p HD",
+          "size": "1.0GB",
+          "codec": "10-Bit",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/268079716152482-2/",
+          "multi_url": "https://w3.magiclinks.lol/268079716152482-2/",
+          "url": "https://w3.magiclinks.lol/268079716152482-2/",
+          "color": "#38bdf8"
+        },
+        {
+          "quality": "480p SD",
+          "size": "588.4MB",
+          "codec": "WebRip Clean",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/03730148465116-2/",
+          "multi_url": "https://w3.magiclinks.lol/03730148465116-2/",
+          "url": "https://w3.magiclinks.lol/03730148465116-2/",
+          "color": "#fbbf24"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Deewaar+1975+trailer",
       "description": "Deewaar (1975) starring Amitabh Bachchan, Shashi Kapoor.",
@@ -42802,7 +43268,7 @@
       "imdb_id": "tt0072860",
       "tmdb_id": "22460",
       "createdAt": "2026-10-07T19:24:23.556284+00:00",
-      "updatedAt": "2026-10-07T19:24:23.556284+00:00"
+      "updatedAt": "2026-11-29T07:52:17.618963+00:00"
     },
     {
       "id": "1791401068654",
@@ -50334,7 +50800,7 @@
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
     "totalMovies": 545,
-    "lastUpdated": "2026-11-28T23:55:27.279723+00:00",
+    "lastUpdated": "2026-11-29T07:52:17.620185+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -50374,7 +50840,7 @@
       "baseTorrents": 3200,
       "suffix": "+"
     },
-    "lastHealthAudit": "2026-11-28T23:55:27.279715+00:00",
+    "lastHealthAudit": "2026-11-29T07:52:17.620177+00:00",
     "catalogHealthScore": "100.0%"
   }
 }
