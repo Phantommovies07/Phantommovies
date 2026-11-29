@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-11-29T18:12:42.650345+00:00",
-  "elapsed_seconds": 750.56,
+  "timestamp": "2026-11-29T22:24:55.621019+00:00",
+  "elapsed_seconds": 0.02,
   "total_titles": 690,
   "streams_checked": 690,
   "streams_healed": 0,
-  "downloads_checked": 1149,
+  "downloads_checked": 1185,
   "downloads_purged": 0,
-  "downloads_harvested": 15,
-  "titles_repaired": 15,
+  "downloads_harvested": 0,
+  "titles_repaired": 0,
   "catalog_health_score": "100.0%",
   "status": "HEALTHY",
   "verified_providers": [
