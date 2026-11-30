@@ -41467,7 +41467,18 @@
           "url": "https://www.2embed.cc/embedtv/tt11854694&s=1&e=1"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "",
+          "codec": "Dual Audio",
+          "server": "KM Cloud Fast",
+          "direct_url": "",
+          "multi_url": "",
+          "url": "https://zm1.kmmovies.bond/black-widow-2021/",
+          "color": "#c084fc"
+        }
+      ],
       "seasons": [
         {
           "seasonNumber": 1,
@@ -41505,7 +41516,7 @@
       "imdb_id": "tt11854694",
       "tmdb_id": "100612",
       "createdAt": "2026-10-07T19:38:34.580824+00:00",
-      "updatedAt": "2026-11-30T00:38:45.645657+00:00"
+      "updatedAt": "2026-11-30T14:10:15.924377+00:00"
     },
     {
       "id": "1791401919425",
@@ -46580,7 +46591,18 @@
           "url": "https://www.2embed.cc/embedtv/tt5747326&s=1&e=1"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "",
+          "codec": "Dual Audio",
+          "server": "KM Cloud Fast",
+          "direct_url": "",
+          "multi_url": "",
+          "url": "https://zm1.kmmovies.bond/guarding-stars-2026/",
+          "color": "#c084fc"
+        }
+      ],
       "seasons": [
         {
           "seasonNumber": 1,
@@ -46618,7 +46640,7 @@
       "imdb_id": "tt5747326",
       "tmdb_id": "66465",
       "createdAt": "2026-10-07T18:07:52.357170+00:00",
-      "updatedAt": "2026-11-30T00:40:25.937853+00:00"
+      "updatedAt": "2026-11-30T14:11:22.335491+00:00"
     },
     {
       "id": "1791396458589",
@@ -47363,7 +47385,48 @@
           "url": "https://autoembed.co/movie/imdb/tt0871510"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "",
+          "codec": "Dual Audio",
+          "server": "KM Cloud Fast",
+          "direct_url": "",
+          "multi_url": "",
+          "url": "https://zm1.kmmovies.bond/sense-and-sensibility-2026/",
+          "color": "#c084fc"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "1.8GB",
+          "codec": "10-Bit",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/86781300360334-2/",
+          "multi_url": "https://w3.magiclinks.lol/86781300360334-2/",
+          "url": "https://w3.magiclinks.lol/86781300360334-2/",
+          "color": "#34d399"
+        },
+        {
+          "quality": "720p HD",
+          "size": "948.1MB",
+          "codec": "10-Bit",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/98194047669645-2/",
+          "multi_url": "https://w3.magiclinks.lol/98194047669645-2/",
+          "url": "https://w3.magiclinks.lol/98194047669645-2/",
+          "color": "#38bdf8"
+        },
+        {
+          "quality": "480p SD",
+          "size": "546.8MB",
+          "codec": "WebRip Clean",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/9134787-2/",
+          "multi_url": "https://w3.magiclinks.lol/9134787-2/",
+          "url": "https://w3.magiclinks.lol/9134787-2/",
+          "color": "#fbbf24"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Chak+De!+India+2007+trailer",
       "description": "Chak De! India (2007) starring Shah Rukh Khan, Vidya Malvade.",
@@ -47378,7 +47441,7 @@
       "imdb_id": "tt0871510",
       "tmdb_id": "14163",
       "createdAt": "2026-10-07T18:06:38.807009+00:00",
-      "updatedAt": "2026-11-10T03:40:50.461550+00:00"
+      "updatedAt": "2026-11-30T14:11:38.309583+00:00"
     },
     {
       "id": "1791396404738",
@@ -47408,7 +47471,48 @@
           "url": "https://autoembed.co/movie/imdb/tt2338151"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "",
+          "codec": "Dual Audio",
+          "server": "KM Cloud Fast",
+          "direct_url": "",
+          "multi_url": "",
+          "url": "https://zm1.kmmovies.bond/street-fighter-2026/",
+          "color": "#c084fc"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "1.51 GB",
+          "codec": "10-Bit",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/847850454273-2/",
+          "multi_url": "https://w3.magiclinks.lol/847850454273-2/",
+          "url": "https://w3.magiclinks.lol/847850454273-2/",
+          "color": "#34d399"
+        },
+        {
+          "quality": "720p HD",
+          "size": "505 MB",
+          "codec": "10-Bit",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/887249671776-2/",
+          "multi_url": "https://w3.magiclinks.lol/887249671776-2/",
+          "url": "https://w3.magiclinks.lol/887249671776-2/",
+          "color": "#38bdf8"
+        },
+        {
+          "quality": "480p SD",
+          "size": "285 MB",
+          "codec": "WebRip Clean",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/06084574220531-2/",
+          "multi_url": "https://w3.magiclinks.lol/06084574220531-2/",
+          "url": "https://w3.magiclinks.lol/06084574220531-2/",
+          "color": "#fbbf24"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=PK+2014+trailer",
       "description": "PK (2014) starring Aamir Khan, Anushka Sharma.",
@@ -47423,7 +47527,7 @@
       "imdb_id": "tt2338151",
       "tmdb_id": "297222",
       "createdAt": "2026-10-07T18:06:37.688904+00:00",
-      "updatedAt": "2026-11-10T03:40:51.118391+00:00"
+      "updatedAt": "2026-11-30T14:11:39.526955+00:00"
     },
     {
       "id": "1791396402097",
@@ -47606,7 +47710,48 @@
           "url": "https://autoembed.co/movie/imdb/tt1187043"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "",
+          "codec": "Dual Audio",
+          "server": "KM Cloud Fast",
+          "direct_url": "",
+          "multi_url": "",
+          "url": "https://zm1.kmmovies.bond/the-child-2026/",
+          "color": "#c084fc"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "2.1GB",
+          "codec": "10-Bit",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/8825645-2/",
+          "multi_url": "https://w3.magiclinks.lol/8825645-2/",
+          "url": "https://w3.magiclinks.lol/8825645-2/",
+          "color": "#34d399"
+        },
+        {
+          "quality": "720p HD",
+          "size": "1.1GB",
+          "codec": "10-Bit",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/658768409-2/",
+          "multi_url": "https://w3.magiclinks.lol/658768409-2/",
+          "url": "https://w3.magiclinks.lol/658768409-2/",
+          "color": "#38bdf8"
+        },
+        {
+          "quality": "480p SD",
+          "size": "508.8MB",
+          "codec": "WebRip Clean",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/884863528-2/",
+          "multi_url": "https://w3.magiclinks.lol/884863528-2/",
+          "url": "https://w3.magiclinks.lol/884863528-2/",
+          "color": "#fbbf24"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=3+Idiots+2009+trailer",
       "description": "3 Idiots (2009) starring Aamir Khan, Madhavan.",
@@ -47621,7 +47766,7 @@
       "imdb_id": "tt1187043",
       "tmdb_id": "20453",
       "createdAt": "2026-10-07T18:06:33.079289+00:00",
-      "updatedAt": "2026-10-07T18:06:33.079289+00:00"
+      "updatedAt": "2026-11-30T14:11:50.474244+00:00"
     },
     {
       "id": "1791396398092",
@@ -47758,7 +47903,52 @@
           "url": "https://autoembed.co/movie/imdb/tt10698680"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "13GB",
+          "codec": "UHD Remux • Dual Audio Hindi",
+          "server": "V-Cloud Direct",
+          "direct_url": "https://vcloud.my/jav9jj4edavjvv7",
+          "multi_url": "https://nexdrive.beer/genxfm784776203360/",
+          "url": "https://vcloud.my/jav9jj4edavjvv7",
+          "color": "#c084fc",
+          "filename": "K.G.F.Chapter.2.2022.2160p.UHD.Remux.Dual.Audio.Hindi.mkv"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "2.2GB",
+          "codec": "10-Bit • x265 HEVC • Dual Audio Hindi",
+          "server": "V-Cloud Direct",
+          "direct_url": "https://fastdl.beer/embed?download=uexErmpGPoSFkS8WntrtMMM3a",
+          "multi_url": "https://nexdrive.beer/genxfm784776203363/",
+          "url": "https://fastdl.beer/embed?download=uexErmpGPoSFkS8WntrtMMM3a",
+          "color": "#34d399",
+          "filename": "K.G.F.Chapter.2.2022.1080p.10.Bit.x265.HEVC.Dual.Audio.Hindi.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "870MB",
+          "codec": "x265 HEVC • Dual Audio Hindi",
+          "server": "V-Cloud Direct",
+          "direct_url": "https://fastdl.beer/embed?download=yYrHBZ3l90cjKqwHSxy3YKdQX",
+          "multi_url": "https://nexdrive.beer/genxfm784776203218/",
+          "url": "https://fastdl.beer/embed?download=yYrHBZ3l90cjKqwHSxy3YKdQX",
+          "color": "#38bdf8",
+          "filename": "K.G.F.Chapter.2.2022.720p.x265.HEVC.Dual.Audio.Hindi.mkv"
+        },
+        {
+          "quality": "480p SD",
+          "size": "560MB",
+          "codec": "Dual Audio Hindi",
+          "server": "V-Cloud Direct",
+          "direct_url": "https://fastdl.beer/embed?download=neQlvZp5dD0XQAQCUz5iq1P3l",
+          "multi_url": "https://nexdrive.beer/genxfm784776203205/",
+          "url": "https://fastdl.beer/embed?download=neQlvZp5dD0XQAQCUz5iq1P3l",
+          "color": "#fbbf24",
+          "filename": "K.G.F.Chapter.2.2022.480p.Dual.Audio.Hindi.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=K.G.F:+Chapter+2+2022+trailer",
       "description": "K.G.F: Chapter 2 (2022) starring Yash, Sanjay Dutt.",
@@ -47773,7 +47963,7 @@
       "imdb_id": "tt10698680",
       "tmdb_id": "587412",
       "createdAt": "2026-10-07T18:06:11.168371+00:00",
-      "updatedAt": "2026-10-07T18:06:11.168371+00:00"
+      "updatedAt": "2026-11-30T14:12:08.235448+00:00"
     },
     {
       "id": "1791396376009",
@@ -47803,7 +47993,48 @@
           "url": "https://autoembed.co/movie/imdb/tt8178634"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "",
+          "codec": "Dual Audio",
+          "server": "KM Cloud Fast",
+          "direct_url": "",
+          "multi_url": "",
+          "url": "https://zm1.kmmovies.bond/street-fighter-2026/",
+          "color": "#c084fc"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "2.3GB",
+          "codec": "10-Bit",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://one.kmcloud.lol/s/y2zpjubI",
+          "multi_url": "https://one.kmcloud.lol/s/y2zpjubI",
+          "url": "https://one.kmcloud.lol/s/y2zpjubI",
+          "color": "#34d399"
+        },
+        {
+          "quality": "720p HD",
+          "size": "1.2GB",
+          "codec": "10-Bit",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://one.kmcloud.lol/s/cF7kyrD1",
+          "multi_url": "https://one.kmcloud.lol/s/cF7kyrD1",
+          "url": "https://one.kmcloud.lol/s/cF7kyrD1",
+          "color": "#38bdf8"
+        },
+        {
+          "quality": "480p SD",
+          "size": "681.7MB",
+          "codec": "WebRip Clean",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://one.kmcloud.lol/s/aPjBW7Ok",
+          "multi_url": "https://one.kmcloud.lol/s/aPjBW7Ok",
+          "url": "https://one.kmcloud.lol/s/aPjBW7Ok",
+          "color": "#fbbf24"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=RRR+2022+trailer",
       "description": "RRR (2022) starring N.T. Rama Rao Jr., Ram Charan.",
@@ -47818,7 +48049,7 @@
       "imdb_id": "tt8178634",
       "tmdb_id": "579974",
       "createdAt": "2026-10-07T18:06:10.247581+00:00",
-      "updatedAt": "2026-10-07T18:06:10.247581+00:00"
+      "updatedAt": "2026-11-30T14:12:10.210157+00:00"
     },
     {
       "id": "1791396378447",
@@ -48028,7 +48259,48 @@
           "url": "https://autoembed.co/movie/imdb/tt15433956"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "",
+          "codec": "Dual Audio",
+          "server": "KM Cloud Fast",
+          "direct_url": "",
+          "multi_url": "",
+          "url": "https://zm1.kmmovies.bond/the-scandal-s01-2026/",
+          "color": "#c084fc"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "1.7GB",
+          "codec": "10-Bit",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://one.kmcloud.lol/s/E8OcOWY1",
+          "multi_url": "https://one.kmcloud.lol/s/E8OcOWY1",
+          "url": "https://one.kmcloud.lol/s/E8OcOWY1",
+          "color": "#34d399"
+        },
+        {
+          "quality": "720p HD",
+          "size": "964.1MB",
+          "codec": "10-Bit",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://one.kmcloud.lol/s/5k9qPifk",
+          "multi_url": "https://one.kmcloud.lol/s/5k9qPifk",
+          "url": "https://one.kmcloud.lol/s/5k9qPifk",
+          "color": "#38bdf8"
+        },
+        {
+          "quality": "480p SD",
+          "size": "498.8MB",
+          "codec": "WebRip Clean",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://one.kmcloud.lol/s/lxjnmx12",
+          "multi_url": "https://one.kmcloud.lol/s/lxjnmx12",
+          "url": "https://one.kmcloud.lol/s/lxjnmx12",
+          "color": "#fbbf24"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Hanu+Man+2024+trailer",
       "description": "Hanu Man (2024) starring Teja Sajja, Amritha Aiyer.",
@@ -48043,7 +48315,7 @@
       "imdb_id": "tt15433956",
       "tmdb_id": "869760",
       "createdAt": "2026-10-07T18:06:06.228861+00:00",
-      "updatedAt": "2026-10-07T18:06:06.228861+00:00"
+      "updatedAt": "2026-11-30T14:12:12.029663+00:00"
     },
     {
       "id": "1791396372758",
@@ -48073,7 +48345,48 @@
           "url": "https://autoembed.co/movie/imdb/tt13927994"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "16.0GB",
+          "codec": "WebRip Clean",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/75850417271326-2/",
+          "multi_url": "https://w3.magiclinks.lol/75850417271326-2/",
+          "url": "https://w3.magiclinks.lol/75850417271326-2/",
+          "color": "#c084fc"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "2.5GB",
+          "codec": "WebRip Clean",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/1724903064-2/",
+          "multi_url": "https://w3.magiclinks.lol/1724903064-2/",
+          "url": "https://w3.magiclinks.lol/1724903064-2/",
+          "color": "#34d399"
+        },
+        {
+          "quality": "720p HD",
+          "size": "1.2GB",
+          "codec": "WebRip Clean",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/0325118999629-2/",
+          "multi_url": "https://w3.magiclinks.lol/0325118999629-2/",
+          "url": "https://w3.magiclinks.lol/0325118999629-2/",
+          "color": "#38bdf8"
+        },
+        {
+          "quality": "480p SD",
+          "size": "602.8MB",
+          "codec": "WebRip Clean",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/796681185-2/",
+          "multi_url": "https://w3.magiclinks.lol/796681185-2/",
+          "url": "https://w3.magiclinks.lol/796681185-2/",
+          "color": "#fbbf24"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Salaar+2023+trailer",
       "description": "Salaar (2023) starring Prabhas, Karthikeya Dev.",
@@ -48088,7 +48401,7 @@
       "imdb_id": "tt13927994",
       "tmdb_id": "770906",
       "createdAt": "2026-10-07T18:06:05.120268+00:00",
-      "updatedAt": "2026-11-10T15:05:33.604851+00:00"
+      "updatedAt": "2026-11-30T14:12:13.813752+00:00"
     },
     {
       "id": "1791396371201",
@@ -48288,7 +48601,38 @@
           "url": "https://autoembed.co/movie/imdb/tt16139258"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "26518.38 GB",
+          "codec": "x265 HEVC",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/964537549854036-2/",
+          "multi_url": "https://w3.magiclinks.lol/964537549854036-2/",
+          "url": "https://w3.magiclinks.lol/6212318686-2/",
+          "color": "#c084fc"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "11.64 GB",
+          "codec": "AV1",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/66967663153408-2/",
+          "multi_url": "https://w3.magiclinks.lol/66967663153408-2/",
+          "url": "https://w3.magiclinks.lol/3761553956-2/",
+          "color": "#34d399"
+        },
+        {
+          "quality": "720p HD",
+          "size": "265878 MB",
+          "codec": "x265 HEVC",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/820869639713-2/",
+          "multi_url": "https://w3.magiclinks.lol/820869639713-2/",
+          "url": "https://w3.magiclinks.lol/443581914843114-2/",
+          "color": "#38bdf8"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Yodha+2024+trailer",
       "description": "Yodha (2024) starring Sidharth Malhotra, Raashi Khanna.",
@@ -48303,7 +48647,7 @@
       "imdb_id": "tt16139258",
       "tmdb_id": "899718",
       "createdAt": "2026-10-07T18:04:57.030777+00:00",
-      "updatedAt": "2026-11-10T15:05:37.088138+00:00"
+      "updatedAt": "2026-11-30T14:12:15.368771+00:00"
     },
     {
       "id": "1791396300857",
@@ -48378,7 +48722,48 @@
           "url": "https://autoembed.co/movie/imdb/tt30970235"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "",
+          "codec": "Dual Audio",
+          "server": "KM Cloud Fast",
+          "direct_url": "",
+          "multi_url": "",
+          "url": "https://zm1.kmmovies.bond/drishyam-the-conclusion-2026/",
+          "color": "#c084fc"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "2.9GB",
+          "codec": "WebRip Clean",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://new.magiclinks.lol/download-links-9672/",
+          "multi_url": "https://new.magiclinks.lol/download-links-9672/",
+          "url": "https://new.magiclinks.lol/download-links-9672/",
+          "color": "#34d399"
+        },
+        {
+          "quality": "720p HD",
+          "size": "1.3GB",
+          "codec": "WebRip Clean",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://new.magiclinks.lol/download-links-9674/",
+          "multi_url": "https://new.magiclinks.lol/download-links-9674/",
+          "url": "https://new.magiclinks.lol/download-links-9674/",
+          "color": "#38bdf8"
+        },
+        {
+          "quality": "480p SD",
+          "size": "519.0MB",
+          "codec": "WebRip Clean",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://new.magiclinks.lol/download-links-9673/",
+          "multi_url": "https://new.magiclinks.lol/download-links-9673/",
+          "url": "https://new.magiclinks.lol/download-links-9673/",
+          "color": "#fbbf24"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Article+370+2024+trailer",
       "description": "Article 370 (2024) starring Yami Gautam, Priyamani.",
@@ -48393,7 +48778,7 @@
       "imdb_id": "tt30970235",
       "tmdb_id": "1233531",
       "createdAt": "2026-10-07T18:04:54.396179+00:00",
-      "updatedAt": "2026-11-10T15:05:38.782389+00:00"
+      "updatedAt": "2026-11-30T14:12:26.758877+00:00"
     },
     {
       "id": "1791396298173",
@@ -48423,7 +48808,38 @@
           "url": "https://autoembed.co/movie/imdb/tt38218082"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "1GB",
+          "codec": "WebRip Clean",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/627402418159-2/",
+          "multi_url": "https://w3.magiclinks.lol/733372664129-2/",
+          "url": "https://w3.magiclinks.lol/627402418159-2/",
+          "color": "#34d399"
+        },
+        {
+          "quality": "720p HD",
+          "size": "400MB",
+          "codec": "10-Bit",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/4239381-2/",
+          "multi_url": "https://w3.magiclinks.lol/81663099868336-2/",
+          "url": "https://w3.magiclinks.lol/4239381-2/",
+          "color": "#38bdf8"
+        },
+        {
+          "quality": "480p SD",
+          "size": "200MB",
+          "codec": "WebRip Clean",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/934062141703828-2/",
+          "multi_url": "https://w3.magiclinks.lol/33350238357-2/",
+          "url": "https://w3.magiclinks.lol/934062141703828-2/",
+          "color": "#fbbf24"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Crew+Girl+2026+trailer",
       "description": "Crew Girl (2026) starring Miku Martineau, Samuel Braun.",
@@ -48438,7 +48854,7 @@
       "imdb_id": "tt38218082",
       "tmdb_id": "300507",
       "createdAt": "2026-10-07T18:04:53.535039+00:00",
-      "updatedAt": "2026-11-10T15:05:39.915366+00:00"
+      "updatedAt": "2026-11-30T14:12:27.994954+00:00"
     },
     {
       "id": "1791396300360",
@@ -48468,7 +48884,48 @@
           "url": "https://autoembed.co/movie/imdb/tt23790740"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "",
+          "codec": "Dual Audio",
+          "server": "KM Cloud Fast",
+          "direct_url": "",
+          "multi_url": "",
+          "url": "https://zm1.kmmovies.bond/drishyam-the-conclusion-2026/",
+          "color": "#c084fc"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "2.6GB",
+          "codec": "WebRip Clean",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/859072701-2/",
+          "multi_url": "https://w3.magiclinks.lol/859072701-2/",
+          "url": "https://w3.magiclinks.lol/859072701-2/",
+          "color": "#34d399"
+        },
+        {
+          "quality": "720p HD",
+          "size": "727.6MB",
+          "codec": "WebRip Clean",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/963348582250876-2/",
+          "multi_url": "https://w3.magiclinks.lol/963348582250876-2/",
+          "url": "https://w3.magiclinks.lol/963348582250876-2/",
+          "color": "#38bdf8"
+        },
+        {
+          "quality": "480p SD",
+          "size": "433.1MB",
+          "codec": "WebRip Clean",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/98298042653-2/",
+          "multi_url": "https://w3.magiclinks.lol/98298042653-2/",
+          "url": "https://w3.magiclinks.lol/98298042653-2/",
+          "color": "#fbbf24"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Srikanth+2024+trailer",
       "description": "Srikanth (2024) starring Rajkummar Rao, Jyotika.",
@@ -48483,7 +48940,7 @@
       "imdb_id": "tt23790740",
       "tmdb_id": "",
       "createdAt": "2026-10-07T18:04:52.323110+00:00",
-      "updatedAt": "2026-11-10T15:05:40.726542+00:00"
+      "updatedAt": "2026-11-30T14:12:29.436738+00:00"
     },
     {
       "id": "1791396294832",
@@ -48567,7 +49024,30 @@
           "url": "https://autoembed.co/movie/imdb/tt35726020"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "1.2GB",
+          "codec": "x264 • Dual Audio Hindi",
+          "server": "V-Cloud Direct",
+          "direct_url": "https://fastdl.beer/embed.php?download=cqn3ZtSD49eMy9EL5hoCqgo7E",
+          "multi_url": "https://nexdrive.beer/genxfm784776482540/",
+          "url": "https://fastdl.beer/embed.php?download=cqn3ZtSD49eMy9EL5hoCqgo7E",
+          "color": "#34d399",
+          "filename": "Kill.Jackie.2026.1080p.x264.Dual.Audio.Hindi.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "120MB",
+          "codec": "10-Bit • x265 HEVC • Dual Audio Hindi",
+          "server": "V-Cloud Direct",
+          "direct_url": "https://fastdl.beer/embed.php?download=CDZfNRoXiceGzCokauF53vw4A",
+          "multi_url": "https://nexdrive.beer/genxfm784776482556/",
+          "url": "https://fastdl.beer/embed.php?download=CDZfNRoXiceGzCokauF53vw4A",
+          "color": "#38bdf8",
+          "filename": "Kill.Jackie.2026.720p.10.Bit.x265.HEVC.Dual.Audio.Hindi.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Kill+Jackie+2026+trailer",
       "description": "Kill Jackie (2026) starring Catherine Zeta-Jones, Sidse Babett Knudsen.",
@@ -48582,7 +49062,7 @@
       "imdb_id": "tt35726020",
       "tmdb_id": "",
       "createdAt": "2026-10-07T18:04:49.657263+00:00",
-      "updatedAt": "2026-11-10T15:05:42.273762+00:00"
+      "updatedAt": "2026-11-30T14:12:34.140378+00:00"
     },
     {
       "id": "1791396293716",
@@ -48666,7 +49146,48 @@
           "url": "https://autoembed.co/movie/imdb/tt15428134"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "14.2GB",
+          "codec": "WebRip Clean",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/7007317-2/",
+          "multi_url": "https://w3.magiclinks.lol/7007317-2/",
+          "url": "https://w3.magiclinks.lol/7007317-2/",
+          "color": "#c084fc"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "2.5GB",
+          "codec": "10-Bit",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/34140790530-2/",
+          "multi_url": "https://w3.magiclinks.lol/185413670171908-2/",
+          "url": "https://w3.magiclinks.lol/34140790530-2/",
+          "color": "#34d399"
+        },
+        {
+          "quality": "720p HD",
+          "size": "579.3MB",
+          "codec": "10-Bit",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/731535062-2/",
+          "multi_url": "https://w3.magiclinks.lol/731535062-2/",
+          "url": "https://w3.magiclinks.lol/731535062-2/",
+          "color": "#38bdf8"
+        },
+        {
+          "quality": "480p SD",
+          "size": "414.0MB",
+          "codec": "WebRip Clean",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/195746077-2/",
+          "multi_url": "https://w3.magiclinks.lol/195746077-2/",
+          "url": "https://w3.magiclinks.lol/195746077-2/",
+          "color": "#fbbf24"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Dunki+2023+trailer",
       "description": "Dunki (2023) starring Taapsee Pannu, Ryan Cretney.",
@@ -48681,7 +49202,7 @@
       "imdb_id": "tt15428134",
       "tmdb_id": "960876",
       "createdAt": "2026-10-07T18:04:47.404061+00:00",
-      "updatedAt": "2026-11-10T15:05:43.676308+00:00"
+      "updatedAt": "2026-11-30T14:12:35.694016+00:00"
     },
     {
       "id": "1791396291877",
@@ -51691,7 +52212,7 @@
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
     "totalMovies": 546,
-    "lastUpdated": "2026-11-30T05:29:42.887672+00:00",
+    "lastUpdated": "2026-11-30T14:12:35.694645+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -51731,7 +52252,7 @@
       "baseTorrents": 3200,
       "suffix": "+"
     },
-    "lastHealthAudit": "2026-11-30T05:29:42.887664+00:00",
-    "catalogHealthScore": "99.9%"
+    "lastHealthAudit": "2026-11-30T14:12:35.694637+00:00",
+    "catalogHealthScore": "100.0%"
   }
 }
