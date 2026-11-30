@@ -1,6 +1,192 @@
 {
   "movies": [
     {
+      "id": "1796016506105",
+      "type": "series",
+      "title": "Human",
+      "genre": "Tv Mini-Series",
+      "year": 2025,
+      "duration": "",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "series",
+      "poster": "https://m.media-amazon.com/images/M/MV5BODRjYmFkYTMtYTQ5Yi00MWZlLWE4NTQtZWI5NGFlMDRmZjQ4XkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BODRjYmFkYTMtYTQ5Yi00MWZlLWE4NTQtZWI5NGFlMDRmZjQ4XkEyXkFqcGc@._V1_.jpg",
+      "combined": false,
+      "streamLink": "https://cinesrc.st/embed/tv/tt37577847?s=1&e=1",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://cinesrc.st/embed/tv/tt37577847?s=1&e=1"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://vidsrc.pm/embed/tv?tmdb=tt37577847&season=1&episode=1"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.co/tv/imdb/tt37577847-1-1"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embedtv/tt37577847&s=1&e=1"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "1.5GB",
+          "codec": "WebRip Clean",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/3755780726470-2/",
+          "multi_url": "https://w3.magiclinks.lol/217091784-2/",
+          "url": "https://w3.magiclinks.lol/3755780726470-2/",
+          "color": "#34d399"
+        },
+        {
+          "quality": "720p HD",
+          "size": "300MB",
+          "codec": "10-Bit",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/800172203686-2/",
+          "multi_url": "https://w3.magiclinks.lol/1488335146-2/",
+          "url": "https://w3.magiclinks.lol/800172203686-2/",
+          "color": "#38bdf8"
+        },
+        {
+          "quality": "480p SD",
+          "size": "200MB",
+          "codec": "WebRip Clean",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/6950524839296-2/",
+          "multi_url": "https://w3.magiclinks.lol/94705254216277-2/",
+          "url": "https://w3.magiclinks.lol/6950524839296-2/",
+          "color": "#fbbf24"
+        }
+      ],
+      "seasons": [
+        {
+          "seasonNumber": 1,
+          "title": "Season 1",
+          "combined": false,
+          "streams": [
+            {
+              "name": "Server 1 (VIP Ultra HD)",
+              "url": "https://cinesrc.st/embed/tv/tt37577847?s=1&e=1"
+            },
+            {
+              "name": "Server 2 (High Speed HD)",
+              "url": "https://vidsrc.pm/embed/tv?tmdb=tt37577847&season=1&episode=1"
+            },
+            {
+              "name": "Server 3 (Backup Server)",
+              "url": "https://autoembed.co/tv/imdb/tt37577847-1-1"
+            },
+            {
+              "name": "Server 4 (Global Mirror)",
+              "url": "https://www.2embed.cc/embedtv/tt37577847&s=1&e=1"
+            }
+          ],
+          "downloads": [],
+          "episodes": []
+        }
+      ],
+      "trailerLink": "https://www.youtube.com/results?search_query=Human+2025+trailer",
+      "description": "Human (2025) starring Ella Al-Shamahi, Angelo Chen.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 24928,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt37577847",
+      "tmdb_id": "",
+      "createdAt": "2026-11-30T05:28:16.116271+00:00",
+      "updatedAt": "2026-11-30T05:29:42.882486+00:00"
+    },
+    {
+      "id": "1796016491853",
+      "type": "movie",
+      "title": "Bro",
+      "genre": "Feature",
+      "year": 2023,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "south_new",
+      "industry": "South",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZTYxOTUxZWMtZjk1ZC00M2E0LWI5YjQtY2E0ZmE4MTM5MTIzXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BZTYxOTUxZWMtZjk1ZC00M2E0LWI5YjQtY2E0ZmE4MTM5MTIzXkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt26675491?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt26675491?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/tt26675491"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.co/movie/imdb/tt26675491"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt26675491"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "1.8GB",
+          "codec": "10-Bit",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/1211224-2/",
+          "multi_url": "https://w3.magiclinks.lol/1211224-2/",
+          "url": "https://w3.magiclinks.lol/1211224-2/",
+          "color": "#34d399"
+        },
+        {
+          "quality": "720p HD",
+          "size": "979.1MB",
+          "codec": "10-Bit",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/364089965564126-2/",
+          "multi_url": "https://w3.magiclinks.lol/364089965564126-2/",
+          "url": "https://w3.magiclinks.lol/364089965564126-2/",
+          "color": "#38bdf8"
+        },
+        {
+          "quality": "480p SD",
+          "size": "574.2MB",
+          "codec": "WebRip Clean",
+          "server": "KM Cloud Fast",
+          "direct_url": "https://w3.magiclinks.lol/79292924487671-2/",
+          "multi_url": "https://w3.magiclinks.lol/79292924487671-2/",
+          "url": "https://w3.magiclinks.lol/79292924487671-2/",
+          "color": "#fbbf24"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=Bro+2023+trailer",
+      "description": "Bro (2023) starring Pawan Kalyan, Urvashi Rautela.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 5476,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt26675491",
+      "tmdb_id": "",
+      "createdAt": "2026-11-30T05:28:07.576762+00:00",
+      "updatedAt": "2026-11-30T05:28:07.576762+00:00"
+    },
+    {
       "id": "1795614364370",
       "type": "series",
       "title": "Ghoul",
@@ -23627,18 +23813,7 @@
           "url": "https://www.2embed.cc/embedtv/tt32832648&s=1&e=1"
         }
       ],
-      "downloads": [
-        {
-          "quality": "4K Ultra HD",
-          "size": "",
-          "codec": "Dual Audio",
-          "server": "KM Cloud Fast",
-          "direct_url": "",
-          "multi_url": "",
-          "url": "https://zm1.kmmovies.bond/the-child-2026/",
-          "color": "#c084fc"
-        }
-      ],
+      "downloads": [],
       "seasons": [
         {
           "seasonNumber": 1,
@@ -41292,18 +41467,7 @@
           "url": "https://www.2embed.cc/embedtv/tt11854694&s=1&e=1"
         }
       ],
-      "downloads": [
-        {
-          "quality": "4K Ultra HD",
-          "size": "",
-          "codec": "Dual Audio",
-          "server": "KM Cloud Fast",
-          "direct_url": "",
-          "multi_url": "",
-          "url": "https://zm1.kmmovies.bond/drishyam-the-conclusion-2026/",
-          "color": "#c084fc"
-        }
-      ],
+      "downloads": [],
       "seasons": [
         {
           "seasonNumber": 1,
@@ -45628,16 +45792,6 @@
       ],
       "downloads": [
         {
-          "quality": "4K Ultra HD",
-          "size": "",
-          "codec": "Dual Audio",
-          "server": "KM Cloud Fast",
-          "direct_url": "",
-          "multi_url": "",
-          "url": "https://zm1.kmmovies.bond/tyson-fury-2026/",
-          "color": "#c084fc"
-        },
-        {
           "quality": "1080p Full HD",
           "size": "4.8GB",
           "codec": "WebRip Clean",
@@ -45947,16 +46101,6 @@
         }
       ],
       "downloads": [
-        {
-          "quality": "4K Ultra HD",
-          "size": "",
-          "codec": "Dual Audio",
-          "server": "KM Cloud Fast",
-          "direct_url": "",
-          "multi_url": "",
-          "url": "https://zm1.kmmovies.bond/sense-and-sensibility-2026/",
-          "color": "#c084fc"
-        },
         {
           "quality": "1080p Full HD",
           "size": "6.4GB",
@@ -46436,18 +46580,7 @@
           "url": "https://www.2embed.cc/embedtv/tt5747326&s=1&e=1"
         }
       ],
-      "downloads": [
-        {
-          "quality": "4K Ultra HD",
-          "size": "",
-          "codec": "Dual Audio",
-          "server": "KM Cloud Fast",
-          "direct_url": "",
-          "multi_url": "",
-          "url": "https://zm1.kmmovies.bond/adarsha-kutumbam-house-no-47-ak47-2026/",
-          "color": "#c084fc"
-        }
-      ],
+      "downloads": [],
       "seasons": [
         {
           "seasonNumber": 1,
@@ -47155,16 +47288,6 @@
         }
       ],
       "downloads": [
-        {
-          "quality": "4K Ultra HD",
-          "size": "",
-          "codec": "Dual Audio",
-          "server": "KM Cloud Fast",
-          "direct_url": "",
-          "multi_url": "",
-          "url": "https://zm1.kmmovies.bond/sense-and-sensibility-2026/",
-          "color": "#c084fc"
-        },
         {
           "quality": "1080p Full HD",
           "size": "1.9GB",
@@ -51567,8 +51690,8 @@
   "settings": {
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
-    "totalMovies": 545,
-    "lastUpdated": "2026-11-30T00:41:06.289560+00:00",
+    "totalMovies": 546,
+    "lastUpdated": "2026-11-30T05:29:42.887672+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -51600,15 +51723,15 @@
       "telegramLink": "https://t.me/+RiHbn8NTbuZhMDE1",
       "buttonText": "📩 Request on Telegram"
     },
-    "totalSeries": 145,
-    "totalTitles": 690,
+    "totalSeries": 146,
+    "totalTitles": 692,
     "stats": {
       "baseTotal": 5000,
       "base4K": 1800,
       "baseTorrents": 3200,
       "suffix": "+"
     },
-    "lastHealthAudit": "2026-11-30T00:41:06.289551+00:00",
-    "catalogHealthScore": "100.0%"
+    "lastHealthAudit": "2026-11-30T05:29:42.887664+00:00",
+    "catalogHealthScore": "99.9%"
   }
 }
