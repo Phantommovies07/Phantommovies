@@ -23893,7 +23893,18 @@
           "url": "https://www.2embed.cc/embedtv/tt32832648&s=1&e=1"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "",
+          "codec": "Dual Audio",
+          "server": "KM Cloud Fast",
+          "direct_url": "",
+          "multi_url": "",
+          "url": "https://zm1.kmmovies.bond/the-child-2026/",
+          "color": "#c084fc"
+        }
+      ],
       "seasons": [
         {
           "seasonNumber": 1,
@@ -23931,7 +23942,7 @@
       "imdb_id": "tt32832648",
       "tmdb_id": "258035",
       "createdAt": "2026-10-10T20:25:12.752955+00:00",
-      "updatedAt": "2026-12-01T05:57:57.070725+00:00",
+      "updatedAt": "2026-12-02T03:13:05.721821+00:00",
       "torrent": {
         "name": "Tribhuvan Mishra CA Topper S01E05 1080p HEVC x265-MeGusta",
         "seeders": 6,
@@ -41547,7 +41558,18 @@
           "url": "https://www.2embed.cc/embedtv/tt11854694&s=1&e=1"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "",
+          "codec": "Dual Audio",
+          "server": "KM Cloud Fast",
+          "direct_url": "",
+          "multi_url": "",
+          "url": "https://zm1.kmmovies.bond/street-fighter-2026/",
+          "color": "#c084fc"
+        }
+      ],
       "seasons": [
         {
           "seasonNumber": 1,
@@ -41585,7 +41607,7 @@
       "imdb_id": "tt11854694",
       "tmdb_id": "100612",
       "createdAt": "2026-10-07T19:38:34.580824+00:00",
-      "updatedAt": "2026-12-01T06:02:01.891600+00:00"
+      "updatedAt": "2026-12-02T03:18:26.755704+00:00"
     },
     {
       "id": "1791401919425",
@@ -46660,7 +46682,18 @@
           "url": "https://www.2embed.cc/embedtv/tt5747326&s=1&e=1"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "",
+          "codec": "Dual Audio",
+          "server": "KM Cloud Fast",
+          "direct_url": "",
+          "multi_url": "",
+          "url": "https://zm1.kmmovies.bond/guarding-stars-2026/",
+          "color": "#c084fc"
+        }
+      ],
       "seasons": [
         {
           "seasonNumber": 1,
@@ -46698,7 +46731,7 @@
       "imdb_id": "tt5747326",
       "tmdb_id": "66465",
       "createdAt": "2026-10-07T18:07:52.357170+00:00",
-      "updatedAt": "2026-12-01T06:03:03.958996+00:00"
+      "updatedAt": "2026-12-02T03:19:40.594174+00:00"
     },
     {
       "id": "1791396458589",
@@ -52535,7 +52568,7 @@
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
     "totalMovies": 547,
-    "lastUpdated": "2026-12-01T13:23:52.850767+00:00",
+    "lastUpdated": "2026-12-02T03:20:37.180055+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -52575,7 +52608,7 @@
       "baseTorrents": 3200,
       "suffix": "+"
     },
-    "lastHealthAudit": "2026-12-01T06:04:01.165141+00:00",
+    "lastHealthAudit": "2026-12-02T03:20:37.180036+00:00",
     "catalogHealthScore": "100.0%"
   }
 }
