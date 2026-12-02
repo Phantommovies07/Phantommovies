@@ -1,6 +1,1374 @@
 {
   "movies": [
     {
+      "id": "1796217945145",
+      "type": "movie",
+      "title": "Sense and Sensibility",
+      "genre": "Feature",
+      "year": 2026,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNzNmM2E0OWItZWU2MC00M2I3LWEyZTQtYWIyYmZhOGEyOTY1XkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BNzNmM2E0OWItZWU2MC00M2I3LWEyZTQtYWIyYmZhOGEyOTY1XkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt13609648?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt13609648?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/tt13609648"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.co/movie/imdb/tt13609648"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt13609648"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "480p SD",
+          "size": "590MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcdn.club/file/c3PRrv57zaudE8HYFmEiJ81G9",
+          "multi_url": "https://hubcdn.club/file/c3PRrv57zaudE8HYFmEiJ81G9",
+          "url": "https://hubcdn.club/file/c3PRrv57zaudE8HYFmEiJ81G9",
+          "filename": "Sense and Sensibility.480p SD.mkv",
+          "color": "#ffd70f"
+        },
+        {
+          "quality": "720p HD",
+          "size": "870MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/2661991654",
+          "multi_url": "https://hubdrive.blog/file/2661991654",
+          "url": "https://hubdrive.blog/file/2661991654",
+          "filename": "Sense and Sensibility.720p HD.mkv",
+          "color": "#06b6d4"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "2.1GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/2381813108",
+          "multi_url": "https://hubdrive.blog/file/2381813108",
+          "url": "https://hubdrive.blog/file/2381813108",
+          "filename": "Sense and Sensibility.1080p Full HD.mkv",
+          "color": "#10b981"
+        },
+        {
+          "quality": "4K Ultra HD",
+          "size": "24.4GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/22416984460",
+          "multi_url": "https://hubdrive.blog/file/22416984460",
+          "url": "https://hubdrive.blog/file/22416984460",
+          "filename": "Sense and Sensibility.4K Ultra HD.mkv",
+          "color": "#8b5cf6"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=Sense+and+Sensibility+2026+trailer",
+      "description": "Sense and Sensibility (2026) starring Daisy Edgar-Jones, Esmé Creed-Miles.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 9501,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt13609648",
+      "tmdb_id": "",
+      "createdAt": "2026-12-02T13:25:40.063800+00:00",
+      "updatedAt": "2026-12-02T13:25:40.063800+00:00"
+    },
+    {
+      "id": "1796217944104",
+      "type": "movie",
+      "title": "The Narmada Story",
+      "genre": "Feature",
+      "year": 2026,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZTc1ZjI0ZDYtNmU0My00YTZmLWI0YjMtYmZlMjc4YjU0Njg0XkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BZTc1ZjI0ZDYtNmU0My00YTZmLWI0YjMtYmZlMjc4YjU0Njg0XkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://playdrive.vip/e/AQJr7_IACbTomA",
+      "streams": [
+        {
+          "name": "Server 1 (Multi-Audio VIP Hindi)",
+          "url": "https://playdrive.vip/e/AQJr7_IACbTomA"
+        },
+        {
+          "name": "Server 2 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt40628210?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 3 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/tt40628210"
+        },
+        {
+          "name": "Server 4 (Backup Server)",
+          "url": "https://autoembed.co/movie/imdb/tt40628210"
+        },
+        {
+          "name": "Server 5 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt40628210"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "430MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcdn.club/file/FAXqIfjNUGyvzlI2ZyWdwVdRE",
+          "multi_url": "https://hubcdn.club/file/FAXqIfjNUGyvzlI2ZyWdwVdRE",
+          "url": "https://hubcdn.club/file/FAXqIfjNUGyvzlI2ZyWdwVdRE",
+          "filename": "The Narmada Story.4K Ultra HD.mkv",
+          "color": "#8b5cf6"
+        },
+        {
+          "quality": "720p HD",
+          "size": "700MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/2323828486",
+          "multi_url": "https://hubdrive.blog/file/2323828486",
+          "url": "https://hubdrive.blog/file/2323828486",
+          "filename": "The Narmada Story.720p HD.mkv",
+          "color": "#06b6d4"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "3.2GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/2281297062",
+          "multi_url": "https://hubdrive.blog/file/2281297062",
+          "url": "https://hubdrive.blog/file/2281297062",
+          "filename": "The Narmada Story.1080p Full HD.mkv",
+          "color": "#10b981"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=The+Narmada+Story+2026+trailer",
+      "description": "The Narmada Story (2026) starring Raghubir Yadav, Mukesh Tiwari.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 5541,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt40628210",
+      "tmdb_id": "",
+      "createdAt": "2026-12-02T13:25:38.691285+00:00",
+      "updatedAt": "2026-12-02T13:25:38.691285+00:00"
+    },
+    {
+      "id": "1796217942275",
+      "type": "movie",
+      "title": "WWE Survivor Series WarGames",
+      "genre": "Tv Special",
+      "year": 2026,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYWFkYzE3OWEtZjUyYy00YzI2LWE2OGQtMjE2MjIwZmRjYjMyXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BYWFkYzE3OWEtZjUyYy00YzI2LWE2OGQtMjE2MjIwZmRjYjMyXkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt43675661?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt43675661?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/tt43675661"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.co/movie/imdb/tt43675661"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt43675661"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "480p SD",
+          "size": "1GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/2058163836",
+          "multi_url": "https://hubdrive.blog/file/2058163836",
+          "url": "https://hubdrive.blog/file/2058163836",
+          "filename": "WWE Survivor Series WarGames.480p SD.mkv",
+          "color": "#ffd70f"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "16.7GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/10994347391",
+          "multi_url": "https://hubdrive.blog/file/10994347391",
+          "url": "https://hubdrive.blog/file/10994347391",
+          "filename": "WWE Survivor Series WarGames.1080p Full HD.mkv",
+          "color": "#10b981"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=WWE+Survivor+Series+WarGames+2026+trailer",
+      "description": "WWE Survivor Series WarGames (2026) starring Joe Anoa'i, Marcel Barthel.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 19464,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt43675661",
+      "tmdb_id": "",
+      "createdAt": "2026-12-02T13:25:36.453041+00:00",
+      "updatedAt": "2026-12-02T13:25:36.453041+00:00"
+    },
+    {
+      "id": "1796217944287",
+      "type": "series",
+      "title": "Final Table",
+      "genre": "Tv Series",
+      "year": 2026,
+      "duration": "",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "series",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNzMzNzE5ZWUtZDJmNC00MWJlLWE4ZTAtYWFjZWFmYTk5NGJjXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BNzMzNzE5ZWUtZDJmNC00MWJlLWE4ZTAtYWFjZWFmYTk5NGJjXkEyXkFqcGc@._V1_.jpg",
+      "combined": false,
+      "streamLink": "https://cinesrc.st/embed/tv/tt49692512?s=1&e=1",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://cinesrc.st/embed/tv/tt49692512?s=1&e=1"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://vidsrc.pm/embed/tv?tmdb=tt49692512&season=1&episode=1"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.co/tv/imdb/tt49692512-1-1"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embedtv/tt49692512&s=1&e=1"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "480p SD",
+          "size": "",
+          "server": "Fast Cloud",
+          "url": "https://hubdrive.blog/packs/gbumvwjl",
+          "color": "#ffd70f"
+        },
+        {
+          "quality": "720p HD",
+          "size": "",
+          "server": "Fast Cloud",
+          "url": "https://hubdrive.blog/packs/tzrzqqhh",
+          "color": "#06b6d4"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "",
+          "server": "Fast Cloud",
+          "url": "https://hubdrive.blog/packs/vfzykeee",
+          "color": "#10b981"
+        }
+      ],
+      "seasons": [
+        {
+          "seasonNumber": 1,
+          "title": "Season 1",
+          "combined": true,
+          "streams": [
+            {
+              "name": "Server 1 (VIP Ultra HD)",
+              "url": "https://cinesrc.st/embed/tv/tt49692512?s=1&e=1"
+            },
+            {
+              "name": "Server 2 (High Speed HD)",
+              "url": "https://vidsrc.pm/embed/tv?tmdb=tt49692512&season=1&episode=1"
+            },
+            {
+              "name": "Server 3 (Backup Server)",
+              "url": "https://autoembed.co/tv/imdb/tt49692512-1-1"
+            },
+            {
+              "name": "Server 4 (Global Mirror)",
+              "url": "https://www.2embed.cc/embedtv/tt49692512&s=1&e=1"
+            }
+          ],
+          "downloads": [
+            {
+              "quality": "480p SD",
+              "size": "",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/packs/gbumvwjl",
+              "color": "#ffd70f"
+            },
+            {
+              "quality": "720p HD",
+              "size": "",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/packs/tzrzqqhh",
+              "color": "#06b6d4"
+            },
+            {
+              "quality": "1080p Full HD",
+              "size": "",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/packs/vfzykeee",
+              "color": "#10b981"
+            }
+          ],
+          "episodes": []
+        }
+      ],
+      "trailerLink": "https://www.youtube.com/results?search_query=Final+Table+2026+trailer",
+      "description": "Final Table (2026) starring Ahn Hyo-seop, Lee Jun-young.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 18250,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt49692512",
+      "tmdb_id": "",
+      "createdAt": "2026-12-02T13:25:35.871303+00:00",
+      "updatedAt": "2026-12-02T13:26:35.517215+00:00"
+    },
+    {
+      "id": "1796217941064",
+      "type": "series",
+      "title": "Trinity",
+      "genre": "Tv Series",
+      "year": 2026,
+      "duration": "",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "series",
+      "poster": "https://m.media-amazon.com/images/M/MV5BODNhMGM3NWMtYWIwYi00ZTA2LWEyYTgtZGJhYmJkMGZkOGQ5XkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BODNhMGM3NWMtYWIwYi00ZTA2LWEyYTgtZGJhYmJkMGZkOGQ5XkEyXkFqcGc@._V1_.jpg",
+      "combined": false,
+      "streamLink": "https://cinesrc.st/embed/tv/tt37433759?s=1&e=1",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://cinesrc.st/embed/tv/tt37433759?s=1&e=1"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://vidsrc.pm/embed/tv?tmdb=tt37433759&season=1&episode=1"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.co/tv/imdb/tt37433759-1-1"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embedtv/tt37433759&s=1&e=1"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "720p HD",
+          "size": "1.8GB",
+          "server": "Fast Cloud",
+          "url": "https://hubdrive.blog/file/2653962404",
+          "color": "#06b6d4"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "4.2GB",
+          "server": "Fast Cloud",
+          "url": "https://hubdrive.blog/file/6308359467",
+          "color": "#10b981"
+        },
+        {
+          "quality": "4K Ultra HD",
+          "size": "48GB",
+          "server": "Fast Cloud",
+          "url": "https://hubdrive.blog/file/9219222199",
+          "color": "#8b5cf6"
+        }
+      ],
+      "seasons": [
+        {
+          "seasonNumber": 1,
+          "title": "Season 1",
+          "combined": true,
+          "streams": [
+            {
+              "name": "Server 1 (VIP Ultra HD)",
+              "url": "https://cinesrc.st/embed/tv/tt37433759?s=1&e=1"
+            },
+            {
+              "name": "Server 2 (High Speed HD)",
+              "url": "https://vidsrc.pm/embed/tv?tmdb=tt37433759&season=1&episode=1"
+            },
+            {
+              "name": "Server 3 (Backup Server)",
+              "url": "https://autoembed.co/tv/imdb/tt37433759-1-1"
+            },
+            {
+              "name": "Server 4 (Global Mirror)",
+              "url": "https://www.2embed.cc/embedtv/tt37433759&s=1&e=1"
+            }
+          ],
+          "downloads": [
+            {
+              "quality": "720p HD",
+              "size": "1.8GB",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/file/2653962404",
+              "color": "#06b6d4"
+            },
+            {
+              "quality": "1080p Full HD",
+              "size": "4.2GB",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/file/6308359467",
+              "color": "#10b981"
+            },
+            {
+              "quality": "4K Ultra HD",
+              "size": "48GB",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/file/9219222199",
+              "color": "#8b5cf6"
+            }
+          ],
+          "episodes": []
+        },
+        {
+          "seasonNumber": 9,
+          "title": "Season 9",
+          "combined": false,
+          "streams": [
+            {
+              "name": "Server 1 (VIP Ultra HD)",
+              "url": "https://cinesrc.st/embed/tv/tt37433759?s=9&e=1"
+            },
+            {
+              "name": "Server 2 (High Speed HD)",
+              "url": "https://vidsrc.pm/embed/tv?tmdb=tt37433759&season=9&episode=1"
+            },
+            {
+              "name": "Server 3 (Backup Server)",
+              "url": "https://autoembed.co/tv/imdb/tt37433759-9-1"
+            },
+            {
+              "name": "Server 4 (Global Mirror)",
+              "url": "https://www.2embed.cc/embedtv/tt37433759&s=9&e=1"
+            }
+          ],
+          "downloads": [],
+          "episodes": []
+        }
+      ],
+      "trailerLink": "https://www.youtube.com/results?search_query=Trinity+2026+trailer",
+      "description": "Trinity (2026) starring Gugu Mbatha-Raw, Richard Madden.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 18004,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt37433759",
+      "tmdb_id": "",
+      "createdAt": "2026-12-02T13:25:35.703733+00:00",
+      "updatedAt": "2026-12-02T13:26:35.517288+00:00"
+    },
+    {
+      "id": "1796217934979",
+      "type": "movie",
+      "title": "7 Dogs",
+      "genre": "Feature",
+      "year": 2026,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMzJkN2QzZTQtZTllMS00YWRhLTg2OWEtN2RlYWE4YmY1NWNiXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BMzJkN2QzZTQtZTllMS00YWRhLTg2OWEtN2RlYWE4YmY1NWNiXkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt35512499?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt35512499?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/tt35512499"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.co/movie/imdb/tt35512499"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt35512499"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "2.46GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/2542469358",
+          "multi_url": "https://hubdrive.blog/file/2542469358",
+          "url": "https://hubdrive.blog/file/2542469358",
+          "filename": "7 Dogs.1080p Full HD.mkv",
+          "color": "#10b981"
+        },
+        {
+          "quality": "4K Ultra HD",
+          "size": "14.85GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/3047247468",
+          "multi_url": "https://hubdrive.blog/file/3047247468",
+          "url": "https://hubdrive.blog/file/3047247468",
+          "filename": "7 Dogs.4K Ultra HD.mkv",
+          "color": "#8b5cf6"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=7+Dogs+2026+trailer",
+      "description": "7 Dogs (2026) starring Karim Abdel Aziz, Ahmed Ezz.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 13565,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt35512499",
+      "tmdb_id": "",
+      "createdAt": "2026-12-02T13:25:34.641890+00:00",
+      "updatedAt": "2026-12-02T13:25:34.641890+00:00"
+    },
+    {
+      "id": "1796217937385",
+      "type": "movie",
+      "title": "Hope",
+      "genre": "Feature",
+      "year": 2026,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZjE3ZDI0MmItMDIyMC00NzU2LTk2OTQtZTUxYTlkMjlkNmY3XkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BZjE3ZDI0MmItMDIyMC00NzU2LTk2OTQtZTUxYTlkMjlkNmY3XkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt27369017?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt27369017?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/tt27369017"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.co/movie/imdb/tt27369017"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt27369017"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "480p SD",
+          "size": "600MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcdn.club/file/21fIfvI2bJ2PIosFO4ICRAXNA",
+          "multi_url": "https://hubcdn.club/file/21fIfvI2bJ2PIosFO4ICRAXNA",
+          "url": "https://hubcdn.club/file/21fIfvI2bJ2PIosFO4ICRAXNA",
+          "filename": "Hope.480p SD.mkv",
+          "color": "#ffd70f"
+        },
+        {
+          "quality": "720p HD",
+          "size": "1.1GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/2672840577",
+          "multi_url": "https://hubdrive.blog/file/2672840577",
+          "url": "https://hubdrive.blog/file/2672840577",
+          "filename": "Hope.720p HD.mkv",
+          "color": "#06b6d4"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "2.6GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/3249742598",
+          "multi_url": "https://hubdrive.blog/file/3249742598",
+          "url": "https://hubdrive.blog/file/3249742598",
+          "filename": "Hope.1080p Full HD.mkv",
+          "color": "#10b981"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=Hope+2026+trailer",
+      "description": "Hope (2026) starring Hwang Jung-min, Zo In-sung.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 9514,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt27369017",
+      "tmdb_id": "",
+      "createdAt": "2026-12-02T13:25:32.235676+00:00",
+      "updatedAt": "2026-12-02T13:25:32.235676+00:00"
+    },
+    {
+      "id": "1796217939679",
+      "type": "movie",
+      "title": "In a Holidaze",
+      "genre": "Feature",
+      "year": 2026,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZWMxMDVjMDctMmQ4My00YTZhLWJjODUtNzVhMDE4NmNhMGI3XkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BZWMxMDVjMDctMmQ4My00YTZhLWJjODUtNzVhMDE4NmNhMGI3XkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt34691287?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt34691287?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/tt34691287"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.co/movie/imdb/tt34691287"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt34691287"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "480p SD",
+          "size": "400MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcdn.club/file/vX55zP6oHu20d0BSdqDx866qM",
+          "multi_url": "https://hubcdn.club/file/vX55zP6oHu20d0BSdqDx866qM",
+          "url": "https://hubcdn.club/file/vX55zP6oHu20d0BSdqDx866qM",
+          "filename": "In a Holidaze.480p SD.mkv",
+          "color": "#ffd70f"
+        },
+        {
+          "quality": "720p HD",
+          "size": "810MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/2277280679",
+          "multi_url": "https://hubdrive.blog/file/2277280679",
+          "url": "https://hubdrive.blog/file/2277280679",
+          "filename": "In a Holidaze.720p HD.mkv",
+          "color": "#06b6d4"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "7GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/9105751341",
+          "multi_url": "https://hubdrive.blog/file/9105751341",
+          "url": "https://hubdrive.blog/file/9105751341",
+          "filename": "In a Holidaze.1080p Full HD.mkv",
+          "color": "#10b981"
+        },
+        {
+          "quality": "4K Ultra HD",
+          "size": "20GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/18370490985",
+          "multi_url": "https://hubdrive.blog/file/18370490985",
+          "url": "https://hubdrive.blog/file/18370490985",
+          "filename": "In a Holidaze.4K Ultra HD.mkv",
+          "color": "#8b5cf6"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=In+a+Holidaze+2026+trailer",
+      "description": "In a Holidaze (2026) starring Rob Lowe, Patton Oswalt.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 16459,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt34691287",
+      "tmdb_id": "",
+      "createdAt": "2026-12-02T13:25:31.136978+00:00",
+      "updatedAt": "2026-12-02T13:25:31.136978+00:00"
+    },
+    {
+      "id": "1796217935970",
+      "type": "movie",
+      "title": "The Man with the Bag",
+      "genre": "Feature",
+      "year": 2026,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMmEwZTE2MGMtZmFhZi00ZmJjLWI5YzYtYjg5ODk3M2RjYzhkXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BMmEwZTE2MGMtZmFhZi00ZmJjLWI5YzYtYjg5ODk3M2RjYzhkXkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt16995302?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt16995302?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/tt16995302"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.co/movie/imdb/tt16995302"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt16995302"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "480p SD",
+          "size": "430MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcdn.club/file/8mOweayGyWs0N8ph6I7Kv477W",
+          "multi_url": "https://hubcdn.club/file/8mOweayGyWs0N8ph6I7Kv477W",
+          "url": "https://hubcdn.club/file/8mOweayGyWs0N8ph6I7Kv477W",
+          "filename": "The Man with the Bag.480p SD.mkv",
+          "color": "#ffd70f"
+        },
+        {
+          "quality": "720p HD",
+          "size": "860MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/2686768425",
+          "multi_url": "https://hubdrive.blog/file/2686768425",
+          "url": "https://hubdrive.blog/file/2686768425",
+          "filename": "The Man with the Bag.720p HD.mkv",
+          "color": "#06b6d4"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "1.9GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/3124860671",
+          "multi_url": "https://hubdrive.blog/file/3124860671",
+          "url": "https://hubdrive.blog/file/3124860671",
+          "filename": "The Man with the Bag.1080p Full HD.mkv",
+          "color": "#10b981"
+        },
+        {
+          "quality": "4K Ultra HD",
+          "size": "13.6GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/14114255598",
+          "multi_url": "https://hubdrive.blog/file/14114255598",
+          "url": "https://hubdrive.blog/file/14114255598",
+          "filename": "The Man with the Bag.4K Ultra HD.mkv",
+          "color": "#8b5cf6"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=The+Man+with+the+Bag+2026+trailer",
+      "description": "The Man with the Bag (2026) starring Arnold Schwarzenegger, Alan Ritchson.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 22736,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt16995302",
+      "tmdb_id": "",
+      "createdAt": "2026-12-02T13:25:30.184369+00:00",
+      "updatedAt": "2026-12-02T13:25:30.184369+00:00"
+    },
+    {
+      "id": "1796217933916",
+      "type": "series",
+      "title": "Oh My Ghost Clients",
+      "genre": "Tv Mini-Series",
+      "year": 2025,
+      "duration": "",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "series",
+      "poster": "https://m.media-amazon.com/images/M/MV5BODZjZGFjMmYtYmQ5Mi00M2Y5LWI2MmQtYzBmNjhkZDQzZWUwXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BODZjZGFjMmYtYmQ5Mi00M2Y5LWI2MmQtYzBmNjhkZDQzZWUwXkEyXkFqcGc@._V1_.jpg",
+      "combined": false,
+      "streamLink": "https://cinesrc.st/embed/tv/tt36912546?s=1&e=1",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://cinesrc.st/embed/tv/tt36912546?s=1&e=1"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://vidsrc.pm/embed/tv?tmdb=tt36912546&season=1&episode=1"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.co/tv/imdb/tt36912546-1-1"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embedtv/tt36912546&s=1&e=1"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "480p SD",
+          "size": "470MB",
+          "server": "Fast Cloud",
+          "url": "https://hubcdn.club/file/YN0F8Hubcp9fUyVku0gbfzDTv",
+          "color": "#ffd70f"
+        },
+        {
+          "quality": "720p HD",
+          "size": "760MB",
+          "server": "Fast Cloud",
+          "url": "https://hubdrive.blog/file/2421997271",
+          "color": "#06b6d4"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "1.7GB",
+          "server": "Fast Cloud",
+          "url": "https://hubdrive.blog/file/3048055614",
+          "color": "#10b981"
+        },
+        {
+          "quality": "4K Ultra HD",
+          "size": "10.5GB",
+          "server": "Fast Cloud",
+          "url": "https://hubdrive.blog/file/11927850460",
+          "color": "#8b5cf6"
+        }
+      ],
+      "seasons": [
+        {
+          "seasonNumber": 1,
+          "title": "Season 1",
+          "combined": false,
+          "streams": [
+            {
+              "name": "Server 1 (VIP Ultra HD)",
+              "url": "https://cinesrc.st/embed/tv/tt36912546?s=1&e=1"
+            },
+            {
+              "name": "Server 2 (High Speed HD)",
+              "url": "https://vidsrc.pm/embed/tv?tmdb=tt36912546&season=1&episode=1"
+            },
+            {
+              "name": "Server 3 (Backup Server)",
+              "url": "https://autoembed.co/tv/imdb/tt36912546-1-1"
+            },
+            {
+              "name": "Server 4 (Global Mirror)",
+              "url": "https://www.2embed.cc/embedtv/tt36912546&s=1&e=1"
+            }
+          ],
+          "downloads": [
+            {
+              "quality": "4K Ultra HD Pack",
+              "size": "5.7 GB",
+              "codec": "10-Bit HEVC x265",
+              "server": "Season Pack Cloud",
+              "direct_url": "https://hubcloud.mov/drive/i3ok5onru5yvqy1",
+              "multi_url": "https://hubcloud.mov/drive/i3ok5onru5yvqy1",
+              "url": "https://hubcloud.mov/drive/i3ok5onru5yvqy1",
+              "color": "#c084fc",
+              "filename": "Oh.My.Ghost.Clients.S01.1080p.NF.WEB-DL.Korean.AAC2.0.zip"
+            }
+          ],
+          "episodes": [
+            {
+              "episodeNumber": 1,
+              "title": "Episode 1",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/tt36912546?s=1&e=1"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=tt36912546&season=1&episode=1"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt36912546-1-1"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt36912546&s=1&e=1"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "4K Ultra HD",
+                  "size": "554 MB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/owwqnwmudygo7y2",
+                  "multi_url": "https://hubcloud.mov/drive/owwqnwmudygo7y2",
+                  "url": "https://hubcloud.mov/drive/owwqnwmudygo7y2",
+                  "color": "#c084fc",
+                  "filename": "Oh.My.Ghost.Clients.S01E01.1080p.NF.WEB-DL.Korean.AAC2.0.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 2,
+              "title": "Episode 2",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/tt36912546?s=1&e=2"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=tt36912546&season=1&episode=2"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt36912546-1-2"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt36912546&s=1&e=2"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "4K Ultra HD",
+                  "size": "572 MB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/mhwccc1dmwdacrd",
+                  "multi_url": "https://hubcloud.mov/drive/mhwccc1dmwdacrd",
+                  "url": "https://hubcloud.mov/drive/mhwccc1dmwdacrd",
+                  "color": "#c084fc",
+                  "filename": "Oh.My.Ghost.Clients.S01E02.1080p.NF.WEB-DL.Korean.AAC2.0.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 3,
+              "title": "Episode 3",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/tt36912546?s=1&e=3"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=tt36912546&season=1&episode=3"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt36912546-1-3"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt36912546&s=1&e=3"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "4K Ultra HD",
+                  "size": "553 MB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/00vxj0ststs6xgx",
+                  "multi_url": "https://hubcloud.mov/drive/00vxj0ststs6xgx",
+                  "url": "https://hubcloud.mov/drive/00vxj0ststs6xgx",
+                  "color": "#c084fc",
+                  "filename": "Oh.My.Ghost.Clients.S01E03.1080p.NF.WEB-DL.Korean.AAC2.0.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 4,
+              "title": "Episode 4",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/tt36912546?s=1&e=4"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=tt36912546&season=1&episode=4"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt36912546-1-4"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt36912546&s=1&e=4"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "4K Ultra HD",
+                  "size": "563 MB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/3u76hewadxxac7z",
+                  "multi_url": "https://hubcloud.mov/drive/3u76hewadxxac7z",
+                  "url": "https://hubcloud.mov/drive/3u76hewadxxac7z",
+                  "color": "#c084fc",
+                  "filename": "Oh.My.Ghost.Clients.S01E04.1080p.NF.WEB-DL.Korean.AAC2.0.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 5,
+              "title": "Episode 5",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/tt36912546?s=1&e=5"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=tt36912546&season=1&episode=5"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt36912546-1-5"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt36912546&s=1&e=5"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "4K Ultra HD",
+                  "size": "616 MB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/5bvbzaghd9ak9yy",
+                  "multi_url": "https://hubcloud.mov/drive/5bvbzaghd9ak9yy",
+                  "url": "https://hubcloud.mov/drive/5bvbzaghd9ak9yy",
+                  "color": "#c084fc",
+                  "filename": "Oh.My.Ghost.Clients.S01E05.1080p.NF.WEB-DL.Korean.AAC2.0.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 6,
+              "title": "Episode 6",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/tt36912546?s=1&e=6"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=tt36912546&season=1&episode=6"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt36912546-1-6"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt36912546&s=1&e=6"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "4K Ultra HD",
+                  "size": "681 MB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/7yyj1iyyqofi471",
+                  "multi_url": "https://hubcloud.mov/drive/7yyj1iyyqofi471",
+                  "url": "https://hubcloud.mov/drive/7yyj1iyyqofi471",
+                  "color": "#c084fc",
+                  "filename": "Oh.My.Ghost.Clients.S01E06.1080p.NF.WEB-DL.Korean.AAC2.0.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 7,
+              "title": "Episode 7",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/tt36912546?s=1&e=7"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=tt36912546&season=1&episode=7"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt36912546-1-7"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt36912546&s=1&e=7"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "4K Ultra HD",
+                  "size": "589 MB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/p1edjkjicc1l11k",
+                  "multi_url": "https://hubcloud.mov/drive/p1edjkjicc1l11k",
+                  "url": "https://hubcloud.mov/drive/p1edjkjicc1l11k",
+                  "color": "#c084fc",
+                  "filename": "Oh.My.Ghost.Clients.S01E07.1080p.NF.WEB-DL.Korean.AAC2.0.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 8,
+              "title": "Episode 8",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/tt36912546?s=1&e=8"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=tt36912546&season=1&episode=8"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt36912546-1-8"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt36912546&s=1&e=8"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "4K Ultra HD",
+                  "size": "600 MB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/jmcetbmjmjjzcw5",
+                  "multi_url": "https://hubcloud.mov/drive/jmcetbmjmjjzcw5",
+                  "url": "https://hubcloud.mov/drive/jmcetbmjmjjzcw5",
+                  "color": "#c084fc",
+                  "filename": "Oh.My.Ghost.Clients.S01E08.1080p.NF.WEB-DL.Korean.AAC2.0.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 9,
+              "title": "Episode 9",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/tt36912546?s=1&e=9"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=tt36912546&season=1&episode=9"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt36912546-1-9"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt36912546&s=1&e=9"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "4K Ultra HD",
+                  "size": "525 MB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/e1q0anavgsqqo19",
+                  "multi_url": "https://hubcloud.mov/drive/e1q0anavgsqqo19",
+                  "url": "https://hubcloud.mov/drive/e1q0anavgsqqo19",
+                  "color": "#c084fc",
+                  "filename": "Oh.My.Ghost.Clients.S01E09.1080p.NF.WEB-DL.Korean.AAC2.0.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 10,
+              "title": "Episode 10",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/tt36912546?s=1&e=10"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=tt36912546&season=1&episode=10"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt36912546-1-10"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt36912546&s=1&e=10"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "4K Ultra HD",
+                  "size": "632 MB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/zt7vh124fvcpbxn",
+                  "multi_url": "https://hubcloud.mov/drive/zt7vh124fvcpbxn",
+                  "url": "https://hubcloud.mov/drive/zt7vh124fvcpbxn",
+                  "color": "#c084fc",
+                  "filename": "Oh.My.Ghost.Clients.S01E10.1080p.NF.WEB-DL.Korean.AAC2.0.mkv"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "seasonNumber": 4,
+          "title": "Season 4",
+          "combined": true,
+          "streams": [
+            {
+              "name": "Server 1 (VIP Ultra HD)",
+              "url": "https://cinesrc.st/embed/tv/tt36912546?s=4&e=1"
+            },
+            {
+              "name": "Server 2 (High Speed HD)",
+              "url": "https://vidsrc.pm/embed/tv?tmdb=tt36912546&season=4&episode=1"
+            },
+            {
+              "name": "Server 3 (Backup Server)",
+              "url": "https://autoembed.co/tv/imdb/tt36912546-4-1"
+            },
+            {
+              "name": "Server 4 (Global Mirror)",
+              "url": "https://www.2embed.cc/embedtv/tt36912546&s=4&e=1"
+            }
+          ],
+          "downloads": [
+            {
+              "quality": "480p SD",
+              "size": "470MB",
+              "server": "Fast Cloud",
+              "url": "https://hubcdn.club/file/YN0F8Hubcp9fUyVku0gbfzDTv",
+              "color": "#ffd70f"
+            },
+            {
+              "quality": "720p HD",
+              "size": "760MB",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/file/2421997271",
+              "color": "#06b6d4"
+            },
+            {
+              "quality": "1080p Full HD",
+              "size": "1.7GB",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/file/3048055614",
+              "color": "#10b981"
+            },
+            {
+              "quality": "4K Ultra HD",
+              "size": "10.5GB",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/file/11927850460",
+              "color": "#8b5cf6"
+            }
+          ],
+          "episodes": []
+        }
+      ],
+      "trailerLink": "https://www.youtube.com/results?search_query=Oh+My+Ghost+Clients+2025+trailer",
+      "description": "Oh My Ghost Clients (2025) starring Jung Kyung-ho, Seol In-ah.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 10631,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt36912546",
+      "tmdb_id": "",
+      "createdAt": "2026-12-02T13:25:29.852348+00:00",
+      "updatedAt": "2026-12-02T13:26:35.517601+00:00"
+    },
+    {
       "id": "1796131420619",
       "type": "movie",
       "title": "The Lover",
@@ -86457,8 +87825,8 @@
   "settings": {
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
-    "totalMovies": 547,
-    "lastUpdated": "2026-12-01T13:23:52.850767+00:00",
+    "totalMovies": 554,
+    "lastUpdated": "2026-12-02T13:26:35.543927+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -86490,15 +87858,15 @@
       "telegramLink": "https://t.me/+RiHbn8NTbuZhMDE1",
       "buttonText": "📩 Request on Telegram"
     },
-    "totalSeries": 146,
-    "totalTitles": 693,
+    "totalSeries": 149,
+    "totalTitles": 703,
     "stats": {
       "baseTotal": 5000,
       "base4K": 1800,
       "baseTorrents": 3200,
       "suffix": "+"
     },
-    "lastHealthAudit": "2026-12-01T06:04:01.165141+00:00",
-    "catalogHealthScore": "100.0%"
+    "lastHealthAudit": "2026-12-02T13:26:35.543907+00:00",
+    "catalogHealthScore": "99.9%"
   }
 }
