@@ -66,7 +66,7 @@ QUALITY_TIERS = [
 
 DEFAULT_FROM_AC_TOKEN = '5eE9ayaAudluFiRJWwYwML2nYIhZTaF5tUmYRn_IC6GcdrZG'
 _TOKEN_LOCK = threading.Lock()
-_HUBCDN_SEMAPHORE = threading.Semaphore(2)
+_HUBCDN_SEMAPHORE = threading.Semaphore(1)
 _HUBCLOUD_SEMAPHORE = threading.Semaphore(4)
 _CACHED_HUBCLOUD_TOKEN: Optional[str] = None
 _CACHED_HDHUB_BASE: Optional[str] = None
@@ -175,11 +175,11 @@ def unwrap_hubcdn(url: str, timeout: float = 6.0) -> Tuple[Optional[str], bool]:
     for attempt in range(2):
         try:
             with _HUBCDN_SEMAPHORE:
-                time.sleep(0.15)
+                time.sleep(0.35)
                 r = requests.get(url, headers=HEADERS, timeout=timeout, verify=False, allow_redirects=True)
             if r.status_code == 429:
                 if attempt == 0:
-                    time.sleep(1.5)
+                    time.sleep(2.5)
                     continue
                 return None, True
             if r.status_code >= 400:
@@ -190,7 +190,7 @@ def unwrap_hubcdn(url: str, timeout: float = 6.0) -> Tuple[Optional[str], bool]:
             m = re.search(r'var\s+reurl\s*=\s*["\']([^"\']+)["\']', html, re.I)
             if m:
                 target = _unwrap_query_url(m.group(1))
-                if target and 'pub-' in target and '.r2.dev' in target:
+                if target and '.r2.dev/' in target.lower() and 'kmphotos' not in target.lower():
                     ok, final_u, _ = probe_binary_stream(target, timeout=timeout)
                     return (final_u if ok else None), False
             return None, False

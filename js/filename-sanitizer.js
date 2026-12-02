@@ -244,12 +244,22 @@
                clean.includes('/api/file/');
     }
 
+    function isWorkerResolvableUrl(url) {
+        if (!url || typeof url !== 'string') return false;
+        const clean = url.trim().toLowerCase();
+        if (!isValidDownloadUrl(clean)) return false;
+        if (isDirectMediaUrl(clean)) return true;
+        if (clean.includes('vcloud.') || clean.includes('fastdl.')) return true;
+        if (/^https?:\/\/pixeldrain\.(?:dev|com)\/u\//i.test(clean) && !clean.includes('/u/negn6f')) return true;
+        return false;
+    }
+
     function buildDirectDownloadAction(rawUrl, cleanFn) {
         if (!rawUrl || !isValidDownloadUrl(rawUrl)) {
             return { href: '', target: '_blank', isWorker: false, isDirect: false };
         }
         const safeName = cleanFn || cleanFilename('', {});
-        if (activeWorkerUrl) {
+        if (activeWorkerUrl && isWorkerResolvableUrl(rawUrl)) {
             const workerHref = `${activeWorkerUrl}?url=${encodeURIComponent(rawUrl)}&name=${encodeURIComponent(safeName)}`;
             return { href: workerHref, target: '_self', isWorker: true, isDirect: true };
         }
@@ -291,6 +301,7 @@
         isStreamingUrl: isStreamingUrl,
         isValidDownloadUrl: isValidDownloadUrl,
         isDirectMediaUrl: isDirectMediaUrl,
+        isWorkerResolvableUrl: isWorkerResolvableUrl,
         configureWorker: configureWorker,
         probeWorker: probeWorker,
         getActiveWorkerUrl: getActiveWorkerUrl,

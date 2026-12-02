@@ -109,7 +109,7 @@ def _iter_download_lists(item: Dict):
                 yield ep, 'downloads', s_num, ep_num
 
 
-def repair_catalog(verify_existing: bool = True, enrich_missing: bool = True):
+def repair_catalog(verify_existing: bool = True, enrich_missing: bool = True, unwrap_hubcdn_only: bool = False):
     if not os.path.exists(CONTENT_PATH):
         print(f"Error: {CONTENT_PATH} not found!")
         return
@@ -213,11 +213,12 @@ def repair_catalog(verify_existing: bool = True, enrich_missing: bool = True):
                         continue
                     for fld in ('direct_url', 'url'):
                         u = (d.get(fld) or '').strip()
-                        if u and not is_trap_or_dead(u):
+                        if u and not is_trap_or_dead(u) and (not unwrap_hubcdn_only or 'hubcdn.' in u.lower()):
                             unique_urls.add(u)
 
         print(f"Pass 2: Probing & unwrapping {len(unique_urls)} unique download URLs...")
-        with ThreadPoolExecutor(max_workers=8) as ex:
+        pool_size = 1 if unwrap_hubcdn_only else 8
+        with ThreadPoolExecutor(max_workers=pool_size) as ex:
             fut_map = {ex.submit(resolve_gateway_for_catalog, u, 5.5): u for u in unique_urls}
             done_n = 0
             for fut in as_completed(fut_map):
@@ -227,7 +228,8 @@ def repair_catalog(verify_existing: bool = True, enrich_missing: bool = True):
                     url_results[u] = fut.result()
                 except Exception:
                     url_results[u] = {'alive': False}
-                if done_n % 200 == 0 or done_n == len(unique_urls):
+                step_print = 25 if unwrap_hubcdn_only else 200
+                if done_n % step_print == 0 or done_n == len(unique_urls):
                     alive_cnt = sum(1 for v in url_results.values() if v.get('alive'))
                     perm_cnt = sum(1 for v in url_results.values() if v.get('permanent_direct'))
                     print(f"  Verified {done_n}/{len(unique_urls)} | Alive: {alive_cnt} | Permanent R2: {perm_cnt}")
@@ -376,4 +378,5 @@ def repair_catalog(verify_existing: bool = True, enrich_missing: bool = True):
 
 
 if __name__ == '__main__':
-    repair_catalog(verify_existing=True, enrich_missing=True)
+    unwrap_only = '--unwrap-hubcdn' in sys.argv
+    repair_catalog(verify_existing=True, enrich_missing=not unwrap_only, unwrap_hubcdn_only=unwrap_only)

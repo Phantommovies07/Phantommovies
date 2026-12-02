@@ -57,12 +57,31 @@ sandbox.fetch = async (url) => {
 const detectedUrl = await ps.probeWorker({ downloadWorker: { enabled: false, url: '/api/d1', healthUrl: '/api/d1?health=1', autoDetectPath: '/api/d1' } });
 assert.equal(detectedUrl, '/api/d1');
 
-// With Worker enabled: ALL valid gateways become 1-click direct Worker streams!
+// With Worker enabled: ONLY Worker-compatible hosts (.r2.dev, vcloud, fastdl, pixeldrain) route via Worker;
+// Cloudflare-Worker-blocked gateways (hubcloud, hubcdn, hubdrive, kmcloud) open safely in _blank instead of 502!
 ps.configureWorker({ downloadWorker: { enabled: true, url: 'https://phantom-dl.workers.dev/dl/' } });
-let a3 = ps.buildDirectDownloadAction('https://hubcloud.mov/drive/abc', 'Panchayat.S04E01.1080p.mkv');
+let a3 = ps.buildDirectDownloadAction('https://vcloud.my/u_gu5x1-h_uugbl', 'Dark.S01E01.480p.mkv');
 assert.equal(a3.isWorker, true);
 assert.equal(a3.isDirect, true);
 assert.equal(a3.target, '_self');
-assert.equal(a3.href, 'https://phantom-dl.workers.dev/dl?url=https%3A%2F%2Fhubcloud.mov%2Fdrive%2Fabc&name=Panchayat.S04E01.1080p.mkv');
+assert.equal(a3.href, 'https://phantom-dl.workers.dev/dl?url=https%3A%2F%2Fvcloud.my%2Fu_gu5x1-h_uugbl&name=Dark.S01E01.480p.mkv');
+
+let a4 = ps.buildDirectDownloadAction('https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/b507a4e8', 'Movie.2026.720p.mkv');
+assert.equal(a4.isWorker, true);
+assert.equal(a4.isDirect, true);
+
+let a5 = ps.buildDirectDownloadAction('https://fastdl.beer/embed?download=abc', 'Movie.2026.1080p.mkv');
+assert.equal(a5.isWorker, true);
+assert.equal(a5.isDirect, true);
+
+let a6 = ps.buildDirectDownloadAction('https://hubcloud.mov/drive/abc', 'Panchayat.S04E01.1080p.mkv');
+assert.equal(a6.isWorker, false);
+assert.equal(a6.isDirect, false);
+assert.equal(a6.target, '_blank');
+assert.equal(a6.href, 'https://hubcloud.mov/drive/abc');
+
+let a7 = ps.buildDirectDownloadAction('https://hubcdn.club/file/xyz', 'Movie.2026.480p.mkv');
+assert.equal(a7.isWorker, false);
+assert.equal(a7.target, '_blank');
 
 console.log('[PASS] Frontend PhantomSanitizer & Worker routing unit tests passed!');

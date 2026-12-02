@@ -295,7 +295,7 @@ export async function resolveFinalMediaUrl(startUrl, depth = 0, visited = new Se
     return await resolveFinalMediaUrl(unwrappedFinal, depth + 1, visited, finalUrl);
   }
 
-  if (status >= 400 && status !== 403) {
+  if (status >= 400) {
     throw new Error(`Upstream HTTP ${status} from ${host}`);
   }
   if (!contentType.toLowerCase().includes('text/html') && isDirectMediaCandidate(finalUrl)) {
