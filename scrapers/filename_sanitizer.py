@@ -22,17 +22,17 @@ from typing import Optional, Dict
 
 BRAND_PATTERNS = [
     # Bracketed / Parenthesized tags
-    r'\[[^\]]*(?:KatDrama|KatmovieHD|KatMovie|VegaMovies|KMMOVIES|HDHub4u|MoviesMod|BollyFlix|Bolly4u|Rogmovies|Dotmovies|HubCloud|9xmovies|Filmyzilla|ExtraMovies|AllMoviesHub|Cinevood|Worldfree4u|Movies4u|Khatrimaza|Desiremovies)[^\]]*\]',
-    r'\([^\)]*(?:KatDrama|KatmovieHD|KatMovie|VegaMovies|KMMOVIES|HDHub4u|MoviesMod|BollyFlix|Bolly4u|Rogmovies|Dotmovies|HubCloud|9xmovies|Filmyzilla|ExtraMovies|AllMoviesHub|Cinevood|Worldfree4u|Movies4u|Khatrimaza|Desiremovies)[^\)]*\)',
+    r'\[[^\]]*(?:KatDrama|KatmovieHD|KatMovie|VegaMovies|VegaMoviez|KMMOVIES|HDHub4u|HDHub|MoviesMod|BollyFlix|Bolly4u|Rogmovies|Dotmovies|HubCloud|SkymoviesHD|SkyMovies|UHDMovies|Olamovies|MkvCinemas|SSRMovies|123MKV|SDMoviesPoint|DownloadHub|TamilRockers|TamilBlasters|MovieRulz|9xmovies|Filmyzilla|ExtraMovies|AllMoviesHub|Cinevood|Worldfree4u|Movies4u|Khatrimaza|Desiremovies)[^\]]*\]',
+    r'\([^\)]*(?:KatDrama|KatmovieHD|KatMovie|VegaMovies|VegaMoviez|KMMOVIES|HDHub4u|HDHub|MoviesMod|BollyFlix|Bolly4u|Rogmovies|Dotmovies|HubCloud|SkymoviesHD|SkyMovies|UHDMovies|Olamovies|MkvCinemas|SSRMovies|123MKV|SDMoviesPoint|DownloadHub|TamilRockers|TamilBlasters|MovieRulz|9xmovies|Filmyzilla|ExtraMovies|AllMoviesHub|Cinevood|Worldfree4u|Movies4u|Khatrimaza|Desiremovies)[^\)]*\)',
     # Hyphenated, dot, or bare brand names
-    r'[-_.\s]+(?:KatDrama|KatmovieHD|KatMovie|VegaMovies(?:\.to|\.is)?|KMMOVIES(?:\.COM)?|HDHub4u(?:\.Tv|\.ms|\.one)?|MoviesMod(?:\.org)?|BollyFlix(?:\.org)?|Bolly4u(?:\.org)?|Rogmovies(?:\.autos)?|Dotmovies(?:\.today)?|HubCloud|9xmovies|Filmyzilla|ExtraMovies|AllMoviesHub|Cinevood|Worldfree4u|Movies4u|Khatrimaza|Desiremovies)(?=[-_\.\s]|\.mkv|\.mp4|\.avi|$)',
+    r'[-_.\s]+(?:KatDrama|KatmovieHD|KatMovie|VegaMovies(?:\.to|\.is|\.tv)?|VegaMoviez(?:\.tv|\.is)?|KMMOVIES(?:\.COM|\.VIP)?|HDHub4u(?:\.Tv|\.ms|\.one|\.Ag)?|HDHub|MoviesMod(?:\.org)?|BollyFlix(?:\.org)?|Bolly4u(?:\.org)?|Rogmovies(?:\.autos)?|Dotmovies(?:\.today)?|SkymoviesHD|SkyMovies|UHDMovies|Olamovies|MkvCinemas|SSRMovies|123MKV|SDMoviesPoint|DownloadHub|TamilRockers|TamilBlasters|MovieRulz|HubCloud|9xmovies|Filmyzilla|ExtraMovies|AllMoviesHub|Cinevood|Worldfree4u|Movies4u|Khatrimaza|Desiremovies)(?=[-_\.\s]|\.(?:mkv|mp4|avi|zip|rar)|$)',
     # Bare mentions
-    r'(?:KatDrama|KatmovieHD|KatMovie|VegaMovies(?:\.to|\.is)?|KMMOVIES(?:\.COM)?|HDHub4u(?:\.Tv|\.ms|\.one)?|MoviesMod(?:\.org)?|BollyFlix(?:\.org)?|Bolly4u(?:\.org)?|Rogmovies(?:\.autos)?|Dotmovies(?:\.today)?|HubCloud|9xmovies|Filmyzilla|ExtraMovies|AllMoviesHub|Cinevood|Worldfree4u|Movies4u|Khatrimaza|Desiremovies)'
+    r'(?:KatDrama|KatmovieHD|KatMovie|VegaMovies(?:\.to|\.is|\.tv)?|VegaMoviez(?:\.tv|\.is)?|KMMOVIES(?:\.COM|\.VIP)?|HDHub4u(?:\.Tv|\.ms|\.one|\.Ag)?|HDHub|MoviesMod(?:\.org)?|BollyFlix(?:\.org)?|Bolly4u(?:\.org)?|Rogmovies(?:\.autos)?|Dotmovies(?:\.today)?|SkymoviesHD|SkyMovies|UHDMovies|Olamovies|MkvCinemas|SSRMovies|123MKV|SDMoviesPoint|DownloadHub|TamilRockers|TamilBlasters|MovieRulz|HubCloud|9xmovies|Filmyzilla|ExtraMovies|AllMoviesHub|Cinevood|Worldfree4u|Movies4u|Khatrimaza|Desiremovies)'
 ]
 
 COMBINED_BRAND_REGEX = re.compile('|'.join(BRAND_PATTERNS), re.IGNORECASE)
 
-MEDIA_EXT_REGEX = re.compile(r'\.(mkv|mp4|avi|webm|m4v|ts)$', re.IGNORECASE)
+MEDIA_EXT_REGEX = re.compile(r'\.(mkv|mp4|avi|webm|m4v|ts|zip|rar)$', re.IGNORECASE)
 
 def build_standard_filename(
     title: str,
@@ -101,16 +101,22 @@ def sanitize_filename(
     # Remove competitor brands
     cleaned = COMBINED_BRAND_REGEX.sub('', base)
 
-    # Strip general website domains (e.g. www.something.com, site.net)
-    cleaned = re.sub(r'(?:www\.)?[a-zA-Z0-9\-]+\.(?:com|org|net|in|to|is|lol|so|club|top|autos|tv|ms|pics|beer|cam|pw|xyz)', '', cleaned, flags=re.IGNORECASE)
+    # Strip general website domains only on safe token boundaries (avoid breaking Great.Indian or How.To)
+    cleaned = re.sub(
+        r'(?:^|[-_.\s])(?:www\.[a-zA-Z0-9\-]+\.[a-z]{2,}|[a-zA-Z0-9\-]+\.(?:com|org|net|lol|club|autos|pics|beer|cam|xyz|wiki|blog|vip))(?=[-_\.\s]|\.(?:mkv|mp4|avi|zip|rar)|$)',
+        '',
+        cleaned,
+        flags=re.IGNORECASE,
+    )
 
     # Strip telegram tags like @mychannel
     cleaned = re.sub(r'@\w+', '', cleaned)
 
-    # Cleanup trailing/consecutive separators (. - _)
+    # Cleanup trailing/consecutive separators (. - _) and spaces
     cleaned = re.sub(r'[-_.\s]+$', '', cleaned)
     cleaned = re.sub(r'^[-_.\s]+', '', cleaned)
-    cleaned = re.sub(r'[-_.\s]{2,}', '.', cleaned)
+    cleaned = re.sub(r'\s+', '.', cleaned)
+    cleaned = re.sub(r'[-_.]{2,}', '.', cleaned)
     cleaned = cleaned.replace('-.', '.').replace('.-', '.').strip('.-_ ')
 
     # If the cleaned base became too short or empty, construct standard name

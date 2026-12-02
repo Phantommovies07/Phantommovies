@@ -87,8 +87,17 @@
     const clean = url.toLowerCase();
     // Allow internal site links, magnet protocol, and valid cloud file hosts
     // Strictly block any blacklisted rogue domains from ever opening popups
-    if (clean.includes('vegamovies') || clean.includes('vega') || clean.includes('nexdrive') || clean.includes('greenmotors') || clean.includes('magiclinks') || clean.includes('4khdhub') || clean.includes('vglist') || clean.includes('vcloud') || clean.includes('fastdl')) {
-      console.warn('[Phantom Ad-Shield] BLOCKED rogue ad/vegamovies popup attempt:', url);
+    if (
+      clean.includes('greenmotors') ||
+      clean.includes('4khdhub') ||
+      clean.includes('azonahub') ||
+      clean.includes('linkrit.com') ||
+      clean.includes('explorclk.com') ||
+      clean.includes('kmphotos.cv') ||
+      clean.includes('magiclinks.my') ||
+      clean.includes('winexch.com')
+    ) {
+      console.warn('[Phantom Ad-Shield] BLOCKED rogue redirect attempt:', url);
       return {
         closed: false,
         focus: function() {},
@@ -99,22 +108,33 @@
       };
     }
 
-    // Allow internal site links, magnet protocol, and legitimate direct cloud file hosts only
-    if (clean.startsWith('magnet:') ||
-        clean.includes(window.location.hostname) || 
-        clean.includes('download.html') || 
-        clean.includes('hubcdn') || 
-        clean.includes('hubdrive') || 
-        clean.includes('drivehub') ||
-        clean.includes('gdflix') ||
-        clean.includes('multicloud') ||
+    if (
+      userNavigationIntent && (
+        clean.startsWith('magnet:') ||
+        clean.includes(window.location.hostname) ||
+        clean.includes('/api/dl') ||
+        clean.includes('workers.dev') ||
+        clean.includes('.r2.dev') ||
+        clean.includes('r2.cloudflarestorage.com') ||
+        clean.includes('googleusercontent.com') ||
+        clean.includes('alcyone.so') ||
+        clean.includes('hubcdn') ||
+        clean.includes('hubdrive') ||
+        clean.includes('hubcloud') ||
+        clean.includes('vcloud') ||
+        clean.includes('fastdl') ||
+        clean.includes('nexdrive') ||
+        clean.includes('vegadrive') ||
+        clean.includes('magiclinks.lol') ||
+        clean.includes('kmcloud') ||
         clean.includes('gofile') ||
         clean.includes('drive.google') ||
-        clean.includes('fastdrive') ||
-        clean.includes('mega.nz') ||
-        clean.includes('mediafire') ||
         clean.includes('pixeldrain') ||
-        clean.includes('katdrive')) {
+        clean.includes('buzzheavier') ||
+        clean.includes('vikingfile') ||
+        clean.includes('thepiratebay')
+      )
+    ) {
       return _origOpen.call(window, url, target, features);
     }
     console.warn('[Phantom Ad-Shield] Defused rogue redirect popup:', url);

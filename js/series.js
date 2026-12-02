@@ -102,7 +102,18 @@ window.open = function(url, target, features) {
     if (!url || typeof url !== 'string') return createMockWindow();
     const clean = url.toLowerCase();
     // Neutralize known rogue ad redirect networks
-    if (clean.includes('greenmotors') || clean.includes('4khdhub.one') || clean.includes('azonahub') || clean.includes('magiclinks') || clean.includes('inventoryidea') || clean.includes('bonuscaf')) {
+    if (
+        clean.includes('greenmotors') ||
+        clean.includes('4khdhub.one') ||
+        clean.includes('azonahub') ||
+        clean.includes('magiclinks.my') ||
+        clean.includes('inventoryidea') ||
+        clean.includes('bonuscaf') ||
+        clean.includes('linkrit.com') ||
+        clean.includes('explorclk.com') ||
+        clean.includes('kmphotos.cv') ||
+        clean.includes('winexch.com')
+    ) {
         console.warn('[Phantom Ad-Shield] Neutralized blacklisted rogue popup:', url);
         return createMockWindow(url);
     }
@@ -184,7 +195,7 @@ let DEFAULT_TV_PROVIDERS = [
 async function loadLiveMirrors() {
     if (window.PHANTOM_MIRRORS_CACHE) {
         liveMirrorsConfig = window.PHANTOM_MIRRORS_CACHE;
-        applyLiveMirrors(liveMirrorsConfig);
+        await applyLiveMirrors(liveMirrorsConfig);
         return;
     }
     try {
@@ -193,7 +204,7 @@ async function loadLiveMirrors() {
         if (cached && cacheTime && (Date.now() - Number(cacheTime) < 5 * 60 * 1000)) {
             liveMirrorsConfig = JSON.parse(cached);
             window.PHANTOM_MIRRORS_CACHE = liveMirrorsConfig;
-            applyLiveMirrors(liveMirrorsConfig);
+            await applyLiveMirrors(liveMirrorsConfig);
             return;
         }
     } catch (_) { }
@@ -206,15 +217,17 @@ async function loadLiveMirrors() {
             window.PHANTOM_MIRRORS_CACHE = data;
             sessionStorage.setItem('phantom_mirrors_cache_v3', JSON.stringify(data));
             sessionStorage.setItem('phantom_mirrors_time_v3', String(Date.now()));
-            applyLiveMirrors(data);
+            await applyLiveMirrors(data);
         }
     } catch (err) {
         console.warn('[Mirrors] Using default series providers:', err);
+        await window.PhantomSanitizer?.probeWorker?.(null);
     }
 }
 
-function applyLiveMirrors(data) {
+async function applyLiveMirrors(data) {
     if (!data) return;
+    await window.PhantomSanitizer?.probeWorker?.(data);
     const provs = data.streaming?.providers || [];
     provs.forEach(p => {
         const found = DEFAULT_TV_PROVIDERS.find(dp => dp.id === p.id || dp.name.includes(p.name));
@@ -319,58 +332,28 @@ function generateFallbackSeriesDownloads(series, seasonNum = 1) {
     ];
 }
 
+function cleanTitleForQuery(rawTitle) {
+    return window.PhantomSanitizer?.cleanTitleForQuery
+        ? window.PhantomSanitizer.cleanTitleForQuery(rawTitle)
+        : String(rawTitle || '').replace(/[:\-–—\(\)\[\]]/g, ' ').replace(/\s+/g, ' ').trim();
+}
+
+function sanitizeDownloadServerName(serverName) {
+    return window.PhantomSanitizer?.sanitizeDownloadServerName
+        ? window.PhantomSanitizer.sanitizeDownloadServerName(serverName)
+        : (serverName || 'Fast Cloud');
+}
+
 function isStreamingUrl(url) {
-    if (!url || typeof url !== 'string') return false;
-    const lower = url.toLowerCase();
-    return lower.includes('embed') ||
-        lower.includes('stream') ||
-        lower.includes('vidsrc') ||
-        lower.includes('autoembed') ||
-        lower.includes('multiembed') ||
-        lower.includes('smashystream') ||
-        lower.includes('player.') ||
-        lower.includes('2embed');
+    return window.PhantomSanitizer?.isStreamingUrl
+        ? window.PhantomSanitizer.isStreamingUrl(url)
+        : /embed|vidsrc|autoembed|multiembed|smashystream|player\.|2embed/i.test(url || '');
 }
 
 function isValidDownloadUrl(url) {
-    if (!url || typeof url !== 'string') return false;
-    const clean = url.trim().toLowerCase();
-    if (!clean || clean === '#' || clean.startsWith('javascript:')) return false;
-    if (clean.includes('download.html')) return false;
-    if (clean.includes('/?s=') || clean.includes('/search/')) return false;
-    // Strictly block HDHub4u redirect traps and dead shorteners
-    if (clean.includes('4khdhub.one') || clean.includes('hdhub4u.') || clean.includes('greenmotors.') || clean.includes('azonahub.') || clean.includes('fastdl.')) return false;
-    if (/kmmovies\.[a-z]+\/?$/i.test(clean) || /vegamovies\.[a-z]+\/?$/i.test(clean) || /category|genre|tag|disclaimer/i.test(clean)) return false;
-    if (isStreamingUrl(clean)) return false;
-    return true;
-}
-
-function getQualityClass(quality = '') {
-    const q = quality.toLowerCase();
-    if (q.includes('4k') || q.includes('2160') || q.includes('uhd')) return 'q-4k';
-    if (q.includes('1080')) return 'q-1080p';
-    if (q.includes('720')) return 'q-720p';
-    return 'q-480p';
-}
-
-function getQualityAccent(quality = '') {
-    const q = quality.toLowerCase();
-    if (q.includes('4k') || q.includes('2160') || q.includes('uhd')) return { accent: '#c084fc', glow: 'rgba(168, 85, 247, 0.25)', label: '4K Ultra HD' };
-    if (q.includes('1080')) return { accent: '#34d399', glow: 'rgba(16, 185, 129, 0.25)', label: '1080p Full HD' };
-    if (q.includes('720')) return { accent: '#38bdf8', glow: 'rgba(14, 165, 233, 0.25)', label: '720p HD' };
-    return { accent: '#fbbf24', glow: 'rgba(245, 158, 11, 0.25)', label: '480p SD' };
-}
-
-function cleanServerLabel(serverName) {
-    if (!serverName) return 'Fast Cloud';
-    return String(serverName)
-        .replace(/HDHub4u(?:\s*Cloud\s*Mirror)?/gi, 'Fast Cloud Mirror')
-        .replace(/KatDrama(?:\s*VIP)?/gi, 'VIP Direct Cloud')
-        .replace(/VegaMovies(?:\s*Fast\s*Cloud)?/gi, 'V-Cloud Fast')
-        .replace(/KMMOVIES(?:\s*Cloud\s*Fast)?/gi, 'High Speed Cloud')
-        .replace(/Rogmovies/gi, 'Ultra Cloud')
-        .replace(/BollyFlix/gi, 'Direct Cloud')
-        .trim() || 'Fast Cloud';
+    return window.PhantomSanitizer?.isValidDownloadUrl
+        ? window.PhantomSanitizer.isValidDownloadUrl(url)
+        : Boolean(url && !String(url).includes('download.html'));
 }
 
 function normalizeDownloads(episode) {
@@ -476,53 +459,85 @@ function renderMediaSpecs(series) {
 }
 
 
-function renderSeasonBatchPack(series, seasonIndex) {
-    const sNum = seasonIndex + 1;
-    const sTitle = `Season ${sNum}`;
-    const cleanT = (series?.title || 'Series').replace(/[:\-–—\(\)\d]/g, ' ').trim();
-    const hdhubDomain = liveMirrorsConfig?.scrapers?.hdhub4u?.active || 'https://new9.hdhub4u.cl';
-    const qBatch = encodeURIComponent(`${cleanT} ${sTitle} complete zip`.trim());
+function getQualityClass(quality = '') {
+    const q = quality.toLowerCase();
+    if (q.includes('4k') || q.includes('2160') || q.includes('uhd')) return 'q-4k';
+    if (q.includes('1080')) return 'q-1080p';
+    if (q.includes('720')) return 'q-720p';
+    return 'q-480p';
+}
 
-    const batchOptions = [
-        { quality: `${sTitle} Complete Pack (480p SD Zip)`, size: '1.8 GB', color: '#ffd70f', server: 'Standard HD Cloud' },
-        { quality: `${sTitle} Complete Pack (720p HD Zip)`, size: '3.8 GB', color: '#06b6d4', server: 'Fast Direct Cloud' },
-        { quality: `${sTitle} Complete Pack (1080p FHD 10-Bit Zip)`, size: '7.5 GB', color: '#10b981', server: 'High Speed Direct Cloud' }
-    ];
+function getQualityAccent(quality = '') {
+    const q = quality.toLowerCase();
+    if (q.includes('4k') || q.includes('2160') || q.includes('uhd')) return { accent: '#c084fc', glow: 'rgba(168, 85, 247, 0.25)', label: '4K Ultra HD' };
+    if (q.includes('1080')) return { accent: '#34d399', glow: 'rgba(16, 185, 129, 0.25)', label: '1080p Full HD' };
+    if (q.includes('720')) return { accent: '#38bdf8', glow: 'rgba(14, 165, 233, 0.25)', label: '720p HD' };
+    return { accent: '#fbbf24', glow: 'rgba(245, 158, 11, 0.25)', label: '480p SD' };
+}
+
+function renderSeasonBatchPack(series, seasonIndex) {
+    const season = getSeasons()[seasonIndex];
+    const sNum = season?.seasonNumber || (seasonIndex + 1);
+    const sTitle = season?.title || `Season ${sNum}`;
+    const validSeasonDls = (season?.downloads || []).filter(d => d && (d.direct_url || d.url) && isValidDownloadUrl(d.direct_url || d.url));
+    const hasMagnet = Boolean(series?.torrent?.magnet);
+
+    if (!validSeasonDls.length && !hasMagnet) {
+        return '';
+    }
+
+    const cards = validSeasonDls.map((dl, idx) => {
+        const quality = dl.quality || `${sTitle} Pack ${idx + 1}`;
+        const size = dl.size || 'Season Zip';
+        const server = sanitizeDownloadServerName(dl.server || 'Season Pack Cloud');
+        const accent = getQualityAccent(quality).accent;
+        const rawUrl = dl.direct_url || dl.url;
+        const cleanFn = window.PhantomSanitizer ? window.PhantomSanitizer.cleanFilename(dl.filename || '', {
+            title: series.title,
+            year: series.year,
+            s: sNum,
+            quality: quality
+        }) : `${series.title || 'Series'}.S0${sNum}.${quality}.zip`;
+
+        const action = window.PhantomSanitizer?.buildDirectDownloadAction
+            ? window.PhantomSanitizer.buildDirectDownloadAction(rawUrl, cleanFn)
+            : { href: rawUrl, target: '_blank', isDirect: false };
+        const dlAttr = action.isDirect ? `download="${escapeHTML(cleanFn)}"` : '';
+
+        return `
+            <a class="download-card batch-dl-btn" href="${escapeHTML(action.href)}" target="${action.target}" rel="noopener noreferrer" ${dlAttr} data-filename="${escapeHTML(cleanFn)}" style="--download-color:${accent}">
+                <div>
+                    <strong>📦 ${escapeHTML(sTitle)} • ${escapeHTML(quality)}</strong>
+                    <span>${escapeHTML(server)} • ${escapeHTML(size)}</span>
+                </div>
+                <em>Direct Pack ⬇</em>
+            </a>
+        `;
+    });
+
+    if (hasMagnet) {
+        cards.push(`
+            <a class="download-card batch-dl-btn" href="${escapeHTML(series.torrent.magnet)}" target="_self" style="--download-color:#a855f7">
+                <div>
+                    <strong>🧲 ${escapeHTML(sTitle)} P2P Magnet</strong>
+                    <span>${escapeHTML(series.torrent.size || 'Season Torrent')} • Direct Client Launch</span>
+                </div>
+                <em>Open Magnet ⬇</em>
+            </a>
+        `);
+    }
 
     return `
         <div class="season-batch-card">
             <div class="batch-header">
                 <div>
-                    <span class="batch-badge">📦 BINGE PACK</span>
-                    <h3 class="batch-title">Download ${escapeHTML(sTitle)} — All Episodes in 1 Zip</h3>
-                    <p class="batch-subtitle">Single-click high speed cloud download for the entire season. Extract and watch offline without interruptions.</p>
+                    <span class="batch-badge">📦 COMPLETE SEASON PACK</span>
+                    <h3 class="batch-title">Download ${escapeHTML(sTitle)} — Verified Direct Season Packs</h3>
+                    <p class="batch-subtitle">1-click high-speed cloud pack download for all episodes of ${escapeHTML(sTitle)}.</p>
                 </div>
             </div>
             <div class="batch-grid">
-                ${batchOptions.map(opt => {
-                    const season = getSeasons()[seasonIndex];
-                    const seasonDl = (season?.downloads || []).find(d => (d.quality || '').toLowerCase().includes(opt.quality.toLowerCase()));
-                    let dlUrl = seasonDl ? (seasonDl.direct_url || seasonDl.url) : '';
-                    let dlTarget = '_blank';
-                    if (!dlUrl) {
-                        if (series.torrent && series.torrent.magnet) {
-                            dlUrl = series.torrent.magnet;
-                            dlTarget = '_self';
-                        } else {
-                            const qT = cleanTitleForQuery(series.title || '') + ' S0' + sNum;
-                            dlUrl = `https://thepiratebay0.org/search/${encodeURIComponent(qT)}/1/99/0`;
-                        }
-                    }
-                    return `
-                        <a class="download-card batch-dl-btn" href="${dlUrl}" target="${dlTarget}" rel="noopener noreferrer" style="--download-color:${opt.color}">
-                            <div>
-                                <strong>📦 ${escapeHTML(opt.quality)}</strong>
-                                <span>${escapeHTML(opt.server)} • ${escapeHTML(opt.size)}</span>
-                            </div>
-                            <em>Get Batch Zip ⬇</em>
-                        </a>
-                    `;
-                }).join('')}
+                ${cards.join('')}
             </div>
         </div>
     `;
@@ -703,7 +718,8 @@ function triggerSeriesPlayerInstantDownload() {
     if (bestDl) {
         const targetUrl = bestDl.direct_url || bestDl.url;
         if (targetUrl) {
-            if (window.PhantomSanitizer?.isDirectMediaUrl(targetUrl)) {
+            const action = window.PhantomSanitizer?.buildDirectDownloadAction?.(targetUrl, cleanFn);
+            if (action?.isDirect || window.PhantomSanitizer?.isDirectMediaUrl(targetUrl)) {
                 showToast(`⚡ Starting 1-click VIP episode download: ${cleanFn}`);
                 window.PhantomSanitizer.triggerDirectDownload(targetUrl, cleanFn);
                 return;
@@ -1144,7 +1160,8 @@ function renderEpisodeDownloads() {
     const episode = getCurrentEpisode();
     const downloads = normalizeDownloads(episode);
     const epNum = episode?.episodeNumber || (currentEpisodeIndex + 1);
-    const sNum = currentSeasonIndex + 1;
+    const season = getSeasons()[currentSeasonIndex];
+    const sNum = season?.seasonNumber || (currentSeasonIndex + 1);
     const titleQ = cleanTitleForQuery(currentSeries?.title || '') + ' S0' + sNum;
 
     if (!grid) return;
@@ -1173,7 +1190,7 @@ function renderEpisodeDownloads() {
         const qClass = getQualityClass(quality);
         const qMeta = getQualityAccent(quality);
         const size = item.size || 'Cloud Fast';
-        const server = cleanServerLabel(item.server || 'Fast Cloud');
+        const server = sanitizeDownloadServerName(item.server || 'Fast Cloud');
         const codec = item.codec || (qClass === 'q-4k' ? '10-Bit HEVC x265 • Atmos 5.1' : (qClass === 'q-1080p' ? 'Full HD x264 • Dual Audio Hindi' : 'Standard WebRip • Fast Stream'));
 
         const rawUrl = (item.url && !item.url.includes('download.html') && isValidDownloadUrl(item.url)) ? item.url : '';
@@ -1190,17 +1207,16 @@ function renderEpisodeDownloads() {
             codec: codec
         }) : `${currentSeries.title || 'Series'}.S0${sNum}E${epNum}.${quality}.mkv`;
 
-        // Direct Download Link Resolution
+        // Direct Download Link Resolution (Cloudflare Worker live stream or verified direct R2/CDN)
         let finalDirectUrl = directUrl || rawUrl;
-        if (finalDirectUrl && window.PhantomSanitizer) {
-            finalDirectUrl = window.PhantomSanitizer.cleanUrl(finalDirectUrl, { filename: cleanFilename });
-        }
-        const isRealMedia = Boolean(finalDirectUrl && window.PhantomSanitizer?.isDirectMediaUrl(finalDirectUrl));
-        const dlAttr = isRealMedia ? `download="${escapeHTML(cleanFilename)}"` : '';
+        const dlAction = (finalDirectUrl && window.PhantomSanitizer?.buildDirectDownloadAction)
+            ? window.PhantomSanitizer.buildDirectDownloadAction(finalDirectUrl, cleanFilename)
+            : { href: finalDirectUrl, target: '_blank', isWorker: false, isDirect: Boolean(finalDirectUrl && window.PhantomSanitizer?.isDirectMediaUrl(finalDirectUrl)) };
 
-        let directLinkHref = finalDirectUrl;
-        let directTarget = '_blank';
+        let directLinkHref = dlAction.href || '';
+        let directTarget = dlAction.target || '_blank';
         let directOnClick = '';
+        const dlAttr = dlAction.isDirect ? `download="${escapeHTML(cleanFilename)}"` : '';
 
         if (!directLinkHref) {
             if (currentSeries.torrent && currentSeries.torrent.magnet) {

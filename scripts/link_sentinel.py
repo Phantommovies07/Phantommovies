@@ -63,12 +63,19 @@ except ImportError:
         build_catalog_shards = None
 
 try:
-    from scripts.auto_sync import fetch_best_real_downloads
+    from scrapers.direct_resolver import (
+        fetch_movie_downloads_verified,
+        fetch_series_downloads_verified,
+        merge_series_downloads,
+        resolve_gateway_for_catalog,
+        is_trap_or_dead,
+    )
 except ImportError:
-    try:
-        from auto_sync import fetch_best_real_downloads
-    except ImportError:
-        fetch_best_real_downloads = None
+    fetch_movie_downloads_verified = None
+    fetch_series_downloads_verified = None
+    merge_series_downloads = None
+    resolve_gateway_for_catalog = None
+    is_trap_or_dead = None
 
 # SSL context for non-blocking lightweight domain probes
 SSL_CTX = ssl.create_default_context()
@@ -91,9 +98,15 @@ DEAD_DOMAINS_BLACKLIST = [
     '4khdhub.one',
     'greenmotors.club',
     'azonahub',
+    'hdhub4u.',
     'hubdrive.bar',
     'hubdrive.pics',
-    'hubcloud.ist'
+    'hubcloud.ist',
+    'linkrit.com',
+    'explorclk.com',
+    'kmphotos.cv',
+    'magiclinks.my',
+    'winexch.com',
 ]
 
 # Verified active streaming providers and templates
@@ -356,42 +369,84 @@ class LinkSentinel:
                 self.stats['streams_checked'] += 1
 
             # ─────────────────────────────────────────────────────────────
-            # 3. DOWNLOAD LINKS HEALTH CHECK & PURGING
+            # 3. DOWNLOAD LINKS HEALTH CHECK & PURGING (TOP, SEASONS, EPISODES)
             # ─────────────────────────────────────────────────────────────
+            def _purge_dl_list(dl_list: List[Dict]) -> Tuple[List[Dict], int]:
+                if not dl_list:
+                    return [], 0
+                kept = []
+                purged = 0
+                self.stats['downloads_checked'] += len(dl_list)
+                for d in dl_list:
+                    u = (d.get('direct_url') or d.get('url') or '').strip()
+                    dead_hit = (not u) or any(dead in u.lower() for dead in DEAD_DOMAINS_BLACKLIST) or ('download.html' in u.lower())
+                    if dead_hit or (is_trap_or_dead and is_trap_or_dead(u)):
+                        purged += 1
+                    else:
+                        kept.append(d)
+                return kept, purged
+
             dls = item.get('downloads') or []
             if dls:
-                self.stats['downloads_checked'] += len(dls)
-                clean_dls = []
-                for d in dls:
-                    url = d.get('url', '')
-                    # Check for dead domains or rogue vegamovies redirects
-                    if not url or any(dead in url.lower() for dead in DEAD_DOMAINS_BLACKLIST) or 'download.html' in url:
-                        self.stats['downloads_purged'] += 1
-                        item_modified = True
-                        catalog_modified = True
-                    else:
-                        clean_dls.append(d)
-
-                if len(clean_dls) != len(dls):
+                clean_dls, p_cnt = _purge_dl_list(dls)
+                if p_cnt:
                     item['downloads'] = clean_dls
-                    print(f"  [Downloads Purged] '{title}': Purged {len(dls) - len(clean_dls)} dead/expired download links")
+                    self.stats['downloads_purged'] += p_cnt
+                    item_modified = True
+                    catalog_modified = True
+                    print(f"  [Downloads Purged] '{title}': Purged {p_cnt} dead/trap top download links")
+
+            if is_series:
+                for season in (item.get('seasons') or []):
+                    sdls = season.get('downloads') or []
+                    if sdls:
+                        clean_sdls, sp_cnt = _purge_dl_list(sdls)
+                        if sp_cnt:
+                            season['downloads'] = clean_sdls
+                            self.stats['downloads_purged'] += sp_cnt
+                            item_modified = True
+                            catalog_modified = True
+                    for ep in (season.get('episodes') or []):
+                        edls = ep.get('downloads') or []
+                        if edls:
+                            clean_edls, ep_cnt = _purge_dl_list(edls)
+                            if ep_cnt:
+                                ep['downloads'] = clean_edls
+                                self.stats['downloads_purged'] += ep_cnt
+                                item_modified = True
+                                catalog_modified = True
 
             # ─────────────────────────────────────────────────────────────
-            # 4. DOWNLOAD AUTO-HARVESTING FOR UNENRICHED TITLES
+            # 4. DOWNLOAD AUTO-HARVESTING FOR UNENRICHED TITLES (MOVIES & SERIES EPISODES)
             # ─────────────────────────────────────────────────────────────
-            # If item has 0 download links and harvest quota allows, fetch fresh cloud links
-            if (not item.get('downloads')) and fetch_best_real_downloads and (downloads_harvested_count < max_harvest_downloads):
-                try:
-                    fresh_dls = fetch_best_real_downloads(title, year=item.get('year'))
-                    if fresh_dls:
-                        item['downloads'] = fresh_dls
-                        downloads_harvested_count += 1
-                        self.stats['downloads_harvested'] += 1
-                        item_modified = True
-                        catalog_modified = True
-                        print(f"  [Downloads Harvested] '{title}': Added {len(fresh_dls)} fresh cloud download links from active mirrors!")
-                except Exception as harvest_err:
-                    self.stats['errors'].append(f"Harvest error for {title}: {str(harvest_err)}")
+            if not is_series:
+                if (not item.get('downloads')) and fetch_movie_downloads_verified and (downloads_harvested_count < max_harvest_downloads):
+                    try:
+                        fresh_dls = fetch_movie_downloads_verified(title, year=item.get('year'), imdb_id=imdb_id)
+                        if fresh_dls:
+                            item['downloads'] = fresh_dls
+                            downloads_harvested_count += 1
+                            self.stats['downloads_harvested'] += 1
+                            item_modified = True
+                            catalog_modified = True
+                            print(f"  [Downloads Harvested] Movie '{title}': Added {len(fresh_dls)} verified direct/cloud links!")
+                    except Exception as harvest_err:
+                        self.stats['errors'].append(f"Harvest error for {title}: {str(harvest_err)}")
+            else:
+                seasons = item.get('seasons') or []
+                has_ep_dls = any(ep.get('downloads') for s in seasons for ep in (s.get('episodes') or []))
+                if (not has_ep_dls) and fetch_series_downloads_verified and (downloads_harvested_count < max_harvest_downloads):
+                    try:
+                        s_nums = [s.get('seasonNumber', idx + 1) for idx, s in enumerate(seasons)] or [1]
+                        s_map = fetch_series_downloads_verified(title, imdb_id=imdb_id, seasons_needed=s_nums)
+                        if s_map and merge_series_downloads and merge_series_downloads(item, s_map, build_verified_tv_streams):
+                            downloads_harvested_count += 1
+                            self.stats['downloads_harvested'] += 1
+                            item_modified = True
+                            catalog_modified = True
+                            print(f"  [Series Downloads Harvested] '{title}': Populated per-season/episode downloads!")
+                    except Exception as harvest_err:
+                        self.stats['errors'].append(f"Series harvest error for {title}: {str(harvest_err)}")
 
             if item_modified:
                 item['updatedAt'] = datetime.now(timezone.utc).isoformat()

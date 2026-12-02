@@ -1,16 +1,71 @@
 /**
- * Phantom Movies - Automated Filename Sanitizer
+ * Phantom Movies - Automated Filename Sanitizer & Direct Download Resolver Client
  * Strips competitor brand watermarks, site domains, and promotional tags
- * from downloaded filenames and media URLs.
+ * from downloaded filenames and media URLs, and routes gateway links
+ * cleanly through the Phantom Cloudflare Worker when available.
  */
 (function(window) {
     'use strict';
 
-    const BRAND_REGEX = /[-_.\s]*(\[[^\]]*(?:KatDrama|KatmovieHD|KatMovie|VegaMovies|KMMOVIES|HDHub4u|MoviesMod|BollyFlix|Bolly4u|Rogmovies|Dotmovies|HubCloud|9xmovies|Filmyzilla|ExtraMovies|AllMoviesHub|Cinevood|Worldfree4u|Movies4u|Khatrimaza|Desiremovies)[^\]]*\]|\([^\)]*(?:KatDrama|KatmovieHD|KatMovie|VegaMovies|KMMOVIES|HDHub4u|MoviesMod|BollyFlix|Bolly4u|Rogmovies|Dotmovies|HubCloud|9xmovies|Filmyzilla|ExtraMovies|AllMoviesHub|Cinevood|Worldfree4u|Movies4u|Khatrimaza|Desiremovies)[^\)]*\)|(?:KatDrama|KatmovieHD|KatMovie|VegaMovies(?:\.to|\.is)?|KMMOVIES(?:\.COM)?|HDHub4u(?:\.Tv|\.ms|\.one)?|MoviesMod(?:\.org)?|BollyFlix(?:\.org)?|Bolly4u(?:\.org)?|Rogmovies(?:\.autos)?|Dotmovies(?:\.today)?|HubCloud|9xmovies|Filmyzilla|ExtraMovies|AllMoviesHub|Cinevood|Worldfree4u|Movies4u|Khatrimaza|Desiremovies))(?=[-_\.\s]|\.mkv|\.mp4|\.avi|$)/gi;
+    const BRAND_REGEX = /[-_.\s]*(\[[^\]]*(?:KatDrama|KatmovieHD|KatMovie|VegaMovies|VegaMoviez|KMMOVIES|HDHub4u|HDHub|MoviesMod|BollyFlix|Bolly4u|Rogmovies|Dotmovies|HubCloud|SkymoviesHD|SkyMovies|UHDMovies|Olamovies|MkvCinemas|SSRMovies|123MKV|SDMoviesPoint|DownloadHub|TamilRockers|TamilBlasters|MovieRulz|9xmovies|Filmyzilla|ExtraMovies|AllMoviesHub|Cinevood|Worldfree4u|Movies4u|Khatrimaza|Desiremovies)[^\]]*\]|\([^\)]*(?:KatDrama|KatmovieHD|KatMovie|VegaMovies|VegaMoviez|KMMOVIES|HDHub4u|HDHub|MoviesMod|BollyFlix|Bolly4u|Rogmovies|Dotmovies|HubCloud|SkymoviesHD|SkyMovies|UHDMovies|Olamovies|MkvCinemas|SSRMovies|123MKV|SDMoviesPoint|DownloadHub|TamilRockers|TamilBlasters|MovieRulz|9xmovies|Filmyzilla|ExtraMovies|AllMoviesHub|Cinevood|Worldfree4u|Movies4u|Khatrimaza|Desiremovies)[^\)]*\)|(?:KatDrama|KatmovieHD|KatMovie|VegaMovies(?:\.to|\.is|\.tv)?|VegaMoviez(?:\.tv|\.is)?|KMMOVIES(?:\.COM|\.VIP)?|HDHub4u(?:\.Tv|\.ms|\.one|\.Ag)?|HDHub|MoviesMod(?:\.org)?|BollyFlix(?:\.org)?|Bolly4u(?:\.org)?|Rogmovies(?:\.autos)?|Dotmovies(?:\.today)?|SkymoviesHD|SkyMovies|UHDMovies|Olamovies|MkvCinemas|SSRMovies|123MKV|SDMoviesPoint|DownloadHub|TamilRockers|TamilBlasters|MovieRulz|HubCloud|9xmovies|Filmyzilla|ExtraMovies|AllMoviesHub|Cinevood|Worldfree4u|Movies4u|Khatrimaza|Desiremovies))(?=[-_\.\s]|\.(?:mkv|mp4|avi|zip|rar)|$)/gi;
 
-    const DOMAIN_REGEX = /(?:www\.)?[a-zA-Z0-9\-]+\.(?:com|org|net|in|to|is|lol|so|club|top|autos|tv|ms|pics|beer|cam|pw|xyz)/gi;
+    const DOMAIN_REGEX = /(?:^|[-_.\s])(?:www\.[a-zA-Z0-9\-]+\.[a-z]{2,}|[a-zA-Z0-9\-]+\.(?:com|org|net|lol|club|autos|pics|beer|cam|xyz|wiki|blog|vip))(?=[-_\.\s]|\.(?:mkv|mp4|avi|zip|rar)|$)/gi;
     const TELEGRAM_REGEX = /@\w+/g;
-    const EXT_REGEX = /\.(mkv|mp4|avi|webm|m4v|ts)$/i;
+    const EXT_REGEX = /\.(mkv|mp4|avi|webm|m4v|ts|zip|rar)$/i;
+
+    let activeWorkerUrl = '';
+    let workerProbePromise = null;
+
+    function normalizeWorkerUrl(url) {
+        if (!url || typeof url !== 'string') return '';
+        return url.trim().replace(/\/+$/, '');
+    }
+
+    function configureWorker(mirrorsConfig) {
+        const cfg = mirrorsConfig?.downloadWorker;
+        if (cfg && cfg.enabled && cfg.url) {
+            activeWorkerUrl = normalizeWorkerUrl(cfg.url);
+            return activeWorkerUrl;
+        }
+        try {
+            const cached = sessionStorage.getItem('phantom_worker_active_url');
+            if (cached) activeWorkerUrl = cached;
+        } catch (_) {}
+        return activeWorkerUrl;
+    }
+
+    async function probeWorker(mirrorsConfig) {
+        const configured = configureWorker(mirrorsConfig);
+        if (configured) return configured;
+        if (workerProbePromise) return workerProbePromise;
+
+        const candidate = normalizeWorkerUrl(mirrorsConfig?.downloadWorker?.autoDetectPath || '/api/dl');
+        const healthUrl = normalizeWorkerUrl(mirrorsConfig?.downloadWorker?.healthUrl) || `${candidate}?health=1`;
+
+        workerProbePromise = (async () => {
+            try {
+                if (typeof fetch !== 'function' || !window.location?.protocol?.startsWith('http')) return '';
+                const ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+                const tid = ctrl ? setTimeout(() => ctrl.abort(), 1500) : null;
+                const resp = await fetch(healthUrl, ctrl ? { signal: ctrl.signal } : {});
+                if (tid) clearTimeout(tid);
+                if (resp.ok) {
+                    const data = await resp.json().catch(() => null);
+                    if (data && data.ok && data.service === 'phantom-dl-worker') {
+                        activeWorkerUrl = candidate;
+                        try { sessionStorage.setItem('phantom_worker_active_url', activeWorkerUrl); } catch (_) {}
+                        return activeWorkerUrl;
+                    }
+                }
+            } catch (_) {}
+            return '';
+        })();
+        return workerProbePromise;
+    }
+
+    function getActiveWorkerUrl() {
+        return activeWorkerUrl;
+    }
 
     function buildStandardFilename(meta = {}) {
         const title = (meta.title || 'Movie').replace(/[^a-zA-Z0-9]+/g, '.').replace(/^\.+|\.+$/g, '');
@@ -53,19 +108,13 @@
         const ext = extMatch ? extMatch[0] : '.mkv';
         let base = extMatch ? rawName.slice(0, -ext.length) : rawName;
 
-        // Strip competitor brands
         base = base.replace(BRAND_REGEX, '');
-
-        // Strip generic domains
         base = base.replace(DOMAIN_REGEX, '');
-
-        // Strip telegram handles
         base = base.replace(TELEGRAM_REGEX, '');
-
-        // Clean punctuation artifacts (. - _ spaces)
         base = base.replace(/[-_.\s]+$/g, '');
         base = base.replace(/^[-_.\s]+/g, '');
-        base = base.replace(/[-_.\s]{2,}/g, '.');
+        base = base.replace(/\s+/g, '.');
+        base = base.replace(/[-_.]{2,}/g, '.');
         base = base.replace(/\-\.|\.\-/g, '.').trim();
 
         if (base.length < 3) {
@@ -73,6 +122,75 @@
         }
 
         return `${base}${ext}`;
+    }
+
+    function cleanTitleForQuery(rawTitle) {
+        if (!rawTitle) return '';
+        return String(rawTitle)
+            .replace(/[:\-–—\(\)\[\]]/g, ' ')
+            .replace(/\s+/g, ' ')
+            .trim();
+    }
+
+    function sanitizeDownloadServerName(serverName) {
+        if (!serverName) return 'Fast Cloud';
+        return String(serverName)
+            .replace(/HDHub4u(?:\s*Cloud\s*Mirror)?/gi, 'Fast Cloud Mirror')
+            .replace(/KatDrama(?:\s*VIP)?/gi, 'VIP Direct Cloud')
+            .replace(/VegaMovies(?:\s*Fast\s*Cloud)?/gi, 'V-Cloud Fast')
+            .replace(/KMMOVIES(?:\s*Cloud\s*Fast)?/gi, 'High Speed Cloud')
+            .replace(/Rogmovies/gi, 'Ultra Cloud')
+            .replace(/BollyFlix/gi, 'Direct Cloud')
+            .trim() || 'Fast Cloud';
+    }
+
+    function isStreamingUrl(url) {
+        if (!url || typeof url !== 'string') return false;
+        const lower = url.toLowerCase();
+        // Download gateways with /embed?download= paths are NEVER streaming iframes
+        if (/fastdl\.|hubcloud\.|hubdrive\.|hubcdn\.|vcloud\.|vegadrive\.|magiclinks\.|\.r2\.dev|r2\.cloudflarestorage/.test(lower)) {
+            return false;
+        }
+        return lower.includes('vidsrc') ||
+            lower.includes('autoembed') ||
+            lower.includes('multiembed') ||
+            lower.includes('smashystream') ||
+            lower.includes('player.') ||
+            lower.includes('2embed') ||
+            lower.includes('vidlink.') ||
+            lower.includes('cinesrc.') ||
+            lower.includes('playdrive.vip/e/') ||
+            lower.includes('/embed/') ||
+            lower.includes('movie.html') ||
+            lower.includes('series.html');
+    }
+
+    function isValidDownloadUrl(url) {
+        if (!url || typeof url !== 'string') return false;
+        const clean = url.trim().toLowerCase();
+        if (!clean || clean === '#' || clean.startsWith('javascript:')) return false;
+        if (!clean.startsWith('http://') && !clean.startsWith('https://')) return false;
+        if (clean.includes('download.html') || clean.includes('/?s=') || clean.includes('/search/')) return false;
+        if (
+            clean.includes('4khdhub.one') ||
+            clean.includes('hdhub4u.') ||
+            clean.includes('greenmotors.') ||
+            clean.includes('azonahub.') ||
+            clean.includes('hubdrive.bar') ||
+            clean.includes('hubdrive.pics') ||
+            clean.includes('hubcloud.ist') ||
+            clean.includes('linkrit.com') ||
+            clean.includes('explorclk.com') ||
+            clean.includes('kmphotos.cv') ||
+            clean.includes('magiclinks.my') ||
+            clean.includes('winexch.com') ||
+            clean.includes('search-recover.php')
+        ) {
+            return false;
+        }
+        if (/kmmovies\.[a-z]+\/?$/i.test(clean) || /vegamovies\.[a-z]+\/?$/i.test(clean) || /category|genre|tag|disclaimer/i.test(clean)) return false;
+        if (isStreamingUrl(clean)) return false;
+        return true;
     }
 
     function cleanUrl(url, meta = {}) {
@@ -88,13 +206,12 @@
                 return u.toString();
             }
 
-            // Check pathname
             const pathname = u.pathname;
             const segments = pathname.split('/');
             const lastSegment = segments[segments.length - 1] || '';
             if (EXT_REGEX.test(lastSegment)) {
                 const sanitized = cleanFilename(lastSegment, meta);
-                if (sanitized !== lastSegment) {
+                if (sanitized !== lastSegment && u.searchParams.has('X-Amz-Signature') === false) {
                     u.searchParams.set('filename', sanitized);
                     return u.toString();
                 }
@@ -107,29 +224,47 @@
     function isDirectMediaUrl(url) {
         if (!url || typeof url !== 'string') return false;
         const clean = url.trim().toLowerCase();
-        if (clean.includes('download.html') || clean.includes('/?s=') || clean.includes('/search/')) return false;
-        if (clean.includes('4khdhub.one') || clean.includes('hdhub4u') || clean.includes('greenmotors')) return false;
-        return /\.(mkv|mp4|avi|webm|m4v|ts)(\?|#|$)/i.test(clean) ||
+        if (!isValidDownloadUrl(clean)) return false;
+        return /\.(mkv|mp4|avi|webm|m4v|ts|zip|rar)(\?|#|$)/i.test(clean) ||
                clean.includes('cdn-files.alcyone.so') ||
-               clean.includes('r2.dev') ||
-               clean.includes('filename=');
+               clean.includes('.r2.dev') ||
+               clean.includes('r2.cloudflarestorage.com') ||
+               clean.includes('video-downloads.googleusercontent.com') ||
+               clean.includes('/api/file/');
+    }
+
+    function buildDirectDownloadAction(rawUrl, cleanFn) {
+        if (!rawUrl || !isValidDownloadUrl(rawUrl)) {
+            return { href: '', target: '_blank', isWorker: false, isDirect: false };
+        }
+        const safeName = cleanFn || cleanFilename('', {});
+        if (activeWorkerUrl) {
+            const workerHref = `${activeWorkerUrl}?url=${encodeURIComponent(rawUrl)}&name=${encodeURIComponent(safeName)}`;
+            return { href: workerHref, target: '_self', isWorker: true, isDirect: true };
+        }
+        if (isDirectMediaUrl(rawUrl)) {
+            return { href: cleanUrl(rawUrl, { filename: safeName }), target: '_blank', isWorker: false, isDirect: true };
+        }
+        return { href: rawUrl, target: '_blank', isWorker: false, isDirect: false };
     }
 
     function triggerDirectDownload(url, filename) {
         if (!url) return;
-        // CRITICAL BUG FIX: Never attach download attribute to non-media HTML pages!
-        // Otherwise browsers download the HTML page source code as a .mkv file.
-        if (!isDirectMediaUrl(url)) {
-            window.location.href = url;
+        const cleanFn = filename || cleanFilename('', {});
+        const action = buildDirectDownloadAction(url, cleanFn);
+        if (!action.href) return;
+
+        if (!action.isDirect) {
+            window.open(action.href, '_blank', 'noopener,noreferrer');
             return;
         }
-        const cleanFn = filename || cleanFilename('', {});
-        const finalUrl = cleanUrl(url, { filename: cleanFn });
 
         const a = document.createElement('a');
-        a.href = finalUrl;
+        a.href = action.href;
         a.download = cleanFn;
-        a.target = '_blank';
+        if (!action.isWorker) {
+            a.target = '_blank';
+        }
         a.rel = 'noopener noreferrer';
         document.body.appendChild(a);
         a.click();
@@ -138,11 +273,18 @@
 
     window.PhantomSanitizer = {
         cleanFilename: cleanFilename,
+        cleanTitleForQuery: cleanTitleForQuery,
         cleanUrl: cleanUrl,
+        sanitizeDownloadServerName: sanitizeDownloadServerName,
         buildStandardFilename: buildStandardFilename,
+        isStreamingUrl: isStreamingUrl,
+        isValidDownloadUrl: isValidDownloadUrl,
         isDirectMediaUrl: isDirectMediaUrl,
+        configureWorker: configureWorker,
+        probeWorker: probeWorker,
+        getActiveWorkerUrl: getActiveWorkerUrl,
+        buildDirectDownloadAction: buildDirectDownloadAction,
         triggerDirectDownload: triggerDirectDownload
     };
 
 })(typeof window !== 'undefined' ? window : this);
-

@@ -378,31 +378,15 @@ function cleanTitleForQuery(rawTitle) {
 }
 
 function isStreamingUrl(url) {
-    if (!url || typeof url !== 'string') return true;
-    const lower = url.toLowerCase();
-    return lower.includes('embed') || 
-           lower.includes('vidsrc') || 
-           lower.includes('multiembed') || 
-           lower.includes('autoembed') || 
-           lower.includes('smashystream') || 
-           lower.includes('player.') || 
-           lower.includes('2embed') || 
-           lower.includes('movie.html') || 
-           lower.includes('series.html');
+    return window.PhantomSanitizer?.isStreamingUrl
+        ? window.PhantomSanitizer.isStreamingUrl(url)
+        : /vidsrc|autoembed|multiembed|smashystream|player\.|2embed|vidlink|cinesrc|movie\.html|series\.html/i.test(url || '');
 }
 
 function isValidDownloadUrl(url) {
-    if (!url || typeof url !== 'string') return false;
-    const clean = url.trim().toLowerCase();
-    if (!clean || clean === '#' || clean.startsWith('javascript:')) return false;
-    if (clean.includes('download.html')) return false;
-    if (clean.includes('/?s=') || clean.includes('/search/')) return false;
-    // Strictly block HDHub4u redirect traps and dead shorteners
-    if (clean.includes('4khdhub.one') || clean.includes('hdhub4u.') || clean.includes('greenmotors.') || clean.includes('azonahub.') || clean.includes('fastdl.')) return false;
-    // Allow legitimate cloud download gateways while filtering out root blog and category landing pages
-    if (/kmmovies\.[a-z]+\/?$/i.test(clean) || /vegamovies\.[a-z]+\/?$/i.test(clean) || /category|genre|tag|disclaimer/i.test(clean)) return false;
-    if (isStreamingUrl(clean)) return false;
-    return true;
+    return window.PhantomSanitizer?.isValidDownloadUrl
+        ? window.PhantomSanitizer.isValidDownloadUrl(url)
+        : Boolean(url && !String(url).includes('download.html'));
 }
 
 // --- BULLETPROOF COUNTDOWN & UNLOCK ENGINE ---

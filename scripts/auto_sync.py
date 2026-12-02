@@ -324,13 +324,17 @@ def parse_title_info(raw_title: str) -> Dict:
     }
 
 class LiveRecentCrawler:
-    """Crawls active recent feeds from KM Movies & RogMovies to ingest newly published movies & series 24/7."""
+    """Crawls active recent feeds from HDHub4u, KM Movies & RogMovies to ingest newly published movies & series 24/7."""
 
-    FEEDS = [
-        ("https://new10.hdhub4u.cl/", "hdhub4u", False),
-        ("https://rogmovies.im/", "rogmovies", False),
-        ("https://rogmovies.im/category/web-series/", "rogmovies", True),
-    ]
+    @property
+    def FEEDS(self):
+        hd = get_active_hdhub4u_mirror().rstrip('/')
+        rog = get_active_rog_mirror().rstrip('/')
+        return [
+            (f"{hd}/", "hdhub4u", False),
+            (f"{rog}/", "rogmovies", False),
+            (f"{rog}/category/web-series/", "rogmovies", True),
+        ]
 
     def fetch_recent_posts(self, max_posts: int = 15) -> List[Dict]:
         if not BeautifulSoup:
@@ -388,10 +392,18 @@ class LiveRecentCrawler:
 
         return posts
 
-    def extract_downloads_from_post(self, post_url: str) -> List[Dict]:
-        """Extracts quality download buttons (480p, 720p, 1080p, 4K) for a movie post."""
+    def extract_downloads_from_post(self, post_url: str, title: str = "", year: Optional[int] = None) -> List[Dict]:
+        """Extracts and validates quality download buttons (480p, 720p, 1080p, 4K) for a movie post."""
         if not BeautifulSoup:
             return []
+        try:
+            from scrapers.direct_resolver import is_trap_or_dead, resolve_gateway_for_catalog
+            from scrapers.filename_sanitizer import sanitize_filename
+        except ImportError:
+            is_trap_or_dead = lambda u: any(x in (u or '').lower() for x in ['greenmotors', '4khdhub', 'hdhub4u', 'azonahub', 'linkrit', 'kmphotos'])
+            resolve_gateway_for_catalog = None
+            sanitize_filename = None
+
         try:
             resp = requests.get(post_url, headers=HEADERS, timeout=8)
             if resp.status_code != 200:
@@ -402,24 +414,44 @@ class LiveRecentCrawler:
             downloads = []
             seen = set()
             for a in links:
-                href = a["href"]
+                href = a["href"].strip()
                 text = a.get_text(strip=True)
-                if not href.startswith("http") or any(skip in href for skip in ["kmmovies", "rogmovies", "category", "facebook", "twitter", "telegram", "whatsapp"]):
+                if not href.startswith("http") or is_trap_or_dead(href):
+                    continue
+                if any(skip in href.lower() for skip in ["kmmovies", "rogmovies", "category", "facebook", "twitter", "telegram", "whatsapp", "instagram"]):
+                    continue
+                if not any(h in href.lower() for h in ["hubcdn", "hubdrive", "hubcloud", "vcloud", "fastdl", "vegadrive", "r2.dev"]):
                     continue
 
+                sibs = ' '.join(s.get_text(' ', strip=True) for s in a.find_all_previous(limit=4) if s.get_text(strip=True))
+                ctx = f"{text} {sibs} {href}"
+
                 for q_key, q_label, color in QUALITY_ORDER:
-                    if (q_key in text.lower() or q_key in href.lower()) and q_key not in seen:
-                        size_match = re.search(r'(\d+(?:\.\d+)?\s*(?:GB|MB))', text, re.IGNORECASE)
+                    if q_key in ctx.lower() and q_label not in seen:
+                        final_u = href
+                        direct_u = href
+                        if resolve_gateway_for_catalog and ('hubcdn.' in href.lower() or 'hubdrive.' in href.lower()):
+                            info = resolve_gateway_for_catalog(href)
+                            if not info.get('alive'):
+                                continue
+                            final_u = info['url']
+                            direct_u = info['direct_url']
+
+                        size_match = re.search(r'(\d+(?:\.\d+)?\s*(?:GB|MB))', ctx, re.IGNORECASE)
                         size_str = size_match.group(1).upper() if size_match else ""
+                        clean_fn = sanitize_filename("", fallback_title=title or "Movie", year=year, quality=q_label) if sanitize_filename else f"{title or 'Movie'}.{q_label}.mkv"
 
                         downloads.append({
                             "quality": q_label,
                             "size": size_str,
-                            "server": "Fast Cloud",
-                            "url": href,
+                            "server": "R2 Direct CDN" if ".r2.dev/" in direct_u.lower() else "Fast Cloud",
+                            "direct_url": direct_u,
+                            "multi_url": href,
+                            "url": final_u,
+                            "filename": clean_fn,
                             "color": color
                         })
-                        seen.add(q_key)
+                        seen.add(q_label)
                         break
             return downloads
         except Exception:
@@ -450,9 +482,11 @@ class LiveRecentCrawler:
             current_s_num = default_seasons[0] if default_seasons else 1
 
             for a in links:
-                href = a["href"]
+                href = a["href"].strip()
                 text = a.get_text(strip=True)
-                if not href.startswith("http") or any(skip in href for skip in ["kmmovies", "rogmovies", "category", "facebook", "twitter", "telegram", "whatsapp"]):
+                if not href.startswith("http") or any(skip in href.lower() for skip in ["kmmovies", "rogmovies", "hdhub4u", "greenmotors", "4khdhub", "azonahub", "linkrit", "category", "facebook", "twitter", "telegram", "whatsapp", "search-recover"]):
+                    continue
+                if not any(h in href.lower() for h in ["hubcdn", "hubdrive", "hubcloud", "vcloud", "fastdl", "vegadrive", "r2.dev"]):
                     continue
 
                 s_match = re.search(r'(?:S|Season\s*)(\d{1,2})', text, re.IGNORECASE) or re.search(r'(?:s|season-)(\d{1,2})', href, re.IGNORECASE)
@@ -1031,8 +1065,19 @@ def fetch_rogmovies_playdrive_stream(title: str) -> Optional[str]:
         pass
     return None
 
-def fetch_best_real_downloads(title: str, year: Optional[int] = None) -> List[Dict]:
-    """Tries KM Movies first (fastest/direct R2), then Vegamovies (V-Cloud/FastDL), then ROG Movies."""
+def fetch_best_real_downloads(title: str, year: Optional[int] = None, imdb_id: str = "") -> List[Dict]:
+    """
+    Tries verified HDHub4u/Pingora IMDb + HubCDN R2 + HubCloud Search-Recover first,
+    then strict-matched KM Movies and VegaMovies.
+    """
+    try:
+        from scrapers.direct_resolver import fetch_movie_downloads_verified
+        verified = fetch_movie_downloads_verified(title, year=year, imdb_id=imdb_id)
+        if verified:
+            return verified
+    except Exception:
+        pass
+
     try:
         from scrapers.kmmovies_engine import KMMoviesEngine
         km = KMMoviesEngine()
@@ -1051,19 +1096,18 @@ def fetch_best_real_downloads(title: str, year: Optional[int] = None) -> List[Di
     except Exception:
         pass
 
-    dl = fetch_real_kmmovies_downloads(title)
-    if dl:
-        return dl
-    dl = fetch_real_rogmovies_downloads(title)
-    if dl:
-        return dl
     return []
 
-def generate_movie_downloads(title: str, year: int, item_id: str) -> List[Dict]:
-    return fetch_best_real_downloads(title)
+def generate_movie_downloads(title: str, year: int, item_id: str, imdb_id: str = "") -> List[Dict]:
+    return fetch_best_real_downloads(title, year=year, imdb_id=imdb_id)
 
-def generate_series_downloads(title: str, season_num: int, item_id: str) -> List[Dict]:
-    return fetch_best_real_downloads(f"{title} S0{season_num}")
+def generate_series_downloads(title: str, season_num: int, item_id: str, imdb_id: str = "") -> List[Dict]:
+    try:
+        from scrapers.direct_resolver import fetch_series_downloads_verified
+        s_map = fetch_series_downloads_verified(title, imdb_id=imdb_id, seasons_needed=[season_num])
+        return s_map.get(season_num, {}).get('downloads', [])
+    except Exception:
+        return []
 
 def format_phantom_movie(m: Dict, category: str = "", industry: str = "") -> Dict:
     now_iso = datetime.now(timezone.utc).isoformat()
@@ -1091,7 +1135,7 @@ def format_phantom_movie(m: Dict, category: str = "", industry: str = "") -> Dic
 
     downloads = m.get("downloads")
     if not downloads:
-        downloads = fetch_best_real_downloads(m.get("title", ""))
+        downloads = fetch_best_real_downloads(m.get("title", ""), year=m.get("year"), imdb_id=imdb_id)
 
     return {
         "id": unique_id,
@@ -1138,25 +1182,60 @@ def format_phantom_series(meta: Dict, seasons_dict: Dict[int, Dict] = None, cate
     trailer = meta.get("trailer") or f"https://www.youtube.com/results?search_query={meta.get('title','').replace(' ','+')}+trailer"
 
     seasons_dict = seasons_dict or {1: {"seasonNumber": 1, "title": "Season 1", "downloads": [], "episodes": []}}
+
+    # Harvest real per-season packs & per-episode direct downloads
+    series_dl_map = {}
+    try:
+        from scrapers.direct_resolver import fetch_series_downloads_verified
+        series_dl_map = fetch_series_downloads_verified(
+            meta.get("title", ""),
+            imdb_id=imdb_id,
+            seasons_needed=sorted(seasons_dict.keys()) or [1, 2, 3],
+        )
+        # Ensure any discovered seasons beyond season 1 are included
+        for discovered_s in series_dl_map.keys():
+            if discovered_s not in seasons_dict:
+                seasons_dict[discovered_s] = {
+                    "seasonNumber": discovered_s,
+                    "title": f"Season {discovered_s}",
+                    "downloads": [],
+                    "episodes": [],
+                }
+    except Exception:
+        pass
+
     formatted_seasons = []
     for s_num in sorted(seasons_dict.keys()):
         s_data = seasons_dict[s_num]
         s_streams = generate_tv_stream_servers(imdb_id, tmdb_id, s_num, 1)
+        harvested_s = series_dl_map.get(s_num, {})
+        harvested_eps = harvested_s.get("episodes", {})
 
-        formatted_episodes = []
+        ep_by_num = {}
         for ep in s_data.get("episodes", []):
             ep_num = ep.get("episodeNumber", 1)
-            formatted_episodes.append({
+            ep_dls = ep.get("downloads") or harvested_eps.get(ep_num, [])
+            ep_by_num[ep_num] = {
                 "episodeNumber": ep_num,
                 "title": ep.get("title", f"Episode {ep_num}"),
                 "duration": ep.get("duration", "45m"),
                 "streams": generate_tv_stream_servers(imdb_id, tmdb_id, s_num, ep_num),
-                "downloads": ep.get("downloads", [])
-            })
+                "downloads": ep_dls
+            }
 
-        s_downloads = s_data.get("downloads")
-        if not s_downloads:
-            s_downloads = generate_series_downloads(meta.get("title", ""), s_num, imdb_id or unique_id)
+        for ep_num, ep_dls in harvested_eps.items():
+            if ep_num not in ep_by_num:
+                ep_by_num[ep_num] = {
+                    "episodeNumber": ep_num,
+                    "title": f"Episode {ep_num}",
+                    "duration": "45m",
+                    "streams": generate_tv_stream_servers(imdb_id, tmdb_id, s_num, ep_num),
+                    "downloads": ep_dls
+                }
+
+        formatted_episodes = [ep_by_num[n] for n in sorted(ep_by_num.keys())]
+
+        s_downloads = s_data.get("downloads") or harvested_s.get("downloads", [])
 
         formatted_seasons.append({
             "seasonNumber": s_num,
@@ -1216,33 +1295,33 @@ def build_kapil_show_series() -> Dict:
         ]
 
     s1_episodes = [
-        {"episodeNumber": 1, "title": "Ranbir Kapoor, Neetu Kapoor & Riddhima", "duration": "54m", "streams": gen_streams(1, 1), "downloads": [{"quality": "720p HD", "size": "450MB", "server": "Fast Cloud", "url": "https://w3.magiclinks.lol/kapil-s1-e1-720p/", "color": "#06b6d4"}, {"quality": "1080p FHD", "size": "1.1GB", "server": "Fast Cloud", "url": "https://w3.magiclinks.lol/kapil-s1-e1-1080p/", "color": "#10b981"}]},
-        {"episodeNumber": 2, "title": "Rohit Sharma & Shreyas Iyer", "duration": "52m", "streams": gen_streams(1, 2), "downloads": [{"quality": "720p HD", "size": "440MB", "server": "Fast Cloud", "url": "https://w3.magiclinks.lol/kapil-s1-e2-720p/", "color": "#06b6d4"}]},
-        {"episodeNumber": 3, "title": "Diljit Dosanjh, Parineeti Chopra & Imtiaz Ali", "duration": "56m", "streams": gen_streams(1, 3), "downloads": [{"quality": "720p HD", "size": "460MB", "server": "Fast Cloud", "url": "https://w3.magiclinks.lol/kapil-s1-e3-720p/", "color": "#06b6d4"}]},
-        {"episodeNumber": 4, "title": "Vicky Kaushal & Sunny Kaushal", "duration": "50m", "streams": gen_streams(1, 4), "downloads": [{"quality": "720p HD", "size": "430MB", "server": "Fast Cloud", "url": "https://w3.magiclinks.lol/kapil-s1-e4-720p/", "color": "#06b6d4"}]},
-        {"episodeNumber": 5, "title": "Aamir Khan Special", "duration": "61m", "streams": gen_streams(1, 5), "downloads": [{"quality": "720p HD", "size": "500MB", "server": "Fast Cloud", "url": "https://w3.magiclinks.lol/kapil-s1-e5-720p/", "color": "#06b6d4"}]},
-        {"episodeNumber": 6, "title": "Sunny Deol & Bobby Deol", "duration": "53m", "streams": gen_streams(1, 6), "downloads": [{"quality": "720p HD", "size": "440MB", "server": "Fast Cloud", "url": "https://w3.magiclinks.lol/kapil-s1-e6-720p/", "color": "#06b6d4"}]},
-        {"episodeNumber": 7, "title": "Heeramandi Cast Special", "duration": "55m", "streams": gen_streams(1, 7), "downloads": [{"quality": "720p HD", "size": "450MB", "server": "Fast Cloud", "url": "https://w3.magiclinks.lol/kapil-s1-e7-720p/", "color": "#06b6d4"}]},
-        {"episodeNumber": 8, "title": "Ed Sheeran in India", "duration": "48m", "streams": gen_streams(1, 8), "downloads": [{"quality": "720p HD", "size": "410MB", "server": "Fast Cloud", "url": "https://w3.magiclinks.lol/kapil-s1-e8-720p/", "color": "#06b6d4"}]},
-        {"episodeNumber": 9, "title": "Farah Khan & Anil Kapoor", "duration": "53m", "streams": gen_streams(1, 9), "downloads": [{"quality": "720p HD", "size": "440MB", "server": "Fast Cloud", "url": "https://w3.magiclinks.lol/kapil-s1-e9-720p/", "color": "#06b6d4"}]},
-        {"episodeNumber": 10, "title": "Janhvi Kapoor & Rajkummar Rao", "duration": "52m", "streams": gen_streams(1, 10), "downloads": [{"quality": "720p HD", "size": "430MB", "server": "Fast Cloud", "url": "https://w3.magiclinks.lol/kapil-s1-e10-720p/", "color": "#06b6d4"}]},
-        {"episodeNumber": 11, "title": "Sania Mirza, Saina Nehwal & Mary Kom", "duration": "54m", "streams": gen_streams(1, 11), "downloads": [{"quality": "720p HD", "size": "450MB", "server": "Fast Cloud", "url": "https://w3.magiclinks.lol/kapil-s1-e11-720p/", "color": "#06b6d4"}]},
-        {"episodeNumber": 12, "title": "Badshah & Divine", "duration": "51m", "streams": gen_streams(1, 12), "downloads": [{"quality": "720p HD", "size": "420MB", "server": "Fast Cloud", "url": "https://w3.magiclinks.lol/kapil-s1-e12-720p/", "color": "#06b6d4"}]},
-        {"episodeNumber": 13, "title": "Kartik Aaryan & Vidya Balan (Season 1 Finale)", "duration": "58m", "streams": gen_streams(1, 13), "downloads": [{"quality": "720p HD", "size": "480MB", "server": "Fast Cloud", "url": "https://w3.magiclinks.lol/kapil-s1-e13-720p/", "color": "#06b6d4"}]}
+        {"episodeNumber": 1, "title": "Ranbir Kapoor, Neetu Kapoor & Riddhima", "duration": "54m", "streams": gen_streams(1, 1), "downloads": []},
+        {"episodeNumber": 2, "title": "Rohit Sharma & Shreyas Iyer", "duration": "52m", "streams": gen_streams(1, 2), "downloads": []},
+        {"episodeNumber": 3, "title": "Diljit Dosanjh, Parineeti Chopra & Imtiaz Ali", "duration": "56m", "streams": gen_streams(1, 3), "downloads": []},
+        {"episodeNumber": 4, "title": "Vicky Kaushal & Sunny Kaushal", "duration": "50m", "streams": gen_streams(1, 4), "downloads": []},
+        {"episodeNumber": 5, "title": "Aamir Khan Special", "duration": "61m", "streams": gen_streams(1, 5), "downloads": []},
+        {"episodeNumber": 6, "title": "Sunny Deol & Bobby Deol", "duration": "53m", "streams": gen_streams(1, 6), "downloads": []},
+        {"episodeNumber": 7, "title": "Heeramandi Cast Special", "duration": "55m", "streams": gen_streams(1, 7), "downloads": []},
+        {"episodeNumber": 8, "title": "Ed Sheeran in India", "duration": "48m", "streams": gen_streams(1, 8), "downloads": []},
+        {"episodeNumber": 9, "title": "Farah Khan & Anil Kapoor", "duration": "53m", "streams": gen_streams(1, 9), "downloads": []},
+        {"episodeNumber": 10, "title": "Janhvi Kapoor & Rajkummar Rao", "duration": "52m", "streams": gen_streams(1, 10), "downloads": []},
+        {"episodeNumber": 11, "title": "Sania Mirza, Saina Nehwal & Mary Kom", "duration": "54m", "streams": gen_streams(1, 11), "downloads": []},
+        {"episodeNumber": 12, "title": "Badshah & Divine", "duration": "51m", "streams": gen_streams(1, 12), "downloads": []},
+        {"episodeNumber": 13, "title": "Kartik Aaryan & Vidya Balan (Season 1 Finale)", "duration": "58m", "streams": gen_streams(1, 13), "downloads": []}
     ]
 
     s2_episodes = [
-        {"episodeNumber": 1, "title": "Jigra Special: Alia Bhatt, Karan Johar & Vedang", "duration": "56m", "streams": gen_streams(2, 1), "downloads": [{"quality": "720p HD", "size": "470MB", "server": "Fast Cloud", "url": "https://w3.magiclinks.lol/kapil-s2-e1-720p/", "color": "#06b6d4"}]},
-        {"episodeNumber": 2, "title": "Devara Cast: Jr NTR, Saif Ali Khan & Janhvi", "duration": "55m", "streams": gen_streams(2, 2), "downloads": [{"quality": "720p HD", "size": "460MB", "server": "Fast Cloud", "url": "https://w3.magiclinks.lol/kapil-s2-e2-720p/", "color": "#06b6d4"}]},
-        {"episodeNumber": 3, "title": "Champions Special: Rohit Sharma & Surya", "duration": "58m", "streams": gen_streams(2, 3), "downloads": [{"quality": "720p HD", "size": "480MB", "server": "Fast Cloud", "url": "https://w3.magiclinks.lol/kapil-s2-e3-720p/", "color": "#06b6d4"}]},
-        {"episodeNumber": 4, "title": "Kareena Kapoor Khan & Karisma Kapoor", "duration": "54m", "streams": gen_streams(2, 4), "downloads": [{"quality": "720p HD", "size": "450MB", "server": "Fast Cloud", "url": "https://w3.magiclinks.lol/kapil-s2-e4-720p/", "color": "#06b6d4"}]},
-        {"episodeNumber": 5, "title": "Fabulous Lives vs Bollywood Wives", "duration": "52m", "streams": gen_streams(2, 5), "downloads": [{"quality": "720p HD", "size": "430MB", "server": "Fast Cloud", "url": "https://w3.magiclinks.lol/kapil-s2-e5-720p/", "color": "#06b6d4"}]},
-        {"episodeNumber": 6, "title": "Do Patti Cast: Kajol, Kriti Sanon & Shaheer Sheikh", "duration": "53m", "streams": gen_streams(2, 6), "downloads": [{"quality": "720p HD", "size": "440MB", "server": "Fast Cloud", "url": "https://w3.magiclinks.lol/kapil-s2-e6-720p/", "color": "#06b6d4"}]},
-        {"episodeNumber": 7, "title": "Bhool Bhulaiyaa 3: Kartik Aaryan, Vidya & Triptii", "duration": "57m", "streams": gen_streams(2, 7), "downloads": [{"quality": "720p HD", "size": "470MB", "server": "Fast Cloud", "url": "https://w3.magiclinks.lol/kapil-s2-e7-720p/", "color": "#06b6d4"}]},
-        {"episodeNumber": 8, "title": "Narayana Murthy & Sudha Murty Special", "duration": "55m", "streams": gen_streams(2, 8), "downloads": [{"quality": "720p HD", "size": "450MB", "server": "Fast Cloud", "url": "https://w3.magiclinks.lol/kapil-s2-e8-720p/", "color": "#06b6d4"}]},
-        {"episodeNumber": 9, "title": "Navjot Singh Sidhu Returns", "duration": "59m", "streams": gen_streams(2, 9), "downloads": [{"quality": "720p HD", "size": "490MB", "server": "Fast Cloud", "url": "https://w3.magiclinks.lol/kapil-s2-e9-720p/", "color": "#06b6d4"}]},
-        {"episodeNumber": 10, "title": "Shalini Passi & Delhi Royalty", "duration": "51m", "streams": gen_streams(2, 10), "downloads": [{"quality": "720p HD", "size": "420MB", "server": "Fast Cloud", "url": "https://w3.magiclinks.lol/kapil-s2-e10-720p/", "color": "#06b6d4"}]},
-        {"episodeNumber": 11, "title": "Pushpa 2 Cast: Allu Arjun & Rashmika Mandanna", "duration": "60m", "streams": gen_streams(2, 11), "downloads": [{"quality": "720p HD", "size": "500MB", "server": "Fast Cloud", "url": "https://w3.magiclinks.lol/kapil-s2-e11-720p/", "color": "#06b6d4"}]}
+        {"episodeNumber": 1, "title": "Jigra Special: Alia Bhatt, Karan Johar & Vedang", "duration": "56m", "streams": gen_streams(2, 1), "downloads": []},
+        {"episodeNumber": 2, "title": "Devara Cast: Jr NTR, Saif Ali Khan & Janhvi", "duration": "55m", "streams": gen_streams(2, 2), "downloads": []},
+        {"episodeNumber": 3, "title": "Champions Special: Rohit Sharma & Surya", "duration": "58m", "streams": gen_streams(2, 3), "downloads": []},
+        {"episodeNumber": 4, "title": "Kareena Kapoor Khan & Karisma Kapoor", "duration": "54m", "streams": gen_streams(2, 4), "downloads": []},
+        {"episodeNumber": 5, "title": "Fabulous Lives vs Bollywood Wives", "duration": "52m", "streams": gen_streams(2, 5), "downloads": []},
+        {"episodeNumber": 6, "title": "Do Patti Cast: Kajol, Kriti Sanon & Shaheer Sheikh", "duration": "53m", "streams": gen_streams(2, 6), "downloads": []},
+        {"episodeNumber": 7, "title": "Bhool Bhulaiyaa 3: Kartik Aaryan, Vidya & Triptii", "duration": "57m", "streams": gen_streams(2, 7), "downloads": []},
+        {"episodeNumber": 8, "title": "Narayana Murthy & Sudha Murty Special", "duration": "55m", "streams": gen_streams(2, 8), "downloads": []},
+        {"episodeNumber": 9, "title": "Navjot Singh Sidhu Returns", "duration": "59m", "streams": gen_streams(2, 9), "downloads": []},
+        {"episodeNumber": 10, "title": "Shalini Passi & Delhi Royalty", "duration": "51m", "streams": gen_streams(2, 10), "downloads": []},
+        {"episodeNumber": 11, "title": "Pushpa 2 Cast: Allu Arjun & Rashmika Mandanna", "duration": "60m", "streams": gen_streams(2, 11), "downloads": []}
     ]
 
     return {
@@ -1287,16 +1366,16 @@ def build_latent_show_series() -> Dict:
         ]
 
     episodes = [
-        {"episodeNumber": 1, "title": "EP 01 - ft. Balraj Singh Ghai, Maheep Singh & Sidharth Sagar", "duration": "55m", "streams": gen_streams(1, 1), "downloads": [{"quality": "720p HD", "size": "420MB", "server": "Fast Cloud", "url": "https://w3.magiclinks.lol/latent-s1-e1-720p/", "color": "#06b6d4"}]},
-        {"episodeNumber": 2, "title": "EP 02 - ft. Raftaar, Kunal Kamra & Nishant Suri", "duration": "62m", "streams": gen_streams(1, 2), "downloads": [{"quality": "720p HD", "size": "480MB", "server": "Fast Cloud", "url": "https://w3.magiclinks.lol/latent-s1-e2-720p/", "color": "#06b6d4"}]},
-        {"episodeNumber": 3, "title": "EP 03 - ft. Tanmay Bhat, Rohan Joshi & Ashish Shakya", "duration": "58m", "streams": gen_streams(1, 3), "downloads": [{"quality": "720p HD", "size": "450MB", "server": "Fast Cloud", "url": "https://w3.magiclinks.lol/latent-s1-e3-720p/", "color": "#06b6d4"}]},
-        {"episodeNumber": 4, "title": "EP 04 - ft. Poonam Pandey, Atul Khatri & Jaspreet Singh", "duration": "64m", "streams": gen_streams(1, 4), "downloads": [{"quality": "720p HD", "size": "500MB", "server": "Fast Cloud", "url": "https://w3.magiclinks.lol/latent-s1-e4-720p/", "color": "#06b6d4"}]},
-        {"episodeNumber": 5, "title": "EP 05 - ft. Vipul Goyal, Munawar Faruqui & Raghu Ram", "duration": "71m", "streams": gen_streams(1, 5), "downloads": [{"quality": "720p HD", "size": "560MB", "server": "Fast Cloud", "url": "https://w3.magiclinks.lol/latent-s1-e5-720p/", "color": "#06b6d4"}]},
-        {"episodeNumber": 6, "title": "EP 06 - ft. Seedhe Maut, Badshah & Karan Aujla", "duration": "68m", "streams": gen_streams(1, 6), "downloads": [{"quality": "720p HD", "size": "540MB", "server": "Fast Cloud", "url": "https://w3.magiclinks.lol/latent-s1-e6-720p/", "color": "#06b6d4"}]},
-        {"episodeNumber": 7, "title": "EP 07 - ft. Ashneer Grover & Anupam Mittal", "duration": "65m", "streams": gen_streams(1, 7), "downloads": [{"quality": "720p HD", "size": "510MB", "server": "Fast Cloud", "url": "https://w3.magiclinks.lol/latent-s1-e7-720p/", "color": "#06b6d4"}]},
-        {"episodeNumber": 8, "title": "EP 08 - ft. Sandeep Maheshwari vs Vivek Bindra Roast Special", "duration": "73m", "streams": gen_streams(1, 8), "downloads": [{"quality": "720p HD", "size": "580MB", "server": "Fast Cloud", "url": "https://w3.magiclinks.lol/latent-s1-e8-720p/", "color": "#06b6d4"}]},
-        {"episodeNumber": 9, "title": "EP 09 - Semifinals Madness", "duration": "66m", "streams": gen_streams(1, 9), "downloads": [{"quality": "720p HD", "size": "520MB", "server": "Fast Cloud", "url": "https://w3.magiclinks.lol/latent-s1-e9-720p/", "color": "#06b6d4"}]},
-        {"episodeNumber": 10, "title": "EP 10 - Grand Finale & Winner Reveal", "duration": "75m", "streams": gen_streams(1, 10), "downloads": [{"quality": "720p HD", "size": "600MB", "server": "Fast Cloud", "url": "https://w3.magiclinks.lol/latent-s1-e10-720p/", "color": "#06b6d4"}]}
+        {"episodeNumber": 1, "title": "EP 01 - ft. Balraj Singh Ghai, Maheep Singh & Sidharth Sagar", "duration": "55m", "streams": gen_streams(1, 1), "downloads": []},
+        {"episodeNumber": 2, "title": "EP 02 - ft. Raftaar, Kunal Kamra & Nishant Suri", "duration": "62m", "streams": gen_streams(1, 2), "downloads": []},
+        {"episodeNumber": 3, "title": "EP 03 - ft. Tanmay Bhat, Rohan Joshi & Ashish Shakya", "duration": "58m", "streams": gen_streams(1, 3), "downloads": []},
+        {"episodeNumber": 4, "title": "EP 04 - ft. Poonam Pandey, Atul Khatri & Jaspreet Singh", "duration": "64m", "streams": gen_streams(1, 4), "downloads": []},
+        {"episodeNumber": 5, "title": "EP 05 - ft. Vipul Goyal, Munawar Faruqui & Raghu Ram", "duration": "71m", "streams": gen_streams(1, 5), "downloads": []},
+        {"episodeNumber": 6, "title": "EP 06 - ft. Seedhe Maut, Badshah & Karan Aujla", "duration": "68m", "streams": gen_streams(1, 6), "downloads": []},
+        {"episodeNumber": 7, "title": "EP 07 - ft. Ashneer Grover & Anupam Mittal", "duration": "65m", "streams": gen_streams(1, 7), "downloads": []},
+        {"episodeNumber": 8, "title": "EP 08 - ft. Sandeep Maheshwari vs Vivek Bindra Roast Special", "duration": "73m", "streams": gen_streams(1, 8), "downloads": []},
+        {"episodeNumber": 9, "title": "EP 09 - Semifinals Madness", "duration": "66m", "streams": gen_streams(1, 9), "downloads": []},
+        {"episodeNumber": 10, "title": "EP 10 - Grand Finale & Winner Reveal", "duration": "75m", "streams": gen_streams(1, 10), "downloads": []}
     ]
 
     return {
@@ -1617,7 +1696,7 @@ def run_auto_sync(category: str = "all", target_new_count: int = 10, tmdb_key: s
             # Case B: Feature Movie
             if existing:
                 if not existing.get("downloads"):
-                    dls = crawler.extract_downloads_from_post(post_url)
+                    dls = crawler.extract_downloads_from_post(post_url, title=existing.get("title", clean_title), year=existing.get("year"))
                     if dls:
                         existing["downloads"] = dls
                         print(f"  📦 [Movie Enriched] Added {len(dls)} download links to existing '{clean_title}'.")
@@ -1630,7 +1709,7 @@ def run_auto_sync(category: str = "all", target_new_count: int = 10, tmdb_key: s
             if dedup.find_duplicate(clean_title, year=meta.get("year"), imdb_id=meta.get("imdb_id")):
                 continue
 
-            dls = crawler.extract_downloads_from_post(post_url)
+            dls = crawler.extract_downloads_from_post(post_url, title=meta.get("title", clean_title), year=meta.get("year"))
             if dls:
                 meta["downloads"] = dls
 

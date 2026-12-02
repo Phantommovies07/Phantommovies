@@ -1,80 +1,85 @@
+#!/usr/bin/env python3
+"""
+Parallel bulk enrichment of unenriched movies & TV series using direct_resolver.
+"""
 import json
-import re
-import sys
 import os
-import time
+import sys
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
-sys.stdout.reconfigure(encoding='utf-8')
+if hasattr(sys.stdout, 'reconfigure'):
+    sys.stdout.reconfigure(encoding='utf-8')
+
 sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
 
-from scripts.auto_sync import fetch_best_real_downloads
+from scrapers.direct_resolver import (
+    fetch_movie_downloads_verified,
+    fetch_series_downloads_verified,
+    is_trap_or_dead,
+    merge_series_downloads,
+)
+from scripts.auto_sync import generate_tv_stream_servers
+from scripts.build_shards import build_catalog_shards
+
 
 def main():
-    content_path = os.path.join(os.path.dirname(__file__), '..', 'data', 'content.json')
+    data_dir = os.path.join(os.path.dirname(__file__), '..', 'data')
+    content_path = os.path.join(data_dir, 'content.json')
     with open(content_path, 'r', encoding='utf-8') as f:
         data = json.load(f)
 
     movies = data.get('movies', [])
-    print(f"📊 Starting bulk enrichment for {len(movies)} catalog titles...")
-
-    # Filter movies that still need downloads
     to_enrich = []
     for idx, m in enumerate(movies):
-        dls = m.get('downloads', [])
-        has_real = any(
-            d.get('url') and any(h in d['url'].lower() for h in ['hubcdn', 'hubdrive', 'nexdrive', '4khdhub', 'greenmotors', 'gofile', 'pixeldrain', 'fastdl', 'drive'])
-            for d in dls
-        )
-        if not has_real:
-            to_enrich.append((idx, m))
+        if m.get('type') == 'series':
+            seasons = m.get('seasons') or []
+            has_ep = any(ep.get('downloads') for s in seasons for ep in (s.get('episodes') or []))
+            if not has_ep:
+                to_enrich.append((idx, m))
+        else:
+            dls = [d for d in (m.get('downloads') or []) if not is_trap_or_dead(d.get('direct_url') or d.get('url') or '')]
+            if not dls:
+                to_enrich.append((idx, m))
 
-    print(f"🎯 Titles needing download links: {len(to_enrich)}")
-
+    print(f"🎯 Catalog titles needing enrichment: {len(to_enrich)} / {len(movies)}")
     enriched_count = 0
-    total_processed = 0
 
-    def process_movie(item):
-        idx, m = item
-        title = m.get('title', '')
+    def process_item(pair):
+        idx, item = pair
+        title = item.get('title', '')
+        year = item.get('year')
+        imdb_id = item.get('imdb_id', '') or ''
         if not title:
-            return idx, []
-        try:
-            dls = fetch_best_real_downloads(title)
-            return idx, dls
-        except Exception:
-            return idx, []
+            return idx, None
+        if item.get('type') == 'series':
+            seasons = item.get('seasons') or [{'seasonNumber': 1}]
+            s_nums = [s.get('seasonNumber', i + 1) for i, s in enumerate(seasons)]
+            return idx, ('series', fetch_series_downloads_verified(title, imdb_id=imdb_id, seasons_needed=s_nums))
+        return idx, ('movie', fetch_movie_downloads_verified(title, year=year, imdb_id=imdb_id))
 
-    # Run with 6 worker threads to be fast while gentle on endpoints
-    with ThreadPoolExecutor(max_workers=6) as executor:
-        futures = {executor.submit(process_movie, item): item for item in to_enrich}
-        for future in as_completed(futures):
-            idx, item = futures[future]
-            title = item.get('title', '')
-            total_processed += 1
-            try:
-                res_idx, dls = future.result()
-                if dls:
-                    movies[res_idx]['downloads'] = dls
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        futures = {ex.submit(process_item, p): p for p in to_enrich}
+        done_cnt = 0
+        for fut in as_completed(futures):
+            done_cnt += 1
+            idx, payload = fut.result()
+            item = movies[idx]
+            if payload:
+                kind, res = payload
+                if kind == 'movie' and res:
+                    item['downloads'] = res
                     enriched_count += 1
-                    srvs = list(set(d.get('server', 'Cloud') for d in dls))
-                    print(f"[{total_processed}/{len(to_enrich)}] ✓ '{title}': {len(dls)} links ({', '.join(srvs)})")
-                else:
-                    if total_processed % 25 == 0 or total_processed == len(to_enrich):
-                        print(f"[{total_processed}/{len(to_enrich)}] Progress update... ({enriched_count} enriched so far)")
-            except Exception as e:
-                pass
+                elif kind == 'series' and res:
+                    if merge_series_downloads(item, res, generate_tv_stream_servers):
+                        enriched_count += 1
+            if done_cnt % 25 == 0 or done_cnt == len(to_enrich):
+                print(f"[{done_cnt}/{len(to_enrich)}] Enriched so far: {enriched_count}")
 
-            # Save progress periodically every 50 processed items
-            if total_processed % 50 == 0:
-                with open(content_path, 'w', encoding='utf-8') as f:
-                    json.dump(data, f, indent=2, ensure_ascii=False)
-
-    # Final save
     with open(content_path, 'w', encoding='utf-8') as f:
         json.dump(data, f, indent=2, ensure_ascii=False)
+    build_catalog_shards(data, data_dir)
+    print(f"🎉 Bulk enrichment finished! Updated {enriched_count} titles.")
 
-    print(f"\n🎉 Bulk enrichment completed! Successfully added verified direct cloud links to {enriched_count} titles.")
 
 if __name__ == '__main__':
     main()

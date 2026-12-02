@@ -102,7 +102,18 @@ window.open = function (url, target, features) {
     if (!url || typeof url !== 'string') return createMockWindow();
     const clean = url.toLowerCase();
     // Neutralize known rogue ad redirect networks
-    if (clean.includes('greenmotors') || clean.includes('4khdhub.one') || clean.includes('azonahub') || clean.includes('magiclinks') || clean.includes('inventoryidea') || clean.includes('bonuscaf')) {
+    if (
+        clean.includes('greenmotors') ||
+        clean.includes('4khdhub.one') ||
+        clean.includes('azonahub') ||
+        clean.includes('magiclinks.my') ||
+        clean.includes('inventoryidea') ||
+        clean.includes('bonuscaf') ||
+        clean.includes('linkrit.com') ||
+        clean.includes('explorclk.com') ||
+        clean.includes('kmphotos.cv') ||
+        clean.includes('winexch.com')
+    ) {
         console.warn('[Phantom Ad-Shield] Neutralized blacklisted rogue popup:', url);
         return createMockWindow(url);
     }
@@ -211,7 +222,7 @@ let DEFAULT_STREAM_PROVIDERS = [
 async function loadLiveMirrors() {
     if (window.PHANTOM_MIRRORS_CACHE) {
         liveMirrorsConfig = window.PHANTOM_MIRRORS_CACHE;
-        applyLiveMirrors(liveMirrorsConfig);
+        await applyLiveMirrors(liveMirrorsConfig);
         return;
     }
     try {
@@ -220,7 +231,7 @@ async function loadLiveMirrors() {
         if (cached && cacheTime && (Date.now() - Number(cacheTime) < 5 * 60 * 1000)) {
             liveMirrorsConfig = JSON.parse(cached);
             window.PHANTOM_MIRRORS_CACHE = liveMirrorsConfig;
-            applyLiveMirrors(liveMirrorsConfig);
+            await applyLiveMirrors(liveMirrorsConfig);
             return;
         }
     } catch (_) { }
@@ -233,15 +244,17 @@ async function loadLiveMirrors() {
             window.PHANTOM_MIRRORS_CACHE = data;
             sessionStorage.setItem('phantom_mirrors_cache_v3', JSON.stringify(data));
             sessionStorage.setItem('phantom_mirrors_time_v3', String(Date.now()));
-            applyLiveMirrors(data);
+            await applyLiveMirrors(data);
         }
     } catch (err) {
         console.warn('[Mirrors] Using default stream providers:', err);
+        await window.PhantomSanitizer?.probeWorker?.(null);
     }
 }
 
-function applyLiveMirrors(data) {
+async function applyLiveMirrors(data) {
     if (!data) return;
+    await window.PhantomSanitizer?.probeWorker?.(data);
     const provs = data.streaming?.providers || [];
     provs.forEach(p => {
         const found = DEFAULT_STREAM_PROVIDERS.find(dp => dp.id === p.id || dp.name.includes(p.name));
@@ -391,7 +404,8 @@ function triggerPlayerInstantDownload() {
     if (bestDl) {
         const targetUrl = bestDl.direct_url || bestDl.url;
         if (targetUrl) {
-            if (window.PhantomSanitizer?.isDirectMediaUrl(targetUrl)) {
+            const action = window.PhantomSanitizer?.buildDirectDownloadAction?.(targetUrl, cleanFn);
+            if (action?.isDirect || window.PhantomSanitizer?.isDirectMediaUrl(targetUrl)) {
                 showToast(`⚡ Starting 1-click VIP download: ${cleanFn}`);
                 window.PhantomSanitizer.triggerDirectDownload(targetUrl, cleanFn);
                 return;
@@ -637,43 +651,28 @@ function switchStream(index, isFailover = false) {
 }
 
 
-function cleanServerLabel(serverName) {
-    if (!serverName) return 'Fast Cloud';
-    return String(serverName)
-        .replace(/HDHub4u(?:\s*Cloud\s*Mirror)?/gi, 'Fast Cloud Mirror')
-        .replace(/KatDrama(?:\s*VIP)?/gi, 'VIP Direct Cloud')
-        .replace(/VegaMovies(?:\s*Fast\s*Cloud)?/gi, 'V-Cloud Fast')
-        .replace(/KMMOVIES(?:\s*Cloud\s*Fast)?/gi, 'High Speed Cloud')
-        .replace(/Rogmovies/gi, 'Ultra Cloud')
-        .replace(/BollyFlix/gi, 'Direct Cloud')
-        .trim() || 'Fast Cloud';
+function cleanTitleForQuery(rawTitle) {
+    return window.PhantomSanitizer?.cleanTitleForQuery
+        ? window.PhantomSanitizer.cleanTitleForQuery(rawTitle)
+        : String(rawTitle || '').replace(/[:\-–—\(\)\[\]]/g, ' ').replace(/\s+/g, ' ').trim();
+}
+
+function sanitizeDownloadServerName(serverName) {
+    return window.PhantomSanitizer?.sanitizeDownloadServerName
+        ? window.PhantomSanitizer.sanitizeDownloadServerName(serverName)
+        : (serverName || 'Fast Cloud');
 }
 
 function isStreamingUrl(url) {
-    if (!url || typeof url !== 'string') return false;
-    const lower = url.toLowerCase();
-    return lower.includes('embed') ||
-        lower.includes('stream') ||
-        lower.includes('vidsrc') ||
-        lower.includes('autoembed') ||
-        lower.includes('multiembed') ||
-        lower.includes('smashystream') ||
-        lower.includes('player.') ||
-        lower.includes('2embed');
+    return window.PhantomSanitizer?.isStreamingUrl
+        ? window.PhantomSanitizer.isStreamingUrl(url)
+        : /embed|vidsrc|autoembed|multiembed|smashystream|player\.|2embed/i.test(url || '');
 }
 
 function isValidDownloadUrl(url) {
-    if (!url || typeof url !== 'string') return false;
-    const clean = url.trim().toLowerCase();
-    if (!clean || clean === '#' || clean.startsWith('javascript:')) return false;
-    if (clean.includes('download.html')) return false;
-    if (clean.includes('/?s=') || clean.includes('/search/')) return false;
-    // Strictly block redirect traps and dead shorteners
-    if (clean.includes('4khdhub.one') || clean.includes('hdhub4u.') || clean.includes('greenmotors.') || clean.includes('azonahub.')) return false;
-    // Filter out top-level blog landing/category pages while preserving legitimate cloud download gateways
-    if (/kmmovies\.[a-z]+\/?$/i.test(clean) || /vegamovies\.[a-z]+\/?$/i.test(clean) || /category|genre|tag|disclaimer/i.test(clean)) return false;
-    if (isStreamingUrl(clean)) return false;
-    return true;
+    return window.PhantomSanitizer?.isValidDownloadUrl
+        ? window.PhantomSanitizer.isValidDownloadUrl(url)
+        : Boolean(url && !String(url).includes('download.html'));
 }
 
 function getQualityClass(quality = '') {
@@ -747,7 +746,7 @@ function renderDownloads(movie) {
         const qClass = getQualityClass(quality);
         const qMeta = getQualityAccent(quality);
         const size = item.size || 'Cloud Fast';
-        const server = cleanServerLabel(item.server || 'Fast Cloud');
+        const server = sanitizeDownloadServerName(item.server || 'Fast Cloud');
         const codec = item.codec || (qClass === 'q-4k' ? '10-Bit HEVC x265 • Atmos 5.1' : (qClass === 'q-1080p' ? 'Full HD x264 • Dual Audio Hindi' : 'Standard WebRip • Fast Stream'));
 
         const rawUrl = (item.url && !item.url.includes('download.html') && isValidDownloadUrl(item.url)) ? item.url : '';
@@ -762,17 +761,16 @@ function renderDownloads(movie) {
             codec: codec
         }) : `${movie.title || 'Movie'}.${quality}.mkv`;
 
-        // Direct Download Link Resolution
+        // Direct Download Link Resolution (Cloudflare Worker live stream or verified direct R2/CDN)
         let finalDirectUrl = directUrl || rawUrl;
-        if (finalDirectUrl && window.PhantomSanitizer) {
-            finalDirectUrl = window.PhantomSanitizer.cleanUrl(finalDirectUrl, { filename: cleanFilename });
-        }
-        const isRealMedia = Boolean(finalDirectUrl && window.PhantomSanitizer?.isDirectMediaUrl(finalDirectUrl));
-        const dlAttr = isRealMedia ? `download="${escapeHTML(cleanFilename)}"` : '';
+        const dlAction = (finalDirectUrl && window.PhantomSanitizer?.buildDirectDownloadAction)
+            ? window.PhantomSanitizer.buildDirectDownloadAction(finalDirectUrl, cleanFilename)
+            : { href: finalDirectUrl, target: '_blank', isWorker: false, isDirect: Boolean(finalDirectUrl && window.PhantomSanitizer?.isDirectMediaUrl(finalDirectUrl)) };
 
-        let directLinkHref = finalDirectUrl;
-        let directTarget = '_blank';
+        let directLinkHref = dlAction.href || '';
+        let directTarget = dlAction.target || '_blank';
         let directOnClick = '';
+        const dlAttr = dlAction.isDirect ? `download="${escapeHTML(cleanFilename)}"` : '';
 
         if (!directLinkHref) {
             if (movie.torrent && movie.torrent.magnet) {

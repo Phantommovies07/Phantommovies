@@ -30,9 +30,11 @@ urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
 try:
     from scrapers.filename_sanitizer import sanitize_download_url, sanitize_filename
+    from scrapers.direct_resolver import is_strict_title_match, resolve_gateway_for_catalog, is_trap_or_dead
 except ImportError:
     try:
         from filename_sanitizer import sanitize_download_url, sanitize_filename
+        from direct_resolver import is_strict_title_match, resolve_gateway_for_catalog, is_trap_or_dead
     except ImportError:
         def sanitize_filename(name, **kwargs):
             clean = re.sub(r'\[.*?VegaMovies.*?\]|VegaMovies(?:\.to|\.is|\.lease)?', '', name or '', flags=re.I).strip(' .-')
@@ -40,6 +42,12 @@ except ImportError:
             return f"{clean or fallback}.mkv"
         def sanitize_download_url(url, **kwargs):
             return url
+        def is_strict_title_match(*args, **kwargs):
+            return True
+        def resolve_gateway_for_catalog(u, **kwargs):
+            return {'alive': True, 'url': u, 'direct_url': u, 'multi_url': u}
+        def is_trap_or_dead(u):
+            return False
 
 HEADERS = {
     'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36',
@@ -50,6 +58,7 @@ HEADERS = {
 }
 
 BASE_MIRRORS = [
+    'https://vegamovies.latino',
     'https://vegamovies.lease',
     'https://vegamovies.free',
     'https://vegamovies.ph',
@@ -75,7 +84,16 @@ class VegamoviesEngine:
     def __init__(self):
         self.session = requests.Session()
         self.session.headers.update(HEADERS)
-        self.active_base = 'https://vegamovies.lease'
+        self.active_base = 'https://vegamovies.latino'
+        try:
+            mirrors_path = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', 'data', 'mirrors.json'))
+            if os.path.exists(mirrors_path):
+                with open(mirrors_path, 'r', encoding='utf-8') as f:
+                    vm_cfg = json.load(f).get('scrapers', {}).get('vegamovies', {})
+                if vm_cfg.get('active'):
+                    self.active_base = vm_cfg['active'].rstrip('/')
+        except Exception:
+            pass
 
     def find_active_mirror(self) -> str:
         """Finds the fastest responding active Vegamovies base domain."""
@@ -103,26 +121,23 @@ class VegamoviesEngine:
         except Exception:
             return ""
 
-    def search_movie(self, title: str, year: Optional[int] = None) -> Optional[Dict]:
+    def search_movie(self, title: str, year: Optional[int] = None, expect_series: Optional[bool] = False) -> Optional[Dict]:
         """
-        Searches Vegamovies for a movie using Typesense search endpoint or HTML fallback.
-        Returns dictionary with {id, title, permalink, year, imdb_id, poster, base}.
+        Searches Vegamovies for a movie using Typesense search endpoint or HTML fallback
+        with strict title/year/series verification.
         """
         clean_title = re.sub(r'[^a-zA-Z0-9]+', ' ', title).strip()
         clean_title = re.sub(r'\s+', ' ', clean_title)
         words = clean_title.split()
-        first_word = words[0].lower() if words else ''
 
         search_queries = [clean_title]
         if '&' in title or ' and ' in title.lower():
             search_queries.append(title.split('&')[0].strip())
         if len(words) > 2:
             search_queries.append(f"{words[0]} {words[1]}")
-        if first_word:
-            search_queries.append(first_word)
 
         # 1. High-speed Typesense search
-        base = self.active_base
+        base = self.find_active_mirror()
         for q in search_queries:
             if not q.strip():
                 continue
@@ -136,33 +151,10 @@ class VegamoviesEngine:
                         doc = hit.get('document', {})
                         p_title = doc.get('post_title', '')
                         permalink = doc.get('permalink', '')
-
-                        p_lower = p_title.lower()
-                        if first_word in p_lower:
-                            if year and str(year) in p_lower:
-                                return {
-                                    'title': p_title,
-                                    'permalink': permalink,
-                                    'imdb_id': doc.get('imdb_id', ''),
-                                    'poster': doc.get('post_thumbnail', ''),
-                                    'base': base
-                                }
-                            elif not year:
-                                return {
-                                    'title': p_title,
-                                    'permalink': permalink,
-                                    'imdb_id': doc.get('imdb_id', ''),
-                                    'poster': doc.get('post_thumbnail', ''),
-                                    'base': base
-                                }
-                    # Fallback to first hit if first_word matches
-                    for hit in hits:
-                        doc = hit.get('document', {})
-                        p_title = doc.get('post_title', '')
-                        if first_word in p_title.lower():
+                        if is_strict_title_match(title, p_title, expected_year=year, candidate_imdb=doc.get('imdb_id', ''), expect_series=expect_series):
                             return {
                                 'title': p_title,
-                                'permalink': doc.get('permalink', ''),
+                                'permalink': permalink,
                                 'imdb_id': doc.get('imdb_id', ''),
                                 'poster': doc.get('post_thumbnail', ''),
                                 'base': base
@@ -182,7 +174,7 @@ class VegamoviesEngine:
                     h_tag = art.find(['h2', 'h3']) or a_tag
                     if a_tag and h_tag:
                         t_text = h_tag.get_text(strip=True)
-                        if first_word in t_text.lower():
+                        if is_strict_title_match(title, t_text, expected_year=year, expect_series=expect_series):
                             href = a_tag['href']
                             permalink = '/' + href.replace(base, '').lstrip('/')
                             return {

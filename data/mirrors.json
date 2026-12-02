@@ -1,5 +1,11 @@
 {
-  "updatedAt": "2026-11-27T12:50:11.777484+00:00",
+  "updatedAt": "2026-12-01T21:00:00.000000+00:00",
+  "downloadWorker": {
+    "enabled": false,
+    "url": "/api/dl",
+    "healthUrl": "/api/dl?health=1",
+    "autoDetectPath": "/api/dl"
+  },
   "scrapers": {
     "hdhub4u": {
       "active": "https://new10.hdhub4u.cl",
