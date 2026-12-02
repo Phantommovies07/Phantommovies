@@ -47,6 +47,16 @@ let a2 = ps.buildDirectDownloadAction('https://hubcloud.mov/drive/abc', 'Movie.2
 assert.equal(a2.isDirect, false);
 assert.equal(a2.target, '_blank');
 
+// Verify probeWorker detects /api/d1 automatically when /api/dl returns HTML
+sandbox.fetch = async (url) => {
+  if (url === '/api/d1?health=1') {
+    return { ok: true, async json() { return { ok: true, service: 'phantom-dl-worker' }; } };
+  }
+  return { ok: true, async json() { throw new Error('not json'); } };
+};
+const detectedUrl = await ps.probeWorker({ downloadWorker: { enabled: false, url: '/api/d1', healthUrl: '/api/d1?health=1', autoDetectPath: '/api/d1' } });
+assert.equal(detectedUrl, '/api/d1');
+
 // With Worker enabled: ALL valid gateways become 1-click direct Worker streams!
 ps.configureWorker({ downloadWorker: { enabled: true, url: 'https://phantom-dl.workers.dev/dl/' } });
 let a3 = ps.buildDirectDownloadAction('https://hubcloud.mov/drive/abc', 'Panchayat.S04E01.1080p.mkv');

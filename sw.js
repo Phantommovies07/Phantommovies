@@ -1,5 +1,5 @@
 // Phantom Movies - PWA Service Worker
-const CACHE_NAME = 'phantom-cache-v2';
+const CACHE_NAME = 'phantom-cache-v3';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
@@ -31,8 +31,9 @@ self.addEventListener('activate', (event) => {
 self.addEventListener('fetch', (event) => {
   const url = new URL(event.request.url);
 
-  // Network-only for live content, analytics, and embeds
+  // Network-only for live content, direct download worker streams, analytics, and embeds
   if (
+    url.pathname.startsWith('/api/') ||
     url.pathname.includes('content.json') ||
     url.pathname.includes('index.json') ||
     url.pathname.includes('/items/') ||

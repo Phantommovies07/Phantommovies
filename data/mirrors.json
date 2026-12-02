@@ -2,9 +2,9 @@
   "updatedAt": "2026-12-01T21:00:00.000000+00:00",
   "downloadWorker": {
     "enabled": false,
-    "url": "/api/dl",
-    "healthUrl": "/api/dl?health=1",
-    "autoDetectPath": "/api/dl"
+    "url": "/api/d1",
+    "healthUrl": "/api/d1?health=1",
+    "autoDetectPath": "/api/d1"
   },
   "scrapers": {
     "hdhub4u": {

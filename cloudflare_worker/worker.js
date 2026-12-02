@@ -446,7 +446,7 @@ export async function handleRequest(request) {
     return jsonResponse({ ok: true, service: 'phantom-dl-worker', version: '1.0.0' });
   }
 
-  if (path !== '/' && path !== '/dl' && path !== '/api/dl' && path !== '/resolve') {
+  if (path !== '/' && path !== '/dl' && path !== '/d1' && path !== '/api/dl' && path !== '/api/d1' && path !== '/resolve') {
     return jsonResponse({ ok: false, error: 'Not Found' }, 404);
   }
 

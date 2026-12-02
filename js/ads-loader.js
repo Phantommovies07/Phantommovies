@@ -113,6 +113,7 @@
         clean.startsWith('magnet:') ||
         clean.includes(window.location.hostname) ||
         clean.includes('/api/dl') ||
+        clean.includes('/api/d1') ||
         clean.includes('workers.dev') ||
         clean.includes('.r2.dev') ||
         clean.includes('r2.cloudflarestorage.com') ||

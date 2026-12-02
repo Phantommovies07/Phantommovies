@@ -39,25 +39,36 @@
         if (configured) return configured;
         if (workerProbePromise) return workerProbePromise;
 
-        const candidate = normalizeWorkerUrl(mirrorsConfig?.downloadWorker?.autoDetectPath || '/api/dl');
-        const healthUrl = normalizeWorkerUrl(mirrorsConfig?.downloadWorker?.healthUrl) || `${candidate}?health=1`;
+        const primary = normalizeWorkerUrl(mirrorsConfig?.downloadWorker?.autoDetectPath || '/api/d1');
+        const configuredHealth = normalizeWorkerUrl(mirrorsConfig?.downloadWorker?.healthUrl);
+        const probes = [];
+        const addProbe = (cand, hUrl) => {
+            const c = normalizeWorkerUrl(cand);
+            if (!c || probes.some((p) => p.candidate === c)) return;
+            probes.push({ candidate: c, healthUrl: normalizeWorkerUrl(hUrl) || `${c}?health=1` });
+        };
+        addProbe(primary, configuredHealth);
+        addProbe('/api/d1', '/api/d1?health=1');
+        addProbe('/api/dl', '/api/dl?health=1');
 
         workerProbePromise = (async () => {
-            try {
-                if (typeof fetch !== 'function' || !window.location?.protocol?.startsWith('http')) return '';
-                const ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
-                const tid = ctrl ? setTimeout(() => ctrl.abort(), 1500) : null;
-                const resp = await fetch(healthUrl, ctrl ? { signal: ctrl.signal } : {});
-                if (tid) clearTimeout(tid);
-                if (resp.ok) {
-                    const data = await resp.json().catch(() => null);
-                    if (data && data.ok && data.service === 'phantom-dl-worker') {
-                        activeWorkerUrl = candidate;
-                        try { sessionStorage.setItem('phantom_worker_active_url', activeWorkerUrl); } catch (_) {}
-                        return activeWorkerUrl;
+            if (typeof fetch !== 'function' || !window.location?.protocol?.startsWith('http')) return '';
+            for (const { candidate, healthUrl } of probes) {
+                try {
+                    const ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+                    const tid = ctrl ? setTimeout(() => ctrl.abort(), 1500) : null;
+                    const resp = await fetch(healthUrl, ctrl ? { signal: ctrl.signal } : {});
+                    if (tid) clearTimeout(tid);
+                    if (resp.ok) {
+                        const data = await resp.json().catch(() => null);
+                        if (data && data.ok && data.service === 'phantom-dl-worker') {
+                            activeWorkerUrl = candidate;
+                            try { sessionStorage.setItem('phantom_worker_active_url', activeWorkerUrl); } catch (_) {}
+                            return activeWorkerUrl;
+                        }
                     }
-                }
-            } catch (_) {}
+                } catch (_) {}
+            }
             return '';
         })();
         return workerProbePromise;

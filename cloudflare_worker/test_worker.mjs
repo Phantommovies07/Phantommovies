@@ -67,7 +67,9 @@ async function runTests() {
 
   const blockedRes = await handleRequest(new Request('https://dl.phantommovies.online/dl?url=https://127.0.0.1/test'));
   assert.equal(blockedRes.status, 403);
-  console.log('  [PASS] Health & 403 SSRF guard tests');
+  const blockedD1Res = await handleRequest(new Request('https://phantommovies.online/api/d1?url=https://127.0.0.1/test'));
+  assert.equal(blockedD1Res.status, 403);
+  console.log('  [PASS] Health & 403 SSRF guard tests (/dl and /api/d1)');
 
   console.log('\n=== 3. Live End-to-End Resolution & Range Stream Tests ===');
   const liveSamples = [
