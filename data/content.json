@@ -1,6 +1,2748 @@
 {
   "movies": [
     {
+      "id": "1796319728574",
+      "type": "series",
+      "title": "Oh My Ghost Clients",
+      "genre": "Tv Mini-Series",
+      "year": 2025,
+      "duration": "",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "series",
+      "poster": "https://m.media-amazon.com/images/M/MV5BODZjZGFjMmYtYmQ5Mi00M2Y5LWI2MmQtYzBmNjhkZDQzZWUwXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BODZjZGFjMmYtYmQ5Mi00M2Y5LWI2MmQtYzBmNjhkZDQzZWUwXkEyXkFqcGc@._V1_.jpg",
+      "combined": false,
+      "streamLink": "https://cinesrc.st/embed/tv/tt36912546?s=1&e=1",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://cinesrc.st/embed/tv/tt36912546?s=1&e=1"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://vidsrc.pm/embed/tv?tmdb=tt36912546&season=1&episode=1"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.co/tv/imdb/tt36912546-1-1"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embedtv/tt36912546&s=1&e=1"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "480p SD",
+          "size": "470MB",
+          "server": "Fast Cloud",
+          "url": "https://hubcdn.club/file/YN0F8Hubcp9fUyVku0gbfzDTv",
+          "color": "#ffd70f"
+        },
+        {
+          "quality": "720p HD",
+          "size": "760MB",
+          "server": "Fast Cloud",
+          "url": "https://hubdrive.blog/file/2421997271",
+          "color": "#06b6d4"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "1.7GB",
+          "server": "Fast Cloud",
+          "url": "https://hubdrive.blog/file/3048055614",
+          "color": "#10b981"
+        },
+        {
+          "quality": "4K Ultra HD",
+          "size": "10.5GB",
+          "server": "Fast Cloud",
+          "url": "https://hubdrive.blog/file/11927850460",
+          "color": "#8b5cf6"
+        }
+      ],
+      "seasons": [
+        {
+          "seasonNumber": 1,
+          "title": "Season 1",
+          "combined": false,
+          "streams": [
+            {
+              "name": "Server 1 (VIP Ultra HD)",
+              "url": "https://cinesrc.st/embed/tv/tt36912546?s=1&e=1"
+            },
+            {
+              "name": "Server 2 (High Speed HD)",
+              "url": "https://vidsrc.pm/embed/tv?tmdb=tt36912546&season=1&episode=1"
+            },
+            {
+              "name": "Server 3 (Backup Server)",
+              "url": "https://autoembed.co/tv/imdb/tt36912546-1-1"
+            },
+            {
+              "name": "Server 4 (Global Mirror)",
+              "url": "https://www.2embed.cc/embedtv/tt36912546&s=1&e=1"
+            }
+          ],
+          "downloads": [
+            {
+              "quality": "4K Ultra HD Pack",
+              "size": "5.7 GB",
+              "codec": "10-Bit HEVC x265",
+              "server": "Season Pack Cloud",
+              "direct_url": "https://hubcloud.mov/drive/i3ok5onru5yvqy1",
+              "multi_url": "https://hubcloud.mov/drive/i3ok5onru5yvqy1",
+              "url": "https://hubcloud.mov/drive/i3ok5onru5yvqy1",
+              "color": "#c084fc",
+              "filename": "Oh.My.Ghost.Clients.S01.1080p.NF.WEB-DL.Korean.AAC2.0.zip"
+            }
+          ],
+          "episodes": [
+            {
+              "episodeNumber": 1,
+              "title": "Episode 1",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/tt36912546?s=1&e=1"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=tt36912546&season=1&episode=1"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt36912546-1-1"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt36912546&s=1&e=1"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "4K Ultra HD",
+                  "size": "554 MB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/owwqnwmudygo7y2",
+                  "multi_url": "https://hubcloud.mov/drive/owwqnwmudygo7y2",
+                  "url": "https://hubcloud.mov/drive/owwqnwmudygo7y2",
+                  "color": "#c084fc",
+                  "filename": "Oh.My.Ghost.Clients.S01E01.1080p.NF.WEB-DL.Korean.AAC2.0.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 2,
+              "title": "Episode 2",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/tt36912546?s=1&e=2"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=tt36912546&season=1&episode=2"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt36912546-1-2"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt36912546&s=1&e=2"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "4K Ultra HD",
+                  "size": "572 MB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/mhwccc1dmwdacrd",
+                  "multi_url": "https://hubcloud.mov/drive/mhwccc1dmwdacrd",
+                  "url": "https://hubcloud.mov/drive/mhwccc1dmwdacrd",
+                  "color": "#c084fc",
+                  "filename": "Oh.My.Ghost.Clients.S01E02.1080p.NF.WEB-DL.Korean.AAC2.0.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 3,
+              "title": "Episode 3",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/tt36912546?s=1&e=3"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=tt36912546&season=1&episode=3"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt36912546-1-3"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt36912546&s=1&e=3"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "4K Ultra HD",
+                  "size": "553 MB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/00vxj0ststs6xgx",
+                  "multi_url": "https://hubcloud.mov/drive/00vxj0ststs6xgx",
+                  "url": "https://hubcloud.mov/drive/00vxj0ststs6xgx",
+                  "color": "#c084fc",
+                  "filename": "Oh.My.Ghost.Clients.S01E03.1080p.NF.WEB-DL.Korean.AAC2.0.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 4,
+              "title": "Episode 4",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/tt36912546?s=1&e=4"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=tt36912546&season=1&episode=4"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt36912546-1-4"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt36912546&s=1&e=4"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "4K Ultra HD",
+                  "size": "563 MB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/3u76hewadxxac7z",
+                  "multi_url": "https://hubcloud.mov/drive/3u76hewadxxac7z",
+                  "url": "https://hubcloud.mov/drive/3u76hewadxxac7z",
+                  "color": "#c084fc",
+                  "filename": "Oh.My.Ghost.Clients.S01E04.1080p.NF.WEB-DL.Korean.AAC2.0.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 5,
+              "title": "Episode 5",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/tt36912546?s=1&e=5"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=tt36912546&season=1&episode=5"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt36912546-1-5"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt36912546&s=1&e=5"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "4K Ultra HD",
+                  "size": "616 MB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/5bvbzaghd9ak9yy",
+                  "multi_url": "https://hubcloud.mov/drive/5bvbzaghd9ak9yy",
+                  "url": "https://hubcloud.mov/drive/5bvbzaghd9ak9yy",
+                  "color": "#c084fc",
+                  "filename": "Oh.My.Ghost.Clients.S01E05.1080p.NF.WEB-DL.Korean.AAC2.0.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 6,
+              "title": "Episode 6",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/tt36912546?s=1&e=6"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=tt36912546&season=1&episode=6"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt36912546-1-6"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt36912546&s=1&e=6"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "4K Ultra HD",
+                  "size": "681 MB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/7yyj1iyyqofi471",
+                  "multi_url": "https://hubcloud.mov/drive/7yyj1iyyqofi471",
+                  "url": "https://hubcloud.mov/drive/7yyj1iyyqofi471",
+                  "color": "#c084fc",
+                  "filename": "Oh.My.Ghost.Clients.S01E06.1080p.NF.WEB-DL.Korean.AAC2.0.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 7,
+              "title": "Episode 7",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/tt36912546?s=1&e=7"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=tt36912546&season=1&episode=7"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt36912546-1-7"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt36912546&s=1&e=7"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "4K Ultra HD",
+                  "size": "589 MB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/p1edjkjicc1l11k",
+                  "multi_url": "https://hubcloud.mov/drive/p1edjkjicc1l11k",
+                  "url": "https://hubcloud.mov/drive/p1edjkjicc1l11k",
+                  "color": "#c084fc",
+                  "filename": "Oh.My.Ghost.Clients.S01E07.1080p.NF.WEB-DL.Korean.AAC2.0.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 8,
+              "title": "Episode 8",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/tt36912546?s=1&e=8"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=tt36912546&season=1&episode=8"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt36912546-1-8"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt36912546&s=1&e=8"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "4K Ultra HD",
+                  "size": "600 MB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/jmcetbmjmjjzcw5",
+                  "multi_url": "https://hubcloud.mov/drive/jmcetbmjmjjzcw5",
+                  "url": "https://hubcloud.mov/drive/jmcetbmjmjjzcw5",
+                  "color": "#c084fc",
+                  "filename": "Oh.My.Ghost.Clients.S01E08.1080p.NF.WEB-DL.Korean.AAC2.0.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 9,
+              "title": "Episode 9",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/tt36912546?s=1&e=9"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=tt36912546&season=1&episode=9"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt36912546-1-9"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt36912546&s=1&e=9"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "4K Ultra HD",
+                  "size": "525 MB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/e1q0anavgsqqo19",
+                  "multi_url": "https://hubcloud.mov/drive/e1q0anavgsqqo19",
+                  "url": "https://hubcloud.mov/drive/e1q0anavgsqqo19",
+                  "color": "#c084fc",
+                  "filename": "Oh.My.Ghost.Clients.S01E09.1080p.NF.WEB-DL.Korean.AAC2.0.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 10,
+              "title": "Episode 10",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/tt36912546?s=1&e=10"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=tt36912546&season=1&episode=10"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt36912546-1-10"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt36912546&s=1&e=10"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "4K Ultra HD",
+                  "size": "632 MB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/zt7vh124fvcpbxn",
+                  "multi_url": "https://hubcloud.mov/drive/zt7vh124fvcpbxn",
+                  "url": "https://hubcloud.mov/drive/zt7vh124fvcpbxn",
+                  "color": "#c084fc",
+                  "filename": "Oh.My.Ghost.Clients.S01E10.1080p.NF.WEB-DL.Korean.AAC2.0.mkv"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "seasonNumber": 4,
+          "title": "Season 4",
+          "combined": true,
+          "streams": [
+            {
+              "name": "Server 1 (VIP Ultra HD)",
+              "url": "https://cinesrc.st/embed/tv/tt36912546?s=4&e=1"
+            },
+            {
+              "name": "Server 2 (High Speed HD)",
+              "url": "https://vidsrc.pm/embed/tv?tmdb=tt36912546&season=4&episode=1"
+            },
+            {
+              "name": "Server 3 (Backup Server)",
+              "url": "https://autoembed.co/tv/imdb/tt36912546-4-1"
+            },
+            {
+              "name": "Server 4 (Global Mirror)",
+              "url": "https://www.2embed.cc/embedtv/tt36912546&s=4&e=1"
+            }
+          ],
+          "downloads": [
+            {
+              "quality": "480p SD",
+              "size": "470MB",
+              "server": "Fast Cloud",
+              "url": "https://hubcdn.club/file/YN0F8Hubcp9fUyVku0gbfzDTv",
+              "color": "#ffd70f"
+            },
+            {
+              "quality": "720p HD",
+              "size": "760MB",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/file/2421997271",
+              "color": "#06b6d4"
+            },
+            {
+              "quality": "1080p Full HD",
+              "size": "1.7GB",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/file/3048055614",
+              "color": "#10b981"
+            },
+            {
+              "quality": "4K Ultra HD",
+              "size": "10.5GB",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/file/11927850460",
+              "color": "#8b5cf6"
+            }
+          ],
+          "episodes": []
+        }
+      ],
+      "trailerLink": "https://www.youtube.com/results?search_query=Oh+My+Ghost+Clients+2025+trailer",
+      "description": "Oh My Ghost Clients (2025) starring Jung Kyung-ho, Seol In-ah.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 25571,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt36912546",
+      "tmdb_id": "",
+      "createdAt": "2026-12-03T17:42:00.283672+00:00",
+      "updatedAt": "2026-12-03T17:43:05.679833+00:00"
+    },
+    {
+      "id": "1796319725170",
+      "type": "movie",
+      "title": "Bluey",
+      "genre": "Tv Series",
+      "year": 2018,
+      "duration": "0h 45m",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYWU1YmQzMjEtMDNjOS00MGIyLWExY2ItZDAzNmU5NWViMGZmXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BYWU1YmQzMjEtMDNjOS00MGIyLWExY2ItZDAzNmU5NWViMGZmXkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt7678620?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt7678620?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/tt7678620"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.co/movie/imdb/tt7678620"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt7678620"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "480p SD",
+          "size": "460MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcdn.club/file/1CKfl7keQy3FnutqXbrPmC8pw",
+          "multi_url": "https://hubcdn.club/file/1CKfl7keQy3FnutqXbrPmC8pw",
+          "url": "https://hubcdn.club/file/1CKfl7keQy3FnutqXbrPmC8pw",
+          "filename": "Bluey.480p SD.mkv",
+          "color": "#ffd70f"
+        },
+        {
+          "quality": "720p HD",
+          "size": "770MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/2529079872",
+          "multi_url": "https://hubdrive.blog/file/2529079872",
+          "url": "https://hubdrive.blog/file/2529079872",
+          "filename": "Bluey.720p HD.mkv",
+          "color": "#06b6d4"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "1.7GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/2217239781",
+          "multi_url": "https://hubdrive.blog/file/2217239781",
+          "url": "https://hubdrive.blog/file/2217239781",
+          "filename": "Bluey.1080p Full HD.mkv",
+          "color": "#10b981"
+        },
+        {
+          "quality": "4K Ultra HD",
+          "size": "23.8GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/8538278566",
+          "multi_url": "https://hubdrive.blog/file/8538278566",
+          "url": "https://hubdrive.blog/file/8538278566",
+          "filename": "Bluey.4K Ultra HD.mkv",
+          "color": "#8b5cf6"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=Bluey+2018+trailer",
+      "description": "Bluey (2018) starring David McCormack, Melanie Zanetti.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 14893,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt7678620",
+      "tmdb_id": "",
+      "createdAt": "2026-12-03T17:41:57.058872+00:00",
+      "updatedAt": "2026-12-03T17:41:57.058872+00:00"
+    },
+    {
+      "id": "1796319719281",
+      "type": "movie",
+      "title": "My Crazy Feminist Girlfriend",
+      "genre": "Feature",
+      "year": 2026,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMmQxYWI3YzAtODg0MS00YjlhLWE3NWEtMGVjNWViYmQwZDc2XkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BMmQxYWI3YzAtODg0MS00YjlhLWE3NWEtMGVjNWViYmQwZDc2XkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt39107065?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt39107065?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/tt39107065"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.co/movie/imdb/tt39107065"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt39107065"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "480p SD",
+          "size": "390MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcdn.club/file/WPZR9qL54uziNAtlhdRvvVGiM",
+          "multi_url": "https://hubcdn.club/file/WPZR9qL54uziNAtlhdRvvVGiM",
+          "url": "https://hubcdn.club/file/WPZR9qL54uziNAtlhdRvvVGiM",
+          "filename": "My Crazy Feminist Girlfriend.480p SD.mkv",
+          "color": "#ffd70f"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "4.6GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/6535263048",
+          "multi_url": "https://hubdrive.blog/file/6535263048",
+          "url": "https://hubdrive.blog/file/6535263048",
+          "filename": "My Crazy Feminist Girlfriend.1080p Full HD.mkv",
+          "color": "#10b981"
+        },
+        {
+          "quality": "4K Ultra HD",
+          "size": "13.5GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/11920665613",
+          "multi_url": "https://hubdrive.blog/file/11920665613",
+          "url": "https://hubdrive.blog/file/11920665613",
+          "filename": "My Crazy Feminist Girlfriend.4K Ultra HD.mkv",
+          "color": "#8b5cf6"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=My+Crazy+Feminist+Girlfriend+2026+trailer",
+      "description": "My Crazy Feminist Girlfriend (2026) starring Mei Nagano, Taisei Kido.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 15731,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt39107065",
+      "tmdb_id": "",
+      "createdAt": "2026-12-03T17:41:55.539494+00:00",
+      "updatedAt": "2026-12-03T17:41:55.539494+00:00"
+    },
+    {
+      "id": "1796319716949",
+      "type": "series",
+      "title": "Pride and Prejudice",
+      "genre": "Tv Mini-Series",
+      "year": 2026,
+      "duration": "",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "series",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNjE5NmZhZGUtOTIxMC00NzE0LTg1NDYtMTMxM2ZjMzdiODk5XkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BNjE5NmZhZGUtOTIxMC00NzE0LTg1NDYtMTMxM2ZjMzdiODk5XkEyXkFqcGc@._V1_.jpg",
+      "combined": false,
+      "streamLink": "https://cinesrc.st/embed/tv/tt36475261?s=1&e=1",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://cinesrc.st/embed/tv/tt36475261?s=1&e=1"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://vidsrc.pm/embed/tv?tmdb=tt36475261&season=1&episode=1"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.co/tv/imdb/tt36475261-1-1"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embedtv/tt36475261&s=1&e=1"
+        }
+      ],
+      "downloads": [],
+      "seasons": [
+        {
+          "seasonNumber": 0,
+          "title": "Season 0",
+          "combined": false,
+          "streams": [
+            {
+              "name": "Server 1 (VIP Ultra HD)",
+              "url": "https://cinesrc.st/embed/tv/tt36475261?s=1&e=1"
+            },
+            {
+              "name": "Server 2 (High Speed HD)",
+              "url": "https://vidsrc.pm/embed/tv?tmdb=tt36475261&season=1&episode=1"
+            },
+            {
+              "name": "Server 3 (Backup Server)",
+              "url": "https://autoembed.co/tv/imdb/tt36475261-1-1"
+            },
+            {
+              "name": "Server 4 (Global Mirror)",
+              "url": "https://www.2embed.cc/embedtv/tt36475261&s=1&e=1"
+            }
+          ],
+          "downloads": [],
+          "episodes": []
+        },
+        {
+          "seasonNumber": 1,
+          "title": "Season 1",
+          "combined": false,
+          "streams": [
+            {
+              "name": "Server 1 (VIP Ultra HD)",
+              "url": "https://cinesrc.st/embed/tv/tt36475261?s=1&e=1"
+            },
+            {
+              "name": "Server 2 (High Speed HD)",
+              "url": "https://vidsrc.pm/embed/tv?tmdb=tt36475261&season=1&episode=1"
+            },
+            {
+              "name": "Server 3 (Backup Server)",
+              "url": "https://autoembed.co/tv/imdb/tt36475261-1-1"
+            },
+            {
+              "name": "Server 4 (Global Mirror)",
+              "url": "https://www.2embed.cc/embedtv/tt36475261&s=1&e=1"
+            }
+          ],
+          "downloads": [
+            {
+              "quality": "1080p Full HD",
+              "size": "21GB",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/file/8079783507",
+              "color": "#10b981"
+            },
+            {
+              "quality": "4K Ultra HD",
+              "size": "40.8GB",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/file/45608968518",
+              "color": "#8b5cf6"
+            }
+          ],
+          "episodes": [
+            {
+              "episodeNumber": 1,
+              "title": "Episode 1",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/tt36475261?s=1&e=1"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=tt36475261&season=1&episode=1"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt36475261-1-1"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt36475261&s=1&e=1"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "1080p Full HD",
+                  "size": "1.2 GB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/yabbq6fbgwjnq1b",
+                  "multi_url": "https://hubcloud.mov/drive/yabbq6fbgwjnq1b",
+                  "url": "https://hubcloud.mov/drive/yabbq6fbgwjnq1b",
+                  "color": "#34d399",
+                  "filename": "Pride.And.Prejudice.S01E01.Hindi-Korean.1080p.WEB-DL.ESub.MoviesDrives.CV.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 2,
+              "title": "Episode 2",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/tt36475261?s=1&e=2"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=tt36475261&season=1&episode=2"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt36475261-1-2"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt36475261&s=1&e=2"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "1080p Full HD",
+                  "size": "1.2 GB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/1mw1iprsrxsyxtb",
+                  "multi_url": "https://hubcloud.mov/drive/1mw1iprsrxsyxtb",
+                  "url": "https://hubcloud.mov/drive/1mw1iprsrxsyxtb",
+                  "color": "#34d399",
+                  "filename": "Pride.And.Prejudice.S01E02.Hindi-Korean.1080p.WEB-DL.ESub.MoviesDrives.CV.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 3,
+              "title": "Episode 3",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/tt36475261?s=1&e=3"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=tt36475261&season=1&episode=3"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt36475261-1-3"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt36475261&s=1&e=3"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "1080p Full HD",
+                  "size": "1.2 GB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/81mtwfqakqqgaf1",
+                  "multi_url": "https://hubcloud.mov/drive/81mtwfqakqqgaf1",
+                  "url": "https://hubcloud.mov/drive/81mtwfqakqqgaf1",
+                  "color": "#34d399",
+                  "filename": "Pride.And.Prejudice.S01E03.Hindi-Korean.1080p.WEB-DL.ESub.MoviesDrives.CV.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 4,
+              "title": "Episode 4",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/tt36475261?s=1&e=4"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=tt36475261&season=1&episode=4"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt36475261-1-4"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt36475261&s=1&e=4"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "1080p Full HD",
+                  "size": "1.2 GB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/6p4a1ipi646jk1r",
+                  "multi_url": "https://hubcloud.mov/drive/6p4a1ipi646jk1r",
+                  "url": "https://hubcloud.mov/drive/6p4a1ipi646jk1r",
+                  "color": "#34d399",
+                  "filename": "Pride.And.Prejudice.S01E04.Hindi-Korean.1080p.WEB-DL.ESub.MoviesDrives.CV.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 5,
+              "title": "Episode 5",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/tt36475261?s=1&e=5"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=tt36475261&season=1&episode=5"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt36475261-1-5"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt36475261&s=1&e=5"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "1080p Full HD",
+                  "size": "1.3 GB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/wvhod0hjvsa2ojm",
+                  "multi_url": "https://hubcloud.mov/drive/wvhod0hjvsa2ojm",
+                  "url": "https://hubcloud.mov/drive/wvhod0hjvsa2ojm",
+                  "color": "#34d399",
+                  "filename": "Pride.And.Prejudice.S01E05.Hindi-Korean.1080p.WEB-DL.ESub.MoviesDrives.CV.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 6,
+              "title": "Episode 6",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/tt36475261?s=1&e=6"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=tt36475261&season=1&episode=6"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt36475261-1-6"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt36475261&s=1&e=6"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "1080p Full HD",
+                  "size": "1.2 GB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/xwtxxt9kjyccx4g",
+                  "multi_url": "https://hubcloud.mov/drive/xwtxxt9kjyccx4g",
+                  "url": "https://hubcloud.mov/drive/xwtxxt9kjyccx4g",
+                  "color": "#34d399",
+                  "filename": "Pride.And.Prejudice.S01E06.Hindi-Korean.1080p.WEB-DL.ESub.MoviesDrives.CV.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 7,
+              "title": "Episode 7",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/tt36475261?s=1&e=7"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=tt36475261&season=1&episode=7"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt36475261-1-7"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt36475261&s=1&e=7"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "1080p Full HD",
+                  "size": "1.2 GB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/equx5ee935doqeq",
+                  "multi_url": "https://hubcloud.mov/drive/equx5ee935doqeq",
+                  "url": "https://hubcloud.mov/drive/equx5ee935doqeq",
+                  "color": "#34d399",
+                  "filename": "Pride.And.Prejudice.S01E07.Hindi-Korean.1080p.WEB-DL.ESub.MoviesDrives.CV.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 8,
+              "title": "Episode 8",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/tt36475261?s=1&e=8"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=tt36475261&season=1&episode=8"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt36475261-1-8"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt36475261&s=1&e=8"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "1080p Full HD",
+                  "size": "1.3 GB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/tpkf54hg44ttt2q",
+                  "multi_url": "https://hubcloud.mov/drive/tpkf54hg44ttt2q",
+                  "url": "https://hubcloud.mov/drive/tpkf54hg44ttt2q",
+                  "color": "#34d399",
+                  "filename": "Pride.And.Prejudice.S01E08.Hindi-Korean.1080p.WEB-DL.ESub.MoviesDrives.CV.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 9,
+              "title": "Episode 9",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/tt36475261?s=1&e=9"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=tt36475261&season=1&episode=9"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt36475261-1-9"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt36475261&s=1&e=9"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "1080p Full HD",
+                  "size": "1.3 GB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/ayuiqdbvaqdcjda",
+                  "multi_url": "https://hubcloud.mov/drive/ayuiqdbvaqdcjda",
+                  "url": "https://hubcloud.mov/drive/ayuiqdbvaqdcjda",
+                  "color": "#34d399",
+                  "filename": "Pride.And.Prejudice.S01E09.Hindi-Korean.1080p.WEB-DL.ESub.MoviesDrives.CV.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 10,
+              "title": "Episode 10",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/tt36475261?s=1&e=10"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=tt36475261&season=1&episode=10"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt36475261-1-10"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt36475261&s=1&e=10"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "1080p Full HD",
+                  "size": "1.2 GB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/w1eui5u6tzg291z",
+                  "multi_url": "https://hubcloud.mov/drive/w1eui5u6tzg291z",
+                  "url": "https://hubcloud.mov/drive/w1eui5u6tzg291z",
+                  "color": "#34d399",
+                  "filename": "Pride.And.Prejudice.S01E10.Hindi-Korean.1080p.WEB-DL.ESub.MoviesDrives.CV.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 11,
+              "title": "Episode 11",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/tt36475261?s=1&e=11"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=tt36475261&season=1&episode=11"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt36475261-1-11"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt36475261&s=1&e=11"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "1080p Full HD",
+                  "size": "1.2 GB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/5lrefre5oflndqb",
+                  "multi_url": "https://hubcloud.mov/drive/5lrefre5oflndqb",
+                  "url": "https://hubcloud.mov/drive/5lrefre5oflndqb",
+                  "color": "#34d399",
+                  "filename": "Pride.And.Prejudice.S01E11.Hindi-Korean.1080p.WEB-DL.ESub.MoviesDrives.CV.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 12,
+              "title": "Episode 12",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/tt36475261?s=1&e=12"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=tt36475261&season=1&episode=12"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt36475261-1-12"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt36475261&s=1&e=12"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "1080p Full HD",
+                  "size": "1.3 GB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/vvgvxovyjoohphy",
+                  "multi_url": "https://hubcloud.mov/drive/vvgvxovyjoohphy",
+                  "url": "https://hubcloud.mov/drive/vvgvxovyjoohphy",
+                  "color": "#34d399",
+                  "filename": "Pride.And.Prejudice.S01E12.Hindi-Korean.1080p.WEB-DL.ESub.MoviesDrives.CV.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 13,
+              "title": "Episode 13",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/tt36475261?s=1&e=13"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=tt36475261&season=1&episode=13"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt36475261-1-13"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt36475261&s=1&e=13"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "1080p Full HD",
+                  "size": "1.2 GB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/eills1tjnfh97iy",
+                  "multi_url": "https://hubcloud.mov/drive/eills1tjnfh97iy",
+                  "url": "https://hubcloud.mov/drive/eills1tjnfh97iy",
+                  "color": "#34d399",
+                  "filename": "Pride.And.Prejudice.S01E13.Hindi-Korean.1080p.WEB-DL.ESub.MoviesDrives.CV.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 14,
+              "title": "Episode 14",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/tt36475261?s=1&e=14"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=tt36475261&season=1&episode=14"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt36475261-1-14"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt36475261&s=1&e=14"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "1080p Full HD",
+                  "size": "1.2 GB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/mo2jsdjbx2huwdh",
+                  "multi_url": "https://hubcloud.mov/drive/mo2jsdjbx2huwdh",
+                  "url": "https://hubcloud.mov/drive/mo2jsdjbx2huwdh",
+                  "color": "#34d399",
+                  "filename": "Pride.And.Prejudice.S01E14.Hindi-Korean.1080p.WEB-DL.ESub.MoviesDrives.CV.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 15,
+              "title": "Episode 15",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/tt36475261?s=1&e=15"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=tt36475261&season=1&episode=15"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt36475261-1-15"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt36475261&s=1&e=15"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "1080p Full HD",
+                  "size": "1.3 GB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/e5sne7ymssimtes",
+                  "multi_url": "https://hubcloud.mov/drive/e5sne7ymssimtes",
+                  "url": "https://hubcloud.mov/drive/e5sne7ymssimtes",
+                  "color": "#34d399",
+                  "filename": "Pride.And.Prejudice.S01E15.Hindi-Korean.1080p.WEB-DL.ESub.MoviesDrives.CV.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 16,
+              "title": "Episode 16",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/tt36475261?s=1&e=16"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=tt36475261&season=1&episode=16"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt36475261-1-16"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt36475261&s=1&e=16"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "1080p Full HD",
+                  "size": "1.3 GB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/trlrpt5slirdvzg",
+                  "multi_url": "https://hubcloud.mov/drive/trlrpt5slirdvzg",
+                  "url": "https://hubcloud.mov/drive/trlrpt5slirdvzg",
+                  "color": "#34d399",
+                  "filename": "Pride.And.Prejudice.S01E16.Hindi-Korean.1080p.WEB-DL.ESub.MoviesDrives.CV.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 17,
+              "title": "Episode 17",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/tt36475261?s=1&e=17"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=tt36475261&season=1&episode=17"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt36475261-1-17"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt36475261&s=1&e=17"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "1080p Full HD",
+                  "size": "1.2 GB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/xrs9kkhois9otzh",
+                  "multi_url": "https://hubcloud.mov/drive/xrs9kkhois9otzh",
+                  "url": "https://hubcloud.mov/drive/xrs9kkhois9otzh",
+                  "color": "#34d399",
+                  "filename": "Pride.And.Prejudice.S01E17.Hindi-Korean.1080p.WEB-DL.ESub.MoviesDrives.CV.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 18,
+              "title": "Episode 18",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/tt36475261?s=1&e=18"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=tt36475261&season=1&episode=18"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt36475261-1-18"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt36475261&s=1&e=18"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "1080p Full HD",
+                  "size": "1.2 GB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/51vl5wnbqleieoj",
+                  "multi_url": "https://hubcloud.mov/drive/51vl5wnbqleieoj",
+                  "url": "https://hubcloud.mov/drive/51vl5wnbqleieoj",
+                  "color": "#34d399",
+                  "filename": "Pride.And.Prejudice.S01E18.Hindi-Korean.1080p.WEB-DL.ESub.MoviesDrives.CV.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 19,
+              "title": "Episode 19",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/tt36475261?s=1&e=19"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=tt36475261&season=1&episode=19"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt36475261-1-19"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt36475261&s=1&e=19"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "1080p Full HD",
+                  "size": "1.2 GB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/qcphp1o8xm8cwcx",
+                  "multi_url": "https://hubcloud.mov/drive/qcphp1o8xm8cwcx",
+                  "url": "https://hubcloud.mov/drive/qcphp1o8xm8cwcx",
+                  "color": "#34d399",
+                  "filename": "Pride.And.Prejudice.S01E19.Hindi-Korean.1080p.WEB-DL.ESub.MoviesDrives.CV.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 20,
+              "title": "Episode 20",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/tt36475261?s=1&e=20"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=tt36475261&season=1&episode=20"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt36475261-1-20"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt36475261&s=1&e=20"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "1080p Full HD",
+                  "size": "1.2 GB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/b14nd2gpmbwn4u1",
+                  "multi_url": "https://hubcloud.mov/drive/b14nd2gpmbwn4u1",
+                  "url": "https://hubcloud.mov/drive/b14nd2gpmbwn4u1",
+                  "color": "#34d399",
+                  "filename": "Pride.And.Prejudice.S01E20.Hindi-Korean.1080p.WEB-DL.ESub.MoviesDrives.CV.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 21,
+              "title": "Episode 21",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/tt36475261?s=1&e=21"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=tt36475261&season=1&episode=21"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt36475261-1-21"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt36475261&s=1&e=21"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "1080p Full HD",
+                  "size": "1.2 GB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/m7972vvd9mb6mg1",
+                  "multi_url": "https://hubcloud.mov/drive/m7972vvd9mb6mg1",
+                  "url": "https://hubcloud.mov/drive/m7972vvd9mb6mg1",
+                  "color": "#34d399",
+                  "filename": "Pride.And.Prejudice.S01E21.Hindi-Korean.1080p.WEB-DL.ESub.MoviesDrives.CV.mkv"
+                },
+                {
+                  "quality": "720p HD",
+                  "size": "532 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/606l61hwpnh96kk",
+                  "multi_url": "https://hubcloud.mov/drive/606l61hwpnh96kk",
+                  "url": "https://hubcloud.mov/drive/606l61hwpnh96kk",
+                  "color": "#38bdf8",
+                  "filename": "Pride.And.Prejudice.S01E21.Hindi-Korean.720p.WEB-DL.ESub.MoviesDrives.CV.mkv"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "seasonNumber": 9,
+          "title": "Season 9",
+          "combined": false,
+          "streams": [
+            {
+              "name": "Server 1 (VIP Ultra HD)",
+              "url": "https://cinesrc.st/embed/tv/tt36475261?s=9&e=1"
+            },
+            {
+              "name": "Server 2 (High Speed HD)",
+              "url": "https://vidsrc.pm/embed/tv?tmdb=tt36475261&season=9&episode=1"
+            },
+            {
+              "name": "Server 3 (Backup Server)",
+              "url": "https://autoembed.co/tv/imdb/tt36475261-9-1"
+            },
+            {
+              "name": "Server 4 (Global Mirror)",
+              "url": "https://www.2embed.cc/embedtv/tt36475261&s=9&e=1"
+            }
+          ],
+          "downloads": [],
+          "episodes": []
+        }
+      ],
+      "trailerLink": "https://www.youtube.com/results?search_query=Pride+and+Prejudice+2026+trailer",
+      "description": "Pride and Prejudice (2026) starring Emma Corrin, Olivia Colman.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 28515,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt36475261",
+      "tmdb_id": "",
+      "createdAt": "2026-12-03T17:41:54.871319+00:00",
+      "updatedAt": "2026-12-03T17:43:05.680356+00:00"
+    },
+    {
+      "id": "1796319721381",
+      "type": "series",
+      "title": "Nain tu Sikseu",
+      "genre": "Tv Mini-Series",
+      "year": 2026,
+      "duration": "",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "series",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNDgwMzhjMjItNzI3Zi00MzkyLTgzMWQtN2QzMTkwYmU5N2YxXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BNDgwMzhjMjItNzI3Zi00MzkyLTgzMWQtN2QzMTkwYmU5N2YxXkEyXkFqcGc@._V1_.jpg",
+      "combined": false,
+      "streamLink": "https://cinesrc.st/embed/tv/tt41743360?s=1&e=1",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://cinesrc.st/embed/tv/tt41743360?s=1&e=1"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://vidsrc.pm/embed/tv?tmdb=tt41743360&season=1&episode=1"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.co/tv/imdb/tt41743360-1-1"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embedtv/tt41743360&s=1&e=1"
+        }
+      ],
+      "downloads": [],
+      "seasons": [
+        {
+          "seasonNumber": 1,
+          "title": "Season 1",
+          "combined": false,
+          "streams": [
+            {
+              "name": "Server 1 (VIP Ultra HD)",
+              "url": "https://cinesrc.st/embed/tv/tt41743360?s=1&e=1"
+            },
+            {
+              "name": "Server 2 (High Speed HD)",
+              "url": "https://vidsrc.pm/embed/tv?tmdb=tt41743360&season=1&episode=1"
+            },
+            {
+              "name": "Server 3 (Backup Server)",
+              "url": "https://autoembed.co/tv/imdb/tt41743360-1-1"
+            },
+            {
+              "name": "Server 4 (Global Mirror)",
+              "url": "https://www.2embed.cc/embedtv/tt41743360&s=1&e=1"
+            }
+          ],
+          "downloads": [],
+          "episodes": []
+        }
+      ],
+      "trailerLink": "https://www.youtube.com/results?search_query=Nain+tu+Sikseu+2026+trailer",
+      "description": "Nain tu Sikseu (2026) starring Park Min-young, Yook Sung-jae.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 27230,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt41743360",
+      "tmdb_id": "",
+      "createdAt": "2026-12-03T17:41:54.361772+00:00",
+      "updatedAt": "2026-12-03T17:43:05.680381+00:00"
+    },
+    {
+      "id": "1791396476642",
+      "type": "series",
+      "title": "Panchayat",
+      "genre": "Tv Series",
+      "year": 2020,
+      "duration": "",
+      "rating": 7.5,
+      "badge": "TRENDING",
+      "category": "series",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNjMwYWMxNjYtY2I2NC00OWE0LTg4MmQtMmI5ZGI2NzU4ODhiXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BNjMwYWMxNjYtY2I2NC00OWE0LTg4MmQtMmI5ZGI2NzU4ODhiXkEyXkFqcGc@._V1_.jpg",
+      "combined": false,
+      "streamLink": "https://cinesrc.st/embed/tv/101352?s=1&e=1",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://cinesrc.st/embed/tv/101352?s=1&e=1"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://vidlink.pro/tv/101352/1/1"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://www.2embed.cc/embedtv/tt12004706&s=1&e=1"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "1080p Full HD Pack",
+          "size": "3.3 GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "Season Pack Cloud",
+          "direct_url": "https://hubcloud.mov/drive/hli2on0d402ko0o",
+          "multi_url": "https://hubcloud.mov/drive/hli2on0d402ko0o",
+          "url": "https://hubcloud.mov/drive/hli2on0d402ko0o",
+          "color": "#34d399",
+          "filename": "Panchayat.S01.1080p.HEVC.Hindi.WEB-DL.5.1.ESub.x265.zip"
+        },
+        {
+          "quality": "720p HD Pack",
+          "size": "2.1 GB",
+          "codec": "WEB-DL Clean",
+          "server": "Season Pack Cloud",
+          "direct_url": "https://hubcloud.mov/drive/t2in21bbl8ibxgx",
+          "multi_url": "https://hubcloud.mov/drive/t2in21bbl8ibxgx",
+          "url": "https://hubcloud.mov/drive/t2in21bbl8ibxgx",
+          "color": "#38bdf8",
+          "filename": "Panchayat.S01.720p.Hindi.WEB-DL.5.1.ESub.x264.zip"
+        },
+        {
+          "quality": "480p SD Pack",
+          "size": "878 MB",
+          "codec": "WEB-DL Clean",
+          "server": "Season Pack Cloud",
+          "direct_url": "https://hubcloud.mov/drive/fw6yici4cdcdjbk",
+          "multi_url": "https://hubcloud.mov/drive/fw6yici4cdcdjbk",
+          "url": "https://hubcloud.mov/drive/fw6yici4cdcdjbk",
+          "color": "#fbbf24",
+          "filename": "Panchayat.S01.480p.WEB-DL.ESub.x264.zip"
+        }
+      ],
+      "seasons": [
+        {
+          "seasonNumber": 1,
+          "title": "Season 1",
+          "combined": false,
+          "streams": [
+            {
+              "name": "Server 1 (VIP Ultra HD)",
+              "url": "https://cinesrc.st/embed/tv/101352?s=1&e=1"
+            },
+            {
+              "name": "Server 2 (High Speed HD)",
+              "url": "https://vidlink.pro/tv/101352/1/1"
+            },
+            {
+              "name": "Server 3 (Backup Server)",
+              "url": "https://www.2embed.cc/embedtv/tt12004706&s=1&e=1"
+            }
+          ],
+          "downloads": [
+            {
+              "quality": "1080p Full HD Pack",
+              "size": "3.3 GB",
+              "codec": "10-Bit HEVC x265",
+              "server": "Season Pack Cloud",
+              "direct_url": "https://hubcloud.mov/drive/hli2on0d402ko0o",
+              "multi_url": "https://hubcloud.mov/drive/hli2on0d402ko0o",
+              "url": "https://hubcloud.mov/drive/hli2on0d402ko0o",
+              "color": "#34d399",
+              "filename": "Panchayat.S01.1080p.HEVC.Hindi.WEB-DL.5.1.ESub.x265.zip"
+            },
+            {
+              "quality": "720p HD Pack",
+              "size": "2.1 GB",
+              "codec": "WEB-DL Clean",
+              "server": "Season Pack Cloud",
+              "direct_url": "https://hubcloud.mov/drive/t2in21bbl8ibxgx",
+              "multi_url": "https://hubcloud.mov/drive/t2in21bbl8ibxgx",
+              "url": "https://hubcloud.mov/drive/t2in21bbl8ibxgx",
+              "color": "#38bdf8",
+              "filename": "Panchayat.S01.720p.Hindi.WEB-DL.5.1.ESub.x264.zip"
+            },
+            {
+              "quality": "480p SD Pack",
+              "size": "878 MB",
+              "codec": "WEB-DL Clean",
+              "server": "Season Pack Cloud",
+              "direct_url": "https://hubcloud.mov/drive/fw6yici4cdcdjbk",
+              "multi_url": "https://hubcloud.mov/drive/fw6yici4cdcdjbk",
+              "url": "https://hubcloud.mov/drive/fw6yici4cdcdjbk",
+              "color": "#fbbf24",
+              "filename": "Panchayat.S01.480p.WEB-DL.ESub.x264.zip"
+            }
+          ],
+          "episodes": [
+            {
+              "episodeNumber": 1,
+              "title": "Episode 1",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/101352?s=1&e=1"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=101352&season=1&episode=1"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt12004706-1-1"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt12004706&s=1&e=1"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "1080p Full HD",
+                  "size": "705 MB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/axdixxqx1ee1ghn",
+                  "multi_url": "https://hubcloud.mov/drive/axdixxqx1ee1ghn",
+                  "url": "https://hubcloud.mov/drive/axdixxqx1ee1ghn",
+                  "color": "#34d399",
+                  "filename": "Panchayat.S01.E01.1080p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
+                },
+                {
+                  "quality": "720p HD",
+                  "size": "310 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/ggmngbnnme1gagl",
+                  "multi_url": "https://hubcloud.mov/drive/ggmngbnnme1gagl",
+                  "url": "https://hubcloud.mov/drive/ggmngbnnme1gagl",
+                  "color": "#38bdf8",
+                  "filename": "Panchayat.S01.E01.720p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 2,
+              "title": "Episode 2",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/101352?s=1&e=2"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=101352&season=1&episode=2"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt12004706-1-2"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt12004706&s=1&e=2"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "1080p Full HD",
+                  "size": "658 MB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/xeqeg9m9e44mg9y",
+                  "multi_url": "https://hubcloud.mov/drive/xeqeg9m9e44mg9y",
+                  "url": "https://hubcloud.mov/drive/xeqeg9m9e44mg9y",
+                  "color": "#34d399",
+                  "filename": "Panchayat.S01.E02.1080p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
+                },
+                {
+                  "quality": "720p HD",
+                  "size": "290 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/nxn5ojxfdu9rt9x",
+                  "multi_url": "https://hubcloud.mov/drive/nxn5ojxfdu9rt9x",
+                  "url": "https://hubcloud.mov/drive/nxn5ojxfdu9rt9x",
+                  "color": "#38bdf8",
+                  "filename": "Panchayat.S01.E02.720p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 3,
+              "title": "Episode 3",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/101352?s=1&e=3"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=101352&season=1&episode=3"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt12004706-1-3"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt12004706&s=1&e=3"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "1080p Full HD",
+                  "size": "604 MB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/n357vi5jyf1ogvg",
+                  "multi_url": "https://hubcloud.mov/drive/n357vi5jyf1ogvg",
+                  "url": "https://hubcloud.mov/drive/n357vi5jyf1ogvg",
+                  "color": "#34d399",
+                  "filename": "Panchayat.S01.E03.1080p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
+                },
+                {
+                  "quality": "720p HD",
+                  "size": "266 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/zc9yy566uhy5izw",
+                  "multi_url": "https://hubcloud.mov/drive/zc9yy566uhy5izw",
+                  "url": "https://hubcloud.mov/drive/zc9yy566uhy5izw",
+                  "color": "#38bdf8",
+                  "filename": "Panchayat.S01.E03.720p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 4,
+              "title": "Episode 4",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/101352?s=1&e=4"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=101352&season=1&episode=4"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt12004706-1-4"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt12004706&s=1&e=4"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "1080p Full HD",
+                  "size": "494 MB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/z2lbb1wyb4syq3z",
+                  "multi_url": "https://hubcloud.mov/drive/z2lbb1wyb4syq3z",
+                  "url": "https://hubcloud.mov/drive/z2lbb1wyb4syq3z",
+                  "color": "#34d399",
+                  "filename": "Panchayat.S01.E04.1080p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
+                },
+                {
+                  "quality": "720p HD",
+                  "size": "218 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/_jtj_6jrjj_m81c",
+                  "multi_url": "https://hubcloud.mov/drive/_jtj_6jrjj_m81c",
+                  "url": "https://hubcloud.mov/drive/_jtj_6jrjj_m81c",
+                  "color": "#38bdf8",
+                  "filename": "Panchayat.S01.E04.720p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 5,
+              "title": "Episode 5",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/101352?s=1&e=5"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=101352&season=1&episode=5"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt12004706-1-5"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt12004706&s=1&e=5"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "1080p Full HD",
+                  "size": "662 MB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/rtgp8iy8tcpdyaf",
+                  "multi_url": "https://hubcloud.mov/drive/rtgp8iy8tcpdyaf",
+                  "url": "https://hubcloud.mov/drive/rtgp8iy8tcpdyaf",
+                  "color": "#34d399",
+                  "filename": "Panchayat.S01.E05.1080p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
+                },
+                {
+                  "quality": "720p HD",
+                  "size": "292 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/wzrrahaha4_jkxx",
+                  "multi_url": "https://hubcloud.mov/drive/wzrrahaha4_jkxx",
+                  "url": "https://hubcloud.mov/drive/wzrrahaha4_jkxx",
+                  "color": "#38bdf8",
+                  "filename": "Panchayat.S01.E05.720p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 6,
+              "title": "Episode 6",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/101352?s=1&e=6"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=101352&season=1&episode=6"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt12004706-1-6"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt12004706&s=1&e=6"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "1080p Full HD",
+                  "size": "464 MB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/pppdop11yofowf4",
+                  "multi_url": "https://hubcloud.mov/drive/pppdop11yofowf4",
+                  "url": "https://hubcloud.mov/drive/pppdop11yofowf4",
+                  "color": "#34d399",
+                  "filename": "Panchayat.S01.E06.1080p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
+                },
+                {
+                  "quality": "720p HD",
+                  "size": "204 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/o7ut9eho6telohi",
+                  "multi_url": "https://hubcloud.mov/drive/o7ut9eho6telohi",
+                  "url": "https://hubcloud.mov/drive/o7ut9eho6telohi",
+                  "color": "#38bdf8",
+                  "filename": "Panchayat.S01.E06.720p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 7,
+              "title": "Episode 7",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/101352?s=1&e=7"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=101352&season=1&episode=7"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt12004706-1-7"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt12004706&s=1&e=7"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "1080p Full HD",
+                  "size": "604 MB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/1lrrximr1hw2ny1",
+                  "multi_url": "https://hubcloud.mov/drive/1lrrximr1hw2ny1",
+                  "url": "https://hubcloud.mov/drive/1lrrximr1hw2ny1",
+                  "color": "#34d399",
+                  "filename": "Panchayat.S01.E07.1080p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
+                },
+                {
+                  "quality": "720p HD",
+                  "size": "266 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/1h1haewvb74w2eg",
+                  "multi_url": "https://hubcloud.mov/drive/1h1haewvb74w2eg",
+                  "url": "https://hubcloud.mov/drive/1h1haewvb74w2eg",
+                  "color": "#38bdf8",
+                  "filename": "Panchayat.S01.E07.720p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 8,
+              "title": "Episode 8",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/101352?s=1&e=8"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=101352&season=1&episode=8"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt12004706-1-8"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt12004706&s=1&e=8"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "1080p Full HD",
+                  "size": "715 MB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/wx34kim3jm3m3kp",
+                  "multi_url": "https://hubcloud.mov/drive/wx34kim3jm3m3kp",
+                  "url": "https://hubcloud.mov/drive/wx34kim3jm3m3kp",
+                  "color": "#34d399",
+                  "filename": "Panchayat.S01.E08.1080p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
+                },
+                {
+                  "quality": "720p HD",
+                  "size": "315 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/lgzeoeglqogojiz",
+                  "multi_url": "https://hubcloud.mov/drive/lgzeoeglqogojiz",
+                  "url": "https://hubcloud.mov/drive/lgzeoeglqogojiz",
+                  "color": "#38bdf8",
+                  "filename": "Panchayat.S01.E08.720p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
+                }
+              ]
+            }
+          ],
+          "streamLink": "https://cinesrc.st/embed/tv/101352?s=1&e=1"
+        },
+        {
+          "seasonNumber": 2,
+          "title": "Season 2",
+          "combined": true,
+          "streams": [
+            {
+              "name": "Server 1 (VIP Ultra HD)",
+              "url": "https://cinesrc.st/embed/tv/101352?s=2&e=1"
+            },
+            {
+              "name": "Server 2 (High Speed HD)",
+              "url": "https://vidsrc.pm/embed/tv?tmdb=101352&season=2&episode=1"
+            },
+            {
+              "name": "Server 3 (Backup Server)",
+              "url": "https://autoembed.co/tv/imdb/tt12004706-2-1"
+            },
+            {
+              "name": "Server 4 (Global Mirror)",
+              "url": "https://www.2embed.cc/embedtv/tt12004706&s=2&e=1"
+            }
+          ],
+          "downloads": [
+            {
+              "quality": "1080p Full HD Pack",
+              "size": "3.9 GB",
+              "codec": "10-Bit HEVC x265",
+              "server": "Season Pack Cloud",
+              "direct_url": "https://hubcloud.mov/drive/jull818jnojhoh1",
+              "multi_url": "https://hubcloud.mov/drive/jull818jnojhoh1",
+              "url": "https://hubcloud.mov/drive/jull818jnojhoh1",
+              "color": "#34d399",
+              "filename": "Panchayat.S02.1080p.HEVC.Hindi.WEB-DL.5.1.ESub.x265.zip"
+            }
+          ],
+          "episodes": []
+        },
+        {
+          "seasonNumber": 4,
+          "title": "Season 4",
+          "combined": false,
+          "streams": [
+            {
+              "name": "Server 1 (VIP Ultra HD)",
+              "url": "https://cinesrc.st/embed/tv/101352?s=4&e=1"
+            },
+            {
+              "name": "Server 2 (High Speed HD)",
+              "url": "https://vidsrc.pm/embed/tv?tmdb=101352&season=4&episode=1"
+            },
+            {
+              "name": "Server 3 (Backup Server)",
+              "url": "https://autoembed.co/tv/imdb/tt12004706-4-1"
+            },
+            {
+              "name": "Server 4 (Global Mirror)",
+              "url": "https://www.2embed.cc/embedtv/tt12004706&s=4&e=1"
+            }
+          ],
+          "downloads": [
+            {
+              "quality": "1080p Full HD Pack",
+              "size": "4.1 GB",
+              "codec": "10-Bit HEVC x265",
+              "server": "Season Pack Cloud",
+              "direct_url": "https://hubcloud.mov/drive/eejyjsqewowk1jk",
+              "multi_url": "https://hubcloud.mov/drive/eejyjsqewowk1jk",
+              "url": "https://hubcloud.mov/drive/eejyjsqewowk1jk",
+              "color": "#34d399",
+              "filename": "Panchayat.S04.1080p.HEVC.Hindi.WEB-DL.5.1.ESub.x265.zip"
+            },
+            {
+              "quality": "720p HD Pack",
+              "size": "1.8 GB",
+              "codec": "WEB-DL Clean",
+              "server": "Season Pack Cloud",
+              "direct_url": "https://hubcloud.mov/drive/wlpolyshes2sosp",
+              "multi_url": "https://hubcloud.mov/drive/wlpolyshes2sosp",
+              "url": "https://hubcloud.mov/drive/wlpolyshes2sosp",
+              "color": "#38bdf8",
+              "filename": "Panchayat.S04.720p.HEVC.Hindi.WEB-DL.5.1.ESub.x265.zip"
+            },
+            {
+              "quality": "480p SD Pack",
+              "size": "1.1 GB",
+              "codec": "WEB-DL Clean",
+              "server": "Season Pack Cloud",
+              "direct_url": "https://hubcloud.mov/drive/qhwgwwuuhuulhwh",
+              "multi_url": "https://hubcloud.mov/drive/qhwgwwuuhuulhwh",
+              "url": "https://hubcloud.mov/drive/qhwgwwuuhuulhwh",
+              "color": "#fbbf24",
+              "filename": "Panchayat.S04.480p.Hindi.WEB-DL.ESub.x264.zip"
+            }
+          ],
+          "episodes": [
+            {
+              "episodeNumber": 1,
+              "title": "Episode 1",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/101352?s=4&e=1"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=101352&season=4&episode=1"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt12004706-4-1"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt12004706&s=4&e=1"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "1080p Full HD",
+                  "size": "778 MB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/nek403pnsfsrpd3",
+                  "multi_url": "https://hubcloud.mov/drive/nek403pnsfsrpd3",
+                  "url": "https://hubcloud.mov/drive/nek403pnsfsrpd3",
+                  "color": "#34d399",
+                  "filename": "Panchayat.S04.E01.1080p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
+                },
+                {
+                  "quality": "720p HD",
+                  "size": "342 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/i36cr6icfe0fs30",
+                  "multi_url": "https://hubcloud.mov/drive/i36cr6icfe0fs30",
+                  "url": "https://hubcloud.mov/drive/i36cr6icfe0fs30",
+                  "color": "#38bdf8",
+                  "filename": "Panchayat.S04.E01.720p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 2,
+              "title": "Episode 2",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/101352?s=4&e=2"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=101352&season=4&episode=2"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt12004706-4-2"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt12004706&s=4&e=2"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "1080p Full HD",
+                  "size": "667 MB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/ipp6co182yiyuyp",
+                  "multi_url": "https://hubcloud.mov/drive/ipp6co182yiyuyp",
+                  "url": "https://hubcloud.mov/drive/ipp6co182yiyuyp",
+                  "color": "#34d399",
+                  "filename": "Panchayat.S04.E02.1080p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
+                },
+                {
+                  "quality": "720p HD",
+                  "size": "293 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/dxqigd1uxi6i2iq",
+                  "multi_url": "https://hubcloud.mov/drive/dxqigd1uxi6i2iq",
+                  "url": "https://hubcloud.mov/drive/dxqigd1uxi6i2iq",
+                  "color": "#38bdf8",
+                  "filename": "Panchayat.S04.E02.720p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 3,
+              "title": "Episode 3",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/101352?s=4&e=3"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=101352&season=4&episode=3"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt12004706-4-3"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt12004706&s=4&e=3"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "1080p Full HD",
+                  "size": "640 MB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/eu79ryw7p9pwapp",
+                  "multi_url": "https://hubcloud.mov/drive/eu79ryw7p9pwapp",
+                  "url": "https://hubcloud.mov/drive/eu79ryw7p9pwapp",
+                  "color": "#34d399",
+                  "filename": "Panchayat.S04.E03.1080p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
+                },
+                {
+                  "quality": "720p HD",
+                  "size": "281 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/zzuj1bovf919yvp",
+                  "multi_url": "https://hubcloud.mov/drive/zzuj1bovf919yvp",
+                  "url": "https://hubcloud.mov/drive/zzuj1bovf919yvp",
+                  "color": "#38bdf8",
+                  "filename": "Panchayat.S04.E03.720p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 4,
+              "title": "Episode 4",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/101352?s=4&e=4"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=101352&season=4&episode=4"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt12004706-4-4"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt12004706&s=4&e=4"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "1080p Full HD",
+                  "size": "740 MB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/za12wwfsrbfezr1",
+                  "multi_url": "https://hubcloud.mov/drive/za12wwfsrbfezr1",
+                  "url": "https://hubcloud.mov/drive/za12wwfsrbfezr1",
+                  "color": "#34d399",
+                  "filename": "Panchayat.S04.E04.1080p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
+                },
+                {
+                  "quality": "720p HD",
+                  "size": "325 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/qblmeuo4dgf69aw",
+                  "multi_url": "https://hubcloud.mov/drive/qblmeuo4dgf69aw",
+                  "url": "https://hubcloud.mov/drive/qblmeuo4dgf69aw",
+                  "color": "#38bdf8",
+                  "filename": "Panchayat.S04.E04.720p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 5,
+              "title": "Episode 5",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/101352?s=4&e=5"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=101352&season=4&episode=5"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt12004706-4-5"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt12004706&s=4&e=5"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "1080p Full HD",
+                  "size": "686 MB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/1xccm71lqqx6tr1",
+                  "multi_url": "https://hubcloud.mov/drive/1xccm71lqqx6tr1",
+                  "url": "https://hubcloud.mov/drive/1xccm71lqqx6tr1",
+                  "color": "#34d399",
+                  "filename": "Panchayat.S04.E05.1080p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
+                },
+                {
+                  "quality": "720p HD",
+                  "size": "301 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/tyznndhtv8dqwnj",
+                  "multi_url": "https://hubcloud.mov/drive/tyznndhtv8dqwnj",
+                  "url": "https://hubcloud.mov/drive/tyznndhtv8dqwnj",
+                  "color": "#38bdf8",
+                  "filename": "Panchayat.S04.E05.720p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 6,
+              "title": "Episode 6",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/101352?s=4&e=6"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=101352&season=4&episode=6"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt12004706-4-6"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt12004706&s=4&e=6"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "1080p Full HD",
+                  "size": "697 MB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/u81yo88yl68zaql",
+                  "multi_url": "https://hubcloud.mov/drive/u81yo88yl68zaql",
+                  "url": "https://hubcloud.mov/drive/u81yo88yl68zaql",
+                  "color": "#34d399",
+                  "filename": "Panchayat.S04.E06.1080p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
+                },
+                {
+                  "quality": "720p HD",
+                  "size": "306 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/nnknsjns5w5swcj",
+                  "multi_url": "https://hubcloud.mov/drive/nnknsjns5w5swcj",
+                  "url": "https://hubcloud.mov/drive/nnknsjns5w5swcj",
+                  "color": "#38bdf8",
+                  "filename": "Panchayat.S04.E06.720p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 7,
+              "title": "Episode 7",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/101352?s=4&e=7"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=101352&season=4&episode=7"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt12004706-4-7"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt12004706&s=4&e=7"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "1080p Full HD",
+                  "size": "933 MB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/on1lfacqbfbbr6g",
+                  "multi_url": "https://hubcloud.mov/drive/on1lfacqbfbbr6g",
+                  "url": "https://hubcloud.mov/drive/on1lfacqbfbbr6g",
+                  "color": "#34d399",
+                  "filename": "Panchayat.S04.E07.1080p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
+                },
+                {
+                  "quality": "720p HD",
+                  "size": "410 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/nmaxlm1w0s1aama",
+                  "multi_url": "https://hubcloud.mov/drive/nmaxlm1w0s1aama",
+                  "url": "https://hubcloud.mov/drive/nmaxlm1w0s1aama",
+                  "color": "#38bdf8",
+                  "filename": "Panchayat.S04.E07.720p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 8,
+              "title": "Episode 8",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/101352?s=4&e=8"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidsrc.pm/embed/tv?tmdb=101352&season=4&episode=8"
+                },
+                {
+                  "name": "Server 3 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt12004706-4-8"
+                },
+                {
+                  "name": "Server 4 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt12004706&s=4&e=8"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "1080p Full HD",
+                  "size": "937 MB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/vs0wffhg1ww2pqg",
+                  "multi_url": "https://hubcloud.mov/drive/vs0wffhg1ww2pqg",
+                  "url": "https://hubcloud.mov/drive/vs0wffhg1ww2pqg",
+                  "color": "#34d399",
+                  "filename": "Panchayat.S04.E08.1080p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
+                },
+                {
+                  "quality": "720p HD",
+                  "size": "412 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/uosoozs12j1rao1",
+                  "multi_url": "https://hubcloud.mov/drive/uosoozs12j1rao1",
+                  "url": "https://hubcloud.mov/drive/uosoozs12j1rao1",
+                  "color": "#38bdf8",
+                  "filename": "Panchayat.S04.E08.720p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "seasonNumber": 5,
+          "title": "Season 5",
+          "combined": true,
+          "streams": [
+            {
+              "name": "Server 1 (VIP Ultra HD)",
+              "url": "https://cinesrc.st/embed/tv/101352?s=5&e=1"
+            },
+            {
+              "name": "Server 2 (High Speed HD)",
+              "url": "https://vidsrc.pm/embed/tv?tmdb=101352&season=5&episode=1"
+            },
+            {
+              "name": "Server 3 (Backup Server)",
+              "url": "https://autoembed.co/tv/imdb/tt12004706-5-1"
+            },
+            {
+              "name": "Server 4 (Global Mirror)",
+              "url": "https://www.2embed.cc/embedtv/tt12004706&s=5&e=1"
+            }
+          ],
+          "downloads": [
+            {
+              "quality": "720p HD",
+              "size": "2.2GB",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/file/3621377094",
+              "color": "#06b6d4"
+            },
+            {
+              "quality": "1080p Full HD",
+              "size": "4.5GB",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/file/2949597752",
+              "color": "#10b981"
+            },
+            {
+              "quality": "4K Ultra HD",
+              "size": "32.2GB",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/packs/mvpeigel",
+              "color": "#8b5cf6"
+            }
+          ],
+          "episodes": []
+        },
+        {
+          "seasonNumber": 9,
+          "title": "Season 9",
+          "combined": false,
+          "streams": [
+            {
+              "name": "Server 1 (VIP Ultra HD)",
+              "url": "https://cinesrc.st/embed/tv/101352?s=9&e=1"
+            },
+            {
+              "name": "Server 2 (High Speed HD)",
+              "url": "https://vidsrc.pm/embed/tv?tmdb=101352&season=9&episode=1"
+            },
+            {
+              "name": "Server 3 (Backup Server)",
+              "url": "https://autoembed.co/tv/imdb/tt12004706-9-1"
+            },
+            {
+              "name": "Server 4 (Global Mirror)",
+              "url": "https://www.2embed.cc/embedtv/tt12004706&s=9&e=1"
+            }
+          ],
+          "downloads": [],
+          "episodes": []
+        }
+      ],
+      "trailerLink": "https://www.youtube.com/results?search_query=Panchayat+2020+trailer",
+      "description": "Panchayat (2020) starring Jitendra Kumar, Raghubir Yadav.",
+      "featured": false,
+      "trending": true,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 104394,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt12004706",
+      "tmdb_id": "101352",
+      "createdAt": "2026-10-07T18:07:55.282847+00:00",
+      "updatedAt": "2026-12-03T17:41:53.095662+00:00"
+    },
+    {
       "id": "1796217945145",
       "type": "movie",
       "title": "Sense and Sensibility",
@@ -77721,992 +80463,6 @@
       "updatedAt": "2026-11-30T00:40:15.622220+00:00"
     },
     {
-      "id": "1791396476642",
-      "type": "series",
-      "title": "Panchayat",
-      "genre": "Tv Series",
-      "year": 2020,
-      "duration": "",
-      "rating": 7.5,
-      "badge": "TRENDING",
-      "category": "series",
-      "poster": "https://m.media-amazon.com/images/M/MV5BNjMwYWMxNjYtY2I2NC00OWE0LTg4MmQtMmI5ZGI2NzU4ODhiXkEyXkFqcGc@._V1_.jpg",
-      "banner": "https://m.media-amazon.com/images/M/MV5BNjMwYWMxNjYtY2I2NC00OWE0LTg4MmQtMmI5ZGI2NzU4ODhiXkEyXkFqcGc@._V1_.jpg",
-      "combined": false,
-      "streamLink": "https://cinesrc.st/embed/tv/101352?s=1&e=1",
-      "streams": [
-        {
-          "name": "Server 1 (VIP Ultra HD)",
-          "url": "https://cinesrc.st/embed/tv/101352?s=1&e=1"
-        },
-        {
-          "name": "Server 2 (High Speed HD)",
-          "url": "https://vidlink.pro/tv/101352/1/1"
-        },
-        {
-          "name": "Server 3 (Backup Server)",
-          "url": "https://www.2embed.cc/embedtv/tt12004706&s=1&e=1"
-        }
-      ],
-      "downloads": [
-        {
-          "quality": "1080p Full HD Pack",
-          "size": "3.3 GB",
-          "codec": "10-Bit HEVC x265",
-          "server": "Season Pack Cloud",
-          "direct_url": "https://hubcloud.mov/drive/hli2on0d402ko0o",
-          "multi_url": "https://hubcloud.mov/drive/hli2on0d402ko0o",
-          "url": "https://hubcloud.mov/drive/hli2on0d402ko0o",
-          "color": "#34d399",
-          "filename": "Panchayat.S01.1080p.HEVC.Hindi.WEB-DL.5.1.ESub.x265.zip"
-        },
-        {
-          "quality": "720p HD Pack",
-          "size": "2.1 GB",
-          "codec": "WEB-DL Clean",
-          "server": "Season Pack Cloud",
-          "direct_url": "https://hubcloud.mov/drive/t2in21bbl8ibxgx",
-          "multi_url": "https://hubcloud.mov/drive/t2in21bbl8ibxgx",
-          "url": "https://hubcloud.mov/drive/t2in21bbl8ibxgx",
-          "color": "#38bdf8",
-          "filename": "Panchayat.S01.720p.Hindi.WEB-DL.5.1.ESub.x264.zip"
-        },
-        {
-          "quality": "480p SD Pack",
-          "size": "878 MB",
-          "codec": "WEB-DL Clean",
-          "server": "Season Pack Cloud",
-          "direct_url": "https://hubcloud.mov/drive/fw6yici4cdcdjbk",
-          "multi_url": "https://hubcloud.mov/drive/fw6yici4cdcdjbk",
-          "url": "https://hubcloud.mov/drive/fw6yici4cdcdjbk",
-          "color": "#fbbf24",
-          "filename": "Panchayat.S01.480p.WEB-DL.ESub.x264.zip"
-        }
-      ],
-      "seasons": [
-        {
-          "seasonNumber": 1,
-          "title": "Season 1",
-          "combined": false,
-          "streams": [
-            {
-              "name": "Server 1 (VIP Ultra HD)",
-              "url": "https://cinesrc.st/embed/tv/101352?s=1&e=1"
-            },
-            {
-              "name": "Server 2 (High Speed HD)",
-              "url": "https://vidlink.pro/tv/101352/1/1"
-            },
-            {
-              "name": "Server 3 (Backup Server)",
-              "url": "https://www.2embed.cc/embedtv/tt12004706&s=1&e=1"
-            }
-          ],
-          "downloads": [
-            {
-              "quality": "1080p Full HD Pack",
-              "size": "3.3 GB",
-              "codec": "10-Bit HEVC x265",
-              "server": "Season Pack Cloud",
-              "direct_url": "https://hubcloud.mov/drive/hli2on0d402ko0o",
-              "multi_url": "https://hubcloud.mov/drive/hli2on0d402ko0o",
-              "url": "https://hubcloud.mov/drive/hli2on0d402ko0o",
-              "color": "#34d399",
-              "filename": "Panchayat.S01.1080p.HEVC.Hindi.WEB-DL.5.1.ESub.x265.zip"
-            },
-            {
-              "quality": "720p HD Pack",
-              "size": "2.1 GB",
-              "codec": "WEB-DL Clean",
-              "server": "Season Pack Cloud",
-              "direct_url": "https://hubcloud.mov/drive/t2in21bbl8ibxgx",
-              "multi_url": "https://hubcloud.mov/drive/t2in21bbl8ibxgx",
-              "url": "https://hubcloud.mov/drive/t2in21bbl8ibxgx",
-              "color": "#38bdf8",
-              "filename": "Panchayat.S01.720p.Hindi.WEB-DL.5.1.ESub.x264.zip"
-            },
-            {
-              "quality": "480p SD Pack",
-              "size": "878 MB",
-              "codec": "WEB-DL Clean",
-              "server": "Season Pack Cloud",
-              "direct_url": "https://hubcloud.mov/drive/fw6yici4cdcdjbk",
-              "multi_url": "https://hubcloud.mov/drive/fw6yici4cdcdjbk",
-              "url": "https://hubcloud.mov/drive/fw6yici4cdcdjbk",
-              "color": "#fbbf24",
-              "filename": "Panchayat.S01.480p.WEB-DL.ESub.x264.zip"
-            }
-          ],
-          "episodes": [
-            {
-              "episodeNumber": 1,
-              "title": "Episode 1",
-              "duration": "45m",
-              "streams": [
-                {
-                  "name": "Server 1 (VIP Ultra HD)",
-                  "url": "https://cinesrc.st/embed/tv/101352?s=1&e=1"
-                },
-                {
-                  "name": "Server 2 (High Speed HD)",
-                  "url": "https://vidsrc.pm/embed/tv?tmdb=101352&season=1&episode=1"
-                },
-                {
-                  "name": "Server 3 (Backup Server)",
-                  "url": "https://autoembed.co/tv/imdb/tt12004706-1-1"
-                },
-                {
-                  "name": "Server 4 (Global Mirror)",
-                  "url": "https://www.2embed.cc/embedtv/tt12004706&s=1&e=1"
-                }
-              ],
-              "downloads": [
-                {
-                  "quality": "1080p Full HD",
-                  "size": "705 MB",
-                  "codec": "10-Bit HEVC x265",
-                  "server": "VIP Cloud Direct",
-                  "direct_url": "https://hubcloud.mov/drive/axdixxqx1ee1ghn",
-                  "multi_url": "https://hubcloud.mov/drive/axdixxqx1ee1ghn",
-                  "url": "https://hubcloud.mov/drive/axdixxqx1ee1ghn",
-                  "color": "#34d399",
-                  "filename": "Panchayat.S01.E01.1080p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
-                },
-                {
-                  "quality": "720p HD",
-                  "size": "310 MB",
-                  "codec": "WEB-DL Clean",
-                  "server": "VIP Cloud Direct",
-                  "direct_url": "https://hubcloud.mov/drive/ggmngbnnme1gagl",
-                  "multi_url": "https://hubcloud.mov/drive/ggmngbnnme1gagl",
-                  "url": "https://hubcloud.mov/drive/ggmngbnnme1gagl",
-                  "color": "#38bdf8",
-                  "filename": "Panchayat.S01.E01.720p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
-                }
-              ]
-            },
-            {
-              "episodeNumber": 2,
-              "title": "Episode 2",
-              "duration": "45m",
-              "streams": [
-                {
-                  "name": "Server 1 (VIP Ultra HD)",
-                  "url": "https://cinesrc.st/embed/tv/101352?s=1&e=2"
-                },
-                {
-                  "name": "Server 2 (High Speed HD)",
-                  "url": "https://vidsrc.pm/embed/tv?tmdb=101352&season=1&episode=2"
-                },
-                {
-                  "name": "Server 3 (Backup Server)",
-                  "url": "https://autoembed.co/tv/imdb/tt12004706-1-2"
-                },
-                {
-                  "name": "Server 4 (Global Mirror)",
-                  "url": "https://www.2embed.cc/embedtv/tt12004706&s=1&e=2"
-                }
-              ],
-              "downloads": [
-                {
-                  "quality": "1080p Full HD",
-                  "size": "658 MB",
-                  "codec": "10-Bit HEVC x265",
-                  "server": "VIP Cloud Direct",
-                  "direct_url": "https://hubcloud.mov/drive/xeqeg9m9e44mg9y",
-                  "multi_url": "https://hubcloud.mov/drive/xeqeg9m9e44mg9y",
-                  "url": "https://hubcloud.mov/drive/xeqeg9m9e44mg9y",
-                  "color": "#34d399",
-                  "filename": "Panchayat.S01.E02.1080p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
-                },
-                {
-                  "quality": "720p HD",
-                  "size": "290 MB",
-                  "codec": "WEB-DL Clean",
-                  "server": "VIP Cloud Direct",
-                  "direct_url": "https://hubcloud.mov/drive/nxn5ojxfdu9rt9x",
-                  "multi_url": "https://hubcloud.mov/drive/nxn5ojxfdu9rt9x",
-                  "url": "https://hubcloud.mov/drive/nxn5ojxfdu9rt9x",
-                  "color": "#38bdf8",
-                  "filename": "Panchayat.S01.E02.720p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
-                }
-              ]
-            },
-            {
-              "episodeNumber": 3,
-              "title": "Episode 3",
-              "duration": "45m",
-              "streams": [
-                {
-                  "name": "Server 1 (VIP Ultra HD)",
-                  "url": "https://cinesrc.st/embed/tv/101352?s=1&e=3"
-                },
-                {
-                  "name": "Server 2 (High Speed HD)",
-                  "url": "https://vidsrc.pm/embed/tv?tmdb=101352&season=1&episode=3"
-                },
-                {
-                  "name": "Server 3 (Backup Server)",
-                  "url": "https://autoembed.co/tv/imdb/tt12004706-1-3"
-                },
-                {
-                  "name": "Server 4 (Global Mirror)",
-                  "url": "https://www.2embed.cc/embedtv/tt12004706&s=1&e=3"
-                }
-              ],
-              "downloads": [
-                {
-                  "quality": "1080p Full HD",
-                  "size": "604 MB",
-                  "codec": "10-Bit HEVC x265",
-                  "server": "VIP Cloud Direct",
-                  "direct_url": "https://hubcloud.mov/drive/n357vi5jyf1ogvg",
-                  "multi_url": "https://hubcloud.mov/drive/n357vi5jyf1ogvg",
-                  "url": "https://hubcloud.mov/drive/n357vi5jyf1ogvg",
-                  "color": "#34d399",
-                  "filename": "Panchayat.S01.E03.1080p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
-                },
-                {
-                  "quality": "720p HD",
-                  "size": "266 MB",
-                  "codec": "WEB-DL Clean",
-                  "server": "VIP Cloud Direct",
-                  "direct_url": "https://hubcloud.mov/drive/zc9yy566uhy5izw",
-                  "multi_url": "https://hubcloud.mov/drive/zc9yy566uhy5izw",
-                  "url": "https://hubcloud.mov/drive/zc9yy566uhy5izw",
-                  "color": "#38bdf8",
-                  "filename": "Panchayat.S01.E03.720p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
-                }
-              ]
-            },
-            {
-              "episodeNumber": 4,
-              "title": "Episode 4",
-              "duration": "45m",
-              "streams": [
-                {
-                  "name": "Server 1 (VIP Ultra HD)",
-                  "url": "https://cinesrc.st/embed/tv/101352?s=1&e=4"
-                },
-                {
-                  "name": "Server 2 (High Speed HD)",
-                  "url": "https://vidsrc.pm/embed/tv?tmdb=101352&season=1&episode=4"
-                },
-                {
-                  "name": "Server 3 (Backup Server)",
-                  "url": "https://autoembed.co/tv/imdb/tt12004706-1-4"
-                },
-                {
-                  "name": "Server 4 (Global Mirror)",
-                  "url": "https://www.2embed.cc/embedtv/tt12004706&s=1&e=4"
-                }
-              ],
-              "downloads": [
-                {
-                  "quality": "1080p Full HD",
-                  "size": "494 MB",
-                  "codec": "10-Bit HEVC x265",
-                  "server": "VIP Cloud Direct",
-                  "direct_url": "https://hubcloud.mov/drive/z2lbb1wyb4syq3z",
-                  "multi_url": "https://hubcloud.mov/drive/z2lbb1wyb4syq3z",
-                  "url": "https://hubcloud.mov/drive/z2lbb1wyb4syq3z",
-                  "color": "#34d399",
-                  "filename": "Panchayat.S01.E04.1080p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
-                },
-                {
-                  "quality": "720p HD",
-                  "size": "218 MB",
-                  "codec": "WEB-DL Clean",
-                  "server": "VIP Cloud Direct",
-                  "direct_url": "https://hubcloud.mov/drive/_jtj_6jrjj_m81c",
-                  "multi_url": "https://hubcloud.mov/drive/_jtj_6jrjj_m81c",
-                  "url": "https://hubcloud.mov/drive/_jtj_6jrjj_m81c",
-                  "color": "#38bdf8",
-                  "filename": "Panchayat.S01.E04.720p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
-                }
-              ]
-            },
-            {
-              "episodeNumber": 5,
-              "title": "Episode 5",
-              "duration": "45m",
-              "streams": [
-                {
-                  "name": "Server 1 (VIP Ultra HD)",
-                  "url": "https://cinesrc.st/embed/tv/101352?s=1&e=5"
-                },
-                {
-                  "name": "Server 2 (High Speed HD)",
-                  "url": "https://vidsrc.pm/embed/tv?tmdb=101352&season=1&episode=5"
-                },
-                {
-                  "name": "Server 3 (Backup Server)",
-                  "url": "https://autoembed.co/tv/imdb/tt12004706-1-5"
-                },
-                {
-                  "name": "Server 4 (Global Mirror)",
-                  "url": "https://www.2embed.cc/embedtv/tt12004706&s=1&e=5"
-                }
-              ],
-              "downloads": [
-                {
-                  "quality": "1080p Full HD",
-                  "size": "662 MB",
-                  "codec": "10-Bit HEVC x265",
-                  "server": "VIP Cloud Direct",
-                  "direct_url": "https://hubcloud.mov/drive/rtgp8iy8tcpdyaf",
-                  "multi_url": "https://hubcloud.mov/drive/rtgp8iy8tcpdyaf",
-                  "url": "https://hubcloud.mov/drive/rtgp8iy8tcpdyaf",
-                  "color": "#34d399",
-                  "filename": "Panchayat.S01.E05.1080p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
-                },
-                {
-                  "quality": "720p HD",
-                  "size": "292 MB",
-                  "codec": "WEB-DL Clean",
-                  "server": "VIP Cloud Direct",
-                  "direct_url": "https://hubcloud.mov/drive/wzrrahaha4_jkxx",
-                  "multi_url": "https://hubcloud.mov/drive/wzrrahaha4_jkxx",
-                  "url": "https://hubcloud.mov/drive/wzrrahaha4_jkxx",
-                  "color": "#38bdf8",
-                  "filename": "Panchayat.S01.E05.720p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
-                }
-              ]
-            },
-            {
-              "episodeNumber": 6,
-              "title": "Episode 6",
-              "duration": "45m",
-              "streams": [
-                {
-                  "name": "Server 1 (VIP Ultra HD)",
-                  "url": "https://cinesrc.st/embed/tv/101352?s=1&e=6"
-                },
-                {
-                  "name": "Server 2 (High Speed HD)",
-                  "url": "https://vidsrc.pm/embed/tv?tmdb=101352&season=1&episode=6"
-                },
-                {
-                  "name": "Server 3 (Backup Server)",
-                  "url": "https://autoembed.co/tv/imdb/tt12004706-1-6"
-                },
-                {
-                  "name": "Server 4 (Global Mirror)",
-                  "url": "https://www.2embed.cc/embedtv/tt12004706&s=1&e=6"
-                }
-              ],
-              "downloads": [
-                {
-                  "quality": "1080p Full HD",
-                  "size": "464 MB",
-                  "codec": "10-Bit HEVC x265",
-                  "server": "VIP Cloud Direct",
-                  "direct_url": "https://hubcloud.mov/drive/pppdop11yofowf4",
-                  "multi_url": "https://hubcloud.mov/drive/pppdop11yofowf4",
-                  "url": "https://hubcloud.mov/drive/pppdop11yofowf4",
-                  "color": "#34d399",
-                  "filename": "Panchayat.S01.E06.1080p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
-                },
-                {
-                  "quality": "720p HD",
-                  "size": "204 MB",
-                  "codec": "WEB-DL Clean",
-                  "server": "VIP Cloud Direct",
-                  "direct_url": "https://hubcloud.mov/drive/o7ut9eho6telohi",
-                  "multi_url": "https://hubcloud.mov/drive/o7ut9eho6telohi",
-                  "url": "https://hubcloud.mov/drive/o7ut9eho6telohi",
-                  "color": "#38bdf8",
-                  "filename": "Panchayat.S01.E06.720p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
-                }
-              ]
-            },
-            {
-              "episodeNumber": 7,
-              "title": "Episode 7",
-              "duration": "45m",
-              "streams": [
-                {
-                  "name": "Server 1 (VIP Ultra HD)",
-                  "url": "https://cinesrc.st/embed/tv/101352?s=1&e=7"
-                },
-                {
-                  "name": "Server 2 (High Speed HD)",
-                  "url": "https://vidsrc.pm/embed/tv?tmdb=101352&season=1&episode=7"
-                },
-                {
-                  "name": "Server 3 (Backup Server)",
-                  "url": "https://autoembed.co/tv/imdb/tt12004706-1-7"
-                },
-                {
-                  "name": "Server 4 (Global Mirror)",
-                  "url": "https://www.2embed.cc/embedtv/tt12004706&s=1&e=7"
-                }
-              ],
-              "downloads": [
-                {
-                  "quality": "1080p Full HD",
-                  "size": "604 MB",
-                  "codec": "10-Bit HEVC x265",
-                  "server": "VIP Cloud Direct",
-                  "direct_url": "https://hubcloud.mov/drive/1lrrximr1hw2ny1",
-                  "multi_url": "https://hubcloud.mov/drive/1lrrximr1hw2ny1",
-                  "url": "https://hubcloud.mov/drive/1lrrximr1hw2ny1",
-                  "color": "#34d399",
-                  "filename": "Panchayat.S01.E07.1080p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
-                },
-                {
-                  "quality": "720p HD",
-                  "size": "266 MB",
-                  "codec": "WEB-DL Clean",
-                  "server": "VIP Cloud Direct",
-                  "direct_url": "https://hubcloud.mov/drive/1h1haewvb74w2eg",
-                  "multi_url": "https://hubcloud.mov/drive/1h1haewvb74w2eg",
-                  "url": "https://hubcloud.mov/drive/1h1haewvb74w2eg",
-                  "color": "#38bdf8",
-                  "filename": "Panchayat.S01.E07.720p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
-                }
-              ]
-            },
-            {
-              "episodeNumber": 8,
-              "title": "Episode 8",
-              "duration": "45m",
-              "streams": [
-                {
-                  "name": "Server 1 (VIP Ultra HD)",
-                  "url": "https://cinesrc.st/embed/tv/101352?s=1&e=8"
-                },
-                {
-                  "name": "Server 2 (High Speed HD)",
-                  "url": "https://vidsrc.pm/embed/tv?tmdb=101352&season=1&episode=8"
-                },
-                {
-                  "name": "Server 3 (Backup Server)",
-                  "url": "https://autoembed.co/tv/imdb/tt12004706-1-8"
-                },
-                {
-                  "name": "Server 4 (Global Mirror)",
-                  "url": "https://www.2embed.cc/embedtv/tt12004706&s=1&e=8"
-                }
-              ],
-              "downloads": [
-                {
-                  "quality": "1080p Full HD",
-                  "size": "715 MB",
-                  "codec": "10-Bit HEVC x265",
-                  "server": "VIP Cloud Direct",
-                  "direct_url": "https://hubcloud.mov/drive/wx34kim3jm3m3kp",
-                  "multi_url": "https://hubcloud.mov/drive/wx34kim3jm3m3kp",
-                  "url": "https://hubcloud.mov/drive/wx34kim3jm3m3kp",
-                  "color": "#34d399",
-                  "filename": "Panchayat.S01.E08.1080p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
-                },
-                {
-                  "quality": "720p HD",
-                  "size": "315 MB",
-                  "codec": "WEB-DL Clean",
-                  "server": "VIP Cloud Direct",
-                  "direct_url": "https://hubcloud.mov/drive/lgzeoeglqogojiz",
-                  "multi_url": "https://hubcloud.mov/drive/lgzeoeglqogojiz",
-                  "url": "https://hubcloud.mov/drive/lgzeoeglqogojiz",
-                  "color": "#38bdf8",
-                  "filename": "Panchayat.S01.E08.720p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
-                }
-              ]
-            }
-          ],
-          "streamLink": "https://cinesrc.st/embed/tv/101352?s=1&e=1"
-        },
-        {
-          "seasonNumber": 2,
-          "title": "Season 2",
-          "combined": true,
-          "streams": [
-            {
-              "name": "Server 1 (VIP Ultra HD)",
-              "url": "https://cinesrc.st/embed/tv/101352?s=2&e=1"
-            },
-            {
-              "name": "Server 2 (High Speed HD)",
-              "url": "https://vidsrc.pm/embed/tv?tmdb=101352&season=2&episode=1"
-            },
-            {
-              "name": "Server 3 (Backup Server)",
-              "url": "https://autoembed.co/tv/imdb/tt12004706-2-1"
-            },
-            {
-              "name": "Server 4 (Global Mirror)",
-              "url": "https://www.2embed.cc/embedtv/tt12004706&s=2&e=1"
-            }
-          ],
-          "downloads": [
-            {
-              "quality": "1080p Full HD Pack",
-              "size": "3.9 GB",
-              "codec": "10-Bit HEVC x265",
-              "server": "Season Pack Cloud",
-              "direct_url": "https://hubcloud.mov/drive/jull818jnojhoh1",
-              "multi_url": "https://hubcloud.mov/drive/jull818jnojhoh1",
-              "url": "https://hubcloud.mov/drive/jull818jnojhoh1",
-              "color": "#34d399",
-              "filename": "Panchayat.S02.1080p.HEVC.Hindi.WEB-DL.5.1.ESub.x265.zip"
-            }
-          ],
-          "episodes": []
-        },
-        {
-          "seasonNumber": 4,
-          "title": "Season 4",
-          "combined": false,
-          "streams": [
-            {
-              "name": "Server 1 (VIP Ultra HD)",
-              "url": "https://cinesrc.st/embed/tv/101352?s=4&e=1"
-            },
-            {
-              "name": "Server 2 (High Speed HD)",
-              "url": "https://vidsrc.pm/embed/tv?tmdb=101352&season=4&episode=1"
-            },
-            {
-              "name": "Server 3 (Backup Server)",
-              "url": "https://autoembed.co/tv/imdb/tt12004706-4-1"
-            },
-            {
-              "name": "Server 4 (Global Mirror)",
-              "url": "https://www.2embed.cc/embedtv/tt12004706&s=4&e=1"
-            }
-          ],
-          "downloads": [
-            {
-              "quality": "1080p Full HD Pack",
-              "size": "4.1 GB",
-              "codec": "10-Bit HEVC x265",
-              "server": "Season Pack Cloud",
-              "direct_url": "https://hubcloud.mov/drive/eejyjsqewowk1jk",
-              "multi_url": "https://hubcloud.mov/drive/eejyjsqewowk1jk",
-              "url": "https://hubcloud.mov/drive/eejyjsqewowk1jk",
-              "color": "#34d399",
-              "filename": "Panchayat.S04.1080p.HEVC.Hindi.WEB-DL.5.1.ESub.x265.zip"
-            },
-            {
-              "quality": "720p HD Pack",
-              "size": "1.8 GB",
-              "codec": "WEB-DL Clean",
-              "server": "Season Pack Cloud",
-              "direct_url": "https://hubcloud.mov/drive/wlpolyshes2sosp",
-              "multi_url": "https://hubcloud.mov/drive/wlpolyshes2sosp",
-              "url": "https://hubcloud.mov/drive/wlpolyshes2sosp",
-              "color": "#38bdf8",
-              "filename": "Panchayat.S04.720p.HEVC.Hindi.WEB-DL.5.1.ESub.x265.zip"
-            },
-            {
-              "quality": "480p SD Pack",
-              "size": "1.1 GB",
-              "codec": "WEB-DL Clean",
-              "server": "Season Pack Cloud",
-              "direct_url": "https://hubcloud.mov/drive/qhwgwwuuhuulhwh",
-              "multi_url": "https://hubcloud.mov/drive/qhwgwwuuhuulhwh",
-              "url": "https://hubcloud.mov/drive/qhwgwwuuhuulhwh",
-              "color": "#fbbf24",
-              "filename": "Panchayat.S04.480p.Hindi.WEB-DL.ESub.x264.zip"
-            }
-          ],
-          "episodes": [
-            {
-              "episodeNumber": 1,
-              "title": "Episode 1",
-              "duration": "45m",
-              "streams": [
-                {
-                  "name": "Server 1 (VIP Ultra HD)",
-                  "url": "https://cinesrc.st/embed/tv/101352?s=4&e=1"
-                },
-                {
-                  "name": "Server 2 (High Speed HD)",
-                  "url": "https://vidsrc.pm/embed/tv?tmdb=101352&season=4&episode=1"
-                },
-                {
-                  "name": "Server 3 (Backup Server)",
-                  "url": "https://autoembed.co/tv/imdb/tt12004706-4-1"
-                },
-                {
-                  "name": "Server 4 (Global Mirror)",
-                  "url": "https://www.2embed.cc/embedtv/tt12004706&s=4&e=1"
-                }
-              ],
-              "downloads": [
-                {
-                  "quality": "1080p Full HD",
-                  "size": "778 MB",
-                  "codec": "10-Bit HEVC x265",
-                  "server": "VIP Cloud Direct",
-                  "direct_url": "https://hubcloud.mov/drive/nek403pnsfsrpd3",
-                  "multi_url": "https://hubcloud.mov/drive/nek403pnsfsrpd3",
-                  "url": "https://hubcloud.mov/drive/nek403pnsfsrpd3",
-                  "color": "#34d399",
-                  "filename": "Panchayat.S04.E01.1080p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
-                },
-                {
-                  "quality": "720p HD",
-                  "size": "342 MB",
-                  "codec": "WEB-DL Clean",
-                  "server": "VIP Cloud Direct",
-                  "direct_url": "https://hubcloud.mov/drive/i36cr6icfe0fs30",
-                  "multi_url": "https://hubcloud.mov/drive/i36cr6icfe0fs30",
-                  "url": "https://hubcloud.mov/drive/i36cr6icfe0fs30",
-                  "color": "#38bdf8",
-                  "filename": "Panchayat.S04.E01.720p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
-                }
-              ]
-            },
-            {
-              "episodeNumber": 2,
-              "title": "Episode 2",
-              "duration": "45m",
-              "streams": [
-                {
-                  "name": "Server 1 (VIP Ultra HD)",
-                  "url": "https://cinesrc.st/embed/tv/101352?s=4&e=2"
-                },
-                {
-                  "name": "Server 2 (High Speed HD)",
-                  "url": "https://vidsrc.pm/embed/tv?tmdb=101352&season=4&episode=2"
-                },
-                {
-                  "name": "Server 3 (Backup Server)",
-                  "url": "https://autoembed.co/tv/imdb/tt12004706-4-2"
-                },
-                {
-                  "name": "Server 4 (Global Mirror)",
-                  "url": "https://www.2embed.cc/embedtv/tt12004706&s=4&e=2"
-                }
-              ],
-              "downloads": [
-                {
-                  "quality": "1080p Full HD",
-                  "size": "667 MB",
-                  "codec": "10-Bit HEVC x265",
-                  "server": "VIP Cloud Direct",
-                  "direct_url": "https://hubcloud.mov/drive/ipp6co182yiyuyp",
-                  "multi_url": "https://hubcloud.mov/drive/ipp6co182yiyuyp",
-                  "url": "https://hubcloud.mov/drive/ipp6co182yiyuyp",
-                  "color": "#34d399",
-                  "filename": "Panchayat.S04.E02.1080p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
-                },
-                {
-                  "quality": "720p HD",
-                  "size": "293 MB",
-                  "codec": "WEB-DL Clean",
-                  "server": "VIP Cloud Direct",
-                  "direct_url": "https://hubcloud.mov/drive/dxqigd1uxi6i2iq",
-                  "multi_url": "https://hubcloud.mov/drive/dxqigd1uxi6i2iq",
-                  "url": "https://hubcloud.mov/drive/dxqigd1uxi6i2iq",
-                  "color": "#38bdf8",
-                  "filename": "Panchayat.S04.E02.720p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
-                }
-              ]
-            },
-            {
-              "episodeNumber": 3,
-              "title": "Episode 3",
-              "duration": "45m",
-              "streams": [
-                {
-                  "name": "Server 1 (VIP Ultra HD)",
-                  "url": "https://cinesrc.st/embed/tv/101352?s=4&e=3"
-                },
-                {
-                  "name": "Server 2 (High Speed HD)",
-                  "url": "https://vidsrc.pm/embed/tv?tmdb=101352&season=4&episode=3"
-                },
-                {
-                  "name": "Server 3 (Backup Server)",
-                  "url": "https://autoembed.co/tv/imdb/tt12004706-4-3"
-                },
-                {
-                  "name": "Server 4 (Global Mirror)",
-                  "url": "https://www.2embed.cc/embedtv/tt12004706&s=4&e=3"
-                }
-              ],
-              "downloads": [
-                {
-                  "quality": "1080p Full HD",
-                  "size": "640 MB",
-                  "codec": "10-Bit HEVC x265",
-                  "server": "VIP Cloud Direct",
-                  "direct_url": "https://hubcloud.mov/drive/eu79ryw7p9pwapp",
-                  "multi_url": "https://hubcloud.mov/drive/eu79ryw7p9pwapp",
-                  "url": "https://hubcloud.mov/drive/eu79ryw7p9pwapp",
-                  "color": "#34d399",
-                  "filename": "Panchayat.S04.E03.1080p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
-                },
-                {
-                  "quality": "720p HD",
-                  "size": "281 MB",
-                  "codec": "WEB-DL Clean",
-                  "server": "VIP Cloud Direct",
-                  "direct_url": "https://hubcloud.mov/drive/zzuj1bovf919yvp",
-                  "multi_url": "https://hubcloud.mov/drive/zzuj1bovf919yvp",
-                  "url": "https://hubcloud.mov/drive/zzuj1bovf919yvp",
-                  "color": "#38bdf8",
-                  "filename": "Panchayat.S04.E03.720p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
-                }
-              ]
-            },
-            {
-              "episodeNumber": 4,
-              "title": "Episode 4",
-              "duration": "45m",
-              "streams": [
-                {
-                  "name": "Server 1 (VIP Ultra HD)",
-                  "url": "https://cinesrc.st/embed/tv/101352?s=4&e=4"
-                },
-                {
-                  "name": "Server 2 (High Speed HD)",
-                  "url": "https://vidsrc.pm/embed/tv?tmdb=101352&season=4&episode=4"
-                },
-                {
-                  "name": "Server 3 (Backup Server)",
-                  "url": "https://autoembed.co/tv/imdb/tt12004706-4-4"
-                },
-                {
-                  "name": "Server 4 (Global Mirror)",
-                  "url": "https://www.2embed.cc/embedtv/tt12004706&s=4&e=4"
-                }
-              ],
-              "downloads": [
-                {
-                  "quality": "1080p Full HD",
-                  "size": "740 MB",
-                  "codec": "10-Bit HEVC x265",
-                  "server": "VIP Cloud Direct",
-                  "direct_url": "https://hubcloud.mov/drive/za12wwfsrbfezr1",
-                  "multi_url": "https://hubcloud.mov/drive/za12wwfsrbfezr1",
-                  "url": "https://hubcloud.mov/drive/za12wwfsrbfezr1",
-                  "color": "#34d399",
-                  "filename": "Panchayat.S04.E04.1080p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
-                },
-                {
-                  "quality": "720p HD",
-                  "size": "325 MB",
-                  "codec": "WEB-DL Clean",
-                  "server": "VIP Cloud Direct",
-                  "direct_url": "https://hubcloud.mov/drive/qblmeuo4dgf69aw",
-                  "multi_url": "https://hubcloud.mov/drive/qblmeuo4dgf69aw",
-                  "url": "https://hubcloud.mov/drive/qblmeuo4dgf69aw",
-                  "color": "#38bdf8",
-                  "filename": "Panchayat.S04.E04.720p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
-                }
-              ]
-            },
-            {
-              "episodeNumber": 5,
-              "title": "Episode 5",
-              "duration": "45m",
-              "streams": [
-                {
-                  "name": "Server 1 (VIP Ultra HD)",
-                  "url": "https://cinesrc.st/embed/tv/101352?s=4&e=5"
-                },
-                {
-                  "name": "Server 2 (High Speed HD)",
-                  "url": "https://vidsrc.pm/embed/tv?tmdb=101352&season=4&episode=5"
-                },
-                {
-                  "name": "Server 3 (Backup Server)",
-                  "url": "https://autoembed.co/tv/imdb/tt12004706-4-5"
-                },
-                {
-                  "name": "Server 4 (Global Mirror)",
-                  "url": "https://www.2embed.cc/embedtv/tt12004706&s=4&e=5"
-                }
-              ],
-              "downloads": [
-                {
-                  "quality": "1080p Full HD",
-                  "size": "686 MB",
-                  "codec": "10-Bit HEVC x265",
-                  "server": "VIP Cloud Direct",
-                  "direct_url": "https://hubcloud.mov/drive/1xccm71lqqx6tr1",
-                  "multi_url": "https://hubcloud.mov/drive/1xccm71lqqx6tr1",
-                  "url": "https://hubcloud.mov/drive/1xccm71lqqx6tr1",
-                  "color": "#34d399",
-                  "filename": "Panchayat.S04.E05.1080p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
-                },
-                {
-                  "quality": "720p HD",
-                  "size": "301 MB",
-                  "codec": "WEB-DL Clean",
-                  "server": "VIP Cloud Direct",
-                  "direct_url": "https://hubcloud.mov/drive/tyznndhtv8dqwnj",
-                  "multi_url": "https://hubcloud.mov/drive/tyznndhtv8dqwnj",
-                  "url": "https://hubcloud.mov/drive/tyznndhtv8dqwnj",
-                  "color": "#38bdf8",
-                  "filename": "Panchayat.S04.E05.720p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
-                }
-              ]
-            },
-            {
-              "episodeNumber": 6,
-              "title": "Episode 6",
-              "duration": "45m",
-              "streams": [
-                {
-                  "name": "Server 1 (VIP Ultra HD)",
-                  "url": "https://cinesrc.st/embed/tv/101352?s=4&e=6"
-                },
-                {
-                  "name": "Server 2 (High Speed HD)",
-                  "url": "https://vidsrc.pm/embed/tv?tmdb=101352&season=4&episode=6"
-                },
-                {
-                  "name": "Server 3 (Backup Server)",
-                  "url": "https://autoembed.co/tv/imdb/tt12004706-4-6"
-                },
-                {
-                  "name": "Server 4 (Global Mirror)",
-                  "url": "https://www.2embed.cc/embedtv/tt12004706&s=4&e=6"
-                }
-              ],
-              "downloads": [
-                {
-                  "quality": "1080p Full HD",
-                  "size": "697 MB",
-                  "codec": "10-Bit HEVC x265",
-                  "server": "VIP Cloud Direct",
-                  "direct_url": "https://hubcloud.mov/drive/u81yo88yl68zaql",
-                  "multi_url": "https://hubcloud.mov/drive/u81yo88yl68zaql",
-                  "url": "https://hubcloud.mov/drive/u81yo88yl68zaql",
-                  "color": "#34d399",
-                  "filename": "Panchayat.S04.E06.1080p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
-                },
-                {
-                  "quality": "720p HD",
-                  "size": "306 MB",
-                  "codec": "WEB-DL Clean",
-                  "server": "VIP Cloud Direct",
-                  "direct_url": "https://hubcloud.mov/drive/nnknsjns5w5swcj",
-                  "multi_url": "https://hubcloud.mov/drive/nnknsjns5w5swcj",
-                  "url": "https://hubcloud.mov/drive/nnknsjns5w5swcj",
-                  "color": "#38bdf8",
-                  "filename": "Panchayat.S04.E06.720p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
-                }
-              ]
-            },
-            {
-              "episodeNumber": 7,
-              "title": "Episode 7",
-              "duration": "45m",
-              "streams": [
-                {
-                  "name": "Server 1 (VIP Ultra HD)",
-                  "url": "https://cinesrc.st/embed/tv/101352?s=4&e=7"
-                },
-                {
-                  "name": "Server 2 (High Speed HD)",
-                  "url": "https://vidsrc.pm/embed/tv?tmdb=101352&season=4&episode=7"
-                },
-                {
-                  "name": "Server 3 (Backup Server)",
-                  "url": "https://autoembed.co/tv/imdb/tt12004706-4-7"
-                },
-                {
-                  "name": "Server 4 (Global Mirror)",
-                  "url": "https://www.2embed.cc/embedtv/tt12004706&s=4&e=7"
-                }
-              ],
-              "downloads": [
-                {
-                  "quality": "1080p Full HD",
-                  "size": "933 MB",
-                  "codec": "10-Bit HEVC x265",
-                  "server": "VIP Cloud Direct",
-                  "direct_url": "https://hubcloud.mov/drive/on1lfacqbfbbr6g",
-                  "multi_url": "https://hubcloud.mov/drive/on1lfacqbfbbr6g",
-                  "url": "https://hubcloud.mov/drive/on1lfacqbfbbr6g",
-                  "color": "#34d399",
-                  "filename": "Panchayat.S04.E07.1080p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
-                },
-                {
-                  "quality": "720p HD",
-                  "size": "410 MB",
-                  "codec": "WEB-DL Clean",
-                  "server": "VIP Cloud Direct",
-                  "direct_url": "https://hubcloud.mov/drive/nmaxlm1w0s1aama",
-                  "multi_url": "https://hubcloud.mov/drive/nmaxlm1w0s1aama",
-                  "url": "https://hubcloud.mov/drive/nmaxlm1w0s1aama",
-                  "color": "#38bdf8",
-                  "filename": "Panchayat.S04.E07.720p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
-                }
-              ]
-            },
-            {
-              "episodeNumber": 8,
-              "title": "Episode 8",
-              "duration": "45m",
-              "streams": [
-                {
-                  "name": "Server 1 (VIP Ultra HD)",
-                  "url": "https://cinesrc.st/embed/tv/101352?s=4&e=8"
-                },
-                {
-                  "name": "Server 2 (High Speed HD)",
-                  "url": "https://vidsrc.pm/embed/tv?tmdb=101352&season=4&episode=8"
-                },
-                {
-                  "name": "Server 3 (Backup Server)",
-                  "url": "https://autoembed.co/tv/imdb/tt12004706-4-8"
-                },
-                {
-                  "name": "Server 4 (Global Mirror)",
-                  "url": "https://www.2embed.cc/embedtv/tt12004706&s=4&e=8"
-                }
-              ],
-              "downloads": [
-                {
-                  "quality": "1080p Full HD",
-                  "size": "937 MB",
-                  "codec": "10-Bit HEVC x265",
-                  "server": "VIP Cloud Direct",
-                  "direct_url": "https://hubcloud.mov/drive/vs0wffhg1ww2pqg",
-                  "multi_url": "https://hubcloud.mov/drive/vs0wffhg1ww2pqg",
-                  "url": "https://hubcloud.mov/drive/vs0wffhg1ww2pqg",
-                  "color": "#34d399",
-                  "filename": "Panchayat.S04.E08.1080p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
-                },
-                {
-                  "quality": "720p HD",
-                  "size": "412 MB",
-                  "codec": "WEB-DL Clean",
-                  "server": "VIP Cloud Direct",
-                  "direct_url": "https://hubcloud.mov/drive/uosoozs12j1rao1",
-                  "multi_url": "https://hubcloud.mov/drive/uosoozs12j1rao1",
-                  "url": "https://hubcloud.mov/drive/uosoozs12j1rao1",
-                  "color": "#38bdf8",
-                  "filename": "Panchayat.S04.E08.720p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "trailerLink": "https://www.youtube.com/results?search_query=Panchayat+2020+trailer",
-      "description": "Panchayat (2020) starring Jitendra Kumar, Raghubir Yadav.",
-      "featured": false,
-      "trending": true,
-      "heroSlide": false,
-      "status": "published",
-      "active": true,
-      "views": 104394,
-      "ratingCount": 0,
-      "ratingSum": 0,
-      "imdb_id": "tt12004706",
-      "tmdb_id": "101352",
-      "createdAt": "2026-10-07T18:07:55.282847+00:00",
-      "updatedAt": "2026-11-30T00:40:16.791933+00:00"
-    },
-    {
       "id": "1791396479113",
       "type": "series",
       "title": "The Family Man",
@@ -88085,8 +89841,8 @@
   "settings": {
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
-    "totalMovies": 554,
-    "lastUpdated": "2026-12-03T02:47:22.148324+00:00",
+    "totalMovies": 556,
+    "lastUpdated": "2026-12-03T17:43:05.714266+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -88118,15 +89874,15 @@
       "telegramLink": "https://t.me/+RiHbn8NTbuZhMDE1",
       "buttonText": "📩 Request on Telegram"
     },
-    "totalSeries": 149,
-    "totalTitles": 703,
+    "totalSeries": 152,
+    "totalTitles": 708,
     "stats": {
       "baseTotal": 5000,
       "base4K": 1800,
       "baseTorrents": 3200,
       "suffix": "+"
     },
-    "lastHealthAudit": "2026-12-03T02:47:22.148305+00:00",
-    "catalogHealthScore": "100.0%"
+    "lastHealthAudit": "2026-12-03T17:43:05.714244+00:00",
+    "catalogHealthScore": "99.9%"
   }
 }
