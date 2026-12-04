@@ -1,6 +1,561 @@
 {
   "movies": [
     {
+      "id": "1796414981351",
+      "type": "series",
+      "title": "Out on a Limb",
+      "genre": "Tv Mini-Series",
+      "year": 1987,
+      "duration": "",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "series",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTU2MTEzODQ2M15BMl5BanBnXkFtZTcwNTgzNzAyMQ@@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BMTU2MTEzODQ2M15BMl5BanBnXkFtZTcwNTgzNzAyMQ@@._V1_.jpg",
+      "combined": false,
+      "streamLink": "https://cinesrc.st/embed/tv/tt0093688?s=1&e=1",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://cinesrc.st/embed/tv/tt0093688?s=1&e=1"
+        },
+        {
+          "name": "Server 2 (VidSrc HD Mirror)",
+          "url": "https://vidsrc.me/embed/tv?imdb=tt0093688&season=1&episode=1"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.co/tv/imdb/tt0093688-1-1"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embedtv/tt0093688&s=1&e=1"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "480p SD",
+          "size": "430MB",
+          "server": "Fast Cloud",
+          "url": "https://hubcdn.club/file/AceoArpYpU4IBP4mYtXC85WXH",
+          "color": "#ffd70f"
+        },
+        {
+          "quality": "720p HD",
+          "size": "840MB",
+          "server": "Fast Cloud",
+          "url": "https://hubdrive.blog/file/2099585427",
+          "color": "#06b6d4"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "1.9GB",
+          "server": "Fast Cloud",
+          "url": "https://hubdrive.blog/file/3838086834",
+          "color": "#10b981"
+        },
+        {
+          "quality": "4K Ultra HD",
+          "size": "4.5GB",
+          "server": "Fast Cloud",
+          "url": "https://hubdrive.blog/file/5153737031",
+          "color": "#8b5cf6"
+        }
+      ],
+      "seasons": [
+        {
+          "seasonNumber": 4,
+          "title": "Season 4",
+          "combined": true,
+          "streams": [
+            {
+              "name": "Server 1 (VIP Ultra HD)",
+              "url": "https://cinesrc.st/embed/tv/tt0093688?s=4&e=1"
+            },
+            {
+              "name": "Server 2 (VidSrc HD Mirror)",
+              "url": "https://vidsrc.me/embed/tv?imdb=tt0093688&season=4&episode=1"
+            },
+            {
+              "name": "Server 3 (Backup Server)",
+              "url": "https://autoembed.co/tv/imdb/tt0093688-4-1"
+            },
+            {
+              "name": "Server 4 (Global Mirror)",
+              "url": "https://www.2embed.cc/embedtv/tt0093688&s=4&e=1"
+            }
+          ],
+          "downloads": [
+            {
+              "quality": "480p SD",
+              "size": "430MB",
+              "server": "Fast Cloud",
+              "url": "https://hubcdn.club/file/AceoArpYpU4IBP4mYtXC85WXH",
+              "color": "#ffd70f"
+            },
+            {
+              "quality": "720p HD",
+              "size": "840MB",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/file/2099585427",
+              "color": "#06b6d4"
+            },
+            {
+              "quality": "1080p Full HD",
+              "size": "1.9GB",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/file/3838086834",
+              "color": "#10b981"
+            },
+            {
+              "quality": "4K Ultra HD",
+              "size": "4.5GB",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/file/5153737031",
+              "color": "#8b5cf6"
+            }
+          ],
+          "episodes": []
+        }
+      ],
+      "trailerLink": "https://www.youtube.com/results?search_query=Out+on+a+Limb+1987+trailer",
+      "description": "Out on a Limb (1987) starring Shirley MacLaine, Charles Dance.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 24594,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt0093688",
+      "tmdb_id": "",
+      "createdAt": "2026-12-04T20:09:38.813795+00:00",
+      "updatedAt": "2026-12-04T20:10:41.552234+00:00"
+    },
+    {
+      "id": "1796378623572",
+      "type": "series",
+      "title": "O Saathi Re",
+      "genre": "Tv Series",
+      "year": 2026,
+      "duration": "",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "series",
+      "poster": "https://m.media-amazon.com/images/M/MV5BOWY3YzZiNWEtN2YzMS00NmZhLTg1MzItYmFiNzVlYjg1MzQ0XkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BOWY3YzZiNWEtN2YzMS00NmZhLTg1MzItYmFiNzVlYjg1MzQ0XkEyXkFqcGc@._V1_.jpg",
+      "combined": false,
+      "streamLink": "https://cinesrc.st/embed/tv/tt35933285?s=1&e=1",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://cinesrc.st/embed/tv/tt35933285?s=1&e=1"
+        },
+        {
+          "name": "Server 2 (VidSrc HD Mirror)",
+          "url": "https://vidsrc.me/embed/tv?imdb=tt35933285&season=1&episode=1"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.co/tv/imdb/tt35933285-1-1"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embedtv/tt35933285&s=1&e=1"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "9.8GB",
+          "server": "Fast Cloud",
+          "url": "https://hubdrive.blog/file/5161954050",
+          "color": "#10b981"
+        },
+        {
+          "quality": "4K Ultra HD",
+          "size": "39GB",
+          "server": "Fast Cloud",
+          "url": "https://hubdrive.blog/packs/anhgypkt",
+          "color": "#8b5cf6"
+        }
+      ],
+      "seasons": [
+        {
+          "seasonNumber": 1,
+          "title": "Season 1",
+          "combined": true,
+          "streams": [
+            {
+              "name": "Server 1 (VIP Ultra HD)",
+              "url": "https://cinesrc.st/embed/tv/tt35933285?s=1&e=1"
+            },
+            {
+              "name": "Server 2 (VidSrc HD Mirror)",
+              "url": "https://vidsrc.me/embed/tv?imdb=tt35933285&season=1&episode=1"
+            },
+            {
+              "name": "Server 3 (Backup Server)",
+              "url": "https://autoembed.co/tv/imdb/tt35933285-1-1"
+            },
+            {
+              "name": "Server 4 (Global Mirror)",
+              "url": "https://www.2embed.cc/embedtv/tt35933285&s=1&e=1"
+            }
+          ],
+          "downloads": [
+            {
+              "quality": "1080p Full HD",
+              "size": "9.8GB",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/file/5161954050",
+              "color": "#10b981"
+            },
+            {
+              "quality": "4K Ultra HD",
+              "size": "39GB",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/packs/anhgypkt",
+              "color": "#8b5cf6"
+            },
+            {
+              "quality": "720p HD",
+              "size": "1.4GB",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/file/3242214362",
+              "color": "#06b6d4"
+            }
+          ],
+          "episodes": []
+        }
+      ],
+      "trailerLink": "https://www.youtube.com/results?search_query=O+Saathi+Re+2026+trailer",
+      "description": "O Saathi Re (2026) starring Aditi Rao Hydari, Arjun Rampal.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 9475,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt35933285",
+      "tmdb_id": "",
+      "createdAt": "2026-12-04T10:03:37.854918+00:00",
+      "updatedAt": "2026-12-04T20:09:37.495994+00:00"
+    },
+    {
+      "id": "1796414980799",
+      "type": "series",
+      "title": "All the Love Our Hearts Carry",
+      "genre": "Tv Series",
+      "year": 2026,
+      "duration": "",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "series",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYWM0ZjRkYzItNWViYy00YjEzLWFjN2YtYWQ4Mjk0ZGRlYzFiXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BYWM0ZjRkYzItNWViYy00YjEzLWFjN2YtYWQ4Mjk0ZGRlYzFiXkEyXkFqcGc@._V1_.jpg",
+      "combined": false,
+      "streamLink": "https://cinesrc.st/embed/tv/tt28756872?s=1&e=1",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://cinesrc.st/embed/tv/tt28756872?s=1&e=1"
+        },
+        {
+          "name": "Server 2 (VidSrc HD Mirror)",
+          "url": "https://vidsrc.me/embed/tv?imdb=tt28756872&season=1&episode=1"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.co/tv/imdb/tt28756872-1-1"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embedtv/tt28756872&s=1&e=1"
+        }
+      ],
+      "downloads": [],
+      "seasons": [
+        {
+          "seasonNumber": 0,
+          "title": "Season 0",
+          "combined": false,
+          "streams": [
+            {
+              "name": "Server 1 (VIP Ultra HD)",
+              "url": "https://cinesrc.st/embed/tv/tt28756872?s=1&e=1"
+            },
+            {
+              "name": "Server 2 (VidSrc HD Mirror)",
+              "url": "https://vidsrc.me/embed/tv?imdb=tt28756872&season=1&episode=1"
+            },
+            {
+              "name": "Server 3 (Backup Server)",
+              "url": "https://autoembed.co/tv/imdb/tt28756872-1-1"
+            },
+            {
+              "name": "Server 4 (Global Mirror)",
+              "url": "https://www.2embed.cc/embedtv/tt28756872&s=1&e=1"
+            }
+          ],
+          "downloads": [],
+          "episodes": []
+        },
+        {
+          "seasonNumber": 1,
+          "title": "Season 1",
+          "combined": true,
+          "streams": [
+            {
+              "name": "Server 1 (VIP Ultra HD)",
+              "url": "https://cinesrc.st/embed/tv/tt28756872?s=1&e=1"
+            },
+            {
+              "name": "Server 2 (VidSrc HD Mirror)",
+              "url": "https://vidsrc.me/embed/tv?imdb=tt28756872&season=1&episode=1"
+            },
+            {
+              "name": "Server 3 (Backup Server)",
+              "url": "https://autoembed.co/tv/imdb/tt28756872-1-1"
+            },
+            {
+              "name": "Server 4 (Global Mirror)",
+              "url": "https://www.2embed.cc/embedtv/tt28756872&s=1&e=1"
+            }
+          ],
+          "downloads": [
+            {
+              "quality": "1080p Full HD",
+              "size": "13.6GB",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/file/9044975307",
+              "color": "#10b981"
+            },
+            {
+              "quality": "4K Ultra HD",
+              "size": "40GB",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/file/29046607660",
+              "color": "#8b5cf6"
+            }
+          ],
+          "episodes": []
+        },
+        {
+          "seasonNumber": 54,
+          "title": "Season 54",
+          "combined": false,
+          "streams": [
+            {
+              "name": "Server 1 (VIP Ultra HD)",
+              "url": "https://cinesrc.st/embed/tv/tt28756872?s=54&e=1"
+            },
+            {
+              "name": "Server 2 (VidSrc HD Mirror)",
+              "url": "https://vidsrc.me/embed/tv?imdb=tt28756872&season=54&episode=1"
+            },
+            {
+              "name": "Server 3 (Backup Server)",
+              "url": "https://autoembed.co/tv/imdb/tt28756872-54-1"
+            },
+            {
+              "name": "Server 4 (Global Mirror)",
+              "url": "https://www.2embed.cc/embedtv/tt28756872&s=54&e=1"
+            }
+          ],
+          "downloads": [],
+          "episodes": []
+        }
+      ],
+      "trailerLink": "https://www.youtube.com/results?search_query=All+the+Love+Our+Hearts+Carry+2026+trailer",
+      "description": "All the Love Our Hearts Carry (2026) starring Fawad Khan, Mahira Khan.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 12229,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt28756872",
+      "tmdb_id": "",
+      "createdAt": "2026-12-04T20:09:37.267218+00:00",
+      "updatedAt": "2026-12-04T20:10:41.552392+00:00"
+    },
+    {
+      "id": "1796414975499",
+      "type": "movie",
+      "title": "Operation Kabul",
+      "genre": "Feature",
+      "year": 2025,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNzA3NjQ4YmMtMmNlOS00NzJjLTk1YzgtMjYzMDRkMzRhYjNlXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BNzA3NjQ4YmMtMmNlOS00NzJjLTk1YzgtMjYzMDRkMzRhYjNlXkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt34375721?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt34375721?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/tt34375721"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.co/movie/imdb/tt34375721"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt34375721"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "480p SD",
+          "size": "380MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/2183634319",
+          "multi_url": "https://hubdrive.blog/file/2183634319",
+          "url": "https://hubdrive.blog/file/2183634319",
+          "filename": "Operation Kabul.480p SD.mkv",
+          "color": "#ffd70f"
+        },
+        {
+          "quality": "720p HD",
+          "size": "710MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/1976971782",
+          "multi_url": "https://hubdrive.blog/file/1976971782",
+          "url": "https://hubdrive.blog/file/1976971782",
+          "filename": "Operation Kabul.720p HD.mkv",
+          "color": "#06b6d4"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "1.6GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/1877186281",
+          "multi_url": "https://hubdrive.blog/file/1877186281",
+          "url": "https://hubdrive.blog/file/1877186281",
+          "filename": "Operation Kabul.1080p Full HD.mkv",
+          "color": "#10b981"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=Operation+Kabul+2025+trailer",
+      "description": "Operation Kabul (2025) starring Gábor Jászberényi, Blanka Mészáros.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 12576,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt34375721",
+      "tmdb_id": "",
+      "createdAt": "2026-12-04T20:09:35.338647+00:00",
+      "updatedAt": "2026-12-04T20:09:35.338647+00:00"
+    },
+    {
+      "id": "1796414980123",
+      "type": "movie",
+      "title": "The Gallerist",
+      "genre": "Feature",
+      "year": 2026,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BOGYzMjBiYmYtOWM3NC00OWViLTg1MDYtNjhmMDdkNmNhZDMxXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BOGYzMjBiYmYtOWM3NC00OWViLTg1MDYtNjhmMDdkNmNhZDMxXkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt34382912?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt34382912?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/tt34382912"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.co/movie/imdb/tt34382912"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt34382912"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "480p SD",
+          "size": "350MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcdn.club/file/eby8TgmP3OKU9GR2EnZWqOrIm",
+          "multi_url": "https://hubcdn.club/file/eby8TgmP3OKU9GR2EnZWqOrIm",
+          "url": "https://hubcdn.club/file/eby8TgmP3OKU9GR2EnZWqOrIm",
+          "filename": "The Gallerist.480p SD.mkv",
+          "color": "#ffd70f"
+        },
+        {
+          "quality": "720p HD",
+          "size": "680MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/2224254880",
+          "multi_url": "https://hubdrive.blog/file/2224254880",
+          "url": "https://hubdrive.blog/file/2224254880",
+          "filename": "The Gallerist.720p HD.mkv",
+          "color": "#06b6d4"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "1.5GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/2974325280",
+          "multi_url": "https://hubdrive.blog/file/2974325280",
+          "url": "https://hubdrive.blog/file/2974325280",
+          "filename": "The Gallerist.1080p Full HD.mkv",
+          "color": "#10b981"
+        },
+        {
+          "quality": "4K Ultra HD",
+          "size": "16GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/4527621587",
+          "multi_url": "https://hubdrive.blog/file/4527621587",
+          "url": "https://hubdrive.blog/file/4527621587",
+          "filename": "The Gallerist.4K Ultra HD.mkv",
+          "color": "#8b5cf6"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=The+Gallerist+2026+trailer",
+      "description": "The Gallerist (2026) starring Natalie Portman, Jenna Ortega.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 11186,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt34382912",
+      "tmdb_id": "",
+      "createdAt": "2026-12-04T20:09:33.104858+00:00",
+      "updatedAt": "2026-12-04T20:09:33.104858+00:00"
+    },
+    {
       "id": "1796378633289",
       "type": "series",
       "title": "Nain tu Sikseu",
@@ -455,111 +1010,6 @@
       "tmdb_id": "",
       "createdAt": "2026-12-04T10:03:38.691905+00:00",
       "updatedAt": "2026-12-04T10:03:38.691905+00:00"
-    },
-    {
-      "id": "1796378623572",
-      "type": "series",
-      "title": "O Saathi Re",
-      "genre": "Tv Series",
-      "year": 2026,
-      "duration": "",
-      "rating": 7.5,
-      "badge": "HD",
-      "category": "series",
-      "poster": "https://m.media-amazon.com/images/M/MV5BOWY3YzZiNWEtN2YzMS00NmZhLTg1MzItYmFiNzVlYjg1MzQ0XkEyXkFqcGc@._V1_.jpg",
-      "banner": "https://m.media-amazon.com/images/M/MV5BOWY3YzZiNWEtN2YzMS00NmZhLTg1MzItYmFiNzVlYjg1MzQ0XkEyXkFqcGc@._V1_.jpg",
-      "combined": false,
-      "streamLink": "https://cinesrc.st/embed/tv/tt35933285?s=1&e=1",
-      "streams": [
-        {
-          "name": "Server 1 (VIP Ultra HD)",
-          "url": "https://cinesrc.st/embed/tv/tt35933285?s=1&e=1"
-        },
-        {
-          "name": "Server 2 (VidSrc HD Mirror)",
-          "url": "https://vidsrc.me/embed/tv?imdb=tt35933285&season=1&episode=1"
-        },
-        {
-          "name": "Server 3 (Backup Server)",
-          "url": "https://autoembed.co/tv/imdb/tt35933285-1-1"
-        },
-        {
-          "name": "Server 4 (Global Mirror)",
-          "url": "https://www.2embed.cc/embedtv/tt35933285&s=1&e=1"
-        }
-      ],
-      "downloads": [
-        {
-          "quality": "1080p Full HD",
-          "size": "9.8GB",
-          "server": "Fast Cloud",
-          "url": "https://hubdrive.blog/file/5161954050",
-          "color": "#10b981"
-        },
-        {
-          "quality": "4K Ultra HD",
-          "size": "39GB",
-          "server": "Fast Cloud",
-          "url": "https://hubdrive.blog/packs/anhgypkt",
-          "color": "#8b5cf6"
-        }
-      ],
-      "seasons": [
-        {
-          "seasonNumber": 1,
-          "title": "Season 1",
-          "combined": true,
-          "streams": [
-            {
-              "name": "Server 1 (VIP Ultra HD)",
-              "url": "https://cinesrc.st/embed/tv/tt35933285?s=1&e=1"
-            },
-            {
-              "name": "Server 2 (VidSrc HD Mirror)",
-              "url": "https://vidsrc.me/embed/tv?imdb=tt35933285&season=1&episode=1"
-            },
-            {
-              "name": "Server 3 (Backup Server)",
-              "url": "https://autoembed.co/tv/imdb/tt35933285-1-1"
-            },
-            {
-              "name": "Server 4 (Global Mirror)",
-              "url": "https://www.2embed.cc/embedtv/tt35933285&s=1&e=1"
-            }
-          ],
-          "downloads": [
-            {
-              "quality": "1080p Full HD",
-              "size": "9.8GB",
-              "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/file/5161954050",
-              "color": "#10b981"
-            },
-            {
-              "quality": "4K Ultra HD",
-              "size": "39GB",
-              "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/packs/anhgypkt",
-              "color": "#8b5cf6"
-            }
-          ],
-          "episodes": []
-        }
-      ],
-      "trailerLink": "https://www.youtube.com/results?search_query=O+Saathi+Re+2026+trailer",
-      "description": "O Saathi Re (2026) starring Aditi Rao Hydari, Arjun Rampal.",
-      "featured": false,
-      "trending": false,
-      "heroSlide": false,
-      "status": "published",
-      "active": true,
-      "views": 9475,
-      "ratingCount": 0,
-      "ratingSum": 0,
-      "imdb_id": "tt35933285",
-      "tmdb_id": "",
-      "createdAt": "2026-12-04T10:03:37.854918+00:00",
-      "updatedAt": "2026-12-04T10:31:10.241879+00:00"
     },
     {
       "id": "1796378622398",
@@ -93678,8 +94128,8 @@
   "settings": {
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
-    "totalMovies": 559,
-    "lastUpdated": "2026-12-04T10:31:10.273880+00:00",
+    "totalMovies": 561,
+    "lastUpdated": "2026-12-04T20:10:41.591478+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -93711,15 +94161,15 @@
       "telegramLink": "https://t.me/+RiHbn8NTbuZhMDE1",
       "buttonText": "📩 Request on Telegram"
     },
-    "totalSeries": 156,
-    "totalTitles": 715,
+    "totalSeries": 158,
+    "totalTitles": 719,
     "stats": {
       "baseTotal": 5000,
       "base4K": 1800,
       "baseTorrents": 3200,
       "suffix": "+"
     },
-    "lastHealthAudit": "2026-12-04T10:31:10.273870+00:00",
+    "lastHealthAudit": "2026-12-04T20:10:41.591463+00:00",
     "catalogHealthScore": "99.9%"
   }
 }
