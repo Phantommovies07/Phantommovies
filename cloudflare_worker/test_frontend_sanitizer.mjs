@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import vm from 'node:vm';
 
 const code = fs.readFileSync(new URL('../js/filename-sanitizer.js', import.meta.url), 'utf8');
+const playerCode = fs.readFileSync(new URL('../js/player-enhanced.js', import.meta.url), 'utf8');
 const sandbox = {
   window: { location: { href: 'https://phantommovies.online/movie.html', protocol: 'https:', hostname: 'phantommovies.online' } },
   sessionStorage: {
@@ -10,16 +11,27 @@ const sandbox = {
     getItem(k) { return this._m.get(k) ?? null; },
     setItem(k, v) { this._m.set(k, String(v)); }
   },
+  localStorage: {
+    _m: new Map(),
+    getItem(k) { return this._m.get(k) ?? null; },
+    setItem(k, v) { this._m.set(k, String(v)); }
+  },
   URL,
+  Blob,
   AbortController,
+  AbortSignal,
   setTimeout,
   clearTimeout
 };
 sandbox.window.window = sandbox.window;
+sandbox.window.localStorage = sandbox.localStorage;
 vm.runInNewContext(code, sandbox);
+vm.runInNewContext(playerCode, sandbox);
 
 const ps = sandbox.window.PhantomSanitizer;
+const pp = sandbox.window.PhantomPlayer;
 assert.ok(ps, 'PhantomSanitizer must attach to window');
+assert.ok(pp, 'PhantomPlayer must attach to window');
 
 // Brand stripping without breaking movie/series words
 assert.equal(ps.cleanFilename('The.Great.Indian.Kapil.Show.S05E05.1080p-HDHub4u.Ag.mkv'), 'The.Great.Indian.Kapil.Show.S05E05.1080p.mkv');
@@ -84,4 +96,44 @@ let a7 = ps.buildDirectDownloadAction('https://hubcdn.club/file/xyz', 'Movie.202
 assert.equal(a7.isWorker, false);
 assert.equal(a7.target, '_blank');
 
-console.log('[PASS] Frontend PhantomSanitizer & Worker routing unit tests passed!');
+// Inline playback & Subtitle Worker URL builders
+let aInline = ps.buildDirectDownloadAction('https://vcloud.my/u_gu5x1-h_uugbl', 'Dark.S01E01.480p.mkv', { disposition: 'inline' });
+assert.equal(aInline.href, 'https://phantom-dl.workers.dev/dl?url=https%3A%2F%2Fvcloud.my%2Fu_gu5x1-h_uugbl&name=Dark.S01E01.480p.mkv&disposition=inline');
+assert.equal(
+  ps.buildSubtitleUrl('https://subs5.strem.io/en/file/123', 'Dark', 'vtt'),
+  'https://phantom-dl.workers.dev/dl?sub=https%3A%2F%2Fsubs5.strem.io%2Fen%2Ffile%2F123&format=vtt&name=Dark'
+);
+
+// When non-Cloudflare gatewayWorker is also configured: HubCloud & HubCDN become 1-click streams too!
+ps.configureWorker({
+  downloadWorker: { enabled: true, url: '/api/d1' },
+  gatewayWorker: { enabled: true, url: 'https://phantom-gateway.vercel.app/api/dl' }
+});
+let a8 = ps.buildDirectDownloadAction('https://hubcloud.mov/drive/abc', 'Panchayat.S04E01.1080p.mkv');
+assert.equal(a8.isWorker, true);
+assert.equal(a8.isDirect, true);
+assert.equal(a8.href, 'https://phantom-gateway.vercel.app/api/dl?url=https%3A%2F%2Fhubcloud.mov%2Fdrive%2Fabc&name=Panchayat.S04E01.1080p.mkv');
+let a9 = ps.buildDirectDownloadAction('https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/abc', 'Movie.2026.720p.mkv');
+assert.equal(a9.href.startsWith('/api/d1?'), true);
+
+// PhantomPlayer MovieBox helpers (stream extraction priority, SRT->VTT, resume time)
+const extracted = pp.extractDirectPlayableStreams([
+  { quality: '480p SD', size: '350 MB', url: 'https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/480' },
+  { quality: '1080p Full HD', size: '1.8 GB', url: 'https://vcloud.my/1080' },
+  { quality: '720p HD', size: '850 MB', url: 'https://fastdl.beer/embed?download=720' }
+], { title: 'Test Movie', year: 2026 });
+assert.equal(extracted.hasDirect, true);
+assert.equal(extracted.options.length, 3);
+assert.equal(extracted.defaultOption.shortLabel, '720p');
+assert.ok(extracted.defaultOption.streamUrl.includes('&disposition=inline'));
+
+const vtt = pp.srtToVtt('1\r\n00:01:23,456 --> 00:01:25,789\r\nHello Phantom!\r\n');
+assert.ok(vtt.startsWith('WEBVTT\n\n'));
+assert.ok(vtt.includes('00:01:23.456 --> 00:01:25.789'));
+
+assert.equal(pp.formatClockTime(1617), '26:57');
+assert.equal(pp.formatClockTime(3912), '1:05:12');
+pp.saveTime('movie:101', 1617, 7200, { title: 'Test Movie' });
+assert.equal(pp.getSavedTime('movie:101').timeSec, 1617);
+
+console.log('[PASS] Frontend PhantomSanitizer, PhantomPlayer & dual-worker routing unit tests passed!');

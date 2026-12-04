@@ -1,0 +1,17 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "api/dl.js": {
+      "maxDuration": 30,
+      "memory": 512
+    }
+  },
+  "rewrites": [
+    { "source": "/dl", "destination": "/api/dl" },
+    { "source": "/d1", "destination": "/api/dl" },
+    { "source": "/health", "destination": "/api/dl?health=1" },
+    { "source": "/sub", "destination": "/api/dl" },
+    { "source": "/resolve", "destination": "/api/dl" },
+    { "source": "/api/d1", "destination": "/api/dl" }
+  ]
+}

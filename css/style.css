@@ -1706,6 +1706,64 @@ footer {
     color: #000;
 }
 
+/* ─── MOVIEBOX-STYLE NATIVE PLAYER HUD, QUALITY & SUBTITLE PILLS ─── */
+.native-player-shell {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    background: #000;
+}
+
+.player-hud-stack {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    z-index: 12;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    pointer-events: none;
+}
+
+.player-hud-pill {
+    background: rgba(9, 14, 26, 0.88);
+    border: 1px solid rgba(91, 196, 245, 0.4);
+    color: #f8fafc;
+    padding: 6px 12px;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.2px;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+    transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+.player-hud-pill.fade-out {
+    opacity: 0;
+    transform: translateY(-4px);
+}
+
+.player-pill-select,
+.player-pill-btn {
+    background: rgba(15, 23, 42, 0.9);
+    border: 1px solid rgba(148, 163, 184, 0.32);
+    color: #e2e8f0;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 600;
+    font-family: 'Outfit', sans-serif;
+    cursor: pointer;
+    transition: border-color 0.2s, background 0.2s, color 0.2s;
+}
+
+.player-pill-select:hover,
+.player-pill-btn:hover {
+    border-color: var(--blue);
+    color: #fff;
+}
+
 
 .download-card {
     border-color: color-mix(in srgb, var(--download-color, var(--blue)) 35%, transparent);

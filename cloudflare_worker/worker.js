@@ -54,6 +54,7 @@ const ALLOWED_HOST_SUFFIXES = [
   'vglist.pics',
   'vegadrive.me',
   'vegadrive.app',
+  'vegadrive.xyz',
   'magiclinks.lol',
   'kmcloud.lol',
   'md2stream.site',
@@ -67,6 +68,8 @@ const ALLOWED_HOST_SUFFIXES = [
   'abscloud.org',
   'gdtot.dad',
   'filebee.live',
+  'strem.io',
+  'opensubtitles.org',
   'workers.dev'
 ];
 
@@ -420,6 +423,56 @@ function jsonResponse(payload, status = 200) {
   });
 }
 
+export function convertSrtToVtt(srtText) {
+  const raw = String(srtText || '').replace(/^\uFEFF/, '').replace(/\r\n/g, '\n').replace(/\r/g, '\n');
+  if (/^WEBVTT\b/i.test(raw.trimStart())) return raw;
+  const converted = raw.replace(/(\d{2}:\d{2}:\d{2}),(\d{3})/g, '$1.$2');
+  return `WEBVTT\n\n${converted.trim()}\n`;
+}
+
+function inferInlineMime(upstreamType, cleanName, resolvedUrl) {
+  const lowType = (upstreamType || '').toLowerCase();
+  if (lowType && lowType !== 'application/octet-stream' && !lowType.includes('binary')) {
+    return lowType;
+  }
+  const ref = `${cleanName || ''} ${resolvedUrl || ''}`.toLowerCase();
+  if (/\.mp4\b|\.m4v\b/.test(ref)) return 'video/mp4';
+  if (/\.webm\b/.test(ref)) return 'video/webm';
+  if (/\.mkv\b/.test(ref)) return 'video/x-matroska';
+  return 'video/mp4';
+}
+
+async function handleSubtitleRequest(reqUrl) {
+  const subUrl = reqUrl.searchParams.get('sub') || '';
+  if (!subUrl || !isAllowedTargetUrl(subUrl)) {
+    return jsonResponse({ ok: false, error: 'Subtitle host not in allowlist' }, 403);
+  }
+  const format = (reqUrl.searchParams.get('format') || 'vtt').toLowerCase();
+  const subName = sanitizeFilename((reqUrl.searchParams.get('name') || 'Subtitles.srt').replace(/\.(mkv|mp4|avi)$/i, '')).replace(/\.[^.]+$/, '') + `.${format === 'srt' ? 'srt' : 'vtt'}`;
+  const resp = await fetch(subUrl, { headers: { 'User-Agent': UA, 'Accept': '*/*' }, redirect: 'follow', signal: AbortSignal.timeout(8000) });
+  if (!resp.ok) {
+    return jsonResponse({ ok: false, error: `Upstream subtitle HTTP ${resp.status}` }, 502);
+  }
+  const text = await resp.text();
+  if (format === 'srt') {
+    return new Response(text, {
+      status: 200,
+      headers: corsHeaders({
+        'Content-Type': 'application/x-subrip; charset=utf-8',
+        'Content-Disposition': `attachment; filename="${subName}"; filename*=UTF-8''${encodeURIComponent(subName)}`,
+        'Cache-Control': 'public, max-age=3600'
+      })
+    });
+  }
+  return new Response(convertSrtToVtt(text), {
+    status: 200,
+    headers: corsHeaders({
+      'Content-Type': 'text/vtt; charset=utf-8',
+      'Cache-Control': 'public, max-age=3600'
+    })
+  });
+}
+
 async function fetchMediaStreamWithRedirects(mediaUrl, reqHeaders) {
   let current = mediaUrl;
   for (let i = 0; i < 4; i++) {
@@ -436,7 +489,7 @@ async function fetchMediaStreamWithRedirects(mediaUrl, reqHeaders) {
 
 export async function handleRequest(request) {
   const reqUrl = new URL(request.url);
-  const path = reqUrl.pathname.replace(/\/+$/, '') || '/';
+  const path = (reqUrl.pathname.replace(/\.js$/i, '').replace(/\/+$/, '')) || '/';
 
   if (request.method === 'OPTIONS') {
     return new Response(null, { status: 204, headers: corsHeaders() });
@@ -446,8 +499,16 @@ export async function handleRequest(request) {
     return jsonResponse({ ok: true, service: 'phantom-dl-worker', version: '1.0.0' });
   }
 
-  if (path !== '/' && path !== '/dl' && path !== '/d1' && path !== '/api/dl' && path !== '/api/d1' && path !== '/resolve') {
+  if (path !== '/' && path !== '/dl' && path !== '/d1' && path !== '/api/dl' && path !== '/api/d1' && path !== '/resolve' && path !== '/sub') {
     return jsonResponse({ ok: false, error: 'Not Found' }, 404);
+  }
+
+  if (path === '/sub' || reqUrl.searchParams.has('sub')) {
+    try {
+      return await handleSubtitleRequest(reqUrl);
+    } catch (err) {
+      return jsonResponse({ ok: false, error: err?.message || 'Subtitle fetch failed' }, 502);
+    }
   }
 
   const rawTarget = reqUrl.searchParams.get('url') || '';
@@ -461,6 +522,8 @@ export async function handleRequest(request) {
 
   const rawName = reqUrl.searchParams.get('name') || reqUrl.searchParams.get('filename') || '';
   const mode = (path === '/resolve' ? 'json' : (reqUrl.searchParams.get('mode') || 'stream')).toLowerCase();
+  const dispParam = (reqUrl.searchParams.get('disposition') || '').toLowerCase();
+  const isInlinePlay = dispParam === 'inline' || mode === 'play';
 
   try {
     const resolvedUrl = await resolveFinalMediaUrl(rawTarget);
@@ -509,9 +572,14 @@ export async function handleRequest(request) {
       }, 502);
     }
 
+    const dispositionType = isInlinePlay ? 'inline' : 'attachment';
+    const outContentType = isInlinePlay
+      ? inferInlineMime(upType, cleanName, resolvedUrl)
+      : (upType || 'application/octet-stream');
+
     const outHeaders = new Headers(corsHeaders({
-      'Content-Type': upType || 'application/octet-stream',
-      'Content-Disposition': `attachment; filename="${cleanName}"; filename*=UTF-8''${encodeURIComponent(cleanName)}`,
+      'Content-Type': outContentType,
+      'Content-Disposition': `${dispositionType}; filename="${cleanName}"; filename*=UTF-8''${encodeURIComponent(cleanName)}`,
       'Accept-Ranges': upstream.headers.get('accept-ranges') || 'bytes',
       'Cache-Control': 'private, max-age=300'
     }));

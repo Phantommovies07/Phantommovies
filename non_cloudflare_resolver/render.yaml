@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: phantom-gateway-resolver
+    runtime: node
+    plan: free
+    buildCommand: "node --version"
+    startCommand: "node non_cloudflare_resolver/server.mjs"
+    healthCheckPath: "/health"

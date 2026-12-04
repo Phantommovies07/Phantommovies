@@ -1,10 +1,13 @@
 import assert from 'node:assert/strict';
+import http from 'node:http';
 import {
   isAllowedTargetUrl,
   sanitizeFilename,
   isDirectMediaCandidate,
+  convertSrtToVtt,
   handleRequest
 } from './worker.js';
+import { serveNodeRequest } from '../non_cloudflare_resolver/node_adapter.mjs';
 
 async function readFirstChunkAndCancel(res) {
   if (!res.body) return Buffer.alloc(0);
@@ -56,9 +59,11 @@ async function runTests() {
     isDirectMediaCandidate('https://hubdrive.blog/file/1979153863'),
     false
   );
-  console.log('  [PASS] SSRF & Sanitizer unit tests');
+  const vttOut = convertSrtToVtt('1\r\n00:00:01,250 --> 00:00:03,500\r\nLine 1\r\n');
+  assert.ok(vttOut.startsWith('WEBVTT\n\n') && vttOut.includes('00:00:01.250 --> 00:00:03.500'));
+  console.log('  [PASS] SSRF, Sanitizer & SRT->VTT unit tests');
 
-  console.log('\n=== 2. Health & Auth Guard Handler Tests ===');
+  console.log('\n=== 2. Health, Auth & Subtitle Guard Handler Tests ===');
   const hRes = await handleRequest(new Request('https://dl.phantommovies.online/health'));
   assert.equal(hRes.status, 200);
   const hJson = await hRes.json();
@@ -69,7 +74,9 @@ async function runTests() {
   assert.equal(blockedRes.status, 403);
   const blockedD1Res = await handleRequest(new Request('https://phantommovies.online/api/d1?url=https://127.0.0.1/test'));
   assert.equal(blockedD1Res.status, 403);
-  console.log('  [PASS] Health & 403 SSRF guard tests (/dl and /api/d1)');
+  const blockedSubRes = await handleRequest(new Request('https://phantommovies.online/api/d1?sub=https://evil.example/sub.srt'));
+  assert.equal(blockedSubRes.status, 403);
+  console.log('  [PASS] Health & 403 SSRF/subtitle guard tests (/dl and /api/d1)');
 
   console.log('\n=== 3. Live End-to-End Resolution & Range Stream Tests ===');
   const liveSamples = [
@@ -116,6 +123,39 @@ async function runTests() {
     passedLive++;
   }
   console.log(`\nSummary: ${passedLive}/${liveSamples.length} live end-to-end binary streams verified.`);
+
+  console.log('\n=== 4. Non-Cloudflare Node Relay & Inline Playback Header Test ===');
+  const srv = http.createServer((req, res) => serveNodeRequest(req, res));
+  await new Promise((resolve) => srv.listen(0, '127.0.0.1', resolve));
+  try {
+    const port = srv.address().port;
+    const h = await fetch(`http://127.0.0.1:${port}/api/dl?health=1`);
+    assert.equal(h.status, 200);
+    const hj = await h.json();
+    assert.equal(hj.ok, true);
+
+    const inlineUrl = `http://127.0.0.1:${port}/api/dl?url=${encodeURIComponent('https://hubcloud.mov/drive/ybhmpryo1wphgpm')}&name=Kapil.S05E05.1080p.mkv&disposition=inline`;
+    const rInline = await fetch(inlineUrl, { headers: { Range: 'bytes=0-15' } });
+    const inlineDisp = rInline.headers.get('content-disposition') || '';
+    const inlineType = rInline.headers.get('content-type') || '';
+    const bytes = new Uint8Array(await rInline.arrayBuffer());
+    console.log(`  [Non-Cloudflare Relay -> Inline HubCloud] status=${rInline.status} type=${inlineType} bytes=${bytes.length} disp=${inlineDisp}`);
+    assert.ok(rInline.status === 200 || rInline.status === 206, `Expected 200/206, got ${rInline.status}`);
+    assert.ok(inlineDisp.startsWith('inline;'), `Expected inline Content-Disposition, got: ${inlineDisp}`);
+    assert.ok(inlineType.startsWith('video/'), `Expected video/* MIME for inline play, got: ${inlineType}`);
+    assert.ok(bytes.length > 0, 'Empty stream from Node relay');
+
+    const subTestUrl = `http://127.0.0.1:${port}/api/dl?sub=${encodeURIComponent('https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1956732257')}&format=vtt&name=Panchayat`;
+    const rSub = await fetch(subTestUrl);
+    const subType = rSub.headers.get('content-type') || '';
+    const subText = await rSub.text();
+    console.log(`  [Subtitle SRT->VTT Proxy] status=${rSub.status} type=${subType} len=${subText.length}`);
+    assert.equal(rSub.status, 200);
+    assert.ok(subType.includes('text/vtt'));
+    assert.ok(subText.startsWith('WEBVTT'));
+  } finally {
+    await new Promise((resolve) => srv.close(resolve));
+  }
 }
 
 runTests().catch((err) => {

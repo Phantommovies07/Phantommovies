@@ -14,6 +14,7 @@
     const EXT_REGEX = /\.(mkv|mp4|avi|webm|m4v|ts|zip|rar)$/i;
 
     let activeWorkerUrl = '';
+    let activeGatewayWorkerUrl = '';
     let workerProbePromise = null;
 
     function normalizeWorkerUrl(url) {
@@ -25,18 +26,42 @@
         const cfg = mirrorsConfig?.downloadWorker;
         if (cfg && cfg.enabled && cfg.url) {
             activeWorkerUrl = normalizeWorkerUrl(cfg.url);
-            return activeWorkerUrl;
+        } else {
+            try {
+                const cached = sessionStorage.getItem('phantom_worker_active_url');
+                if (cached) activeWorkerUrl = cached;
+            } catch (_) {}
         }
+
+        const gwCfg = mirrorsConfig?.gatewayWorker;
+        if (gwCfg && gwCfg.enabled && gwCfg.url) {
+            activeGatewayWorkerUrl = normalizeWorkerUrl(gwCfg.url);
+        } else {
+            try {
+                const cachedGw = sessionStorage.getItem('phantom_gateway_worker_url');
+                if (cachedGw) activeGatewayWorkerUrl = cachedGw;
+            } catch (_) {}
+        }
+        return activeWorkerUrl || activeGatewayWorkerUrl;
+    }
+
+    async function _checkWorkerHealth(healthUrl) {
+        if (!healthUrl || typeof fetch !== 'function' || !window.location?.protocol?.startsWith('http')) return false;
         try {
-            const cached = sessionStorage.getItem('phantom_worker_active_url');
-            if (cached) activeWorkerUrl = cached;
+            const ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+            const tid = ctrl ? setTimeout(() => ctrl.abort(), 1800) : null;
+            const resp = await fetch(healthUrl, ctrl ? { signal: ctrl.signal } : {});
+            if (tid) clearTimeout(tid);
+            if (resp.ok) {
+                const data = await resp.json().catch(() => null);
+                return Boolean(data && data.ok && data.service === 'phantom-dl-worker');
+            }
         } catch (_) {}
-        return activeWorkerUrl;
+        return false;
     }
 
     async function probeWorker(mirrorsConfig) {
-        const configured = configureWorker(mirrorsConfig);
-        if (configured) return configured;
+        configureWorker(mirrorsConfig);
         if (workerProbePromise) return workerProbePromise;
 
         const primary = normalizeWorkerUrl(mirrorsConfig?.downloadWorker?.autoDetectPath || '/api/d1');
@@ -51,31 +76,36 @@
         addProbe('/api/d1', '/api/d1?health=1');
         addProbe('/api/dl', '/api/dl?health=1');
 
+        const gwCandidate = normalizeWorkerUrl(mirrorsConfig?.gatewayWorker?.url || '');
+        const gwHealth = normalizeWorkerUrl(mirrorsConfig?.gatewayWorker?.healthUrl) || (gwCandidate ? `${gwCandidate}?health=1` : '');
+
         workerProbePromise = (async () => {
-            if (typeof fetch !== 'function' || !window.location?.protocol?.startsWith('http')) return '';
-            for (const { candidate, healthUrl } of probes) {
-                try {
-                    const ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
-                    const tid = ctrl ? setTimeout(() => ctrl.abort(), 1500) : null;
-                    const resp = await fetch(healthUrl, ctrl ? { signal: ctrl.signal } : {});
-                    if (tid) clearTimeout(tid);
-                    if (resp.ok) {
-                        const data = await resp.json().catch(() => null);
-                        if (data && data.ok && data.service === 'phantom-dl-worker') {
-                            activeWorkerUrl = candidate;
-                            try { sessionStorage.setItem('phantom_worker_active_url', activeWorkerUrl); } catch (_) {}
-                            return activeWorkerUrl;
-                        }
+            if (!activeWorkerUrl) {
+                for (const { candidate, healthUrl } of probes) {
+                    if (await _checkWorkerHealth(healthUrl)) {
+                        activeWorkerUrl = candidate;
+                        try { sessionStorage.setItem('phantom_worker_active_url', activeWorkerUrl); } catch (_) {}
+                        break;
                     }
-                } catch (_) {}
+                }
             }
-            return '';
+            if (!activeGatewayWorkerUrl && gwCandidate && gwHealth) {
+                if (await _checkWorkerHealth(gwHealth)) {
+                    activeGatewayWorkerUrl = gwCandidate;
+                    try { sessionStorage.setItem('phantom_gateway_worker_url', activeGatewayWorkerUrl); } catch (_) {}
+                }
+            }
+            return activeWorkerUrl || activeGatewayWorkerUrl;
         })();
         return workerProbePromise;
     }
 
     function getActiveWorkerUrl() {
         return activeWorkerUrl;
+    }
+
+    function getActiveGatewayWorkerUrl() {
+        return activeGatewayWorkerUrl;
     }
 
     function buildStandardFilename(meta = {}) {
@@ -254,19 +284,38 @@
         return false;
     }
 
-    function buildDirectDownloadAction(rawUrl, cleanFn) {
+    function selectWorkerForUrl(rawUrl) {
+        if (!rawUrl || !isValidDownloadUrl(rawUrl)) return '';
+        if (isWorkerResolvableUrl(rawUrl)) {
+            return activeWorkerUrl || activeGatewayWorkerUrl || '';
+        }
+        return activeGatewayWorkerUrl || '';
+    }
+
+    function buildDirectDownloadAction(rawUrl, cleanFn, options = {}) {
         if (!rawUrl || !isValidDownloadUrl(rawUrl)) {
             return { href: '', target: '_blank', isWorker: false, isDirect: false };
         }
         const safeName = cleanFn || cleanFilename('', {});
-        if (activeWorkerUrl && isWorkerResolvableUrl(rawUrl)) {
-            const workerHref = `${activeWorkerUrl}?url=${encodeURIComponent(rawUrl)}&name=${encodeURIComponent(safeName)}`;
+        const workerBase = selectWorkerForUrl(rawUrl);
+        if (workerBase) {
+            const dispParam = options?.disposition === 'inline' ? '&disposition=inline' : '';
+            const workerHref = `${workerBase}?url=${encodeURIComponent(rawUrl)}&name=${encodeURIComponent(safeName)}${dispParam}`;
             return { href: workerHref, target: '_self', isWorker: true, isDirect: true };
         }
         if (isDirectMediaUrl(rawUrl)) {
             return { href: cleanUrl(rawUrl, { filename: safeName }), target: '_blank', isWorker: false, isDirect: true };
         }
         return { href: rawUrl, target: '_blank', isWorker: false, isDirect: false };
+    }
+
+    function buildSubtitleUrl(subUrl, labelTitle = 'Subtitles', format = 'vtt') {
+        if (!subUrl) return '';
+        const workerBase = activeWorkerUrl || activeGatewayWorkerUrl || '';
+        if (workerBase) {
+            return `${workerBase}?sub=${encodeURIComponent(subUrl)}&format=${encodeURIComponent(format)}&name=${encodeURIComponent(labelTitle)}`;
+        }
+        return subUrl;
     }
 
     function triggerDirectDownload(url, filename) {
@@ -305,7 +354,9 @@
         configureWorker: configureWorker,
         probeWorker: probeWorker,
         getActiveWorkerUrl: getActiveWorkerUrl,
+        getActiveGatewayWorkerUrl: getActiveGatewayWorkerUrl,
         buildDirectDownloadAction: buildDirectDownloadAction,
+        buildSubtitleUrl: buildSubtitleUrl,
         triggerDirectDownload: triggerDirectDownload
     };
 

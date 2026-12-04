@@ -150,7 +150,7 @@ function escapeHTML(value) {
 }
 
 function isDirectVideo(url) {
-    return /\.(mp4|webm|ogg)(\?|#|$)/i.test(url || '');
+    return /\.(mp4|webm|ogg|mkv)(\?|#|$)|alcyone\.so|r2\.dev|\/api\/d[1l]\b/i.test(url || '');
 }
 
 function playerMarkup(url, poster = '', title = '') {
@@ -180,9 +180,13 @@ function getCurrentEpisode() {
 }
 
 const SERVER_LABELS = [
-    "Server 1 (VIP Ultra HD)",
-    "Server 2 (High Speed HD)",
-    "Server 3 (Backup Server)"
+    "Server 1 (Phantom Direct HD — Zero Ads)",
+    "Server 1 (KM Cloud Native Fast VIP)",
+    "Server 1 (Multi-Audio VIP Hindi)",
+    "Server 2 (VIP Ultra HD)",
+    "Server 3 (High Speed HD)",
+    "Server 4 (Backup Server)",
+    "Server 5 (Global Mirror)"
 ];
 
 let DEFAULT_TV_PROVIDERS = [
@@ -241,7 +245,7 @@ async function applyLiveMirrors(data) {
 
 function isAllowedStreamUrl(url) {
     if (!url) return false;
-    return /playdrive\.vip|kmphotos\.cv|kmcloud\.lol|alcyone\.so|r2\.dev|cinesrc\.st|vidsrc\.pm|autoembed\.co|autoembed\.cc|vidlink\.pro|vidlink\.online|2embed\.cc|allmovieland|1xcinema|\.(mp4|webm|m3u8|mkv)(\?|#|$)/i.test(url);
+    return /playdrive\.vip|kmphotos\.cv|kmcloud\.lol|alcyone\.so|r2\.dev|cinesrc\.st|vidsrc\.pm|autoembed\.co|autoembed\.cc|vidlink\.pro|vidlink\.online|2embed\.cc|allmovieland|1xcinema|\/api\/d[1l]\b|vercel\.app|onrender\.com|\.(mp4|webm|m3u8|mkv)(\?|#|$)/i.test(url);
 }
 
 function cleanServerLabel(name, index, url) {
@@ -288,6 +292,24 @@ function normalizeStreams(episode) {
     const eNum = episode?.episodeNumber || (currentEpisodeIndex + 1);
 
     const streamMap = new Map();
+
+    // 0. MovieBox-style Unified Episode Stream (promote verified R2/FastDL/VCloud/Worker links to Server 1)
+    const epDownloads = Array.isArray(episode?.downloads) && episode.downloads.length
+        ? episode.downloads
+        : (season?.combined && Array.isArray(season?.downloads) ? season.downloads : []);
+    const directBundle = window.PhantomPlayer?.extractDirectPlayableStreams?.(
+        epDownloads,
+        { title: currentSeries?.title || 'Series', s: sNum, ep: eNum }
+    );
+    if (directBundle?.hasDirect && directBundle.defaultOption) {
+        streamMap.set('Server 1 (Phantom Direct HD — Zero Ads)', {
+            name: 'Server 1 (Phantom Direct HD — Zero Ads)',
+            url: directBundle.defaultOption.streamUrl,
+            isDirectNative: true,
+            qualities: directBundle.options,
+            activeQualityIndex: directBundle.defaultIndex
+        });
+    }
 
     // 1. Add valid raw custom streams
     raw.forEach(s => {
@@ -646,6 +668,9 @@ function renderSeries(series) {
 let currentSeriesStreamIndex = 0;
 let seriesFailoverWatchdogTimer = null;
 let testedSeriesFailedUrls = new Set();
+let currentSeriesPlayerController = null;
+let currentEpisodeSubtitles = [];
+let activeSeriesSubLang = 'eng';
 
 function getSeriesStreamStatusText(stream) {
     if (!stream) return 'Server 1 (Auto-Failover On)';
@@ -679,6 +704,21 @@ function triggerSeriesPlayerInstantDownload() {
     const epNum = episode?.episodeNumber || (currentEpisodeIndex + 1);
 
     const activeStream = (currentStreams && currentStreams[currentSeriesStreamIndex]) || (currentStreams && currentStreams[0]) || {};
+    if (activeStream?.isDirectNative && activeStream.qualities?.length) {
+        const opt = activeStream.qualities[activeStream.activeQualityIndex || 0] || activeStream.qualities[0];
+        if (opt?.downloadHref) {
+            showToast(`⚡ Starting ${opt.shortLabel} episode download: ${opt.downloadName}`);
+            const a = document.createElement('a');
+            a.href = opt.downloadHref;
+            a.download = opt.downloadName;
+            a.rel = 'noopener noreferrer';
+            document.body.appendChild(a);
+            a.click();
+            setTimeout(() => a.remove(), 1000);
+            return;
+        }
+    }
+
     const streamUrl = activeStream.url || episode?.streamLink || currentSeries.streamLink || '';
 
     // Standard sanitized clean filename for episode (e.g. Series.S01E01.1080p.mkv)
@@ -743,10 +783,44 @@ function triggerSeriesPlayerInstantDownload() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
+function bindSeriesPlayerToolbar() {
+    const bar = document.getElementById('seriesFailoverBar');
+    const activeStream = (currentStreams && currentStreams[currentSeriesStreamIndex]) || (currentStreams && currentStreams[0]);
+    const season = getSeasons()[currentSeasonIndex];
+    const ep = getCurrentEpisode();
+    const sNum = season?.seasonNumber || (currentSeasonIndex + 1);
+    const epNum = ep?.episodeNumber || (currentEpisodeIndex + 1);
+    const subTitle = `${currentSeries?.title || 'Series'}.S${String(sNum).padStart(2, '0')}E${String(epNum).padStart(2, '0')}`;
+    if (!bar || !window.PhantomPlayer) return;
+    window.PhantomPlayer.bindToolbarControls({
+        containerEl: bar,
+        prefix: 'series',
+        qualities: activeStream?.qualities || [],
+        subtitles: currentEpisodeSubtitles,
+        title: subTitle,
+        controllerGetter: () => currentSeriesPlayerController,
+        onQualitySelected: (idx, opt) => {
+            if (activeStream) activeStream.activeQualityIndex = idx;
+            showToast(`🎬 Switched episode quality to ${opt.shortLabel}`);
+        },
+        onSubtitleSelected: (lang) => {
+            activeSeriesSubLang = lang;
+        },
+        onSubtitleDownloaded: (msg) => showToast(`💬 ${msg}`)
+    });
+}
+
 function renderSeriesFailoverBar() {
     const container = document.getElementById('seriesFailoverContainer');
     if (!container) return;
     const activeStream = (currentStreams && currentStreams[currentSeriesStreamIndex]) || (currentStreams && currentStreams[0]);
+    const extrasHtml = window.PhantomPlayer?.renderToolbarExtrasHtml?.({
+        qualities: activeStream?.qualities || [],
+        activeQualityIndex: activeStream?.activeQualityIndex || 0,
+        subtitles: currentEpisodeSubtitles,
+        activeSubLang: activeSeriesSubLang,
+        prefix: 'series'
+    }) || '';
     container.innerHTML = `
         <div class="stream-failover-bar" id="seriesFailoverBar">
             <div class="failover-status">
@@ -754,6 +828,7 @@ function renderSeriesFailoverBar() {
                 <span id="seriesFailoverText">${getSeriesStreamStatusText(activeStream)}</span>
             </div>
             <div class="failover-actions">
+                ${extrasHtml}
                 <button type="button" class="btn-player-quick-dl" id="btnSeriesPlayerQuickDl" onclick="triggerSeriesPlayerInstantDownload()" title="1-Click Direct Download Episode (Clean filename, zero ads)">
                     <span>⚡</span> <span>Download Video</span>
                 </button>
@@ -761,6 +836,7 @@ function renderSeriesFailoverBar() {
             </div>
         </div>
     `;
+    bindSeriesPlayerToolbar();
 }
 
 function updateSeriesFailoverStatus(message, isSwitching = false) {
@@ -845,7 +921,15 @@ function renderSeriesCurtain(episode, activeStream) {
     const backdrop = currentSeries?.banner || currentSeries?.poster || '';
     const serverLabel = activeStream ? activeStream.name : 'Server 1 (VIP Ultra HD)';
     const epTitle = episode ? (episode.title || `Episode ${currentEpisodeIndex + 1}`) : (currentSeries?.title || 'Series');
-    const epNumStr = episode ? `Season ${currentSeasonIndex + 1} • Episode ${episode.episodeNumber || currentEpisodeIndex + 1}` : `Season ${currentSeasonIndex + 1}`;
+    const seasonObj = getSeasons()[currentSeasonIndex];
+    const sNum = seasonObj?.seasonNumber || (currentSeasonIndex + 1);
+    const epNum = episode?.episodeNumber || (currentEpisodeIndex + 1);
+    const epNumStr = episode ? `Season ${sNum} • Episode ${epNum}` : `Season ${sNum}`;
+    const pKey = `series:${currentSeries?.id}:s${sNum}:e${epNum}`;
+    const saved = window.PhantomPlayer?.getSavedTime?.(pKey);
+    const resumeTag = (saved && saved.timeSec > 5)
+        ? `▶ RESUME FROM ${window.PhantomPlayer.formatClockTime(saved.timeSec)}`
+        : `▶ CLICK TO PLAY`;
     return `
         <div class="player-curtain" id="seriesPlayerCurtain" onclick="startSeriesPlayback()">
             <div class="curtain-backdrop" style="background-image: url('${escapeHTML(backdrop)}');"></div>
@@ -860,25 +944,64 @@ function renderSeriesCurtain(episode, activeStream) {
                     <span>•</span>
                     <span>⭐ ${escapeHTML(currentSeries?.rating || '8.5')}</span>
                 </div>
-                <div class="curtain-badge">▶ CLICK TO PLAY • ${escapeHTML(serverLabel)}</div>
+                <div class="curtain-badge">${resumeTag} • ${escapeHTML(serverLabel)}</div>
             </div>
         </div>
     `;
 }
 
+function mountSeriesStream(streamObj, episode, season) {
+    const player = document.getElementById('seriesPlayerBox');
+    currentSeriesPlayerController = null;
+    if (!player || !streamObj || !currentSeries) return;
+
+    const sNum = season?.seasonNumber || (currentSeasonIndex + 1);
+    const epNum = episode?.episodeNumber || (currentEpisodeIndex + 1);
+    const title = (episode?.title) ||
+        (season?.combined ? (season.title || 'Season') + ' — Combined' : currentSeries?.title);
+
+    if ((streamObj.isDirectNative || isDirectVideo(streamObj.url)) && window.PhantomPlayer) {
+        const opt = streamObj.qualities?.[streamObj.activeQualityIndex || 0];
+        const srcUrl = opt?.streamUrl || streamObj.url;
+        const seasons = getSeasons();
+        const episodes = season?.episodes || [];
+        const hasNextSameSeason = currentEpisodeIndex + 1 < episodes.length;
+        const nextSeasonIdx = hasNextSameSeason ? currentSeasonIndex : (currentSeasonIndex + 1 < seasons.length ? currentSeasonIndex + 1 : -1);
+        const nextEpIdx = hasNextSameSeason ? currentEpisodeIndex + 1 : 0;
+
+        currentSeriesPlayerController = window.PhantomPlayer.mountNativePlayer({
+            container: player,
+            sourceUrl: srcUrl,
+            poster: currentSeries?.banner || currentSeries?.poster || '',
+            title: `${currentSeries.title} S${String(sNum).padStart(2, '0')}E${String(epNum).padStart(2, '0')}`,
+            progressKey: `series:${currentSeries.id}:s${sNum}:e${epNum}`,
+            progressMeta: { type: 'series', id: currentSeries.id, season: sNum, episode: epNum },
+            autoplay: true,
+            onCodecFallback: () => {
+                showToast('⚠️ Switching to backup HD episode server...', 'info');
+                autoFailoverSeriesNext('auto');
+            },
+            onEnded: () => {
+                if (nextSeasonIdx >= 0 && seasons[nextSeasonIdx]?.episodes?.[nextEpIdx]) {
+                    showToast('⏭️ Episode finished — playing next episode...');
+                    setTimeout(() => {
+                        if (isSeriesPlaying) playNextEpisode(nextSeasonIdx, nextEpIdx);
+                    }, 2000);
+                }
+            }
+        });
+        if (currentSeriesPlayerController && currentEpisodeSubtitles.length && activeSeriesSubLang) {
+            const tr = currentEpisodeSubtitles.find((s) => s.lang === activeSeriesSubLang) || currentEpisodeSubtitles[0];
+            if (tr) currentSeriesPlayerController.attachSubtitleTrack(tr, true);
+        }
+    } else {
+        player.innerHTML = playerMarkup(streamObj.url || '', currentSeries?.banner || currentSeries?.poster || '', title);
+    }
+    renderSeriesFailoverBar();
+}
+
 function startSeriesPlayback() {
     isSeriesPlaying = true;
-    const episode = getCurrentEpisode();
-    const season = getSeasons()[currentSeasonIndex];
-    const activeStream = currentStreams[currentSeriesStreamIndex] || currentStreams[0];
-    const player = document.getElementById('seriesPlayerBox');
-    if (player && activeStream) {
-        const title = (episode?.title) ||
-            (season?.combined ? (season.title || 'Season') + ' — Combined' : currentSeries?.title);
-        player.innerHTML = playerMarkup(activeStream.url, currentSeries?.banner || currentSeries?.poster || '', title);
-        startSeriesFailoverWatchdog(activeStream.url, activeStream.name);
-        updateSeriesFailoverStatus(getSeriesStreamStatusText(activeStream), false);
-    }
     playEpisode(currentEpisodeIndex, true);
 }
 
@@ -1042,15 +1165,13 @@ function playEpisode(index, autoStart = false) {
     }
     const activeStream = currentStreams[currentSeriesStreamIndex] || currentStreams[0] || null;
     const player = document.getElementById('seriesPlayerBox');
+    currentSeriesPlayerController = null;
+    currentEpisodeSubtitles = [];
 
     if (autoStart) {
         isSeriesPlaying = true;
         if (player && activeStream) {
-            player.innerHTML = playerMarkup(
-                activeStream.url || '',
-                currentSeries?.banner || currentSeries?.poster || '',
-                episode ? (episode.title || currentSeries.title) : ((season?.title || 'Season') + ' — Full Stream')
-            );
+            mountSeriesStream(activeStream, episode, season);
             startSeriesFailoverWatchdog(activeStream.url, activeStream.name);
             updateSeriesFailoverStatus(getSeriesStreamStatusText(activeStream), false);
         }
@@ -1067,8 +1188,25 @@ function playEpisode(index, autoStart = false) {
     renderStreamButtons();
     renderEpisodeDownloads();
 
-    const sNum = currentSeasonIndex + 1;
+    const sNum = season?.seasonNumber || (currentSeasonIndex + 1);
     const epNum = episode ? (episode.episodeNumber || index + 1) : 1;
+
+    if (currentSeries?.imdb_id && window.PhantomPlayer) {
+        const expectedSeason = currentSeasonIndex;
+        const expectedEp = index;
+        window.PhantomPlayer.fetchSubtitles(currentSeries.imdb_id, sNum, epNum).then((subs) => {
+            if (!currentSeries || currentSeasonIndex !== expectedSeason || currentEpisodeIndex !== expectedEp || !subs?.length) return;
+            currentEpisodeSubtitles = subs;
+            if (!subs.some((s) => s.lang === activeSeriesSubLang)) {
+                activeSeriesSubLang = subs[0].lang;
+            }
+            renderSeriesFailoverBar();
+            if (currentSeriesPlayerController && activeSeriesSubLang) {
+                const tr = subs.find((s) => s.lang === activeSeriesSubLang);
+                if (tr) currentSeriesPlayerController.attachSubtitleTrack(tr, true);
+            }
+        });
+    }
 
     if (autoStart) {
         markEpisodeWatched(currentSeries.id, sNum, epNum);
@@ -1142,14 +1280,8 @@ function switchSeriesStream(index, isFailover = false) {
 
     // Immediately start playing the selected server
     isSeriesPlaying = true;
-
-    const player = document.getElementById('seriesPlayerBox');
-    if (player) {
-        const title = (episode?.title) ||
-            (season?.combined ? (season.title || 'Season') + ' — Combined' : currentSeries.title);
-        player.innerHTML = playerMarkup(stream.url, currentSeries.banner || currentSeries.poster || '', title);
-        startSeriesFailoverWatchdog(stream.url, stream.name);
-    }
+    mountSeriesStream(stream, episode, season);
+    startSeriesFailoverWatchdog(stream.url, stream.name);
 
     document.querySelectorAll('#seriesStreamButtons .stream-server-btn').forEach((btn, i) => btn.classList.toggle('active', i === index));
     updateSeriesFailoverStatus(getSeriesStreamStatusText(stream), false);

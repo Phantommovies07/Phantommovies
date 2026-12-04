@@ -149,7 +149,7 @@ function escapeHTML(value) {
 }
 
 function isDirectVideo(url) {
-    return /\.(mp4|webm|ogg|mkv)(\?|#|$)|alcyone\.so|r2\.dev/i.test(url || '');
+    return /\.(mp4|webm|ogg|mkv)(\?|#|$)|alcyone\.so|r2\.dev|\/api\/d[1l]\b/i.test(url || '');
 }
 
 function getYouTubeEmbed(url) {
@@ -178,6 +178,9 @@ function getYouTubeEmbed(url) {
 let currentMovie = null;
 let currentStreams = [];
 let liveMirrorsConfig = null;
+let currentPlayerController = null;
+let currentSubtitles = [];
+let activeMovieSubLang = 'eng';
 
 function playerMarkup(movie, streamUrl) {
     const streamLink = streamUrl || movie.streamLink || '';
@@ -208,9 +211,12 @@ function playerMarkup(movie, streamUrl) {
 
 // Streamlined, verified stream server providers (high availability & fast CDN playback)
 const SERVER_LABELS = [
-    "Server 1 (VIP Ultra HD)",
-    "Server 2 (High Speed HD)",
-    "Server 3 (Backup Server)"
+    "Server 1 (Phantom Direct HD — Zero Ads)",
+    "Server 1 (KM Cloud Native Fast VIP)",
+    "Server 1 (Multi-Audio VIP Hindi)",
+    "Server 2 (VIP Ultra HD)",
+    "Server 3 (High Speed HD)",
+    "Server 4 (Backup Server)"
 ];
 
 let DEFAULT_STREAM_PROVIDERS = [
@@ -269,7 +275,7 @@ async function applyLiveMirrors(data) {
 function isAllowedStreamUrl(url) {
     if (!url) return false;
     // Check against standard verified domains and any live dynamic domains loaded from mirrors.json
-    return /playdrive\.vip|kmphotos\.cv|kmcloud\.lol|alcyone\.so|r2\.dev|cinesrc\.st|autoembed\.co|autoembed\.cc|vidlink\.pro|vidlink\.online|2embed\.cc|allmovieland|1xcinema|\.(mp4|webm|m3u8|mkv)(\?|#|$)/i.test(url);
+    return /playdrive\.vip|kmphotos\.cv|kmcloud\.lol|alcyone\.so|r2\.dev|cinesrc\.st|autoembed\.co|autoembed\.cc|vidlink\.pro|vidlink\.online|2embed\.cc|allmovieland|1xcinema|\/api\/d[1l]\b|vercel\.app|onrender\.com|\.(mp4|webm|m3u8|mkv)(\?|#|$)/i.test(url);
 }
 
 function cleanServerLabel(name, index, url) {
@@ -301,6 +307,21 @@ function normalizeStreams(movie) {
     const tmdb = movie.tmdb_id || '';
 
     const streamMap = new Map();
+
+    // 0. MovieBox-style Unified Direct Stream (promote verified R2/FastDL/VCloud/Worker streams to Server 1)
+    const directBundle = window.PhantomPlayer?.extractDirectPlayableStreams?.(
+        normalizeDownloads(movie),
+        { title: movie.title, year: movie.year }
+    );
+    if (directBundle?.hasDirect && directBundle.defaultOption) {
+        streamMap.set('Server 1 (Phantom Direct HD — Zero Ads)', {
+            name: 'Server 1 (Phantom Direct HD — Zero Ads)',
+            url: directBundle.defaultOption.streamUrl,
+            isDirectNative: true,
+            qualities: directBundle.options,
+            activeQualityIndex: directBundle.defaultIndex
+        });
+    }
 
     // 1. First add any pre-existing custom streams that match our approved domains
     rawStreams.forEach((item) => {
@@ -366,6 +387,21 @@ function showToast(message, type = 'info') {
 function triggerPlayerInstantDownload() {
     if (!currentMovie) return;
     const activeStream = (currentStreams && currentStreams[currentStreamIndex]) || (currentStreams && currentStreams[0]) || {};
+    if (activeStream?.isDirectNative && activeStream.qualities?.length) {
+        const opt = activeStream.qualities[activeStream.activeQualityIndex || 0] || activeStream.qualities[0];
+        if (opt?.downloadHref) {
+            showToast(`⚡ Starting ${opt.shortLabel} direct download: ${opt.downloadName}`);
+            const a = document.createElement('a');
+            a.href = opt.downloadHref;
+            a.download = opt.downloadName;
+            a.rel = 'noopener noreferrer';
+            document.body.appendChild(a);
+            a.click();
+            setTimeout(() => a.remove(), 1000);
+            return;
+        }
+    }
+
     const streamUrl = activeStream.url || currentMovie.streamLink || '';
 
     // Standard sanitized clean filename stripping competitor branding
@@ -431,6 +467,13 @@ function triggerPlayerInstantDownload() {
 
 function renderFailoverBar() {
     const activeStream = (currentStreams && currentStreams[currentStreamIndex]) || (currentStreams && currentStreams[0]);
+    const extrasHtml = window.PhantomPlayer?.renderToolbarExtrasHtml?.({
+        qualities: activeStream?.qualities || [],
+        activeQualityIndex: activeStream?.activeQualityIndex || 0,
+        subtitles: currentSubtitles,
+        activeSubLang: activeMovieSubLang,
+        prefix: 'movie'
+    }) || '';
     return `
         <div class="stream-failover-bar" id="streamFailoverBar">
             <div class="failover-status">
@@ -438,6 +481,7 @@ function renderFailoverBar() {
                 <span id="failoverText">${getStreamStatusText(activeStream)}</span>
             </div>
             <div class="failover-actions">
+                ${extrasHtml}
                 <button type="button" class="btn-player-quick-dl" id="btnPlayerQuickDl" onclick="triggerPlayerInstantDownload()" title="1-Click Direct Download Video (Clean filename, zero ads)">
                     <span>⚡</span> <span>Download Video</span>
                 </button>
@@ -445,6 +489,40 @@ function renderFailoverBar() {
             </div>
         </div>
     `;
+}
+
+function refreshMovieFailoverBar() {
+    const existing = document.getElementById('streamFailoverBar');
+    if (existing) {
+        const tmp = document.createElement('div');
+        tmp.innerHTML = renderFailoverBar();
+        if (tmp.firstElementChild) {
+            existing.replaceWith(tmp.firstElementChild);
+        }
+    }
+    bindMoviePlayerToolbar();
+}
+
+function bindMoviePlayerToolbar() {
+    const bar = document.getElementById('streamFailoverBar');
+    const activeStream = (currentStreams && currentStreams[currentStreamIndex]) || (currentStreams && currentStreams[0]);
+    if (!bar || !window.PhantomPlayer) return;
+    window.PhantomPlayer.bindToolbarControls({
+        containerEl: bar,
+        prefix: 'movie',
+        qualities: activeStream?.qualities || [],
+        subtitles: currentSubtitles,
+        title: currentMovie?.title || 'Movie',
+        controllerGetter: () => currentPlayerController,
+        onQualitySelected: (idx, opt) => {
+            if (activeStream) activeStream.activeQualityIndex = idx;
+            showToast(`🎬 Switched quality to ${opt.shortLabel}`);
+        },
+        onSubtitleSelected: (lang) => {
+            activeMovieSubLang = lang;
+        },
+        onSubtitleDownloaded: (msg) => showToast(`💬 ${msg}`)
+    });
 }
 
 function updateFailoverStatus(message, isSwitching = false) {
@@ -541,6 +619,10 @@ function setWatchProgress(id, progress, meta = {}) {
 function renderMovieCurtain(movie, activeStream) {
     const backdrop = movie.banner || movie.poster || '';
     const serverLabel = activeStream ? activeStream.name : 'Server 1 (VIP Ultra HD)';
+    const saved = window.PhantomPlayer?.getSavedTime?.('movie:' + movie.id);
+    const resumeTag = (saved && saved.timeSec > 5)
+        ? `▶ RESUME FROM ${window.PhantomPlayer.formatClockTime(saved.timeSec)}`
+        : `▶ CLICK TO PLAY`;
     return `
         <div class="player-curtain" id="playerCurtain" onclick="startMoviePlayback()">
             <div class="curtain-backdrop" style="background-image: url('${escapeHTML(backdrop)}');"></div>
@@ -555,19 +637,52 @@ function renderMovieCurtain(movie, activeStream) {
                     <span>•</span>
                     <span>⭐ ${escapeHTML(movie.rating || '8.5')}</span>
                 </div>
-                <div class="curtain-badge">▶ CLICK TO PLAY • ${escapeHTML(serverLabel)}</div>
+                <div class="curtain-badge">${resumeTag} • ${escapeHTML(serverLabel)}</div>
             </div>
         </div>
     `;
 }
 
+function mountMovieStream(streamObj) {
+    const player = document.getElementById('playerBox');
+    currentPlayerController = null;
+    if (!player || !streamObj || !currentMovie) return;
+
+    if ((streamObj.isDirectNative || isDirectVideo(streamObj.url)) && window.PhantomPlayer) {
+        const opt = streamObj.qualities?.[streamObj.activeQualityIndex || 0];
+        const srcUrl = opt?.streamUrl || streamObj.url;
+        currentPlayerController = window.PhantomPlayer.mountNativePlayer({
+            container: player,
+            sourceUrl: srcUrl,
+            poster: currentMovie.banner || currentMovie.poster || '',
+            title: currentMovie.title,
+            progressKey: 'movie:' + currentMovie.id,
+            progressMeta: { type: 'movie', id: currentMovie.id },
+            autoplay: true,
+            onProgressTick: (timeSec, durSec) => {
+                if (durSec > 0) setWatchProgress(currentMovie.id, (timeSec / durSec) * 100, { title: currentMovie.title, type: 'movie' });
+            },
+            onCodecFallback: () => {
+                showToast('⚠️ Switching to backup HD stream server...', 'info');
+                autoFailoverNext('auto');
+            }
+        });
+        if (currentPlayerController && currentSubtitles.length && activeMovieSubLang) {
+            const tr = currentSubtitles.find((s) => s.lang === activeMovieSubLang) || currentSubtitles[0];
+            if (tr) currentPlayerController.attachSubtitleTrack(tr, true);
+        }
+    } else {
+        player.innerHTML = playerMarkup(currentMovie, streamObj.url);
+    }
+    refreshMovieFailoverBar();
+}
+
 function startMoviePlayback() {
     if (!currentMovie) return;
     isPlaybackStarted = true;
-    const player = document.getElementById('playerBox');
     const activeStream = currentStreams[currentStreamIndex] || currentStreams[0];
-    if (player && activeStream) {
-        player.innerHTML = playerMarkup(currentMovie, activeStream.url);
+    if (activeStream) {
+        mountMovieStream(activeStream);
         startFailoverWatchdog(activeStream.url, activeStream.name);
         updateFailoverStatus(getStreamStatusText(activeStream), false);
     }
@@ -627,11 +742,7 @@ function switchStream(index, isFailover = false) {
 
     // Immediately start playing the selected stream
     isPlaybackStarted = true;
-
-    const player = document.getElementById('playerBox');
-    if (player) {
-        player.innerHTML = playerMarkup(currentMovie, stream.url);
-    }
+    mountMovieStream(stream);
     startFailoverWatchdog(stream.url, stream.name);
     setWatchProgress(currentMovie.id, 35, { title: currentMovie.title, type: 'movie' });
 
@@ -929,6 +1040,9 @@ function renderMediaSpecs(movie) {
 function renderMovie(movie) {
     currentMovie = movie;
     currentStreams = normalizeStreams(movie);
+    currentPlayerController = null;
+    currentSubtitles = [];
+    activeMovieSubLang = 'eng';
     isPlaybackStarted = false;
 
     const vData = getMovieViewsData(movie.id, movie.views);
@@ -1008,6 +1122,21 @@ function renderMovie(movie) {
     });
 
     // Watchdog deferred until user clicks Play on the curtain (no autoplay)
+    bindMoviePlayerToolbar();
+    if (movie.imdb_id && window.PhantomPlayer) {
+        window.PhantomPlayer.fetchSubtitles(movie.imdb_id).then((subs) => {
+            if (!currentMovie || currentMovie.id !== movie.id || !subs?.length) return;
+            currentSubtitles = subs;
+            if (!subs.some((s) => s.lang === activeMovieSubLang)) {
+                activeMovieSubLang = subs[0].lang;
+            }
+            refreshMovieFailoverBar();
+            if (currentPlayerController && activeMovieSubLang) {
+                const tr = subs.find((s) => s.lang === activeMovieSubLang);
+                if (tr) currentPlayerController.attachSubtitleTrack(tr, true);
+            }
+        });
+    }
 
     trackMovieProgress(movie);
     updateWatchlistButtonState();
