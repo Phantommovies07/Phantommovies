@@ -7,10 +7,10 @@
     "autoDetectPath": "/api/d1"
   },
   "gatewayWorker": {
-    "enabled": false,
-    "url": "",
-    "healthUrl": "",
-    "note": "Optional non-Cloudflare relay URL (Vercel/Render) to enable 1-click stream & download for HubCloud/HubCDN/HubDrive."
+    "enabled": true,
+    "url": "https://phantom-gateway-resolve.onrender.com/dl",
+    "healthUrl": "https://phantom-gateway-resolve.onrender.com/health",
+    "note": "Non-Cloudflare Render relay enabling 1-click stream & download for HubCloud/HubCDN/HubDrive."
   },
   "scrapers": {
     "hdhub4u": {

@@ -150,7 +150,7 @@ function escapeHTML(value) {
 }
 
 function isDirectVideo(url) {
-    return /\.(mp4|webm|ogg|mkv)(\?|#|$)|alcyone\.so|r2\.dev|\/api\/d[1l]\b/i.test(url || '');
+    return /\.(mp4|webm|ogg|mkv)(\?|#|$)|alcyone\.so|r2\.dev|\/api\/d[1l]\b|onrender\.com\/dl\b/i.test(url || '');
 }
 
 function playerMarkup(url, poster = '', title = '') {

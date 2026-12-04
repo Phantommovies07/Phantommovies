@@ -89,7 +89,14 @@
                     }
                 }
             }
-            if (!activeGatewayWorkerUrl && gwCandidate && gwHealth) {
+            if (activeGatewayWorkerUrl && gwHealth) {
+                try {
+                    if (!sessionStorage.getItem('phantom_gw_warmed') && typeof fetch === 'function' && window.location?.protocol?.startsWith('http')) {
+                        sessionStorage.setItem('phantom_gw_warmed', '1');
+                        fetch(gwHealth).catch(() => {});
+                    }
+                } catch (_) {}
+            } else if (!activeGatewayWorkerUrl && gwCandidate && gwHealth) {
                 if (await _checkWorkerHealth(gwHealth)) {
                     activeGatewayWorkerUrl = gwCandidate;
                     try { sessionStorage.setItem('phantom_gateway_worker_url', activeGatewayWorkerUrl); } catch (_) {}
@@ -284,12 +291,22 @@
         return false;
     }
 
+    function isGatewayWorkerResolvableUrl(url) {
+        if (!url || typeof url !== 'string') return false;
+        const clean = url.trim().toLowerCase();
+        if (!isValidDownloadUrl(clean)) return false;
+        return clean.includes('hubcloud.') || clean.includes('hubcdn.') || clean.includes('hubdrive.');
+    }
+
     function selectWorkerForUrl(rawUrl) {
         if (!rawUrl || !isValidDownloadUrl(rawUrl)) return '';
         if (isWorkerResolvableUrl(rawUrl)) {
             return activeWorkerUrl || activeGatewayWorkerUrl || '';
         }
-        return activeGatewayWorkerUrl || '';
+        if (isGatewayWorkerResolvableUrl(rawUrl)) {
+            return activeGatewayWorkerUrl || '';
+        }
+        return '';
     }
 
     function buildDirectDownloadAction(rawUrl, cleanFn, options = {}) {
@@ -351,6 +368,7 @@
         isValidDownloadUrl: isValidDownloadUrl,
         isDirectMediaUrl: isDirectMediaUrl,
         isWorkerResolvableUrl: isWorkerResolvableUrl,
+        isGatewayWorkerResolvableUrl: isGatewayWorkerResolvableUrl,
         configureWorker: configureWorker,
         probeWorker: probeWorker,
         getActiveWorkerUrl: getActiveWorkerUrl,

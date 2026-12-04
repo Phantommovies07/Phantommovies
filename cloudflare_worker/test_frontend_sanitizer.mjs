@@ -115,6 +115,9 @@ assert.equal(a8.isDirect, true);
 assert.equal(a8.href, 'https://phantom-gateway.vercel.app/api/dl?url=https%3A%2F%2Fhubcloud.mov%2Fdrive%2Fabc&name=Panchayat.S04E01.1080p.mkv');
 let a9 = ps.buildDirectDownloadAction('https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/abc', 'Movie.2026.720p.mkv');
 assert.equal(a9.href.startsWith('/api/d1?'), true);
+let a10 = ps.buildDirectDownloadAction('https://one.kmcloud.lol/file/xyz', 'Movie.2026.1080p.mkv');
+assert.equal(a10.isWorker, false);
+assert.equal(a10.target, '_blank');
 
 // PhantomPlayer MovieBox helpers (stream extraction priority, SRT->VTT, resume time)
 const extracted = pp.extractDirectPlayableStreams([
