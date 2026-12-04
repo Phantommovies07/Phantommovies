@@ -101,13 +101,15 @@ def is_direct_media_url(url: str) -> bool:
     path = parsed.path
     if host.endswith('.r2.dev') or host.endswith('.r2.cloudflarestorage.com'):
         return True
+    if host == 'storage.googleapis.com' and len(path) > 5:
+        return True
     if host == 'video-downloads.googleusercontent.com':
         return True
     if host == 'cdn-files.alcyone.so':
         return True
     if ('pixeldrain.' in host) and '/api/file/' in path:
         return True
-    if re.search(r'\.(mkv|mp4|avi|webm|m4v|ts|zip|rar)$', path):
+    if re.search(r'\.(mkv|mp4|avi|webm|m4v|ts|zip|rar|7z)$', path):
         return True
     return False
 
@@ -227,7 +229,7 @@ def resolve_gateway_for_catalog(url: str, timeout: float = 6.0) -> Dict[str, Any
     # 1. Already direct permanent media?
     if is_direct_media_url(url):
         # Never store short-lived Amz-Expires signed URLs or ephemeral googleusercontent as permanent
-        is_expiring = ('x-amz-expires=' in lower) or ('video-downloads.googleusercontent.com' in lower)
+        is_expiring = ('x-amz-expires=' in lower) or ('video-downloads.googleusercontent.com' in lower) or ('storage.googleapis.com' in lower)
         ok, final_u, _ = probe_binary_stream(url, timeout=timeout)
         if ok:
             res.update({

@@ -124,6 +124,10 @@
             if (!rawUrl || !ps.isValidDownloadUrl(rawUrl)) continue;
 
             const quality = item.quality || item.label || 'HD';
+            const archiveHint = `${quality} ${item.filename || ''} ${item.server || ''} ${rawUrl}`.toLowerCase();
+            if (/\.(zip|rar|7z|tar)(\?|#|$)/i.test(rawUrl) || /\.(zip|rar|7z)\b|\b(season\s*pack|pack|batch)\b/i.test(archiveHint)) {
+                continue;
+            }
             const shortLabel = _shortQualityLabel(quality);
             if (seen.has(shortLabel)) continue;
 

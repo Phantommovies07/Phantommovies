@@ -11,7 +11,7 @@
 
     const DOMAIN_REGEX = /(?:^|[-_.\s])(?:www\.[a-zA-Z0-9\-]+\.[a-z]{2,}|[a-zA-Z0-9\-]+\.(?:com|org|net|lol|club|autos|pics|beer|cam|xyz|wiki|blog|vip))(?=[-_\.\s]|\.(?:mkv|mp4|avi|zip|rar)|$)/gi;
     const TELEGRAM_REGEX = /@\w+/g;
-    const EXT_REGEX = /\.(mkv|mp4|avi|webm|m4v|ts|zip|rar)$/i;
+    const EXT_REGEX = /\.(mkv|mp4|avi|webm|m4v|ts|zip|rar|7z)$/i;
 
     let activeWorkerUrl = '';
     let activeGatewayWorkerUrl = '';
@@ -196,7 +196,7 @@
         if (!url || typeof url !== 'string') return false;
         const lower = url.toLowerCase();
         // Download gateways with /embed?download= paths are NEVER streaming iframes
-        if (/fastdl\.|hubcloud\.|hubdrive\.|hubcdn\.|vcloud\.|vegadrive\.|magiclinks\.|\.r2\.dev|r2\.cloudflarestorage/.test(lower)) {
+        if (/fastdl\.|hubcloud\.|hubdrive\.|hubcdn\.|vcloud\.|vegadrive\.|magiclinks\.|\.r2\.dev|r2\.cloudflarestorage|storage\.googleapis\.com/.test(lower)) {
             return false;
         }
         return lower.includes('vidsrc') ||
@@ -273,10 +273,11 @@
         if (!url || typeof url !== 'string') return false;
         const clean = url.trim().toLowerCase();
         if (!isValidDownloadUrl(clean)) return false;
-        return /\.(mkv|mp4|avi|webm|m4v|ts|zip|rar)(\?|#|$)/i.test(clean) ||
+        return /\.(mkv|mp4|avi|webm|m4v|ts|zip|rar|7z)(\?|#|$)/i.test(clean) ||
                clean.includes('cdn-files.alcyone.so') ||
                clean.includes('.r2.dev') ||
                clean.includes('r2.cloudflarestorage.com') ||
+               clean.includes('storage.googleapis.com/') ||
                clean.includes('video-downloads.googleusercontent.com') ||
                clean.includes('/api/file/');
     }

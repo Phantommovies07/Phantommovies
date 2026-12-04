@@ -119,6 +119,7 @@
         clean.includes('.onrender.com') ||
         clean.includes('.r2.dev') ||
         clean.includes('r2.cloudflarestorage.com') ||
+        clean.includes('storage.googleapis.com') ||
         clean.includes('googleusercontent.com') ||
         clean.includes('alcyone.so') ||
         clean.includes('hubcdn') ||

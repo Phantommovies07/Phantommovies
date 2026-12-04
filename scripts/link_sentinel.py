@@ -90,6 +90,7 @@ HEADERS = {
 # Known permanently dead or rogue streaming/download domains to purge immediately
 DEAD_DOMAINS_BLACKLIST = [
     'player.autoembed.cc',
+    'vidsrc.pm',
     '1xcinema.net',
     'allmovieland',
     'netmirror',
@@ -119,9 +120,10 @@ VERIFIED_PROVIDERS = {
     ],
     'tv': [
         {'name': 'Server 1 (VIP Ultra HD)', 'template': 'https://cinesrc.st/embed/tv/{id}?s={s}&e={e}'},
-        {'name': 'Server 2 (High Speed HD)', 'template': 'https://vidsrc.pm/embed/tv?tmdb={tmdb}&season={s}&episode={e}'},
-        {'name': 'Server 3 (Backup Server)', 'template': 'https://autoembed.co/tv/imdb/{imdb}-{s}-{e}'},
-        {'name': 'Server 4 (Global Mirror)', 'template': 'https://www.2embed.cc/embedtv/{imdb}&s={s}&e={e}'}
+        {'name': 'Server 2 (High Speed HD)', 'template': 'https://vidlink.pro/tv/{tmdb}/{s}/{e}?primaryColor=0284c7&autoplay=false'},
+        {'name': 'Server 3 (VidSrc HD Mirror)', 'template': 'https://vidsrc.me/embed/tv?tmdb={id}&season={s}&episode={e}'},
+        {'name': 'Server 4 (Backup Server)', 'template': 'https://autoembed.co/tv/imdb/{imdb}-{s}-{e}'},
+        {'name': 'Server 5 (Global Mirror)', 'template': 'https://www.2embed.cc/embedtv/{imdb}&s={s}&e={e}'}
     ]
 }
 
@@ -210,8 +212,8 @@ def build_verified_movie_streams(imdb_id: str, tmdb_id: str, playdrive_url: str 
 
 def build_verified_tv_streams(imdb_id: str, tmdb_id: str, season: int = 1, episode: int = 1) -> List[Dict[str, str]]:
     """Builds clean, verified streaming servers for a TV series episode."""
-    imdb = (imdb_id or '').strip()
-    tmdb = (tmdb_id or '').strip()
+    imdb = str(imdb_id or '').strip()
+    tmdb = str(tmdb_id or '').strip()
     active_id = tmdb if tmdb else imdb
     active_imdb = imdb if imdb else tmdb
     s = season or 1
@@ -223,17 +225,24 @@ def build_verified_tv_streams(imdb_id: str, tmdb_id: str, season: int = 1, episo
             'name': 'Server 1 (VIP Ultra HD)',
             'url': f'https://cinesrc.st/embed/tv/{active_id}?s={s}&e={e}'
         })
+    if tmdb.isdigit():
         streams.append({
             'name': 'Server 2 (High Speed HD)',
-            'url': f'https://vidsrc.pm/embed/tv?tmdb={active_id}&season={s}&episode={e}'
+            'url': f'https://vidlink.pro/tv/{tmdb}/{s}/{e}?primaryColor=0284c7&autoplay=false'
+        })
+    if active_id:
+        param_key = 'tmdb' if tmdb.isdigit() else 'imdb'
+        streams.append({
+            'name': f'Server {len(streams) + 1} (VidSrc HD Mirror)',
+            'url': f'https://vidsrc.me/embed/tv?{param_key}={active_id}&season={s}&episode={e}'
         })
     if active_imdb:
         streams.append({
-            'name': 'Server 3 (Backup Server)',
+            'name': f'Server {len(streams) + 1} (Backup Server)',
             'url': f'https://autoembed.co/tv/imdb/{active_imdb}-{s}-{e}'
         })
         streams.append({
-            'name': 'Server 4 (Global Mirror)',
+            'name': f'Server {len(streams) + 1} (Global Mirror)',
             'url': f'https://www.2embed.cc/embedtv/{active_imdb}&s={s}&e={e}'
         })
 
@@ -333,8 +342,15 @@ class LinkSentinel:
                 seasons = item.get('seasons') or []
                 series_stream_needs_repair = False
 
-                # Ensure top-level streamLink exists for fallback
-                if not item.get('streamLink') or any(d in item.get('streamLink', '').lower() for d in DEAD_DOMAINS_BLACKLIST):
+                # Ensure top-level streamLink and streams array exist cleanly
+                top_streams = item.get('streams') or []
+                if (
+                    not item.get('streamLink')
+                    or any(d in item.get('streamLink', '').lower() for d in DEAD_DOMAINS_BLACKLIST)
+                    or not top_streams
+                    or any(any(d in st.get('url', '').lower() for d in DEAD_DOMAINS_BLACKLIST) for st in top_streams)
+                    or any('vidlink.pro/tv/tt' in st.get('url', '').lower() for st in top_streams)
+                ):
                     s1_streams = build_verified_tv_streams(imdb_id, tmdb_id, season=1, episode=1)
                     if s1_streams:
                         item['streamLink'] = s1_streams[0]['url']
@@ -349,22 +365,34 @@ class LinkSentinel:
                     season_streams = season.get('streams') or []
 
                     # Check season-level streams
-                    if not season_streams or any(any(d in st.get('url', '').lower() for d in DEAD_DOMAINS_BLACKLIST) for st in season_streams):
-                        season['streams'] = build_verified_tv_streams(imdb_id, tmdb_id, season=s_num, episode=1)
-                        item_modified = True
-                        catalog_modified = True
-                        self.stats['streams_healed'] += 1
+                    if (
+                        not season_streams
+                        or any(any(d in st.get('url', '').lower() for d in DEAD_DOMAINS_BLACKLIST) for st in season_streams)
+                        or any('vidlink.pro/tv/tt' in st.get('url', '').lower() for st in season_streams)
+                    ):
+                        new_s_streams = build_verified_tv_streams(imdb_id, tmdb_id, season=s_num, episode=1)
+                        if new_s_streams:
+                            season['streams'] = new_s_streams
+                            item_modified = True
+                            catalog_modified = True
+                            self.stats['streams_healed'] += 1
 
                     # Check individual episode streams
                     for ep in season.get('episodes', []):
                         e_num = ep.get('episodeNumber', 1)
                         ep_streams = ep.get('streams') or []
-                        if not ep_streams or any(any(d in st.get('url', '').lower() for d in DEAD_DOMAINS_BLACKLIST) for st in ep_streams):
-                            ep['streams'] = build_verified_tv_streams(imdb_id, tmdb_id, season=s_num, episode=e_num)
-                            ep['streamLink'] = ep['streams'][0]['url']
-                            item_modified = True
-                            catalog_modified = True
-                            self.stats['streams_healed'] += 1
+                        if (
+                            not ep_streams
+                            or any(any(d in st.get('url', '').lower() for d in DEAD_DOMAINS_BLACKLIST) for st in ep_streams)
+                            or any('vidlink.pro/tv/tt' in st.get('url', '').lower() for st in ep_streams)
+                        ):
+                            new_ep_streams = build_verified_tv_streams(imdb_id, tmdb_id, season=s_num, episode=e_num)
+                            if new_ep_streams:
+                                ep['streams'] = new_ep_streams
+                                ep['streamLink'] = new_ep_streams[0]['url']
+                                item_modified = True
+                                catalog_modified = True
+                                self.stats['streams_healed'] += 1
 
                 self.stats['streams_checked'] += 1
 

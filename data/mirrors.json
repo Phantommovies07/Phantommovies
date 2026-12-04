@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T21:00:00.000000+00:00",
+  "updatedAt": "2026-12-04T10:30:00.000000+00:00",
   "downloadWorker": {
     "enabled": false,
     "url": "/api/d1",
@@ -85,7 +85,7 @@
       },
       {
         "id": "cinesrc",
-        "name": "Server 1 (VIP Ultra HD)",
+        "name": "Server 2 (VIP Ultra HD)",
         "domains": [
           "https://cinesrc.st"
         ],
@@ -93,16 +93,25 @@
         "tvTemplate": "/embed/tv/{id}?s={s}&e={e}"
       },
       {
-        "id": "vidsrc_tv",
-        "name": "Server 2 (High Speed HD)",
+        "id": "vidlink",
+        "name": "Server 3 (High Speed HD)",
         "domains": [
-          "https://vidsrc.pm"
+          "https://vidlink.pro"
         ],
-        "tvTemplate": "/embed/tv?tmdb={tmdb}&season={s}&episode={e}"
+        "movieTemplate": "/movie/{imdb}?primaryColor=0284c7&autoplay=false",
+        "tvTemplate": "/tv/{tmdb}/{s}/{e}?primaryColor=0284c7&autoplay=false"
+      },
+      {
+        "id": "vidsrc_tv",
+        "name": "Server 4 (VidSrc HD Mirror)",
+        "domains": [
+          "https://vidsrc.me"
+        ],
+        "tvTemplate": "/embed/tv?tmdb={id}&season={s}&episode={e}"
       },
       {
         "id": "autoembed",
-        "name": "Server 3 (Backup Server)",
+        "name": "Server 5 (Backup Server)",
         "domains": [
           "https://autoembed.co"
         ],
@@ -111,19 +120,12 @@
       },
       {
         "id": "2embed",
-        "name": "Server 4 (Global Mirror)",
+        "name": "Server 6 (Global Mirror)",
         "domains": [
           "https://www.2embed.cc"
         ],
+        "movieTemplate": "/embed/{imdb}",
         "tvTemplate": "/embedtv/{imdb}&s={s}&e={e}"
-      },
-      {
-        "id": "vidlink",
-        "name": "Server 1 (VIP Ultra HD)",
-        "domains": [
-          "https://vidlink.pro"
-        ],
-        "movieTemplate": "/movie/{imdb}?primaryColor=0284c7&autoplay=false"
       }
     ]
   }

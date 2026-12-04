@@ -19,12 +19,13 @@ const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
 
 const BRAND_REGEX = /[-_.\s]*(\[[^\]]*(?:KatDrama|KatmovieHD|KatMovie|VegaMovies|VegaMoviez|KMMOVIES|HDHub4u|HDHub|MoviesMod|BollyFlix|Bolly4u|Rogmovies|Dotmovies|HubCloud|SkymoviesHD|SkyMovies|UHDMovies|Olamovies|MkvCinemas|SSRMovies|123MKV|SDMoviesPoint|DownloadHub|TamilRockers|TamilBlasters|MovieRulz|9xmovies|Filmyzilla|ExtraMovies|AllMoviesHub|Cinevood|Worldfree4u|Movies4u|Khatrimaza|Desiremovies)[^\]]*\]|\([^\)]*(?:KatDrama|KatmovieHD|KatMovie|VegaMovies|VegaMoviez|KMMOVIES|HDHub4u|HDHub|MoviesMod|BollyFlix|Bolly4u|Rogmovies|Dotmovies|HubCloud|SkymoviesHD|SkyMovies|UHDMovies|Olamovies|MkvCinemas|SSRMovies|123MKV|SDMoviesPoint|DownloadHub|TamilRockers|TamilBlasters|MovieRulz|9xmovies|Filmyzilla|ExtraMovies|AllMoviesHub|Cinevood|Worldfree4u|Movies4u|Khatrimaza|Desiremovies)[^\)]*\)|(?:KatDrama|KatmovieHD|KatMovie|VegaMovies(?:\.to|\.is|\.tv)?|VegaMoviez(?:\.tv|\.is)?|KMMOVIES(?:\.COM|\.VIP)?|HDHub4u(?:\.Tv|\.ms|\.one|\.Ag)?|HDHub|MoviesMod(?:\.org)?|BollyFlix(?:\.org)?|Bolly4u(?:\.org)?|Rogmovies(?:\.autos)?|Dotmovies(?:\.today)?|SkymoviesHD|SkyMovies|UHDMovies|Olamovies|MkvCinemas|SSRMovies|123MKV|SDMoviesPoint|DownloadHub|TamilRockers|TamilBlasters|MovieRulz|HubCloud|9xmovies|Filmyzilla|ExtraMovies|AllMoviesHub|Cinevood|Worldfree4u|Movies4u|Khatrimaza|Desiremovies))(?=[-_\.\s]|\.(?:mkv|mp4|avi|zip|rar)|$)/gi;
 const DOMAIN_IN_NAME_REGEX = /(?:^|[-_.\s])(?:www\.[a-zA-Z0-9\-]+\.[a-z]{2,}|[a-zA-Z0-9\-]+\.(?:com|org|net|lol|club|autos|pics|beer|cam|xyz|wiki|blog|vip))(?=[-_\.\s]|\.(?:mkv|mp4|avi|zip|rar)|$)/gi;
-const EXT_REGEX = /\.(mkv|mp4|avi|webm|m4v|ts|zip|rar)$/i;
+const EXT_REGEX = /\.(mkv|mp4|avi|webm|m4v|ts|zip|rar|7z)$/i;
 
 // Exact/suffix hostname allowlist to prevent SSRF or open-proxy abuse
 const ALLOWED_HOST_SUFFIXES = [
   'r2.dev',
   'r2.cloudflarestorage.com',
+  'storage.googleapis.com',
   'video-downloads.googleusercontent.com',
   'googleusercontent.com',
   'cdn-files.alcyone.so',
@@ -133,10 +134,30 @@ export function isDirectMediaCandidate(rawUrl) {
 
   if (host === 'cdn-files.alcyone.so') return true;
   if (host === 'video-downloads.googleusercontent.com') return true;
+  if (host === 'storage.googleapis.com' && path.length > 5) return true;
   if (host.endsWith('.r2.dev') || host.endsWith('.r2.cloudflarestorage.com')) return true;
   if (/^pixeldrain\.(dev|com)$/.test(host) && path.startsWith('/api/file/')) return true;
-  if (/\.(mkv|mp4|avi|webm|m4v|ts|zip|rar)$/i.test(path)) return true;
+  if (/\.(mkv|mp4|avi|webm|m4v|ts|zip|rar|7z)$/i.test(path)) return true;
   return false;
+}
+
+export function detectArchiveExtension(contentType = '', disposition = '', resolvedUrl = '') {
+  const ct = String(contentType || '').toLowerCase();
+  const disp = String(disposition || '').toLowerCase();
+  const ref = String(resolvedUrl || '').toLowerCase();
+  if (ct.includes('zip') || /\.zip(?:["';\s]|$)/.test(disp) || /\.zip(\?|#|$)/.test(ref)) return '.zip';
+  if (ct.includes('rar') || /\.rar(?:["';\s]|$)/.test(disp) || /\.rar(\?|#|$)/.test(ref)) return '.rar';
+  if (ct.includes('7z') || /\.7z(?:["';\s]|$)/.test(disp) || /\.7z(\?|#|$)/.test(ref)) return '.7z';
+  return '';
+}
+
+function applyArchiveExtension(filename, archiveExt) {
+  if (!archiveExt) return filename;
+  const clean = String(filename || 'PhantomMovies.Download.mkv');
+  if (EXT_REGEX.test(clean)) {
+    return clean.replace(EXT_REGEX, archiveExt);
+  }
+  return `${clean}${archiveExt}`;
 }
 
 function decodeBase64Safe(str) {
@@ -234,7 +255,7 @@ function unwrapDirectParamUrl(rawUrl) {
   return rawUrl;
 }
 
-export async function resolveFinalMediaUrl(startUrl, depth = 0, visited = new Set(), referer = '') {
+export async function resolveFinalMediaUrl(startUrl, depth = 0, visited = new Set(), referer = '', tracker = null) {
   if (!startUrl || depth > 7) throw new Error('Resolution depth exceeded');
   let url = unwrapDirectParamUrl(startUrl.trim());
   if (!isAllowedTargetUrl(url)) throw new Error('Blocked or unsupported host');
@@ -247,6 +268,9 @@ export async function resolveFinalMediaUrl(startUrl, depth = 0, visited = new Se
 
   const u = new URL(url);
   const host = u.hostname.toLowerCase();
+  if (tracker && /^(?:[a-z0-9-]+\.)*(?:hubcloud|hubdrive|hubcdn|vcloud|fastdl|vegadrive|nexdrive)\./i.test(host) && !host.startsWith('gpdl') && !host.startsWith('pixel.')) {
+    tracker.lastGatewayUrl = url;
+  }
 
   // Pixeldrain view page -> API direct download endpoint
   if (/^pixeldrain\.(dev|com)$/.test(host) && u.pathname.startsWith('/u/')) {
@@ -275,7 +299,7 @@ export async function resolveFinalMediaUrl(startUrl, depth = 0, visited = new Se
           const r = await fetch(c, { headers: { 'User-Agent': UA, 'Referer': finalUrl }, redirect: 'manual' });
           const loc = r.headers.get('location');
           if (loc && isAllowedTargetUrl(loc)) {
-            return await resolveFinalMediaUrl(loc, depth + 1, visited, finalUrl);
+            return await resolveFinalMediaUrl(loc, depth + 1, visited, finalUrl, tracker);
           }
         } catch {}
       }
@@ -287,7 +311,7 @@ export async function resolveFinalMediaUrl(startUrl, depth = 0, visited = new Se
     const { finalUrl, text } = await fetchHtml(url, referer || 'https://gamerxyt.com/');
     const unwrapped = unwrapDirectParamUrl(finalUrl);
     if (unwrapped !== finalUrl && isAllowedTargetUrl(unwrapped)) return unwrapped;
-    const directMatches = text.match(/https?:\/\/video-downloads\.googleusercontent\.com\/[^\s"'<>\\]+/i);
+    const directMatches = text.match(/https?:\/\/(?:video-downloads\.googleusercontent\.com|storage\.googleapis\.com)\/[^\s"'<>\\]+/i);
     if (directMatches) return directMatches[0];
   }
 
@@ -295,7 +319,7 @@ export async function resolveFinalMediaUrl(startUrl, depth = 0, visited = new Se
   const { status, finalUrl, contentType, text } = await fetchHtml(url, referer);
   const unwrappedFinal = unwrapDirectParamUrl(finalUrl);
   if (unwrappedFinal !== finalUrl && isAllowedTargetUrl(unwrappedFinal)) {
-    return await resolveFinalMediaUrl(unwrappedFinal, depth + 1, visited, finalUrl);
+    return await resolveFinalMediaUrl(unwrappedFinal, depth + 1, visited, finalUrl, tracker);
   }
 
   if (status >= 400) {
@@ -316,7 +340,7 @@ export async function resolveFinalMediaUrl(startUrl, depth = 0, visited = new Se
     const nextUrl = unwrapDirectParamUrl(reurlMatch[1]);
     if (isAllowedTargetUrl(nextUrl)) {
       if (isDirectMediaCandidate(nextUrl)) return nextUrl;
-      return await resolveFinalMediaUrl(nextUrl, depth + 1, visited, finalUrl);
+      return await resolveFinalMediaUrl(nextUrl, depth + 1, visited, finalUrl, tracker);
     }
   }
 
@@ -326,17 +350,17 @@ export async function resolveFinalMediaUrl(startUrl, depth = 0, visited = new Se
     const decodedOnce = decodeBase64Safe(doubleB64[1]);
     const decodedTwice = decodeBase64Safe(decodedOnce);
     if (decodedTwice.startsWith('http') && isAllowedTargetUrl(decodedTwice)) {
-      return await resolveFinalMediaUrl(decodedTwice, depth + 1, visited, finalUrl);
+      return await resolveFinalMediaUrl(decodedTwice, depth + 1, visited, finalUrl, tracker);
     }
   }
 
   // 3) Single var url = 'https://gamerxyt.com/...' (HubCloud)
   const varUrlMatch = text.match(/var\s+url\s*=\s*['"](https?:\/\/[^'"]+)['"]/i);
   if (varUrlMatch && varUrlMatch[1] && varUrlMatch[1] !== finalUrl && isAllowedTargetUrl(varUrlMatch[1])) {
-    return await resolveFinalMediaUrl(varUrlMatch[1], depth + 1, visited, finalUrl);
+    return await resolveFinalMediaUrl(varUrlMatch[1], depth + 1, visited, finalUrl, tracker);
   }
 
-  // 4) Collect button links and prioritize permanent R2 / FSL / Googleusercontent / HubCloud
+  // 4) Collect button links and prioritize permanent R2 / Google Storage / FSL / Googleusercontent / HubCloud
   const links = extractHrefCandidates(text, finalUrl);
   const scored = [];
   for (const { href, label } of links) {
@@ -351,10 +375,11 @@ export async function resolveFinalMediaUrl(startUrl, depth = 0, visited = new Se
     let score = 0;
     if (hLow.includes('.r2.dev/') && !hLow.includes('kmphotos')) score = 100;
     else if (hLow.includes('r2.cloudflarestorage.com')) score = 95;
+    else if (hLow.includes('storage.googleapis.com/')) score = 93;
     else if (hLow.includes('video-downloads.googleusercontent.com')) score = 92;
     else if (hLow.includes('cdn-files.alcyone.so')) score = 90;
     else if (hLow.includes('gamerxyt.com/hubcloud.php')) score = 88;
-    else if (lLow.includes('fsl')) score = 85;
+    else if (lLow.includes('fsl') || lLow.includes('zipdisk')) score = 85;
     else if (hLow.includes('gpdl') && hLow.includes('hubcloud')) score = 80;
     else if (lLow.includes('10gbps') || lLow.includes('direct download') || lLow.includes('generate direct')) score = 75;
     else if (hLow.includes('hubcloud.') || lLow.includes('hubcloud')) score = 70;
@@ -378,7 +403,7 @@ export async function resolveFinalMediaUrl(startUrl, depth = 0, visited = new Se
         if (check.ok) return check.url;
         continue;
       }
-      const resolved = await resolveFinalMediaUrl(nextHref, depth + 1, visited, finalUrl);
+      const resolved = await resolveFinalMediaUrl(nextHref, depth + 1, visited, finalUrl, tracker);
       if (resolved) {
         if (isDirectMediaCandidate(resolved)) {
           const check = await probeBinaryUrl(resolved, finalUrl);
@@ -393,7 +418,7 @@ export async function resolveFinalMediaUrl(startUrl, depth = 0, visited = new Se
   }
 
   // Fallback check: embedded direct URL inside script text
-  const rawDirect = text.match(/https?:\/\/(?:pub-[a-z0-9]+\.r2\.dev|video-downloads\.googleusercontent\.com|cdn-files\.alcyone\.so)\/[^\s"'<>\\]+/gi);
+  const rawDirect = text.match(/https?:\/\/(?:pub-[a-z0-9]+\.r2\.dev|[a-z0-9.-]+\.r2\.cloudflarestorage\.com|storage\.googleapis\.com|video-downloads\.googleusercontent\.com|cdn-files\.alcyone\.so)\/[^\s"'<>\\]+/gi);
   if (rawDirect) {
     for (const candidate of rawDirect) {
       if (isAllowedTargetUrl(candidate)) {
@@ -525,8 +550,12 @@ export async function handleRequest(request) {
   const dispParam = (reqUrl.searchParams.get('disposition') || '').toLowerCase();
   const isInlinePlay = dispParam === 'inline' || mode === 'play';
 
+  const tracker = { lastGatewayUrl: '' };
+  const rangeHdr = request.headers.get('range');
+  const strictMode = reqUrl.searchParams.has('strict');
+
   try {
-    const resolvedUrl = await resolveFinalMediaUrl(rawTarget);
+    const resolvedUrl = await resolveFinalMediaUrl(rawTarget, 0, new Set(), '', tracker);
     const urlDerivedName = (() => {
       try {
         const u = new URL(resolvedUrl);
@@ -539,10 +568,12 @@ export async function handleRequest(request) {
 
     if (mode === 'json') {
       const probe = await probeBinaryUrl(resolvedUrl);
+      const archiveExt = detectArchiveExtension(probe.contentType, probe.disposition, resolvedUrl);
+      const jsonFilename = applyArchiveExtension(cleanName, archiveExt);
       return jsonResponse({
         ok: true,
         resolvedUrl,
-        filename: cleanName,
+        filename: jsonFilename,
         verifiedBinary: probe.ok,
         contentType: probe.contentType || '',
         contentLength: probe.contentLength || ''
@@ -555,16 +586,20 @@ export async function handleRequest(request) {
 
     // Stream mode: zero-copy pass-through with Range forwarding & clean Content-Disposition
     const forwardHeaders = { 'User-Agent': UA, 'Accept': '*/*' };
-    const rangeHdr = request.headers.get('range');
     const ifRangeHdr = request.headers.get('if-range');
     if (rangeHdr) forwardHeaders['Range'] = rangeHdr;
     if (ifRangeHdr) forwardHeaders['If-Range'] = ifRangeHdr;
 
     const upstream = await fetchMediaStreamWithRedirects(resolvedUrl, forwardHeaders);
     const upType = (upstream.headers.get('content-type') || '').toLowerCase();
+    const upDisp = upstream.headers.get('content-disposition') || '';
 
     // Never serve an upstream HTML page disguised as a video download
     if (!upstream.ok || upType.includes('text/html')) {
+      const fallbackTarget = (tracker.lastGatewayUrl && isAllowedTargetUrl(tracker.lastGatewayUrl)) ? tracker.lastGatewayUrl : rawTarget;
+      if (mode === 'stream' && !isInlinePlay && !rangeHdr && !strictMode && isAllowedTargetUrl(fallbackTarget)) {
+        return Response.redirect(fallbackTarget, 302);
+      }
       return jsonResponse({
         ok: false,
         error: `Upstream media stream unavailable (status ${upstream.status})`,
@@ -572,14 +607,25 @@ export async function handleRequest(request) {
       }, 502);
     }
 
+    const archiveExt = detectArchiveExtension(upType, upDisp, resolvedUrl);
+    // Reject archives (.zip/.rar/.7z) on inline <video> playback so player triggers backup server cleanly
+    if (archiveExt && isInlinePlay) {
+      return jsonResponse({
+        ok: false,
+        error: `Archive package (${archiveExt}) cannot be played inline; use Download instead`,
+        resolvedUrl
+      }, 502);
+    }
+
+    const finalFilename = isInlinePlay ? cleanName : applyArchiveExtension(cleanName, archiveExt);
     const dispositionType = isInlinePlay ? 'inline' : 'attachment';
     const outContentType = isInlinePlay
-      ? inferInlineMime(upType, cleanName, resolvedUrl)
+      ? inferInlineMime(upType, finalFilename, resolvedUrl)
       : (upType || 'application/octet-stream');
 
     const outHeaders = new Headers(corsHeaders({
       'Content-Type': outContentType,
-      'Content-Disposition': `${dispositionType}; filename="${cleanName}"; filename*=UTF-8''${encodeURIComponent(cleanName)}`,
+      'Content-Disposition': `${dispositionType}; filename="${finalFilename}"; filename*=UTF-8''${encodeURIComponent(finalFilename)}`,
       'Accept-Ranges': upstream.headers.get('accept-ranges') || 'bytes',
       'Cache-Control': 'private, max-age=300'
     }));
@@ -594,6 +640,10 @@ export async function handleRequest(request) {
       headers: outHeaders
     });
   } catch (err) {
+    const fallbackTarget = (tracker.lastGatewayUrl && isAllowedTargetUrl(tracker.lastGatewayUrl)) ? tracker.lastGatewayUrl : rawTarget;
+    if (mode === 'stream' && !isInlinePlay && !rangeHdr && !strictMode && isAllowedTargetUrl(fallbackTarget)) {
+      return Response.redirect(fallbackTarget, 302);
+    }
     return jsonResponse({
       ok: false,
       error: err?.message || 'Failed to resolve final download link'

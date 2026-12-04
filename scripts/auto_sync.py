@@ -94,34 +94,34 @@ def generate_stream_servers(imdb_id: str, tmdb_id: str = "", playdrive_url: str 
     return primary_url, servers
 
 def generate_tv_stream_servers(imdb_id: str, tmdb_id: str = "", season: int = 1, episode: int = 1) -> List[Dict]:
-    """Generates verified TV/web series streaming embed links (CineSrc, VidSrc PM & AutoEmbed)."""
+    """Generates verified TV/web series streaming embed links (CineSrc, VidLink, VidSrc.me, AutoEmbed & 2Embed)."""
     s = season or 1
     e = episode or 1
     servers = []
-    t_id = (tmdb_id or imdb_id or "").strip()
-    t_imdb = (imdb_id or tmdb_id or "").strip()
+    t_tmdb = str(tmdb_id or "").strip()
+    t_imdb = str(imdb_id or "").strip()
+    t_id = t_tmdb or t_imdb
 
     # Server 1: CineSrc (High Speed & Indian/Asian series CDN)
     if t_id:
         servers.append({"name": "Server 1 (VIP Ultra HD)", "url": f"https://cinesrc.st/embed/tv/{t_id}?s={s}&e={e}"})
-    elif t_imdb:
-        servers.append({"name": "Server 1 (VIP Ultra HD)", "url": f"https://cinesrc.st/embed/tv/{t_imdb}?s={s}&e={e}"})
 
-    # Server 2: VidSrc PM (Dedicated TV/Web Series & Multi-Audio CDN)
+    # Server 2: VidLink Pro (Requires numeric TMDB ID)
+    if t_tmdb.isdigit():
+        servers.append({"name": "Server 2 (High Speed HD)", "url": f"https://vidlink.pro/tv/{t_tmdb}/{s}/{e}?primaryColor=0284c7&autoplay=false"})
+
+    # Server 3: VidSrc.me (Supports both numeric TMDB & IMDb IDs, replaces retired vidsrc.pm)
     if t_id:
-        servers.append({"name": "Server 2 (High Speed HD)", "url": f"https://vidsrc.pm/embed/tv?tmdb={t_id}&season={s}&episode={e}"})
-    elif t_imdb:
-        servers.append({"name": "Server 2 (High Speed HD)", "url": f"https://vidsrc.pm/embed/tv?tmdb={t_imdb}&season={s}&episode={e}"})
+        param_key = "tmdb" if t_tmdb.isdigit() else "imdb"
+        servers.append({"name": f"Server {len(servers) + 1} (VidSrc HD Mirror)", "url": f"https://vidsrc.me/embed/tv?{param_key}={t_id}&season={s}&episode={e}"})
 
-    # Server 3: AutoEmbed
+    # Server 4: AutoEmbed
     if t_imdb:
-        servers.append({"name": "Server 3 (Backup Server)", "url": f"https://autoembed.co/tv/imdb/{t_imdb}-{s}-{e}"})
-    elif t_id:
-        servers.append({"name": "Server 3 (Backup Server)", "url": f"https://autoembed.co/tv/imdb/{t_id}-{s}-{e}"})
+        servers.append({"name": f"Server {len(servers) + 1} (Backup Server)", "url": f"https://autoembed.co/tv/imdb/{t_imdb}-{s}-{e}"})
 
-    # Server 4: 2Embed Backup
+    # Server 5: 2Embed Backup
     if t_imdb:
-        servers.append({"name": "Server 4 (Global Mirror)", "url": f"https://www.2embed.cc/embedtv/{t_imdb}&s={s}&e={e}"})
+        servers.append({"name": f"Server {len(servers) + 1} (Global Mirror)", "url": f"https://www.2embed.cc/embedtv/{t_imdb}&s={s}&e={e}"})
 
     return servers
 

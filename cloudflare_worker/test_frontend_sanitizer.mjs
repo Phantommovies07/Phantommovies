@@ -50,6 +50,9 @@ assert.equal(ps.isValidDownloadUrl('https://linkrit.com/linkspw/drive/embed.php?
 assert.equal(ps.isValidDownloadUrl('https://z1.kmphotos.cv/file.mkv'), false);
 assert.equal(ps.isValidDownloadUrl('https://vidlink.pro/movie/tt12345'), false);
 
+assert.equal(ps.isDirectMediaUrl('https://storage.googleapis.com/photos-web-downloads-anonymous/abc/def'), true);
+assert.equal(ps.isStreamingUrl('https://storage.googleapis.com/photos-web-downloads-anonymous/abc/def'), false);
+
 // Without Worker: permanent R2 isDirect, gateway opens in new tab
 let a1 = ps.buildDirectDownloadAction('https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/4ad1362f', 'Movie.2026.480p.mkv');
 assert.equal(a1.isDirect, true);
@@ -119,14 +122,16 @@ let a10 = ps.buildDirectDownloadAction('https://one.kmcloud.lol/file/xyz', 'Movi
 assert.equal(a10.isWorker, false);
 assert.equal(a10.target, '_blank');
 
-// PhantomPlayer MovieBox helpers (stream extraction priority, SRT->VTT, resume time)
+// PhantomPlayer MovieBox helpers (stream extraction priority, Pack/.zip exclusion, SRT->VTT, resume time)
 const extracted = pp.extractDirectPlayableStreams([
+  { quality: '1080p Full HD Pack', size: '6.1 GB', url: 'https://hubcloud.mov/drive/i3ok5onru5yvqy1', filename: 'Season1.1080p.zip' },
   { quality: '480p SD', size: '350 MB', url: 'https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/480' },
   { quality: '1080p Full HD', size: '1.8 GB', url: 'https://vcloud.my/1080' },
   { quality: '720p HD', size: '850 MB', url: 'https://fastdl.beer/embed?download=720' }
 ], { title: 'Test Movie', year: 2026 });
 assert.equal(extracted.hasDirect, true);
 assert.equal(extracted.options.length, 3);
+assert.ok(!extracted.options.some((o) => o.rawUrl.includes('i3ok5onru5yvqy1')), 'Season zip packs must never enter native <video>');
 assert.equal(extracted.defaultOption.shortLabel, '720p');
 assert.ok(extracted.defaultOption.streamUrl.includes('&disposition=inline'));
 
@@ -139,4 +144,10 @@ assert.equal(pp.formatClockTime(3912), '1:05:12');
 pp.saveTime('movie:101', 1617, 7200, { title: 'Test Movie' });
 assert.equal(pp.getSavedTime('movie:101').timeSec, 1617);
 
-console.log('[PASS] Frontend PhantomSanitizer, PhantomPlayer & dual-worker routing unit tests passed!');
+const mirrorsCfg = JSON.parse(fs.readFileSync(new URL('../data/mirrors.json', import.meta.url), 'utf8'));
+const streamProviders = mirrorsCfg?.streaming?.providers || [];
+assert.ok(!streamProviders.some((p) => (p.domains || []).some((d) => d.includes('vidsrc.pm'))), 'Dead vidsrc.pm must not exist in mirrors.json');
+assert.ok(streamProviders.some((p) => p.id === 'vidlink' && p.tvTemplate), 'vidlink must define tvTemplate');
+assert.ok(streamProviders.some((p) => p.id === 'vidsrc_tv' && (p.domains || []).includes('https://vidsrc.me')), 'vidsrc_tv must use live vidsrc.me');
+
+console.log('[PASS] Frontend PhantomSanitizer, PhantomPlayer, mirrors config & dual-worker routing unit tests passed!');

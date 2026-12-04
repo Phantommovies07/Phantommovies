@@ -216,13 +216,15 @@ const SERVER_LABELS = [
     "Server 1 (Multi-Audio VIP Hindi)",
     "Server 2 (VIP Ultra HD)",
     "Server 3 (High Speed HD)",
-    "Server 4 (Backup Server)"
+    "Server 4 (Backup Server)",
+    "Server 5 (Global Mirror)"
 ];
 
 let DEFAULT_STREAM_PROVIDERS = [
-    { id: "vidlink", name: "Server 1 (VIP Ultra HD)", template: "https://vidlink.pro/movie/{imdb}?primaryColor=0284c7&autoplay=false", requiresImdb: true },
-    { id: "cinesrc", name: "Server 2 (High Speed HD)", template: "https://cinesrc.st/embed/movie/{id}", requiresTmdb: false },
-    { id: "autoembed", name: "Server 3 (Backup Server)", template: "https://autoembed.co/movie/imdb/{imdb}", requiresImdb: true }
+    { id: "vidlink", name: "Server 2 (VIP Ultra HD)", template: "https://vidlink.pro/movie/{imdb}?primaryColor=0284c7&autoplay=false", requiresImdb: false },
+    { id: "cinesrc", name: "Server 3 (High Speed HD)", template: "https://cinesrc.st/embed/movie/{id}", requiresTmdb: false },
+    { id: "autoembed", name: "Server 4 (Backup Server)", template: "https://autoembed.co/movie/imdb/{imdb}", requiresImdb: true },
+    { id: "2embed", name: "Server 5 (Global Mirror)", template: "https://www.2embed.cc/embed/{imdb}", requiresImdb: true }
 ];
 
 async function loadLiveMirrors() {
@@ -232,8 +234,8 @@ async function loadLiveMirrors() {
         return;
     }
     try {
-        const cached = sessionStorage.getItem('phantom_mirrors_cache_v3');
-        const cacheTime = sessionStorage.getItem('phantom_mirrors_time_v3');
+        const cached = sessionStorage.getItem('phantom_mirrors_cache_v4');
+        const cacheTime = sessionStorage.getItem('phantom_mirrors_time_v4');
         if (cached && cacheTime && (Date.now() - Number(cacheTime) < 5 * 60 * 1000)) {
             liveMirrorsConfig = JSON.parse(cached);
             window.PHANTOM_MIRRORS_CACHE = liveMirrorsConfig;
@@ -248,8 +250,8 @@ async function loadLiveMirrors() {
             const data = await resp.json();
             liveMirrorsConfig = data;
             window.PHANTOM_MIRRORS_CACHE = data;
-            sessionStorage.setItem('phantom_mirrors_cache_v3', JSON.stringify(data));
-            sessionStorage.setItem('phantom_mirrors_time_v3', String(Date.now()));
+            sessionStorage.setItem('phantom_mirrors_cache_v4', JSON.stringify(data));
+            sessionStorage.setItem('phantom_mirrors_time_v4', String(Date.now()));
             await applyLiveMirrors(data);
         }
     } catch (err) {
@@ -263,10 +265,11 @@ async function applyLiveMirrors(data) {
     await window.PhantomSanitizer?.probeWorker?.(data);
     const provs = data.streaming?.providers || [];
     provs.forEach(p => {
-        const found = DEFAULT_STREAM_PROVIDERS.find(dp => dp.id === p.id || dp.name.includes(p.name));
-        if (found && p.domains && p.domains.length) {
+        const found = DEFAULT_STREAM_PROVIDERS.find(dp => dp.id === p.id);
+        if (found && p.movieTemplate && p.domains && p.domains.length) {
             const activeDomain = p.domains[0].replace(/\/+$/, '');
-            const tmpl = p.movieTemplate || found.template.replace(/^https?:\/\/[^\/]+/, '');
+            if (/vidsrc\.pm/i.test(activeDomain)) return;
+            const tmpl = p.movieTemplate;
             found.template = activeDomain + (tmpl.startsWith('/') ? tmpl : '/' + tmpl);
         }
     });
@@ -274,8 +277,9 @@ async function applyLiveMirrors(data) {
 
 function isAllowedStreamUrl(url) {
     if (!url) return false;
+    if (/vidsrc\.pm/i.test(url)) return false;
     // Check against standard verified domains and any live dynamic domains loaded from mirrors.json
-    return /playdrive\.vip|kmphotos\.cv|kmcloud\.lol|alcyone\.so|r2\.dev|cinesrc\.st|autoembed\.co|autoembed\.cc|vidlink\.pro|vidlink\.online|2embed\.cc|allmovieland|1xcinema|\/api\/d[1l]\b|vercel\.app|onrender\.com|\.(mp4|webm|m3u8|mkv)(\?|#|$)/i.test(url);
+    return /playdrive\.vip|kmphotos\.cv|kmcloud\.lol|alcyone\.so|r2\.dev|cinesrc\.st|vidsrc\.me|vidsrc\.sh|autoembed\.co|autoembed\.cc|vidlink\.pro|vidlink\.online|2embed\.cc|allmovieland|1xcinema|\/api\/d[1l]\b|vercel\.app|onrender\.com|\.(mp4|webm|m3u8|mkv)(\?|#|$)/i.test(url);
 }
 
 function cleanServerLabel(name, index, url) {
@@ -286,14 +290,17 @@ function cleanServerLabel(name, index, url) {
     if (combined.includes('playdrive') || combined.includes('multi-audio')) {
         return "Server 1 (Multi-Audio VIP Hindi)";
     }
-    if (combined.includes('vidlink') || (/server\s*1/i.test(name) && !combined.includes('cinesrc') && !combined.includes('autoembed') && !combined.includes('playdrive') && !combined.includes('km'))) {
+    if (combined.includes('vidlink') || (/server\s*1/i.test(name) && !combined.includes('cinesrc') && !combined.includes('autoembed') && !combined.includes('2embed') && !combined.includes('playdrive') && !combined.includes('km'))) {
         return "Server 2 (VIP Ultra HD)";
     }
-    if (combined.includes('cinesrc') || (/server\s*2/i.test(name) && !combined.includes('vidlink') && !combined.includes('autoembed'))) {
+    if (combined.includes('cinesrc') || (/server\s*2/i.test(name) && !combined.includes('vidlink') && !combined.includes('autoembed') && !combined.includes('2embed'))) {
         return "Server 3 (High Speed HD)";
     }
-    if (combined.includes('autoembed') || combined.includes('2embed') || /server\s*3/i.test(name)) {
+    if (combined.includes('autoembed') || (/server\s*3/i.test(name) && !combined.includes('2embed'))) {
         return "Server 4 (Backup Server)";
+    }
+    if (combined.includes('2embed') || /server\s*[45]/i.test(name)) {
+        return "Server 5 (Global Mirror)";
     }
     return name || SERVER_LABELS[index] || `Server ${index + 1}`;
 }

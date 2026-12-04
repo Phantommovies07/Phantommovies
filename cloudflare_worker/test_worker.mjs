@@ -4,6 +4,7 @@ import {
   isAllowedTargetUrl,
   sanitizeFilename,
   isDirectMediaCandidate,
+  detectArchiveExtension,
   convertSrtToVtt,
   handleRequest
 } from './worker.js';
@@ -30,6 +31,7 @@ async function runTests() {
   assert.equal(isAllowedTargetUrl('https://z1.kmphotos.cv/file.mkv'), false);
   assert.equal(isAllowedTargetUrl('https://hubcloud.mov/drive/5xpf1qrnoepcpzu'), true);
   assert.equal(isAllowedTargetUrl('https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/abc'), true);
+  assert.equal(isAllowedTargetUrl('https://storage.googleapis.com/photos-web-downloads-anonymous/abc/file'), true);
 
   assert.equal(
     sanitizeFilename('Pradhama.Drishtiya.Kuttakkar.2026.720p-HDHub4u.Ag.mkv'),
@@ -56,9 +58,16 @@ async function runTests() {
     true
   );
   assert.equal(
+    isDirectMediaCandidate('https://storage.googleapis.com/photos-web-downloads-anonymous/abc/file'),
+    true
+  );
+  assert.equal(
     isDirectMediaCandidate('https://hubdrive.blog/file/1979153863'),
     false
   );
+  assert.equal(detectArchiveExtension('application/x-zip', '', ''), '.zip');
+  assert.equal(detectArchiveExtension('application/octet-stream', 'attachment; filename="Season1.rar"', ''), '.rar');
+  assert.equal(detectArchiveExtension('video/x-matroska', 'attachment; filename="Ep1.mkv"', ''), '');
   const vttOut = convertSrtToVtt('1\r\n00:00:01,250 --> 00:00:03,500\r\nLine 1\r\n');
   assert.ok(vttOut.startsWith('WEBVTT\n\n') && vttOut.includes('00:00:01.250 --> 00:00:03.500'));
   console.log('  [PASS] SSRF, Sanitizer & SRT->VTT unit tests');
@@ -104,6 +113,12 @@ async function runTests() {
       label: 'FastDL -> Googleusercontent',
       url: 'https://fastdl.beer/embed?download=VLTwfG9pc32EzAIhUEXw98KyM',
       name: 'Ghoul.2020.1080p.mkv'
+    },
+    {
+      label: 'HubCloud -> GamerXYT ZipDisk (storage.googleapis.com)',
+      url: 'https://hubcloud.mov/drive/i3ok5onru5yvqy1',
+      name: 'Oh.My.Ghost.Clients.2025.1080p.Full.HD.mkv',
+      expectName: 'Oh.My.Ghost.Clients.2025.1080p.Full.HD.zip'
     }
   ];
 
@@ -118,11 +133,33 @@ async function runTests() {
     console.log(`  [${sample.label}] status=${res.status} type=${ctype} bytes=${chunk.length} disp=${disp}`);
     assert.ok(res.status === 200 || res.status === 206, `Expected 200/206, got ${res.status}`);
     assert.ok(!ctype.includes('text/html'), `Must not serve HTML: ${ctype}`);
-    assert.ok(disp.includes(sample.name), `Missing clean filename in Content-Disposition: ${disp}`);
+    const expectedDispName = sample.expectName || sample.name;
+    assert.ok(disp.includes(expectedDispName), `Missing expected filename (${expectedDispName}) in Content-Disposition: ${disp}`);
     assert.ok(chunk.length > 0, 'Empty binary stream chunk');
     passedLive++;
   }
   console.log(`\nSummary: ${passedLive}/${liveSamples.length} live end-to-end binary streams verified.`);
+
+  console.log('\n=== 3b. ZipDisk JSON, Inline Archive Guard & Fallback Redirect Tests ===');
+  const panJsonRes = await handleRequest(new Request('https://dl.phantommovies.online/dl?url=' + encodeURIComponent('https://hubcloud.mov/drive/hli2on0d402ko0o') + '&name=Panchayat.S01.1080p.mkv&mode=json'));
+  assert.equal(panJsonRes.status, 200);
+  const panJson = await panJsonRes.json();
+  console.log(`  [Panchayat 1080p Pack JSON] ok=${panJson.ok} verified=${panJson.verifiedBinary} file=${panJson.filename} host=${new URL(panJson.resolvedUrl).hostname}`);
+  assert.equal(panJson.ok, true);
+  assert.equal(panJson.verifiedBinary, true);
+  assert.ok(panJson.resolvedUrl.includes('storage.googleapis.com'));
+  assert.ok(panJson.filename.endsWith('.zip'));
+
+  const zipInlineRes = await handleRequest(new Request('https://dl.phantommovies.online/dl?url=' + encodeURIComponent('https://hubcloud.mov/drive/i3ok5onru5yvqy1') + '&name=Oh.My.Ghost.Clients.mkv&disposition=inline'));
+  assert.equal(zipInlineRes.status, 502, 'Inline <video> must reject .zip archive with 502 so failover runs');
+
+  const clickFallbackRes = await handleRequest(new Request('https://dl.phantommovies.online/dl?url=' + encodeURIComponent('https://hubcloud.mov/drive/nonexistent000000') + '&name=Missing.File.mkv'));
+  console.log(`  [Fallback 302 on missing mirror] status=${clickFallbackRes.status} location=${clickFallbackRes.headers.get('location')}`);
+  assert.equal(clickFallbackRes.status, 302);
+  assert.equal(clickFallbackRes.headers.get('location'), 'https://hubcloud.mov/drive/nonexistent000000');
+
+  const strictFailRes = await handleRequest(new Request('https://dl.phantommovies.online/dl?url=' + encodeURIComponent('https://hubcloud.mov/drive/nonexistent000000') + '&name=Missing.File.mkv&strict=1'));
+  assert.equal(strictFailRes.status, 502);
 
   console.log('\n=== 4. Non-Cloudflare Node Relay & Inline Playback Header Test ===');
   const srv = http.createServer((req, res) => serveNodeRequest(req, res));
