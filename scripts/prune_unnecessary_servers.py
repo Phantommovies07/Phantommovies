@@ -10,28 +10,28 @@ def build_movie_streams(movie):
     tmdb = str(movie.get('tmdb_id', '')).strip() if movie.get('tmdb_id') else ''
     streams = []
 
-    # Server 1: CineSrc (Zero Ads) - prefers TMDB
+    if imdb or tmdb:
+        t = imdb if imdb else tmdb
+        streams.append({
+            "name": "Server 1 (VIP Ultra HD)",
+            "url": f"https://vidlink.pro/movie/{t}?primaryColor=0284c7&autoplay=false"
+        })
+
     if tmdb or imdb:
         t = tmdb if tmdb else imdb
         streams.append({
-            "name": "Server 1 (VIP Ultra HD)",
+            "name": "Server 2 (High Speed HD)",
             "url": f"https://cinesrc.st/embed/movie/{t}"
         })
 
-    # Server 2: VidLink (Modern CDN) - prefers IMDb
-    if imdb or tmdb:
-        t = imdb if imdb else tmdb
-        streams.append({
-            "name": "Server 2 (High Speed HD)",
-            "url": f"https://vidlink.pro/movie/{t}"
-        })
-
-    # Server 3: 2Embed (Global Backup)
-    if imdb or tmdb:
-        t = imdb if imdb else tmdb
+    if imdb:
         streams.append({
             "name": "Server 3 (Backup Server)",
-            "url": f"https://www.2embed.cc/embed/{t}"
+            "url": f"https://autoembed.co/movie/imdb/{imdb}"
+        })
+        streams.append({
+            "name": "Server 4 (Global Mirror)",
+            "url": f"https://www.2embed.cc/embed/{imdb}"
         })
 
     return streams
@@ -41,30 +41,36 @@ def build_tv_streams(imdb, tmdb, season_num=1, episode_num=1):
     s = season_num
     e = episode_num
     imdb = (imdb or "").strip()
-    tmdb = (tmdb or "").strip()
+    tmdb = str(tmdb or "").strip()
+    active_id = tmdb if tmdb else imdb
 
-    # Server 1: CineSrc (Zero Ads)
-    if tmdb or imdb:
-        t = tmdb if tmdb else imdb
+    if active_id:
         streams.append({
             "name": "Server 1 (VIP Ultra HD)",
-            "url": f"https://cinesrc.st/embed/tv/{t}?s={s}&e={e}"
+            "url": f"https://cinesrc.st/embed/tv/{active_id}?s={s}&e={e}"
         })
 
-    # Server 2: VidLink (Modern CDN)
-    if tmdb or imdb:
-        t = tmdb if tmdb else imdb
+    if tmdb.isdigit():
         streams.append({
             "name": "Server 2 (High Speed HD)",
-            "url": f"https://vidlink.pro/tv/{t}/{s}/{e}"
+            "url": f"https://vidlink.pro/tv/{tmdb}/{s}/{e}?primaryColor=0284c7&autoplay=false"
         })
 
-    # Server 3: 2Embed (Global Backup)
-    if imdb or tmdb:
-        t = imdb if imdb else tmdb
+    if active_id:
+        param_key = "tmdb" if tmdb.isdigit() else "imdb"
         streams.append({
-            "name": "Server 3 (Backup Server)",
-            "url": f"https://www.2embed.cc/embedtv/{t}&s={s}&e={e}"
+            "name": f"Server {len(streams) + 1} (VidSrc HD Mirror)",
+            "url": f"https://vidsrc.sh/embed/tv?{param_key}={active_id}&season={s}&episode={e}"
+        })
+
+    if imdb:
+        streams.append({
+            "name": f"Server {len(streams) + 1} (Backup Server)",
+            "url": f"https://autoembed.co/tv/imdb/{imdb}-{s}-{e}"
+        })
+        streams.append({
+            "name": f"Server {len(streams) + 1} (Global Mirror)",
+            "url": f"https://www.2embed.cc/embedtv/{imdb}&s={s}&e={e}"
         })
 
     return streams

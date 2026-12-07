@@ -193,7 +193,7 @@ const SERVER_LABELS = [
 let DEFAULT_TV_PROVIDERS = [
     { id: "cinesrc", name: "Server 2 (VIP Ultra HD)", template: "https://cinesrc.st/embed/tv/{id}?s={s}&e={e}", requiresTmdb: false },
     { id: "vidlink", name: "Server 3 (High Speed HD)", template: "https://vidlink.pro/tv/{tmdb}/{s}/{e}?primaryColor=0284c7&autoplay=false", requiresNumericTmdb: true },
-    { id: "vidsrc_tv", name: "Server 4 (VidSrc HD Mirror)", template: "https://vidsrc.me/embed/tv?tmdb={id}&season={s}&episode={e}", requiresTmdb: false },
+    { id: "vidsrc_tv", name: "Server 4 (VidSrc HD Mirror)", template: "https://vidsrc.sh/embed/tv?tmdb={id}&season={s}&episode={e}", requiresTmdb: false },
     { id: "autoembed", name: "Server 5 (Backup Server)", template: "https://autoembed.co/tv/imdb/{imdb}-{s}-{e}", requiresImdb: true },
     { id: "2embed", name: "Server 6 (Global Mirror)", template: "https://www.2embed.cc/embedtv/{imdb}&s={s}&e={e}", requiresImdb: true }
 ];
@@ -205,8 +205,8 @@ async function loadLiveMirrors() {
         return;
     }
     try {
-        const cached = sessionStorage.getItem('phantom_mirrors_cache_v4');
-        const cacheTime = sessionStorage.getItem('phantom_mirrors_time_v4');
+        const cached = sessionStorage.getItem('phantom_mirrors_cache_v5');
+        const cacheTime = sessionStorage.getItem('phantom_mirrors_time_v5');
         if (cached && cacheTime && (Date.now() - Number(cacheTime) < 5 * 60 * 1000)) {
             liveMirrorsConfig = JSON.parse(cached);
             window.PHANTOM_MIRRORS_CACHE = liveMirrorsConfig;
@@ -221,8 +221,8 @@ async function loadLiveMirrors() {
             const data = await resp.json();
             liveMirrorsConfig = data;
             window.PHANTOM_MIRRORS_CACHE = data;
-            sessionStorage.setItem('phantom_mirrors_cache_v4', JSON.stringify(data));
-            sessionStorage.setItem('phantom_mirrors_time_v4', String(Date.now()));
+            sessionStorage.setItem('phantom_mirrors_cache_v5', JSON.stringify(data));
+            sessionStorage.setItem('phantom_mirrors_time_v5', String(Date.now()));
             await applyLiveMirrors(data);
         }
     } catch (err) {

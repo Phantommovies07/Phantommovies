@@ -110,10 +110,10 @@ def generate_tv_stream_servers(imdb_id: str, tmdb_id: str = "", season: int = 1,
     if t_tmdb.isdigit():
         servers.append({"name": "Server 2 (High Speed HD)", "url": f"https://vidlink.pro/tv/{t_tmdb}/{s}/{e}?primaryColor=0284c7&autoplay=false"})
 
-    # Server 3: VidSrc.me (Supports both numeric TMDB & IMDb IDs, replaces retired vidsrc.pm)
+    # Server 3: VidSrc.sh (Supports both numeric TMDB & IMDb IDs, replaces retired vidsrc.pm)
     if t_id:
         param_key = "tmdb" if t_tmdb.isdigit() else "imdb"
-        servers.append({"name": f"Server {len(servers) + 1} (VidSrc HD Mirror)", "url": f"https://vidsrc.me/embed/tv?{param_key}={t_id}&season={s}&episode={e}"})
+        servers.append({"name": f"Server {len(servers) + 1} (VidSrc HD Mirror)", "url": f"https://vidsrc.sh/embed/tv?{param_key}={t_id}&season={s}&episode={e}"})
 
     # Server 4: AutoEmbed
     if t_imdb:
@@ -1170,12 +1170,48 @@ def format_phantom_movie(m: Dict, category: str = "", industry: str = "") -> Dic
         "updatedAt": now_iso
     }
 
+def resolve_tv_tmdb_from_imdb(imdb_id: str) -> str:
+    """Zero-key fallback resolving numeric TMDB TV ID from IMDb ID via Wikidata & Stremio Cinemeta."""
+    im = str(imdb_id or "").strip()
+    if not (im.startswith("tt") and im[2:].isdigit()):
+        return ""
+    try:
+        sparql = f'SELECT ?tmdb WHERE {{ ?item wdt:P345 "{im}" . ?item wdt:P4983 ?tmdb . }} LIMIT 1'
+        r = requests.get(
+            "https://query.wikidata.org/sparql",
+            params={"format": "json", "query": sparql},
+            headers={"User-Agent": "PhantomMoviesAutoSync/1.0 (https://phantommovies.online)"},
+            timeout=6,
+        )
+        if r.status_code == 200:
+            rows = r.json().get("results", {}).get("bindings", [])
+            if rows:
+                tm = str(rows[0].get("tmdb", {}).get("value") or "").strip()
+                if tm.isdigit():
+                    return tm
+    except Exception:
+        pass
+    try:
+        r = requests.get(f"https://v3-cinemeta.strem.io/meta/series/{im}.json", headers=HEADERS, timeout=5)
+        if r.status_code == 200:
+            tm = str(r.json().get("meta", {}).get("moviedb_id") or "").strip()
+            if tm.isdigit():
+                return tm
+    except Exception:
+        pass
+    return ""
+
+
 def format_phantom_series(meta: Dict, seasons_dict: Dict[int, Dict] = None, category: str = "series") -> Dict:
     now_iso = datetime.now(timezone.utc).isoformat()
     unique_id = str(int(time.time() * 1000) + hash(meta.get("title", "")) % 10000)
 
-    imdb_id = meta.get("imdb_id", "")
-    tmdb_id = meta.get("tmdb_id", "")
+    imdb_id = str(meta.get("imdb_id", "") or "").strip()
+    tmdb_id = str(meta.get("tmdb_id", "") or "").strip()
+    if not tmdb_id.isdigit() and imdb_id.startswith("tt"):
+        tmdb_id = resolve_tv_tmdb_from_imdb(imdb_id)
+        if tmdb_id:
+            meta["tmdb_id"] = tmdb_id
 
     poster = meta.get("poster", "")
     banner = meta.get("banner") or poster
@@ -1644,6 +1680,11 @@ def run_auto_sync(category: str = "all", target_new_count: int = 10, tmdb_key: s
                     if not seasons_dict:
                         continue
                     changes_made = False
+                    if not str(existing.get("tmdb_id") or "").strip().isdigit() and str(existing.get("imdb_id") or "").startswith("tt"):
+                        resolved_tmdb = resolve_tv_tmdb_from_imdb(existing.get("imdb_id", ""))
+                        if resolved_tmdb:
+                            existing["tmdb_id"] = resolved_tmdb
+                            changes_made = True
                     existing_seasons = existing.setdefault("seasons", [])
                     existing_s_nums = {s.get("seasonNumber") for s in existing_seasons}
 

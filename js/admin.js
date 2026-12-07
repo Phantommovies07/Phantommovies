@@ -795,7 +795,7 @@ function autoGenerateStandardStreams() {
         const tvId = tmdbId || imdbId;
         if (tvId) streams.push({ name: 'Server 1 (VIP Ultra HD)', url: `https://cinesrc.st/embed/tv/${tvId}?s=1&e=1` });
         if (/^\d+$/.test(tmdbId)) streams.push({ name: 'Server 2 (High Speed HD)', url: `https://vidlink.pro/tv/${tmdbId}/1/1?primaryColor=0284c7&autoplay=false` });
-        if (tvId) streams.push({ name: 'Server 3 (VidSrc HD Mirror)', url: `https://vidsrc.me/embed/tv?${/^\d+$/.test(tmdbId) ? 'tmdb' : 'imdb'}=${tvId}&season=1&episode=1` });
+        if (tvId) streams.push({ name: 'Server 3 (VidSrc HD Mirror)', url: `https://vidsrc.sh/embed/tv?${/^\d+$/.test(tmdbId) ? 'tmdb' : 'imdb'}=${tvId}&season=1&episode=1` });
         if (imdbId) streams.push({ name: 'Server 4 (Backup Server)', url: `https://autoembed.co/tv/imdb/${imdbId}-1-1` });
         if (imdbId) streams.push({ name: 'Server 5 (Global Mirror)', url: `https://www.2embed.cc/embedtv/${imdbId}&s=1&e=1` });
     }
@@ -1945,7 +1945,7 @@ async function autoHealCatalogLinks() {
                     s1Streams.push({ name: 'Server 2 (High Speed HD)', url: `https://vidlink.pro/tv/${tmdb}/1/1?primaryColor=0284c7&autoplay=false` });
                 }
                 if (activeId) {
-                    s1Streams.push({ name: `Server ${s1Streams.length + 1} (VidSrc HD Mirror)`, url: `https://vidsrc.me/embed/tv?${hasNumericTmdb ? 'tmdb' : 'imdb'}=${activeId}&season=1&episode=1` });
+                    s1Streams.push({ name: `Server ${s1Streams.length + 1} (VidSrc HD Mirror)`, url: `https://vidsrc.sh/embed/tv?${hasNumericTmdb ? 'tmdb' : 'imdb'}=${activeId}&season=1&episode=1` });
                 }
                 if (activeImdb) {
                     s1Streams.push({ name: `Server ${s1Streams.length + 1} (Backup Server)`, url: `https://autoembed.co/tv/imdb/${activeImdb}-1-1` });
@@ -1971,7 +1971,7 @@ async function autoHealCatalogLinks() {
                         seasonStreams.push({ name: 'Server 2 (High Speed HD)', url: `https://vidlink.pro/tv/${tmdb}/${sNum}/1?primaryColor=0284c7&autoplay=false` });
                     }
                     if (activeId) {
-                        seasonStreams.push({ name: `Server ${seasonStreams.length + 1} (VidSrc HD Mirror)`, url: `https://vidsrc.me/embed/tv?${hasNumericTmdb ? 'tmdb' : 'imdb'}=${activeId}&season=${sNum}&episode=1` });
+                        seasonStreams.push({ name: `Server ${seasonStreams.length + 1} (VidSrc HD Mirror)`, url: `https://vidsrc.sh/embed/tv?${hasNumericTmdb ? 'tmdb' : 'imdb'}=${activeId}&season=${sNum}&episode=1` });
                     }
                     if (activeImdb) {
                         seasonStreams.push({ name: `Server ${seasonStreams.length + 1} (Backup Server)`, url: `https://autoembed.co/tv/imdb/${activeImdb}-${sNum}-1` });

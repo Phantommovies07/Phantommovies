@@ -148,6 +148,6 @@ const mirrorsCfg = JSON.parse(fs.readFileSync(new URL('../data/mirrors.json', im
 const streamProviders = mirrorsCfg?.streaming?.providers || [];
 assert.ok(!streamProviders.some((p) => (p.domains || []).some((d) => d.includes('vidsrc.pm'))), 'Dead vidsrc.pm must not exist in mirrors.json');
 assert.ok(streamProviders.some((p) => p.id === 'vidlink' && p.tvTemplate), 'vidlink must define tvTemplate');
-assert.ok(streamProviders.some((p) => p.id === 'vidsrc_tv' && (p.domains || []).includes('https://vidsrc.me')), 'vidsrc_tv must use live vidsrc.me');
+assert.ok(streamProviders.some((p) => p.id === 'vidsrc_tv' && (p.domains || []).includes('https://vidsrc.sh')), 'vidsrc_tv must use direct vidsrc.sh');
 
 console.log('[PASS] Frontend PhantomSanitizer, PhantomPlayer, mirrors config & dual-worker routing unit tests passed!');

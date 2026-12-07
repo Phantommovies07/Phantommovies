@@ -121,7 +121,7 @@ VERIFIED_PROVIDERS = {
     'tv': [
         {'name': 'Server 1 (VIP Ultra HD)', 'template': 'https://cinesrc.st/embed/tv/{id}?s={s}&e={e}'},
         {'name': 'Server 2 (High Speed HD)', 'template': 'https://vidlink.pro/tv/{tmdb}/{s}/{e}?primaryColor=0284c7&autoplay=false'},
-        {'name': 'Server 3 (VidSrc HD Mirror)', 'template': 'https://vidsrc.me/embed/tv?tmdb={id}&season={s}&episode={e}'},
+        {'name': 'Server 3 (VidSrc HD Mirror)', 'template': 'https://vidsrc.sh/embed/tv?tmdb={id}&season={s}&episode={e}'},
         {'name': 'Server 4 (Backup Server)', 'template': 'https://autoembed.co/tv/imdb/{imdb}-{s}-{e}'},
         {'name': 'Server 5 (Global Mirror)', 'template': 'https://www.2embed.cc/embedtv/{imdb}&s={s}&e={e}'}
     ]
@@ -230,11 +230,12 @@ def build_verified_tv_streams(imdb_id: str, tmdb_id: str, season: int = 1, episo
             'name': 'Server 2 (High Speed HD)',
             'url': f'https://vidlink.pro/tv/{tmdb}/{s}/{e}?primaryColor=0284c7&autoplay=false'
         })
+    # Server 3: VidSrc.sh (Supports both numeric TMDB & IMDb IDs, replaces retired vidsrc.pm)
     if active_id:
         param_key = 'tmdb' if tmdb.isdigit() else 'imdb'
         streams.append({
             'name': f'Server {len(streams) + 1} (VidSrc HD Mirror)',
-            'url': f'https://vidsrc.me/embed/tv?{param_key}={active_id}&season={s}&episode={e}'
+            'url': f'https://vidsrc.sh/embed/tv?{param_key}={active_id}&season={s}&episode={e}'
         })
     if active_imdb:
         streams.append({
@@ -247,6 +248,57 @@ def build_verified_tv_streams(imdb_id: str, tmdb_id: str, season: int = 1, episo
         })
 
     return streams
+
+
+def resolve_missing_tv_tmdb_ids(imdb_ids: List[str]) -> Dict[str, str]:
+    """
+    Zero-key batch resolver mapping IMDb series IDs (`tt...`) to numeric TMDB TV IDs
+    using Wikidata SPARQL (`P345` -> `P4983`) with Stremio Cinemeta fallback.
+    """
+    clean_ids = []
+    seen = set()
+    for raw in imdb_ids:
+        val = str(raw or '').strip()
+        if val.startswith('tt') and val[2:].isdigit() and val not in seen:
+            seen.add(val)
+            clean_ids.append(val)
+    if not clean_ids:
+        return {}
+
+    resolved: Dict[str, str] = {}
+    import urllib.parse
+    for i in range(0, len(clean_ids), 40):
+        chunk = clean_ids[i:i + 40]
+        values_clause = ' '.join(f'"{x}"' for x in chunk)
+        sparql = f'SELECT ?imdb ?tmdb WHERE {{ VALUES ?imdb {{ {values_clause} }} ?item wdt:P345 ?imdb . ?item wdt:P4983 ?tmdb . }}'
+        url = 'https://query.wikidata.org/sparql?format=json&query=' + urllib.parse.quote(sparql)
+        try:
+            req = urllib.request.Request(url, headers={'User-Agent': 'PhantomMoviesSentinel/1.0 (https://phantommovies.online)'})
+            with urllib.request.urlopen(req, timeout=12, context=SSL_CTX) as resp:
+                payload = json.loads(resp.read().decode('utf-8'))
+                for row in payload.get('results', {}).get('bindings', []):
+                    im = row.get('imdb', {}).get('value', '').strip()
+                    tm = row.get('tmdb', {}).get('value', '').strip()
+                    if im and tm.isdigit() and im not in resolved:
+                        resolved[im] = tm
+        except Exception:
+            pass
+
+    for im in clean_ids:
+        if im in resolved:
+            continue
+        try:
+            cu = f'https://v3-cinemeta.strem.io/meta/series/{im}.json'
+            req = urllib.request.Request(cu, headers=HEADERS)
+            with urllib.request.urlopen(req, timeout=6, context=SSL_CTX) as resp:
+                cdata = json.loads(resp.read().decode('utf-8'))
+                tm = str(cdata.get('meta', {}).get('moviedb_id') or '').strip()
+                if tm.isdigit():
+                    resolved[im] = tm
+        except Exception:
+            pass
+
+    return resolved
 
 
 class LinkSentinel:
@@ -284,6 +336,15 @@ class LinkSentinel:
         self.stats['total_titles'] = len(movies)
         print(f"📊 Analyzing {len(movies)} catalog titles for broken links...")
 
+        missing_tmdb_series_imdbs = [
+            str(m.get('imdb_id') or '').strip()
+            for m in movies
+            if m.get('type') == 'series' and not str(m.get('tmdb_id') or '').strip().isdigit()
+        ]
+        tmdb_backfill_map = resolve_missing_tv_tmdb_ids(missing_tmdb_series_imdbs) if missing_tmdb_series_imdbs else {}
+        if tmdb_backfill_map:
+            print(f"🧭 Backfilled numeric TMDB IDs for {len(tmdb_backfill_map)}/{len(set(missing_tmdb_series_imdbs))} IMDb-only TV series")
+
         catalog_modified = False
         downloads_harvested_count = 0
 
@@ -291,8 +352,15 @@ class LinkSentinel:
             item_modified = False
             title = item.get('title') or f"Title_{item.get('id')}"
             is_series = item.get('type') == 'series'
-            imdb_id = item.get('imdb_id') or ''
-            tmdb_id = item.get('tmdb_id') or ''
+            imdb_id = str(item.get('imdb_id') or '').strip()
+            tmdb_id = str(item.get('tmdb_id') or '').strip()
+            newly_backfilled_tmdb = False
+            if is_series and not tmdb_id.isdigit() and imdb_id in tmdb_backfill_map:
+                tmdb_id = tmdb_backfill_map[imdb_id]
+                item['tmdb_id'] = tmdb_id
+                newly_backfilled_tmdb = True
+                item_modified = True
+                catalog_modified = True
 
             # ─────────────────────────────────────────────────────────────
             # 1. MOVIE STREAM HEALTH CHECK & AUTO-HEALING
@@ -345,11 +413,13 @@ class LinkSentinel:
                 # Ensure top-level streamLink and streams array exist cleanly
                 top_streams = item.get('streams') or []
                 if (
-                    not item.get('streamLink')
+                    newly_backfilled_tmdb
+                    or not item.get('streamLink')
                     or any(d in item.get('streamLink', '').lower() for d in DEAD_DOMAINS_BLACKLIST)
                     or not top_streams
                     or any(any(d in st.get('url', '').lower() for d in DEAD_DOMAINS_BLACKLIST) for st in top_streams)
                     or any('vidlink.pro/tv/tt' in st.get('url', '').lower() for st in top_streams)
+                    or any('vidsrc.me/' in st.get('url', '').lower() for st in top_streams)
                 ):
                     s1_streams = build_verified_tv_streams(imdb_id, tmdb_id, season=1, episode=1)
                     if s1_streams:
@@ -366,9 +436,11 @@ class LinkSentinel:
 
                     # Check season-level streams
                     if (
-                        not season_streams
+                        newly_backfilled_tmdb
+                        or not season_streams
                         or any(any(d in st.get('url', '').lower() for d in DEAD_DOMAINS_BLACKLIST) for st in season_streams)
                         or any('vidlink.pro/tv/tt' in st.get('url', '').lower() for st in season_streams)
+                        or any('vidsrc.me/' in st.get('url', '').lower() for st in season_streams)
                     ):
                         new_s_streams = build_verified_tv_streams(imdb_id, tmdb_id, season=s_num, episode=1)
                         if new_s_streams:
@@ -382,9 +454,11 @@ class LinkSentinel:
                         e_num = ep.get('episodeNumber', 1)
                         ep_streams = ep.get('streams') or []
                         if (
-                            not ep_streams
+                            newly_backfilled_tmdb
+                            or not ep_streams
                             or any(any(d in st.get('url', '').lower() for d in DEAD_DOMAINS_BLACKLIST) for st in ep_streams)
                             or any('vidlink.pro/tv/tt' in st.get('url', '').lower() for st in ep_streams)
+                            or any('vidsrc.me/' in st.get('url', '').lower() for st in ep_streams)
                         ):
                             new_ep_streams = build_verified_tv_streams(imdb_id, tmdb_id, season=s_num, episode=e_num)
                             if new_ep_streams:

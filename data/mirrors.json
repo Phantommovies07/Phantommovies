@@ -105,7 +105,7 @@
         "id": "vidsrc_tv",
         "name": "Server 4 (VidSrc HD Mirror)",
         "domains": [
-          "https://vidsrc.me"
+          "https://vidsrc.sh"
         ],
         "tvTemplate": "/embed/tv?tmdb={id}&season={s}&episode={e}"
       },

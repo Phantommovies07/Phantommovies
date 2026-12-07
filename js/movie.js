@@ -234,8 +234,8 @@ async function loadLiveMirrors() {
         return;
     }
     try {
-        const cached = sessionStorage.getItem('phantom_mirrors_cache_v4');
-        const cacheTime = sessionStorage.getItem('phantom_mirrors_time_v4');
+        const cached = sessionStorage.getItem('phantom_mirrors_cache_v5');
+        const cacheTime = sessionStorage.getItem('phantom_mirrors_time_v5');
         if (cached && cacheTime && (Date.now() - Number(cacheTime) < 5 * 60 * 1000)) {
             liveMirrorsConfig = JSON.parse(cached);
             window.PHANTOM_MIRRORS_CACHE = liveMirrorsConfig;
@@ -250,8 +250,8 @@ async function loadLiveMirrors() {
             const data = await resp.json();
             liveMirrorsConfig = data;
             window.PHANTOM_MIRRORS_CACHE = data;
-            sessionStorage.setItem('phantom_mirrors_cache_v4', JSON.stringify(data));
-            sessionStorage.setItem('phantom_mirrors_time_v4', String(Date.now()));
+            sessionStorage.setItem('phantom_mirrors_cache_v5', JSON.stringify(data));
+            sessionStorage.setItem('phantom_mirrors_time_v5', String(Date.now()));
             await applyLiveMirrors(data);
         }
     } catch (err) {

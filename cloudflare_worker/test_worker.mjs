@@ -6,7 +6,8 @@ import {
   isDirectMediaCandidate,
   detectArchiveExtension,
   convertSrtToVtt,
-  handleRequest
+  handleRequest,
+  handleScheduled
 } from './worker.js';
 import { serveNodeRequest } from '../non_cloudflare_resolver/node_adapter.mjs';
 
@@ -78,6 +79,7 @@ async function runTests() {
   const hJson = await hRes.json();
   assert.equal(hJson.ok, true);
   assert.equal(hJson.service, 'phantom-dl-worker');
+  assert.equal(typeof handleScheduled, 'function');
 
   const blockedRes = await handleRequest(new Request('https://dl.phantommovies.online/dl?url=https://127.0.0.1/test'));
   assert.equal(blockedRes.status, 403);
