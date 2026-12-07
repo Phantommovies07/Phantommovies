@@ -16,6 +16,27 @@
  */
 
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36';
+const RESOLVED_URL_CACHE = new Map();
+const RESOLVED_CACHE_TTL_MS = 10 * 60 * 1000;
+
+function getCachedResolvedUrl(key) {
+  const entry = RESOLVED_URL_CACHE.get(key);
+  if (!entry) return null;
+  if (Date.now() - entry.ts > RESOLVED_CACHE_TTL_MS) {
+    RESOLVED_URL_CACHE.delete(key);
+    return null;
+  }
+  return entry;
+}
+
+function setCachedResolvedUrl(key, resolvedUrl, lastGatewayUrl = '') {
+  if (!key || !resolvedUrl) return;
+  if (RESOLVED_URL_CACHE.size >= 200) {
+    const oldestKey = RESOLVED_URL_CACHE.keys().next().value;
+    if (oldestKey) RESOLVED_URL_CACHE.delete(oldestKey);
+  }
+  RESOLVED_URL_CACHE.set(key, { resolvedUrl, lastGatewayUrl, ts: Date.now() });
+}
 
 const BRAND_REGEX = /[-_.\s]*(\[[^\]]*(?:KatDrama|KatmovieHD|KatMovie|VegaMovies|VegaMoviez|KMMOVIES|HDHub4u|HDHub|MoviesMod|BollyFlix|Bolly4u|Rogmovies|Dotmovies|HubCloud|SkymoviesHD|SkyMovies|UHDMovies|Olamovies|MkvCinemas|SSRMovies|123MKV|SDMoviesPoint|DownloadHub|TamilRockers|TamilBlasters|MovieRulz|9xmovies|Filmyzilla|ExtraMovies|AllMoviesHub|Cinevood|Worldfree4u|Movies4u|Khatrimaza|Desiremovies)[^\]]*\]|\([^\)]*(?:KatDrama|KatmovieHD|KatMovie|VegaMovies|VegaMoviez|KMMOVIES|HDHub4u|HDHub|MoviesMod|BollyFlix|Bolly4u|Rogmovies|Dotmovies|HubCloud|SkymoviesHD|SkyMovies|UHDMovies|Olamovies|MkvCinemas|SSRMovies|123MKV|SDMoviesPoint|DownloadHub|TamilRockers|TamilBlasters|MovieRulz|9xmovies|Filmyzilla|ExtraMovies|AllMoviesHub|Cinevood|Worldfree4u|Movies4u|Khatrimaza|Desiremovies)[^\)]*\)|(?:KatDrama|KatmovieHD|KatMovie|VegaMovies(?:\.to|\.is|\.tv)?|VegaMoviez(?:\.tv|\.is)?|KMMOVIES(?:\.COM|\.VIP)?|HDHub4u(?:\.Tv|\.ms|\.one|\.Ag)?|HDHub|MoviesMod(?:\.org)?|BollyFlix(?:\.org)?|Bolly4u(?:\.org)?|Rogmovies(?:\.autos)?|Dotmovies(?:\.today)?|SkymoviesHD|SkyMovies|UHDMovies|Olamovies|MkvCinemas|SSRMovies|123MKV|SDMoviesPoint|DownloadHub|TamilRockers|TamilBlasters|MovieRulz|HubCloud|9xmovies|Filmyzilla|ExtraMovies|AllMoviesHub|Cinevood|Worldfree4u|Movies4u|Khatrimaza|Desiremovies))(?=[-_\.\s]|\.(?:mkv|mp4|avi|zip|rar)|$)/gi;
 const DOMAIN_IN_NAME_REGEX = /(?:^|[-_.\s])(?:www\.[a-zA-Z0-9\-]+\.[a-z]{2,}|[a-zA-Z0-9\-]+\.(?:com|org|net|lol|club|autos|pics|beer|cam|xyz|wiki|blog|vip))(?=[-_\.\s]|\.(?:mkv|mp4|avi|zip|rar)|$)/gi;
@@ -555,7 +576,13 @@ export async function handleRequest(request) {
   const strictMode = reqUrl.searchParams.has('strict');
 
   try {
-    const resolvedUrl = await resolveFinalMediaUrl(rawTarget, 0, new Set(), '', tracker);
+    const bypassCache = reqUrl.searchParams.has('nocache');
+    const cached = !bypassCache ? getCachedResolvedUrl(rawTarget) : null;
+    if (cached?.lastGatewayUrl) tracker.lastGatewayUrl = cached.lastGatewayUrl;
+    const resolvedUrl = cached?.resolvedUrl || await resolveFinalMediaUrl(rawTarget, 0, new Set(), '', tracker);
+    if (!cached && resolvedUrl) {
+      setCachedResolvedUrl(rawTarget, resolvedUrl, tracker.lastGatewayUrl);
+    }
     const urlDerivedName = (() => {
       try {
         const u = new URL(resolvedUrl);
@@ -596,6 +623,7 @@ export async function handleRequest(request) {
 
     // Never serve an upstream HTML page disguised as a video download
     if (!upstream.ok || upType.includes('text/html')) {
+      RESOLVED_URL_CACHE.delete(rawTarget);
       const fallbackTarget = (tracker.lastGatewayUrl && isAllowedTargetUrl(tracker.lastGatewayUrl)) ? tracker.lastGatewayUrl : rawTarget;
       if (mode === 'stream' && !isInlinePlay && !rangeHdr && !strictMode && isAllowedTargetUrl(fallbackTarget)) {
         return Response.redirect(fallbackTarget, 302);

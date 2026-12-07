@@ -346,10 +346,25 @@
         let fallbackFired = false;
         let lastSavedAt = 0;
         let resumedDone = false;
+        let metadataLoaded = false;
 
         const saved = getSavedTime(progressKey);
+        let stallTimer = setTimeout(() => {
+            if (!fallbackFired && !metadataLoaded && video.isConnected && video.readyState === 0) {
+                fallbackFired = true;
+                if (onCodecFallback) onCodecFallback();
+            }
+        }, 12000);
+        const clearStallTimer = () => {
+            metadataLoaded = true;
+            if (stallTimer) {
+                clearTimeout(stallTimer);
+                stallTimer = null;
+            }
+        };
 
         video.addEventListener('loadedmetadata', () => {
+            clearStallTimer();
             if (!resumedDone && saved && saved.timeSec > 5) {
                 const dur = Number(video.duration || 0);
                 if (!dur || saved.timeSec < dur - 15) {
@@ -361,6 +376,8 @@
                 }
             }
         });
+        video.addEventListener('canplay', clearStallTimer);
+        video.addEventListener('playing', clearStallTimer);
 
         const triggerSave = (force = false) => {
             const now = Date.now();
@@ -377,6 +394,7 @@
         video.addEventListener('seeked', () => triggerSave(true));
 
         const handleMediaError = () => {
+            clearStallTimer();
             if (fallbackFired) return;
             fallbackFired = true;
             if (onCodecFallback) onCodecFallback();
