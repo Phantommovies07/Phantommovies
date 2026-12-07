@@ -1,6 +1,362 @@
 {
   "movies": [
     {
+      "id": "1796621470275",
+      "type": "series",
+      "title": "Kaala",
+      "genre": "Tv Series",
+      "year": 2023,
+      "duration": "",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "series",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNWNhZmY4Y2UtZmVkZS00NTQ0LWI5YjAtY2U1M2IxNzJhOWNhXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BNWNhZmY4Y2UtZmVkZS00NTQ0LWI5YjAtY2U1M2IxNzJhOWNhXkEyXkFqcGc@._V1_.jpg",
+      "combined": false,
+      "streamLink": "https://cinesrc.st/embed/tv/tt28744346?s=1&e=1",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://cinesrc.st/embed/tv/tt28744346?s=1&e=1"
+        },
+        {
+          "name": "Server 2 (VidSrc HD Mirror)",
+          "url": "https://vidsrc.me/embed/tv?imdb=tt28744346&season=1&episode=1"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.co/tv/imdb/tt28744346-1-1"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embedtv/tt28744346&s=1&e=1"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "1080p Full HD Pack",
+          "size": "5.3 GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "Season Pack Cloud",
+          "direct_url": "https://hubcloud.mov/drive/yak_ywsyaemasys",
+          "multi_url": "https://hubcloud.mov/drive/yak_ywsyaemasys",
+          "url": "https://hubcloud.mov/drive/yak_ywsyaemasys",
+          "color": "#34d399",
+          "filename": "Kaala.S01.1080p.WEB-DL.5.1.ESub.x264.zip"
+        },
+        {
+          "quality": "720p HD Pack",
+          "size": "2.9 GB",
+          "codec": "WEB-DL Clean",
+          "server": "Season Pack Cloud",
+          "direct_url": "https://hubcloud.mov/drive/0ne4zpvo40jp9jk",
+          "multi_url": "https://hubcloud.mov/drive/0ne4zpvo40jp9jk",
+          "url": "https://hubcloud.mov/drive/0ne4zpvo40jp9jk",
+          "color": "#38bdf8",
+          "filename": "Kaala.S01.720p.WEB-DL.5.1.ESub.x264.zip"
+        },
+        {
+          "quality": "480p SD Pack",
+          "size": "2 GB",
+          "codec": "WEB-DL Clean",
+          "server": "Season Pack Cloud",
+          "direct_url": "https://hubcloud.mov/drive/xxf7cipre1es5xz",
+          "multi_url": "https://hubcloud.mov/drive/xxf7cipre1es5xz",
+          "url": "https://hubcloud.mov/drive/xxf7cipre1es5xz",
+          "color": "#fbbf24",
+          "filename": "Kaala.S01.480p.WEB-DL.ESub.x264.zip"
+        }
+      ],
+      "seasons": [
+        {
+          "seasonNumber": 1,
+          "title": "Season 1",
+          "combined": true,
+          "streams": [
+            {
+              "name": "Server 1 (VIP Ultra HD)",
+              "url": "https://cinesrc.st/embed/tv/tt28744346?s=1&e=1"
+            },
+            {
+              "name": "Server 2 (VidSrc HD Mirror)",
+              "url": "https://vidsrc.me/embed/tv?imdb=tt28744346&season=1&episode=1"
+            },
+            {
+              "name": "Server 3 (Backup Server)",
+              "url": "https://autoembed.co/tv/imdb/tt28744346-1-1"
+            },
+            {
+              "name": "Server 4 (Global Mirror)",
+              "url": "https://www.2embed.cc/embedtv/tt28744346&s=1&e=1"
+            }
+          ],
+          "downloads": [
+            {
+              "quality": "1080p Full HD Pack",
+              "size": "5.3 GB",
+              "codec": "10-Bit HEVC x265",
+              "server": "Season Pack Cloud",
+              "direct_url": "https://hubcloud.mov/drive/yak_ywsyaemasys",
+              "multi_url": "https://hubcloud.mov/drive/yak_ywsyaemasys",
+              "url": "https://hubcloud.mov/drive/yak_ywsyaemasys",
+              "color": "#34d399",
+              "filename": "Kaala.S01.1080p.WEB-DL.5.1.ESub.x264.zip"
+            },
+            {
+              "quality": "720p HD Pack",
+              "size": "2.9 GB",
+              "codec": "WEB-DL Clean",
+              "server": "Season Pack Cloud",
+              "direct_url": "https://hubcloud.mov/drive/0ne4zpvo40jp9jk",
+              "multi_url": "https://hubcloud.mov/drive/0ne4zpvo40jp9jk",
+              "url": "https://hubcloud.mov/drive/0ne4zpvo40jp9jk",
+              "color": "#38bdf8",
+              "filename": "Kaala.S01.720p.WEB-DL.5.1.ESub.x264.zip"
+            },
+            {
+              "quality": "480p SD Pack",
+              "size": "2 GB",
+              "codec": "WEB-DL Clean",
+              "server": "Season Pack Cloud",
+              "direct_url": "https://hubcloud.mov/drive/xxf7cipre1es5xz",
+              "multi_url": "https://hubcloud.mov/drive/xxf7cipre1es5xz",
+              "url": "https://hubcloud.mov/drive/xxf7cipre1es5xz",
+              "color": "#fbbf24",
+              "filename": "Kaala.S01.480p.WEB-DL.ESub.x264.zip"
+            }
+          ],
+          "episodes": []
+        }
+      ],
+      "trailerLink": "https://www.youtube.com/results?search_query=Kaala+2023+trailer",
+      "description": "Kaala (2023) starring Avinash Tiwary, Jitin Gulati.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 24942,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt28744346",
+      "tmdb_id": "",
+      "createdAt": "2026-12-07T05:31:02.148349+00:00",
+      "updatedAt": "2026-12-07T05:31:48.382757+00:00"
+    },
+    {
+      "id": "1796621463834",
+      "type": "movie",
+      "title": "Dev DD",
+      "genre": "Tv Series",
+      "year": 2017,
+      "duration": "0h 45m",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "bollywood_classic",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZjc5YTBlZGQtYzk0ZS00N2Q4LWEwYzYtZTBmMDc5YzQ5NWNjXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BZjc5YTBlZGQtYzk0ZS00N2Q4LWEwYzYtZTBmMDc5YzQ5NWNjXkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt7151510?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt7151510?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/tt7151510"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.co/movie/imdb/tt7151510"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt7151510"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "8.7GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/ekjkrkooodykrd-",
+          "multi_url": "https://hubdrive.blog/file/9327613167",
+          "url": "https://hubcloud.mov/drive/ekjkrkooodykrd-",
+          "color": "#34d399",
+          "filename": "Dev.DD.2017.1080p.WEB.DL.mkv"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=Dev+DD+2017+trailer",
+      "description": "Dev DD (2017) starring Aasheema Vardaan, Rashmi Agdekar.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 9059,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt7151510",
+      "tmdb_id": "",
+      "createdAt": "2026-12-07T05:30:58.650699+00:00",
+      "updatedAt": "2026-12-07T05:31:13.728351+00:00"
+    },
+    {
+      "id": "1796621455642",
+      "type": "movie",
+      "title": "Kill Bill: Vol. 1",
+      "genre": "Feature",
+      "year": 2003,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZmMyYzJlZmYtY2I3NC00NjAyLTkyZWItZjdjZDI1YTYyYTEwXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BZmMyYzJlZmYtY2I3NC00NjAyLTkyZWItZjdjZDI1YTYyYTEwXkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt0266697?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt0266697?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/tt0266697"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.co/movie/imdb/tt0266697"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt0266697"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "2.3 GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/_f8rduwfuot_krf",
+          "multi_url": "https://hubcloud.mov/drive/_f8rduwfuot_krf",
+          "url": "https://hubcloud.mov/drive/_f8rduwfuot_krf",
+          "color": "#34d399",
+          "filename": "Kill.Bill.Vol.1.2003.1080p.BluRay.Hindi.2.0-English.5.1.ESub.x264.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "1 GB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/jxxkrikqkvwxqki",
+          "multi_url": "https://hubcloud.mov/drive/jxxkrikqkvwxqki",
+          "url": "https://hubcloud.mov/drive/jxxkrikqkvwxqki",
+          "color": "#38bdf8",
+          "filename": "Kill.Bill.Vol.1.2003.720p.BluRay.Hindi.2.0-English.5.1.ESub.x264.mkv"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=Kill+Bill:+Vol.+1+2003+trailer",
+      "description": "Kill Bill: Vol. 1 (2003) starring Uma Thurman, David Carradine.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 6007,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt0266697",
+      "tmdb_id": "",
+      "createdAt": "2026-12-07T05:30:46.717258+00:00",
+      "updatedAt": "2026-12-07T05:31:19.426568+00:00"
+    },
+    {
+      "id": "1796621452277",
+      "type": "movie",
+      "title": "Changing Room",
+      "genre": "Short",
+      "year": 2011,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BOWZkYjAzYjMtNzAzZi00ZjQzLWEzYmItYzAxNjNjOTE1ZjliXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BOWZkYjAzYjMtNzAzZi00ZjQzLWEzYmItYzAxNjNjOTE1ZjliXkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt2369277?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt2369277?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/tt2369277"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.co/movie/imdb/tt2369277"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt2369277"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "570MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcdn.club/file/95RNpYWAUO0OiPamFrqRjGCSG",
+          "multi_url": "https://hubcdn.club/file/95RNpYWAUO0OiPamFrqRjGCSG",
+          "url": "https://hubcdn.club/file/95RNpYWAUO0OiPamFrqRjGCSG",
+          "filename": "Changing Room.4K Ultra HD.mkv",
+          "color": "#8b5cf6"
+        },
+        {
+          "quality": "720p HD",
+          "size": "950MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/2181911435",
+          "multi_url": "https://hubdrive.blog/file/2181911435",
+          "url": "https://hubdrive.blog/file/2181911435",
+          "filename": "Changing Room.720p HD.mkv",
+          "color": "#06b6d4"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "2.1GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/2353033275",
+          "multi_url": "https://hubdrive.blog/file/2353033275",
+          "url": "https://hubdrive.blog/file/2353033275",
+          "filename": "Changing Room.1080p Full HD.mkv",
+          "color": "#10b981"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=Changing+Room+2011+trailer",
+      "description": "Changing Room (2011) starring Marc Arnaud, Lionel Cecilio.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 5828,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt2369277",
+      "tmdb_id": "",
+      "createdAt": "2026-12-07T05:30:42.862846+00:00",
+      "updatedAt": "2026-12-07T05:30:42.862846+00:00"
+    },
+    {
       "id": "1796561208969",
       "type": "series",
       "title": "The Devil's Hour",
@@ -95294,8 +95650,8 @@
   "settings": {
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
-    "totalMovies": 564,
-    "lastUpdated": "2026-12-06T12:47:29.727097+00:00",
+    "totalMovies": 567,
+    "lastUpdated": "2026-12-07T05:31:48.424934+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -95327,15 +95683,15 @@
       "telegramLink": "https://t.me/+RiHbn8NTbuZhMDE1",
       "buttonText": "📩 Request on Telegram"
     },
-    "totalSeries": 163,
-    "totalTitles": 727,
+    "totalSeries": 164,
+    "totalTitles": 731,
     "stats": {
       "baseTotal": 5000,
       "base4K": 1800,
       "baseTorrents": 3200,
       "suffix": "+"
     },
-    "lastHealthAudit": "2026-12-06T12:47:29.727077+00:00",
+    "lastHealthAudit": "2026-12-07T05:31:48.424914+00:00",
     "catalogHealthScore": "99.9%"
   }
 }
