@@ -475,7 +475,7 @@ function startCountdownTimer() {
 async function fetchMirrorsConfig() {
     if (window.PHANTOM_MIRRORS_CACHE) return window.PHANTOM_MIRRORS_CACHE;
     try {
-        const cached = sessionStorage.getItem('phantom_mirrors_cache_v2');
+        const cached = sessionStorage.getItem('phantom_mirrors_cache_v3');
         if (cached) {
             const parsed = JSON.parse(cached);
             window.PHANTOM_MIRRORS_CACHE = parsed;
@@ -488,7 +488,7 @@ async function fetchMirrorsConfig() {
         if (res.ok) {
             const data = await res.json();
             window.PHANTOM_MIRRORS_CACHE = data;
-            sessionStorage.setItem('phantom_mirrors_cache_v2', JSON.stringify(data));
+            sessionStorage.setItem('phantom_mirrors_cache_v3', JSON.stringify(data));
             return data;
         }
     } catch (e) {

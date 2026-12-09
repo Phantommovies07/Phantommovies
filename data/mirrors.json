@@ -7,11 +7,11 @@
     "autoDetectPath": "/api/d1"
   },
   "gatewayWorker": {
-    "enabled": false,
-    "autoDetect": false,
-    "url": "",
-    "healthUrl": "",
-    "note": "Optional non-Cloudflare relay (e.g. Vercel api/dl.js). When empty, gateway links safely open directly with zero failed probes."
+    "enabled": true,
+    "autoDetect": true,
+    "url": "https://phantom-gateway-dl.vercel.app/api/dl",
+    "healthUrl": "https://phantom-gateway-dl.vercel.app/api/dl?health=1",
+    "note": "Vercel HubCloud/HubDrive/HubCDN resolver with 302 handoff to Cloudflare /api/d1."
   },
   "scrapers": {
     "hdhub4u": {

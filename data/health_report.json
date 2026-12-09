@@ -1,21 +1,21 @@
 {
-  "timestamp": "2026-12-09T17:50:53.092815+00:00",
-  "elapsed_seconds": 95.6,
+  "timestamp": "2026-12-09T18:09:48.126306+00:00",
+  "elapsed_seconds": 90.37,
   "catalog_modified": true,
   "total_titles": 725,
   "duplicates_merged": 0,
   "tmdb_backfilled_series": 0,
-  "tmdb_backfilled_movies": 1,
+  "tmdb_backfilled_movies": 0,
   "streams_checked": 725,
-  "streams_healed": 1,
-  "downloads_checked": 3036,
-  "downloads_purged": 7,
+  "streams_healed": 0,
+  "downloads_checked": 3029,
+  "downloads_purged": 11,
   "downloads_spot_checked": 20,
   "downloads_spot_failed": 0,
   "downloads_harvested": 0,
-  "titles_repaired": 1,
-  "catalog_health_score": "99.9%",
-  "status": "REPAIRED",
+  "titles_repaired": 0,
+  "catalog_health_score": "100.0%",
+  "status": "HEALTHY",
   "infrastructure": {
     "cloudflare_worker": {
       "ok": true,
@@ -24,15 +24,15 @@
       "canary_host": "pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev"
     },
     "gateway_worker": {
-      "ok": false,
-      "status": "not_configured"
+      "ok": true,
+      "status": "online"
     },
     "streaming_providers": {
-      "vidsrc_tv": {
+      "cinesrc_movie": {
         "ok": true,
         "status": "HTTP 200"
       },
-      "2embed_movie": {
+      "vidsrc_tv": {
         "ok": true,
         "status": "HTTP 200"
       },
@@ -40,11 +40,11 @@
         "ok": true,
         "status": "HTTP 200"
       },
-      "cinesrc_movie": {
+      "autoembed_movie": {
         "ok": true,
         "status": "HTTP 200"
       },
-      "autoembed_movie": {
+      "2embed_movie": {
         "ok": true,
         "status": "HTTP 200"
       }
