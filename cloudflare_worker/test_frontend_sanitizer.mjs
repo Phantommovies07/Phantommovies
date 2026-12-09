@@ -9,7 +9,8 @@ const sandbox = {
   sessionStorage: {
     _m: new Map(),
     getItem(k) { return this._m.get(k) ?? null; },
-    setItem(k, v) { this._m.set(k, String(v)); }
+    setItem(k, v) { this._m.set(k, String(v)); },
+    removeItem(k) { this._m.delete(k); }
   },
   localStorage: {
     _m: new Map(),
@@ -149,5 +150,44 @@ const streamProviders = mirrorsCfg?.streaming?.providers || [];
 assert.ok(!streamProviders.some((p) => (p.domains || []).some((d) => d.includes('vidsrc.pm'))), 'Dead vidsrc.pm must not exist in mirrors.json');
 assert.ok(streamProviders.some((p) => p.id === 'vidlink' && p.tvTemplate), 'vidlink must define tvTemplate');
 assert.ok(streamProviders.some((p) => p.id === 'vidsrc_tv' && (p.domains || []).includes('https://vidsrc.sh')), 'vidsrc_tv must use direct vidsrc.sh');
+
+// Fail-safe test: suspended/HTML gatewayWorker clears cache and falls back to _blank direct link
+const suspendedSandbox = {
+  window: { location: { href: 'https://phantommovies.online/movie.html', protocol: 'https:', hostname: 'phantommovies.online' } },
+  sessionStorage: {
+    _m: new Map([['phantom_gateway_worker_url', 'https://phantom-gateway-resolve.onrender.com/dl'], ['phantom_gateway_worker_ts', String(Date.now())]]),
+    getItem(k) { return this._m.get(k) ?? null; },
+    setItem(k, v) { this._m.set(k, String(v)); },
+    removeItem(k) { this._m.delete(k); }
+  },
+  localStorage: { _m: new Map(), getItem() { return null; }, setItem() {} },
+  URL,
+  Blob,
+  AbortController,
+  AbortSignal,
+  setTimeout,
+  clearTimeout,
+  fetch: async (url) => {
+    if (url.includes('onrender.com/health')) {
+      return { ok: true, async json() { throw new SyntaxError('Unexpected token < Service Suspended'); } };
+    }
+    if (url === '/api/d1?health=1') {
+      return { ok: true, async json() { return { ok: true, service: 'phantom-dl-worker' }; } };
+    }
+    return { ok: false, async json() { return null; } };
+  }
+};
+suspendedSandbox.window.window = suspendedSandbox.window;
+vm.runInNewContext(code, suspendedSandbox);
+const psSusp = suspendedSandbox.window.PhantomSanitizer;
+await psSusp.probeWorker({
+  downloadWorker: { enabled: false, url: '/api/d1', healthUrl: '/api/d1?health=1', autoDetectPath: '/api/d1' },
+  gatewayWorker: { enabled: false, autoDetect: true, url: 'https://phantom-gateway-resolve.onrender.com/dl', healthUrl: 'https://phantom-gateway-resolve.onrender.com/health' }
+});
+assert.equal(psSusp.getActiveGatewayWorkerUrl(), '', 'Suspended gateway must clear activeGatewayWorkerUrl');
+const suspAction = psSusp.buildDirectDownloadAction('https://hubcloud.mov/drive/i4iyd3pin40yzy4', 'Endgame.mkv');
+assert.equal(suspAction.isWorker, false);
+assert.equal(suspAction.target, '_blank');
+assert.equal(suspAction.href, 'https://hubcloud.mov/drive/i4iyd3pin40yzy4');
 
 console.log('[PASS] Frontend PhantomSanitizer, PhantomPlayer, mirrors config & dual-worker routing unit tests passed!');

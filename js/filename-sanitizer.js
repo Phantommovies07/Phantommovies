@@ -36,6 +36,20 @@
         const gwCfg = mirrorsConfig?.gatewayWorker;
         if (gwCfg && gwCfg.enabled && gwCfg.url) {
             activeGatewayWorkerUrl = normalizeWorkerUrl(gwCfg.url);
+        } else if (gwCfg && !gwCfg.enabled) {
+            try {
+                const cachedGw = sessionStorage.getItem('phantom_gateway_worker_url');
+                const cachedTs = Number(sessionStorage.getItem('phantom_gateway_worker_ts') || 0);
+                if (cachedGw && cachedTs && (Date.now() - cachedTs < 2 * 60 * 1000)) {
+                    activeGatewayWorkerUrl = cachedGw;
+                } else {
+                    activeGatewayWorkerUrl = '';
+                    sessionStorage.removeItem('phantom_gateway_worker_url');
+                    sessionStorage.removeItem('phantom_gateway_worker_ts');
+                }
+            } catch (_) {
+                activeGatewayWorkerUrl = '';
+            }
         } else {
             try {
                 const cachedGw = sessionStorage.getItem('phantom_gateway_worker_url');
@@ -45,16 +59,16 @@
         return activeWorkerUrl || activeGatewayWorkerUrl;
     }
 
-    async function _checkWorkerHealth(healthUrl) {
+    async function _checkWorkerHealth(healthUrl, timeoutMs = 1800) {
         if (!healthUrl || typeof fetch !== 'function' || !window.location?.protocol?.startsWith('http')) return false;
         try {
             const ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
-            const tid = ctrl ? setTimeout(() => ctrl.abort(), 1800) : null;
+            const tid = ctrl ? setTimeout(() => ctrl.abort(), timeoutMs) : null;
             const resp = await fetch(healthUrl, ctrl ? { signal: ctrl.signal } : {});
             if (tid) clearTimeout(tid);
             if (resp.ok) {
                 const data = await resp.json().catch(() => null);
-                return Boolean(data && data.ok && data.service === 'phantom-dl-worker');
+                return Boolean(data && data.ok === true && data.service === 'phantom-dl-worker');
             }
         } catch (_) {}
         return false;
@@ -76,8 +90,10 @@
         addProbe('/api/d1', '/api/d1?health=1');
         addProbe('/api/dl', '/api/dl?health=1');
 
-        const gwCandidate = normalizeWorkerUrl(mirrorsConfig?.gatewayWorker?.url || '');
-        const gwHealth = normalizeWorkerUrl(mirrorsConfig?.gatewayWorker?.healthUrl) || (gwCandidate ? `${gwCandidate}?health=1` : '');
+        const gwCfg = mirrorsConfig?.gatewayWorker;
+        const gwCandidate = normalizeWorkerUrl(gwCfg?.url || '');
+        const gwHealth = normalizeWorkerUrl(gwCfg?.healthUrl) || (gwCandidate ? `${gwCandidate}?health=1` : '');
+        const shouldProbeGateway = Boolean(gwCandidate && gwHealth && (gwCfg?.enabled || gwCfg?.autoDetect));
 
         workerProbePromise = (async () => {
             if (!activeWorkerUrl) {
@@ -89,17 +105,20 @@
                     }
                 }
             }
-            if (activeGatewayWorkerUrl && gwHealth) {
-                try {
-                    if (!sessionStorage.getItem('phantom_gw_warmed') && typeof fetch === 'function' && window.location?.protocol?.startsWith('http')) {
-                        sessionStorage.setItem('phantom_gw_warmed', '1');
-                        fetch(gwHealth).catch(() => {});
-                    }
-                } catch (_) {}
-            } else if (!activeGatewayWorkerUrl && gwCandidate && gwHealth) {
-                if (await _checkWorkerHealth(gwHealth)) {
+            if (shouldProbeGateway) {
+                const gwAlive = await _checkWorkerHealth(gwHealth, 3500);
+                if (gwAlive) {
                     activeGatewayWorkerUrl = gwCandidate;
-                    try { sessionStorage.setItem('phantom_gateway_worker_url', activeGatewayWorkerUrl); } catch (_) {}
+                    try {
+                        sessionStorage.setItem('phantom_gateway_worker_url', activeGatewayWorkerUrl);
+                        sessionStorage.setItem('phantom_gateway_worker_ts', String(Date.now()));
+                    } catch (_) {}
+                } else {
+                    activeGatewayWorkerUrl = '';
+                    try {
+                        sessionStorage.removeItem('phantom_gateway_worker_url');
+                        sessionStorage.removeItem('phantom_gateway_worker_ts');
+                    } catch (_) {}
                 }
             }
             return activeWorkerUrl || activeGatewayWorkerUrl;

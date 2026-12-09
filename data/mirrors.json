@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T10:30:00.000000+00:00",
+  "updatedAt": "2026-12-09T16:30:00.000000+00:00",
   "downloadWorker": {
     "enabled": false,
     "url": "/api/d1",
@@ -7,10 +7,11 @@
     "autoDetectPath": "/api/d1"
   },
   "gatewayWorker": {
-    "enabled": true,
+    "enabled": false,
+    "autoDetect": true,
     "url": "https://phantom-gateway-resolve.onrender.com/dl",
     "healthUrl": "https://phantom-gateway-resolve.onrender.com/health",
-    "note": "Non-Cloudflare Render relay enabling 1-click stream & download for HubCloud/HubCDN/HubDrive."
+    "note": "Non-Cloudflare relay auto-enabled only when /health responds ok; safely falls back to direct links if paused/suspended."
   },
   "scrapers": {
     "hdhub4u": {

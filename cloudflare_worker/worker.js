@@ -680,7 +680,10 @@ export async function handleRequest(request) {
 }
 
 export async function handleScheduled(event, env, ctx) {
-  const target = 'https://phantom-gateway-resolve.onrender.com/health';
+  const target = (env && typeof env.KEEPALIVE_URL === 'string') ? env.KEEPALIVE_URL.trim() : '';
+  if (!target || !isAllowedTargetUrl(target)) {
+    return null;
+  }
   const task = fetch(target, {
     method: 'GET',
     headers: { 'User-Agent': 'PhantomMovies-KeepAlive/1.0' },
