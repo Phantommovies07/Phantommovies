@@ -1,6 +1,89 @@
 {
   "movies": [
     {
+      "id": "1796806247127",
+      "type": "series",
+      "title": "Sacred Jewel",
+      "genre": "Tv Series",
+      "year": 2026,
+      "duration": "",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "series",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZWM5MTU4NTktNmQ4Mi00OTZlLTkzOTEtYTliNWQ4YmQ4NjA2XkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BZWM5MTU4NTktNmQ4Mi00OTZlLTkzOTEtYTliNWQ4YmQ4NjA2XkEyXkFqcGc@._V1_.jpg",
+      "combined": false,
+      "streamLink": "https://cinesrc.st/embed/tv/258862?s=1&e=1",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://cinesrc.st/embed/tv/258862?s=1&e=1"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://vidlink.pro/tv/258862/1/1?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 3 (VidSrc HD Mirror)",
+          "url": "https://vidsrc.sh/embed/tv?tmdb=258862&season=1&episode=1"
+        },
+        {
+          "name": "Server 4 (Backup Server)",
+          "url": "https://autoembed.co/tv/imdb/tt41939482-1-1"
+        },
+        {
+          "name": "Server 5 (Global Mirror)",
+          "url": "https://www.2embed.cc/embedtv/tt41939482&s=1&e=1"
+        }
+      ],
+      "downloads": [],
+      "seasons": [
+        {
+          "seasonNumber": 1,
+          "title": "Season 1",
+          "combined": false,
+          "streams": [
+            {
+              "name": "Server 1 (VIP Ultra HD)",
+              "url": "https://cinesrc.st/embed/tv/258862?s=1&e=1"
+            },
+            {
+              "name": "Server 2 (High Speed HD)",
+              "url": "https://vidlink.pro/tv/258862/1/1?primaryColor=0284c7&autoplay=false"
+            },
+            {
+              "name": "Server 3 (VidSrc HD Mirror)",
+              "url": "https://vidsrc.sh/embed/tv?tmdb=258862&season=1&episode=1"
+            },
+            {
+              "name": "Server 4 (Backup Server)",
+              "url": "https://autoembed.co/tv/imdb/tt41939482-1-1"
+            },
+            {
+              "name": "Server 5 (Global Mirror)",
+              "url": "https://www.2embed.cc/embedtv/tt41939482&s=1&e=1"
+            }
+          ],
+          "downloads": [],
+          "episodes": []
+        }
+      ],
+      "trailerLink": "https://www.youtube.com/results?search_query=Sacred+Jewel+2026+trailer",
+      "description": "Sacred Jewel (2026) starring Ahn Bo-hyun, Lee Sung-min.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 19525,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt41939482",
+      "tmdb_id": "258862",
+      "createdAt": "2026-12-09T08:50:46.371972+00:00",
+      "updatedAt": "2026-12-09T08:51:53.722250+00:00"
+    },
+    {
       "id": "1796721224800",
       "type": "movie",
       "title": "How to Rob a Bank",
@@ -97064,7 +97147,7 @@
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
     "totalMovies": 568,
-    "lastUpdated": "2026-12-08T09:14:08.095706+00:00",
+    "lastUpdated": "2026-12-09T08:51:53.749444+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -97096,15 +97179,15 @@
       "telegramLink": "https://t.me/+RiHbn8NTbuZhMDE1",
       "buttonText": "📩 Request on Telegram"
     },
-    "totalSeries": 164,
-    "totalTitles": 732,
+    "totalSeries": 165,
+    "totalTitles": 733,
     "stats": {
       "baseTotal": 5000,
       "base4K": 1800,
       "baseTorrents": 3200,
       "suffix": "+"
     },
-    "lastHealthAudit": "2026-12-08T04:35:10.164996+00:00",
+    "lastHealthAudit": "2026-12-09T08:51:53.749420+00:00",
     "catalogHealthScore": "99.9%"
   }
 }
