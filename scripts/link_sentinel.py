@@ -86,11 +86,7 @@ HEADERS = {
 
 COOLDOWN_HOURS = 72
 WORKER_HEALTH_URL = 'https://phantommovies.online/api/d1?health=1'
-WORKER_CANARY_JSON_URL = (
-    'https://phantommovies.online/api/d1?url='
-    + urllib.parse.quote('https://vcloud.my/u_gu5x1-h_uugbl', safe='')
-    + '&name=Canary.Check.mkv&mode=json'
-)
+DEFAULT_WORKER_CANARY_URL = 'https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/b507a4e8f4aaecb9cc19a4a985e72915'
 
 
 def _parse_iso(ts: str) -> float:
@@ -146,15 +142,15 @@ def is_url_definitely_dead(url: str, timeout: float = 5.0) -> Tuple[bool, str]:
     return False, 'unknown'
 
 
-def probe_infrastructure(mirrors_cfg: Dict[str, Any]) -> Dict[str, Any]:
-    """Probes Cloudflare /api/d1 worker, gatewayWorker /health, and primary streaming embeds."""
+def probe_infrastructure(mirrors_cfg: Dict[str, Any], canary_media_url: str = '') -> Dict[str, Any]:
+    """Probes Cloudflare /api/d1 worker, optional gatewayWorker /health, and primary streaming embeds."""
     infra: Dict[str, Any] = {
         'cloudflare_worker': {'ok': False, 'status': 'not_checked'},
         'gateway_worker': {'ok': False, 'status': 'disabled'},
         'streaming_providers': {},
     }
 
-    # 1. Cloudflare Worker /api/d1 health + canary
+    # 1. Cloudflare Worker /api/d1 health + R2 binary canary
     try:
         req = urllib.request.Request(WORKER_HEALTH_URL, headers=HEADERS)
         with urllib.request.urlopen(req, timeout=8, context=SSL_CTX) as resp:
@@ -164,8 +160,14 @@ def probe_infrastructure(mirrors_cfg: Dict[str, Any]) -> Dict[str, Any]:
     except Exception as e:
         infra['cloudflare_worker'] = {'ok': False, 'status': str(e)}
 
+    canary_target = canary_media_url or DEFAULT_WORKER_CANARY_URL
+    canary_json_url = (
+        'https://phantommovies.online/api/d1?url='
+        + urllib.parse.quote(canary_target, safe='')
+        + '&name=Canary.Check.mkv&mode=json'
+    )
     try:
-        req = urllib.request.Request(WORKER_CANARY_JSON_URL, headers=HEADERS)
+        req = urllib.request.Request(canary_json_url, headers=HEADERS)
         with urllib.request.urlopen(req, timeout=12, context=SSL_CTX) as resp:
             canary = json.loads(resp.read().decode('utf-8'))
             infra['cloudflare_worker']['canary_ok'] = bool(canary.get('ok') and canary.get('verifiedBinary'))
@@ -177,7 +179,9 @@ def probe_infrastructure(mirrors_cfg: Dict[str, Any]) -> Dict[str, Any]:
     # 2. Optional non-Cloudflare gatewayWorker /health
     gw = mirrors_cfg.get('gatewayWorker') or {}
     gw_health = str(gw.get('healthUrl') or '').strip()
-    if gw_health:
+    if not gw_health:
+        infra['gateway_worker'] = {'ok': False, 'status': 'not_configured'}
+    else:
         try:
             req = urllib.request.Request(gw_health, headers=HEADERS)
             with urllib.request.urlopen(req, timeout=6, context=SSL_CTX) as resp:
@@ -545,7 +549,16 @@ class LinkSentinel:
         if verify_live:
             if spot_check_sample > 0 and self._spot_check_direct_r2_links(movies, sample_size=spot_check_sample) > 0:
                 catalog_modified = True
-            infra = probe_infrastructure(mirrors_cfg)
+            canary_r2 = next(
+                (
+                    (d.get('direct_url') or d.get('url') or '').strip()
+                    for m in movies
+                    for d in (m.get('downloads') or [])
+                    if '.r2.dev/' in (d.get('direct_url') or d.get('url') or '').lower()
+                ),
+                '',
+            )
+            infra = probe_infrastructure(mirrors_cfg, canary_media_url=canary_r2)
             print(
                 f"🌐 Live Infra -> CF Worker: {infra['cloudflare_worker'].get('status')} "
                 f"(canary={infra['cloudflare_worker'].get('canary_ok')}) | "

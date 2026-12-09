@@ -8,10 +8,10 @@
   },
   "gatewayWorker": {
     "enabled": false,
-    "autoDetect": true,
-    "url": "https://phantom-gateway-resolve.onrender.com/dl",
-    "healthUrl": "https://phantom-gateway-resolve.onrender.com/health",
-    "note": "Non-Cloudflare relay auto-enabled only when /health responds ok; safely falls back to direct links if paused/suspended."
+    "autoDetect": false,
+    "url": "",
+    "healthUrl": "",
+    "note": "Optional non-Cloudflare relay (e.g. Vercel api/dl.js). When empty, gateway links safely open directly with zero failed probes."
   },
   "scrapers": {
     "hdhub4u": {

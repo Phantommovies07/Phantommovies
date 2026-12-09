@@ -150,7 +150,7 @@ function escapeHTML(value) {
 }
 
 function isDirectVideo(url) {
-    return /\.(mp4|webm|ogg|mkv)(\?|#|$)|alcyone\.so|r2\.dev|\/api\/d[1l]\b|onrender\.com\/dl\b/i.test(url || '');
+    return /\.(mp4|webm|ogg|mkv)(\?|#|$)|alcyone\.so|r2\.dev|\/api\/d[1l]\b/i.test(url || '');
 }
 
 function playerMarkup(url, poster = '', title = '') {
@@ -263,7 +263,7 @@ function isAllowedStreamUrl(url) {
         const h = new URL(url, window.location.href).hostname.toLowerCase();
         if (dynamicStreamHosts.has(h)) return true;
     } catch (_) { }
-    return /playdrive\.vip|kmcloud\.lol|alcyone\.so|r2\.dev|cinesrc\.st|vidsrc\.sh|autoembed\.me|autoembed\.co|autoembed\.cc|vidlink\.pro|vidlink\.online|2embed\.cc|\/api\/d[1l]\b|vercel\.app|onrender\.com|\.(mp4|webm|m3u8|mkv)(\?|#|$)/i.test(url);
+    return /playdrive\.vip|kmcloud\.lol|alcyone\.so|r2\.dev|cinesrc\.st|vidsrc\.sh|autoembed\.me|autoembed\.co|autoembed\.cc|vidlink\.pro|vidlink\.online|2embed\.cc|\/api\/d[1l]\b|vercel\.app|\.(mp4|webm|m3u8|mkv)(\?|#|$)/i.test(url);
 }
 
 function cleanServerLabel(name, index, url) {

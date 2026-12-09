@@ -1,6 +1,6 @@
-# Phantom Non-Cloudflare Gateway Resolver (Vercel / Render)
+# Phantom Non-Cloudflare Gateway Resolver (Vercel / Docker / VPS)
 
-Because Cloudflare Workers outbound IPs are blocked by `hubcloud.mov`, `hubcdn.club`/`hubcdn.wiki`, `hubdrive.blog`, `one.kmcloud.lol`, and `skydrop.sbs`, running this lightweight Node relay on **Vercel**, **Render**, **Railway**, or any VPS lets all 2,500+ gateway links stream natively inside `<video>` and download in 1 click.
+Because Cloudflare Workers outbound IPs are blocked by `hubcloud.mov`, `hubcdn.club`/`hubcdn.wiki`, `hubdrive.blog`, `one.kmcloud.lol`, and `skydrop.sbs`, running this lightweight Node relay on **Vercel**, **Docker**, **Cloudflare Containers**, or any VPS lets gateway links stream natively inside `<video>` and download in 1 click.
 
 It directly reuses `cloudflare_worker/worker.js` with zero third-party npm dependencies.
 
@@ -12,13 +12,14 @@ It directly reuses `cloudflare_worker/worker.js` with zero third-party npm depen
    ```json
    "gatewayWorker": {
      "enabled": true,
+     "autoDetect": true,
      "url": "https://<your-app>.vercel.app/api/dl",
      "healthUrl": "https://<your-app>.vercel.app/api/dl?health=1"
    }
    ```
 
-## Option B — Render / Docker / VPS (`PORT=8787`)
+## Option B — Docker / VPS (`PORT=8787`)
 ```bash
 node non_cloudflare_resolver/server.mjs
 ```
-Then put `https://<your-service>.onrender.com/dl` into `data/mirrors.json` -> `gatewayWorker`.
+Then set `https://<your-domain>/dl` and `https://<your-domain>/health` into `data/mirrors.json` -> `gatewayWorker`.
