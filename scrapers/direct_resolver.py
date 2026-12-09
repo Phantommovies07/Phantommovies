@@ -179,7 +179,7 @@ def unwrap_hubcdn(url: str, timeout: float = 6.0) -> Tuple[Optional[str], bool]:
             with _HUBCDN_SEMAPHORE:
                 time.sleep(0.35)
                 r = requests.get(url, headers=HEADERS, timeout=timeout, verify=False, allow_redirects=True)
-            if r.status_code == 429:
+            if r.status_code == 429 or r.status_code >= 500:
                 if attempt == 0:
                     time.sleep(2.5)
                     continue
@@ -192,10 +192,17 @@ def unwrap_hubcdn(url: str, timeout: float = 6.0) -> Tuple[Optional[str], bool]:
             m = re.search(r'var\s+reurl\s*=\s*["\']([^"\']+)["\']', html, re.I)
             if m:
                 target = _unwrap_query_url(m.group(1))
-                if target and '.r2.dev/' in target.lower() and 'kmphotos' not in target.lower():
+                tl = target.lower() if target else ''
+                if target and '.r2.dev/' in tl and 'kmphotos' not in tl:
                     ok, final_u, _ = probe_binary_stream(target, timeout=timeout)
                     return (final_u if ok else None), False
+                if target and any(h in tl for h in ('googleusercontent.com', 'storage.googleapis.com', 'pixeldrain.', '.workers.dev', 'r2.cloudflarestorage.com')):
+                    ok, _, _ = probe_binary_stream(target, timeout=timeout)
+                    # Live ephemeral/signed CDN -> preserve original hubcdn gateway URL cleanly
+                    return None, bool(ok)
             return None, False
+        except requests.exceptions.RequestException:
+            return None, True
         except Exception:
             return None, False
     return None, False

@@ -1412,8 +1412,9 @@
           "quality": "480p SD",
           "size": "430MB",
           "server": "Fast Cloud",
-          "url": "https://hubdrive.blog/file/2130347098",
-          "color": "#ffd70f"
+          "url": "https://hubcloud.mov/drive/pttysbncbnutoiu",
+          "color": "#ffd70f",
+          "direct_url": "https://hubcloud.mov/drive/pttysbncbnutoiu"
         }
       ],
       "seasons": [
@@ -1462,8 +1463,9 @@
               "quality": "1080p Full HD",
               "size": "1.9GB",
               "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/file/3838086834",
-              "color": "#10b981"
+              "url": "https://hubcloud.mov/drive/sss7xewwgwaxf3b",
+              "color": "#10b981",
+              "direct_url": "https://hubcloud.mov/drive/sss7xewwgwaxf3b"
             },
             {
               "quality": "4K Ultra HD",
@@ -1476,8 +1478,9 @@
               "quality": "480p SD",
               "size": "430MB",
               "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/file/2130347098",
-              "color": "#ffd70f"
+              "url": "https://hubcloud.mov/drive/pttysbncbnutoiu",
+              "color": "#ffd70f",
+              "direct_url": "https://hubcloud.mov/drive/pttysbncbnutoiu"
             }
           ],
           "episodes": []
@@ -1496,7 +1499,7 @@
       "imdb_id": "tt0093688",
       "tmdb_id": "47850",
       "createdAt": "2026-12-05T05:28:35.494342+00:00",
-      "updatedAt": "2026-12-07T21:01:30.896632+00:00"
+      "updatedAt": "2026-12-09T17:50:44.382737+00:00"
     },
     {
       "id": "1796378623572",
@@ -5216,9 +5219,9 @@
           "quality": "1080p Full HD",
           "size": "3.2GB",
           "server": "Fast Cloud",
-          "direct_url": "https://hubdrive.blog/file/2281297062",
+          "direct_url": "https://hubcloud.mov/drive/zozotmlosts5tv2",
           "multi_url": "https://hubdrive.blog/file/2281297062",
-          "url": "https://hubdrive.blog/file/2281297062",
+          "url": "https://hubcloud.mov/drive/zozotmlosts5tv2",
           "filename": "The.Narmada.Story.1080p.Full.HD.mkv",
           "color": "#10b981"
         }
@@ -5237,7 +5240,7 @@
       "imdb_id": "tt40628210",
       "tmdb_id": "1650873",
       "createdAt": "2026-12-02T13:25:38.691285+00:00",
-      "updatedAt": "2026-12-09T16:56:55.168847+00:00"
+      "updatedAt": "2026-12-09T17:49:35.854730+00:00"
     },
     {
       "id": "1796217942275",
@@ -5359,13 +5362,6 @@
           "server": "Fast Cloud",
           "url": "https://hubdrive.blog/packs/tzrzqqhh",
           "color": "#06b6d4"
-        },
-        {
-          "quality": "1080p Full HD",
-          "size": "",
-          "server": "Fast Cloud",
-          "url": "https://hubdrive.blog/packs/vfzykeee",
-          "color": "#10b981"
         }
       ],
       "seasons": [
@@ -5434,7 +5430,7 @@
       "imdb_id": "tt49692512",
       "tmdb_id": "316702",
       "createdAt": "2026-12-02T13:25:35.871303+00:00",
-      "updatedAt": "2026-12-07T21:01:30.898863+00:00"
+      "updatedAt": "2026-12-09T17:50:00.846240+00:00"
     },
     {
       "id": "1796217941064",
@@ -13172,11 +13168,11 @@
         {
           "quality": "480p SD",
           "size": "510MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.club/file/ZKgtBGfBmGGZIAMBbCC3dBWF0",
+          "server": "R2 Direct CDN",
+          "url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/e14a6f3844c4671828e5fc14a3f5d3cf",
           "color": "#ffd70f",
           "filename": "Roja.1992.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/ZKgtBGfBmGGZIAMBbCC3dBWF0"
+          "direct_url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/e14a6f3844c4671828e5fc14a3f5d3cf"
         },
         {
           "quality": "720p HD",
@@ -13202,7 +13198,7 @@
       "imdb_id": "tt0105271",
       "tmdb_id": "21463",
       "createdAt": "2026-11-16T04:04:16.151084+00:00",
-      "updatedAt": "2026-12-09T16:56:55.182393+00:00"
+      "updatedAt": "2026-12-09T17:50:36.237116+00:00"
     },
     {
       "id": "1794801851777",
@@ -26326,12 +26322,12 @@
         {
           "quality": "480p SD",
           "size": "420MB",
-          "server": "Fast Direct Cloud",
-          "url": "https://hubcdn.club/file/4KgR47sotr0M94OisARDE2E4x",
+          "server": "R2 Direct CDN",
+          "url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/3dd93b04ba674bb398e306972c9460c9",
           "color": "#ffd70f",
           "label": "Download (480p SD)",
           "filename": "Cerita.Lila.2026.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/4KgR47sotr0M94OisARDE2E4x"
+          "direct_url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/3dd93b04ba674bb398e306972c9460c9"
         }
       ],
       "seasons": [],
@@ -26348,7 +26344,7 @@
       "imdb_id": "tt39400218",
       "tmdb_id": "1590613",
       "createdAt": "2026-10-22T16:22:50.522772+00:00",
-      "updatedAt": "2026-10-22T16:22:50.522772+00:00"
+      "updatedAt": "2026-12-09T17:50:21.038094+00:00"
     },
     {
       "id": "1792659846583",
@@ -40136,11 +40132,11 @@
         {
           "quality": "480p SD",
           "size": "520MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/k2h6I8BTXUfkJMMe2Axgxh35b",
+          "server": "R2 Direct CDN",
+          "url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/944de1fd027aae23ca6ae787d6b65817",
           "color": "#ffd70f",
           "filename": "Hindi.Medium.2017.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/k2h6I8BTXUfkJMMe2Axgxh35b"
+          "direct_url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/944de1fd027aae23ca6ae787d6b65817"
         }
       ],
       "seasons": [],
@@ -40157,7 +40153,7 @@
       "imdb_id": "tt5764096",
       "tmdb_id": "456570",
       "createdAt": "2026-10-10T23:07:42.941223+00:00",
-      "updatedAt": "2026-11-09T08:28:51.792998+00:00",
+      "updatedAt": "2026-12-09T17:49:50.716856+00:00",
       "torrent": {
         "name": "Hindi Medium (2017) 1080p AMZN WEBHD DDP 5.1 ESub - DTOne",
         "seeders": 1,
@@ -57616,17 +57612,6 @@
           "url": "https://hubcloud.mov/drive/rtnaalkyzhklzag",
           "color": "#38bdf8",
           "filename": "Kushi.2023.720p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
-        },
-        {
-          "quality": "480p SD",
-          "size": "410MB",
-          "codec": "WEB-DL Clean",
-          "server": "R2 Direct CDN",
-          "direct_url": "https://hubcdn.wiki/file/eqS8nAYfZXj0jwXIUNC6GnWBo",
-          "multi_url": "https://hubcdn.wiki/file/eqS8nAYfZXj0jwXIUNC6GnWBo",
-          "url": "https://hubcdn.wiki/file/eqS8nAYfZXj0jwXIUNC6GnWBo",
-          "color": "#fbbf24",
-          "filename": "Kushi.2023.480p.WEB.DL.mkv"
         }
       ],
       "seasons": [],
@@ -57643,7 +57628,7 @@
       "imdb_id": "tt15380630",
       "tmdb_id": "965489",
       "createdAt": "2026-10-09T23:44:47.739765+00:00",
-      "updatedAt": "2026-10-09T23:44:47.739765+00:00"
+      "updatedAt": "2026-12-09T17:49:47.112182+00:00"
     },
     {
       "id": "1791589497114",
@@ -60269,11 +60254,11 @@
         {
           "quality": "480p SD",
           "size": "400MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.club/file/OuOQaATCjUOnLCqGXgwz73Qsf",
+          "server": "R2 Direct CDN",
+          "url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/47ff479b83d625c11ddf21eae8b1fdd9",
           "color": "#ffd70f",
           "filename": "Adbhut.2024.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/OuOQaATCjUOnLCqGXgwz73Qsf"
+          "direct_url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/47ff479b83d625c11ddf21eae8b1fdd9"
         }
       ],
       "seasons": [],
@@ -60290,7 +60275,7 @@
       "imdb_id": "tt15560952",
       "tmdb_id": "881614",
       "createdAt": "2026-10-09T17:47:53.879537+00:00",
-      "updatedAt": "2026-11-09T08:28:51.799555+00:00"
+      "updatedAt": "2026-12-09T17:49:57.130464+00:00"
     },
     {
       "id": "1791543827471",
@@ -63576,17 +63561,7 @@
           "url": "https://autoembed.co/movie/imdb/tt3679040"
         }
       ],
-      "downloads": [
-        {
-          "quality": "720p HD",
-          "size": "730MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/svhH5N4WwaBGpd2uO5lFlOWIZ",
-          "color": "#06b6d4",
-          "filename": "Kisi.Ka.Bhai.Kisi.Ki.Jaan.2023.720p.HD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/svhH5N4WwaBGpd2uO5lFlOWIZ"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Kisi+Ka+Bhai+Kisi+Ki+Jaan+2023+trailer",
       "description": "Kisi Ka Bhai Kisi Ki Jaan (2023) starring Salman Khan, Pooja Hegde.",
@@ -63601,7 +63576,7 @@
       "imdb_id": "tt3679040",
       "tmdb_id": "966719",
       "createdAt": "2026-10-09T03:54:42.436849+00:00",
-      "updatedAt": "2026-10-09T03:54:42.436849+00:00"
+      "updatedAt": "2026-12-09T17:50:39.635648+00:00"
     },
     {
       "id": "1791518083711",
@@ -69510,17 +69485,7 @@
           "url": "https://autoembed.co/movie/imdb/tt0843326"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/uXVHNZ2nh9qA4UhneDqvEbhzi",
-          "color": "#ffd70f",
-          "filename": "Bommarillu.2006.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/uXVHNZ2nh9qA4UhneDqvEbhzi"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Bommarillu+2006+trailer",
       "description": "Bommarillu (2006) starring Siddharth, Genelia Deshmukh.",
@@ -69535,7 +69500,7 @@
       "imdb_id": "tt0843326",
       "tmdb_id": "31626",
       "createdAt": "2026-10-08T04:30:59.231703+00:00",
-      "updatedAt": "2026-10-08T04:30:59.231703+00:00"
+      "updatedAt": "2026-12-09T17:49:52.990665+00:00"
     },
     {
       "id": "1791433861452",
@@ -71693,17 +71658,7 @@
           "url": "https://autoembed.co/movie/imdb/tt10393870"
         }
       ],
-      "downloads": [
-        {
-          "quality": "1080p Full HD",
-          "size": "",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/gbRpEFOfjyY4cit0om73BCXeB",
-          "color": "#10b981",
-          "filename": "Jayeshbhai.Jordaar.2022.1080p.Full.HD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/gbRpEFOfjyY4cit0om73BCXeB"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Jayeshbhai+Jordaar+2022+trailer",
       "description": "Jayeshbhai Jordaar (2022) starring Pratik Nanda, Ranveer Singh.",
@@ -71718,7 +71673,7 @@
       "imdb_id": "tt10393870",
       "tmdb_id": "678999",
       "createdAt": "2026-10-07T19:40:12.066400+00:00",
-      "updatedAt": "2026-10-07T19:40:12.066400+00:00"
+      "updatedAt": "2026-12-09T17:50:41.881123+00:00"
     },
     {
       "id": "1791402016026",
@@ -80885,17 +80840,7 @@
           "url": "https://autoembed.co/movie/imdb/tt11581174"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/4p4M1A3U5CrSnKgPjnzkry85s",
-          "color": "#ffd70f",
-          "filename": "Karnan.2021.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/4p4M1A3U5CrSnKgPjnzkry85s"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Karnan+2021+trailer",
       "description": "Karnan (2021) starring Dhanush, Lal.",
@@ -80910,7 +80855,7 @@
       "imdb_id": "tt11581174",
       "tmdb_id": "680652",
       "createdAt": "2026-10-07T19:35:24.214396+00:00",
-      "updatedAt": "2026-10-07T19:35:24.214396+00:00"
+      "updatedAt": "2026-12-09T17:50:24.880215+00:00"
     },
     {
       "id": "1791401729975",
@@ -91088,11 +91033,15 @@
         },
         {
           "name": "Server 2 (High Speed HD)",
-          "url": "https://cinesrc.st/embed/movie/tt35726020"
+          "url": "https://cinesrc.st/embed/movie/284558"
         },
         {
           "name": "Server 3 (Backup Server)",
-          "url": "https://autoembed.co/movie/imdb/tt35726020"
+          "url": "https://autoembed.me/movie/imdb/tt35726020"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt35726020"
         }
       ],
       "downloads": [
@@ -91131,9 +91080,9 @@
       "ratingCount": 0,
       "ratingSum": 0,
       "imdb_id": "tt35726020",
-      "tmdb_id": "",
+      "tmdb_id": "284558",
       "createdAt": "2026-10-07T18:04:49.657263+00:00",
-      "updatedAt": "2026-11-30T14:12:34.140378+00:00"
+      "updatedAt": "2026-12-09T17:49:27.504097+00:00"
     },
     {
       "id": "1791396293716",
@@ -95449,11 +95398,11 @@
         {
           "quality": "480p SD",
           "size": "540MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.club/file/MGb9RtVJaLgvb7vQcfgsyViGw",
+          "server": "R2 Direct CDN",
+          "url": "https://pub-0be00833ff0b4efbae63822bdf570da8.r2.dev/8faf48e94078d069683199da4c1a6d0a",
           "color": "#ffd70f",
           "filename": "DC.2026.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/MGb9RtVJaLgvb7vQcfgsyViGw"
+          "direct_url": "https://pub-0be00833ff0b4efbae63822bdf570da8.r2.dev/8faf48e94078d069683199da4c1a6d0a"
         },
         {
           "quality": "720p HD",
@@ -95477,7 +95426,7 @@
       "ratingCount": 0,
       "ratingSum": 0,
       "createdAt": "2026-09-05T16:14:57.963Z",
-      "updatedAt": "2026-11-11T01:21:03.239880+00:00",
+      "updatedAt": "2026-12-09T17:49:34.052884+00:00",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "tmdb_id": "229516",
@@ -95828,15 +95777,6 @@
           "color": "#06b6d4",
           "filename": "Siddharth.Roy.2024.720p.HD.mkv",
           "direct_url": "https://hubcloud.mov/drive/btgfklzeglw1wyy"
-        },
-        {
-          "quality": "1080p Full HD",
-          "size": "",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/YwvR4X4u6JncANe5r2F65w3vC",
-          "color": "#10b981",
-          "filename": "Siddharth.Roy.2024.1080p.Full.HD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/YwvR4X4u6JncANe5r2F65w3vC"
         }
       ],
       "seasons": [],
@@ -95851,7 +95791,7 @@
       "ratingCount": 0,
       "ratingSum": 0,
       "createdAt": "2026-08-07T17:45:23.331Z",
-      "updatedAt": "2026-11-11T01:21:07.529788+00:00",
+      "updatedAt": "2026-12-09T17:50:37.953625+00:00",
       "category": "south_new",
       "industry": "South",
       "tmdb_id": "1191542",
@@ -95953,7 +95893,7 @@
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
     "totalMovies": 568,
-    "lastUpdated": "2026-12-09T17:29:31.181390+00:00",
+    "lastUpdated": "2026-12-09T17:50:51.898496+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -95993,7 +95933,7 @@
       "baseTorrents": 3200,
       "suffix": "+"
     },
-    "lastHealthAudit": "2026-12-09T17:29:31.181311+00:00",
+    "lastHealthAudit": "2026-12-09T17:50:51.898437+00:00",
     "catalogHealthScore": "99.9%"
   }
 }

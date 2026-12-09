@@ -63,12 +63,14 @@ try:
         fetch_series_downloads_verified,
         is_trap_or_dead,
         merge_series_downloads,
+        resolve_gateway_for_catalog,
     )
 except ImportError:
     fetch_movie_downloads_verified = None
     fetch_series_downloads_verified = None
     merge_series_downloads = None
     is_trap_or_dead = None
+    resolve_gateway_for_catalog = None
 
 try:
     from scrapers.filename_sanitizer import sanitize_filename
@@ -287,6 +289,54 @@ class LinkSentinel:
                                 self.stats['downloads_purged'] += 1
                                 dead_items += 1
         return dead_items
+
+    def _spot_unwrap_and_clean_gateways(self, movies: List[Dict[str, Any]], sample_size: int = 25) -> int:
+        """Samples hubcdn/hubdrive/magiclinks gateways: unwraps live ones to R2/HubCloud and purges dead ones."""
+        if not resolve_gateway_for_catalog:
+            return 0
+        candidates: List[Tuple[Dict[str, Any], List[Dict[str, Any]], Dict[str, Any], str]] = []
+
+        def _collect(item_obj, dl_list):
+            if not isinstance(dl_list, list):
+                return
+            for d in dl_list:
+                u = (d.get('direct_url') or d.get('url') or '').strip()
+                ul = u.lower()
+                if any(h in ul for h in ('hubcdn.', 'hubdrive.', 'magiclinks.')):
+                    candidates.append((item_obj, dl_list, d, u))
+
+        for item in movies:
+            _collect(item, item.get('downloads'))
+            for s in (item.get('seasons') or []):
+                _collect(item, s.get('downloads'))
+                for ep in (s.get('episodes') or []):
+                    _collect(item, ep.get('downloads'))
+
+        if not candidates:
+            return 0
+
+        sample = random.sample(candidates, min(sample_size, len(candidates)))
+        changed = 0
+        for item, owner_list, dl, url in sample:
+            try:
+                info = resolve_gateway_for_catalog(url, timeout=6.0)
+                if not info.get('alive'):
+                    if dl in owner_list:
+                        owner_list.remove(dl)
+                        self.stats['downloads_purged'] += 1
+                        item['updatedAt'] = datetime.now(timezone.utc).isoformat()
+                        changed += 1
+                        print(f"  [Gateway Purged Dead] '{item.get('title')}': {url}")
+                elif info.get('direct_url') and info['direct_url'] != url:
+                    dl['direct_url'] = info['direct_url']
+                    dl['url'] = info['url']
+                    if '.r2.dev/' in info['direct_url'].lower():
+                        dl['server'] = 'R2 Direct CDN'
+                    item['updatedAt'] = datetime.now(timezone.utc).isoformat()
+                    changed += 1
+            except Exception:
+                pass
+        return changed
 
     def run_health_cycle(
         self,
@@ -544,10 +594,12 @@ class LinkSentinel:
                 except Exception as e:
                     self.stats['errors'].append(f'Harvest error ({title}): {e}')
 
-        # 3. Live spot check of direct R2 links & infrastructure health probes
+        # 3. Live spot check of direct R2 links, gateway unwrapping & infrastructure health probes
         infra = {}
         if verify_live:
             if spot_check_sample > 0 and self._spot_check_direct_r2_links(movies, sample_size=spot_check_sample) > 0:
+                catalog_modified = True
+            if spot_check_sample > 0 and self._spot_unwrap_and_clean_gateways(movies, sample_size=min(25, spot_check_sample)) > 0:
                 catalog_modified = True
             canary_r2 = next(
                 (

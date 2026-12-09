@@ -9,7 +9,7 @@ import {
   handleRequest,
   handleScheduled
 } from './worker.js';
-import { serveNodeRequest } from '../non_cloudflare_resolver/node_adapter.mjs';
+import { serveNodeRequest, isCloudflareHandoffSafeUrl } from '../non_cloudflare_resolver/node_adapter.mjs';
 
 async function readFirstChunkAndCancel(res) {
   if (!res.body) return Buffer.alloc(0);
@@ -90,6 +90,22 @@ async function runTests() {
   const blockedSubRes = await handleRequest(new Request('https://phantommovies.online/api/d1?sub=https://evil.example/sub.srt'));
   assert.equal(blockedSubRes.status, 403);
   console.log('  [PASS] Health & 403 SSRF/subtitle guard tests (/dl and /api/d1)');
+
+  assert.equal(isCloudflareHandoffSafeUrl('https://storage.googleapis.com/bucket/file'), true);
+  assert.equal(isCloudflareHandoffSafeUrl('https://abc.r2.cloudflarestorage.com/hub/file'), true);
+  assert.equal(isCloudflareHandoffSafeUrl('https://hubcloud.mov/drive/abc'), false);
+
+  const handoffSrv = http.createServer((req, res) => serveNodeRequest(req, res, { handoffBase: 'https://phantommovies.online/api/d1' }));
+  await new Promise((resolve) => handoffSrv.listen(0, '127.0.0.1', resolve));
+  try {
+    const hPort = handoffSrv.address().port;
+    const hHealth = await fetch(`http://127.0.0.1:${hPort}/api/dl?health=1`);
+    assert.equal(hHealth.status, 200);
+    const hJson = await hHealth.json();
+    assert.equal(hJson.service, 'phantom-dl-worker');
+  } finally {
+    await new Promise((resolve) => handoffSrv.close(resolve));
+  }
 
   if (UNIT_ONLY) {
     console.log('\n[PASS] Worker unit suite passed (--unit mode; live external probes skipped).');
@@ -199,6 +215,24 @@ async function runTests() {
     assert.equal(rSub.status, 200);
     assert.ok(subType.includes('text/vtt'));
     assert.ok(subText.startsWith('WEBVTT'));
+
+    // Test Vercel->Cloudflare 302 handoff mode directly
+    const handoffLiveSrv = http.createServer((req, res) => serveNodeRequest(req, res, { handoffBase: 'https://phantommovies.online/api/d1' }));
+    await new Promise((resolve) => handoffLiveSrv.listen(0, '127.0.0.1', resolve));
+    try {
+      const hlPort = handoffLiveSrv.address().port;
+      const rHandoff = await fetch(`http://127.0.0.1:${hlPort}/api/dl?url=${encodeURIComponent('https://hubcloud.mov/drive/ybhmpryo1wphgpm')}&name=Kapil.S05E05.1080p.mkv&disposition=inline`, { redirect: 'manual' });
+      const loc = rHandoff.headers.get('location') || '';
+      console.log(`  [Vercel->CF 302 Handoff HubCloud] status=${rHandoff.status} loc=${loc.slice(0, 75)}`);
+      assert.equal(rHandoff.status, 302);
+      assert.ok(loc.startsWith('https://phantommovies.online/api/d1?url='), 'Must hand off resolved CDN stream to /api/d1');
+      assert.ok(loc.includes('disposition=inline'));
+
+      const rHandoffZip = await fetch(`http://127.0.0.1:${hlPort}/api/dl?url=${encodeURIComponent('https://hubcloud.mov/drive/i3ok5onru5yvqy1')}&name=Oh.My.Ghost.Clients.mkv&disposition=inline`, { redirect: 'manual' });
+      assert.equal(rHandoffZip.status, 502, 'Handoff must reject .zip inline playback cleanly with 502');
+    } finally {
+      await new Promise((resolve) => handoffLiveSrv.close(resolve));
+    }
   } finally {
     await new Promise((resolve) => srv.close(resolve));
   }
