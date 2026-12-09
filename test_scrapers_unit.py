@@ -6,6 +6,12 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from scrapers.filename_sanitizer import sanitize_filename, sanitize_download_url, build_standard_filename
 from scrapers.direct_resolver import is_trap_or_dead, is_direct_media_url, is_strict_title_match, _unwrap_query_url
+from scripts.catalog_core import (
+    build_movie_streams,
+    build_tv_streams,
+    deduplicate_catalog_items,
+    is_stream_url_broken,
+)
 
 
 class ScraperUnitTests(unittest.TestCase):
@@ -56,6 +62,32 @@ class ScraperUnitTests(unittest.TestCase):
         self.assertTrue(is_strict_title_match('Panchayat', 'Panchayat.S04.E01.1080p.WEB-DL.mkv', expect_series=True))
         self.assertFalse(is_strict_title_match('Mirzapur', 'Mirzapur.The.Movie.2026.1080p.mkv', expect_series=True))
         self.assertTrue(is_strict_title_match('Mirzapur', 'Mirzapur.The.Movie.2026.1080p.mkv', expect_series=False))
+
+    def test_catalog_core_stream_builders_and_dedup(self):
+        tv_imdb_only = build_tv_streams('tt36912546', '', 1, 1)
+        self.assertFalse(any('vidlink.pro/tv/tt' in s['url'] for s in tv_imdb_only))
+        self.assertTrue(any('vidsrc.sh/embed/tv?imdb=tt36912546' in s['url'] for s in tv_imdb_only))
+
+        tv_with_tmdb = build_tv_streams('tt36912546', '233221', 1, 2)
+        self.assertTrue(any('vidlink.pro/tv/233221/1/2' in s['url'] for s in tv_with_tmdb))
+        self.assertTrue(any('vidsrc.sh/embed/tv?tmdb=233221' in s['url'] for s in tv_with_tmdb))
+        self.assertFalse(any(is_stream_url_broken(s['url']) for s in tv_with_tmdb))
+
+        _, mv_streams = build_movie_streams('tt1375666', '27205')
+        self.assertGreaterEqual(len(mv_streams), 4)
+        self.assertFalse(any(is_stream_url_broken(s['url']) for s in mv_streams))
+
+        self.assertTrue(is_stream_url_broken('https://vidsrc.pm/embed/tv/tt123/1-1'))
+        self.assertTrue(is_stream_url_broken('https://vidlink.pro/tv/tt123/1/1'))
+
+        dups, merged = deduplicate_catalog_items([
+            {'id': '1', 'type': 'series', 'title': 'Show A', 'imdb_id': 'tt111', 'downloads': [{'url': 'https://r2.dev/a'}], 'streams': []},
+            {'id': '2', 'type': 'series', 'title': 'Show A Hindi', 'imdb_id': 'tt111', 'tmdb_id': '999', 'downloads': [{'url': 'https://r2.dev/b'}], 'streams': []},
+        ])
+        self.assertEqual(merged, 1)
+        self.assertEqual(len(dups), 1)
+        self.assertEqual(dups[0]['tmdb_id'], '999')
+        self.assertEqual(len(dups[0]['downloads']), 2)
 
 
 if __name__ == '__main__':

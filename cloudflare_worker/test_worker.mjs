@@ -21,6 +21,8 @@ async function readFirstChunkAndCancel(res) {
   return value ? Buffer.from(value) : Buffer.alloc(0);
 }
 
+const UNIT_ONLY = process.argv.includes('--unit');
+
 async function runTests() {
   console.log('=== 1. Unit Tests: SSRF Allowlist & Sanitizer ===');
   assert.equal(isAllowedTargetUrl('https://127.0.0.1/secret'), false);
@@ -88,6 +90,11 @@ async function runTests() {
   const blockedSubRes = await handleRequest(new Request('https://phantommovies.online/api/d1?sub=https://evil.example/sub.srt'));
   assert.equal(blockedSubRes.status, 403);
   console.log('  [PASS] Health & 403 SSRF/subtitle guard tests (/dl and /api/d1)');
+
+  if (UNIT_ONLY) {
+    console.log('\n[PASS] Worker unit suite passed (--unit mode; live external probes skipped).');
+    return;
+  }
 
   console.log('\n=== 3. Live End-to-End Resolution & Range Stream Tests ===');
   const liveSamples = [

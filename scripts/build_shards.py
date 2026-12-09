@@ -58,21 +58,34 @@ def build_catalog_shards(content_data: dict, base_data_dir: str):
     os.makedirs(items_dir, exist_ok=True)
 
     written_count = 0
+    valid_filenames = set()
     for m in movies:
         mid = str(m.get('id', '')).strip()
         if not mid:
             continue
-        item_path = os.path.join(items_dir, f"{mid}.json")
+        fname = f"{mid}.json"
+        valid_filenames.add(fname)
+        item_path = os.path.join(items_dir, fname)
         with open(item_path, 'w', encoding='utf-8') as f:
             json.dump(m, f, separators=(',', ':'), ensure_ascii=False)
         written_count += 1
+
+    # Prune orphaned shards removed by deduplication or deletion
+    pruned_orphans = 0
+    for existing_name in os.listdir(items_dir):
+        if existing_name.endswith('.json') and existing_name not in valid_filenames:
+            try:
+                os.remove(os.path.join(items_dir, existing_name))
+                pruned_orphans += 1
+            except OSError:
+                pass
 
     orig_path = os.path.join(base_data_dir, 'content.json')
     orig_size = os.path.getsize(orig_path) if os.path.exists(orig_path) else 0
     new_index_size = os.path.getsize(index_file)
 
     print(f"✅ Generated data/index.json: {new_index_size:,} bytes (was {orig_size:,} bytes, {(1 - new_index_size/orig_size)*100:.1f}% reduction)")
-    print(f"✅ Generated {written_count} item shards in {items_dir}")
+    print(f"✅ Generated {written_count} item shards in {items_dir} (pruned {pruned_orphans} orphan shard(s))")
     return new_index_size, written_count
 
 if __name__ == '__main__':

@@ -2,10 +2,9 @@ name: 🛡️ Phantom Sentinel 24x7 Link Healer
 
 on:
   schedule:
-    # Runs every 3 hours automatically (24x7 uninterrupted background surveillance)
-    - cron: '30 */3 * * *'
+    # Runs every 6 hours automatically (00:30, 06:30, 12:30, 18:30 UTC)
+    - cron: '30 */6 * * *'
   workflow_dispatch:
-    # Allows 1-click manual trigger anytime from GitHub Actions tab or Mobile App
     inputs:
       harvest_downloads:
         description: 'Auto-harvest cloud download links for unenriched titles'
@@ -15,6 +14,10 @@ on:
 
 permissions:
   contents: write
+
+concurrency:
+  group: phantom-catalog-write
+  cancel-in-progress: false
 
 jobs:
   link-sentinel:
@@ -31,31 +34,78 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: 🟢 Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
       - name: 📦 Install dependencies
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: 🛡️ Run Phantom Sentinel Link Health & Self-Healing Engine
+      - name: 🌐 Discover Live Mirrors & Domains
+        run: python -u scripts/domain_tracker.py
+
+      - name: 🛡️ Run Phantom Sentinel Live Audit & Self-Healing
         run: |
           LIMIT="${{ github.event.inputs.harvest_downloads }}"
-          if [ -z "$LIMIT" ]; then
-            LIMIT="15"
-          fi
-          echo "Starting 24x7 full catalog link audit with download harvest limit: $LIMIT..."
-          python scripts/link_sentinel.py --harvest-limit "$LIMIT"
+          LIMIT="${LIMIT:-15}"
+          python -u scripts/link_sentinel.py --harvest-limit "$LIMIT" --spot-sample 20 --fail-on-critical
 
-      - name: 🚀 Commit and Push Repaired Links to Main
+      - name: ✅ Strict Integrity & Test Gate
+        run: |
+          python -u scripts/verify_catalog.py
+          python -u test_scrapers_unit.py
+          node cloudflare_worker/test_frontend_sanitizer.mjs
+          node cloudflare_worker/test_worker.mjs --unit
+
+      - name: 📊 Publish Sentinel Summary
+        if: always()
+        run: |
+          python -c "
+          import json, os
+          p = 'data/health_report.json'
+          if not os.path.exists(p): raise SystemExit(0)
+          r = json.load(open(p, encoding='utf-8'))
+          infra = r.get('infrastructure', {})
+          cf = infra.get('cloudflare_worker', {})
+          gw = infra.get('gateway_worker', {})
+          embeds = infra.get('streaming_providers', {})
+          lines = [
+              '### 🛡️ Phantom Sentinel Health Summary',
+              f\"- **Status**: \`{r.get('status')}\` | **Score**: \`{r.get('catalog_health_score')}\` | **Titles**: \`{r.get('total_titles')}\`\",
+              f\"- **Streams Checked / Healed**: \`{r.get('streams_checked')}\` / \`{r.get('streams_healed')}\` | **Duplicates Merged**: \`{r.get('duplicates_merged', 0)}\`\",
+              f\"- **R2 Spot Check**: \`{r.get('downloads_spot_checked', 0)}\` checked, \`{r.get('downloads_spot_failed', 0)}\` failed | **Harvested**: \`{r.get('downloads_harvested', 0)}\`\",
+              f\"- **CF /api/d1**: \`{cf.get('status')}\` (canary=\`{cf.get('canary_ok')}\`) | **Gateway**: \`{gw.get('status')}\`\",
+              '- **Streaming Embeds**: ' + ', '.join(f\"{k}={'OK' if v.get('ok') else v.get('status')}\" for k, v in embeds.items()),
+          ]
+          summary = os.environ.get('GITHUB_STEP_SUMMARY')
+          if summary:
+              open(summary, 'a', encoding='utf-8').write('\n'.join(lines) + '\n')
+          print('\n'.join(lines))
+          "
+
+      - name: 📦 Upload Health Report Artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: sentinel-health-report
+          path: data/health_report.json
+          retention-days: 14
+
+      - name: 🚀 Commit and Push Only Meaningful Changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/content.json data/index.json data/items/ data/health_report.json data/mirrors.json
-          
-          if git diff --staged --quiet; then
-            echo "✨ All links across full catalog are 100% healthy. No broken links found."
-          else
-            git commit -m "🏥 Phantom Sentinel: Auto-repaired broken links & updated catalog health [skip ci]"
-            git pull --rebase origin main || true
-            git push origin main
-            echo "🎉 Successfully pushed self-healed catalog to GitHub Pages!"
+
+          if [ -z "$(git status --porcelain data/content.json data/index.json data/items data/mirrors.json)" ]; then
+            echo "✨ Catalog & mirrors unchanged; skipping noisy commit."
+            exit 0
           fi
+
+          git add data/content.json data/index.json data/items/ data/mirrors.json data/health_report.json
+          git commit -m "🏥 Phantom Sentinel: Auto-repaired links & synced live mirrors [skip ci]"
+          git pull --rebase origin main
+          git push origin main
+          echo "🎉 Successfully pushed verified self-healed updates to GitHub Pages!"

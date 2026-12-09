@@ -231,15 +231,25 @@ async function loadLiveMirrors() {
     }
 }
 
+const dynamicStreamHosts = new Set();
+
 async function applyLiveMirrors(data) {
     if (!data) return;
     await window.PhantomSanitizer?.probeWorker?.(data);
     const provs = data.streaming?.providers || [];
     provs.forEach(p => {
+        (p.domains || []).forEach(dom => {
+            try {
+                const h = new URL(dom).hostname.toLowerCase();
+                if (h && !/vidsrc\.pm|kmphotos\.cv|allmovieland|1xcinema|player\.autoembed\.cc/i.test(h)) {
+                    dynamicStreamHosts.add(h);
+                }
+            } catch (_) { }
+        });
         const found = DEFAULT_TV_PROVIDERS.find(dp => dp.id === p.id);
         if (found && p.tvTemplate && p.domains && p.domains.length) {
             const activeDomain = p.domains[0].replace(/\/+$/, '');
-            if (/vidsrc\.pm/i.test(activeDomain)) return;
+            if (/vidsrc\.pm|kmphotos\.cv|allmovieland|1xcinema/i.test(activeDomain)) return;
             const tmpl = p.tvTemplate;
             found.template = activeDomain + (tmpl.startsWith('/') ? tmpl : '/' + tmpl);
         }
@@ -248,8 +258,12 @@ async function applyLiveMirrors(data) {
 
 function isAllowedStreamUrl(url) {
     if (!url) return false;
-    if (/vidsrc\.pm/i.test(url) || /vidlink\.pro\/tv\/tt/i.test(url)) return false;
-    return /playdrive\.vip|kmphotos\.cv|kmcloud\.lol|alcyone\.so|r2\.dev|cinesrc\.st|vidsrc\.me|vidsrc\.sh|autoembed\.co|autoembed\.cc|vidlink\.pro|vidlink\.online|2embed\.cc|allmovieland|1xcinema|\/api\/d[1l]\b|vercel\.app|onrender\.com|\.(mp4|webm|m3u8|mkv)(\?|#|$)/i.test(url);
+    if (/vidsrc\.pm|vidlink\.pro\/tv\/tt|kmphotos\.cv|allmovieland|1xcinema|player\.autoembed\.cc/i.test(url)) return false;
+    try {
+        const h = new URL(url, window.location.href).hostname.toLowerCase();
+        if (dynamicStreamHosts.has(h)) return true;
+    } catch (_) { }
+    return /playdrive\.vip|kmcloud\.lol|alcyone\.so|r2\.dev|cinesrc\.st|vidsrc\.sh|autoembed\.me|autoembed\.co|autoembed\.cc|vidlink\.pro|vidlink\.online|2embed\.cc|\/api\/d[1l]\b|vercel\.app|onrender\.com|\.(mp4|webm|m3u8|mkv)(\?|#|$)/i.test(url);
 }
 
 function cleanServerLabel(name, index, url) {

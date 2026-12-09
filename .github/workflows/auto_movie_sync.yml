@@ -5,7 +5,6 @@ on:
     # Runs every 4 hours automatically (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)
     - cron: '0 */4 * * *'
   workflow_dispatch:
-    # Allows manual trigger anytime from GitHub UI / mobile app
     inputs:
       category:
         description: 'Category to ingest'
@@ -28,6 +27,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: phantom-catalog-write
+  cancel-in-progress: false
+
 jobs:
   sync-movies:
     runs-on: ubuntu-latest
@@ -43,41 +46,49 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: 🟢 Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
       - name: 📦 Install dependencies
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: 🚀 Run Movie Sync Engine
+      - name: 🚀 Run Movie Sync & Rotation Enrichment
         env:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
         run: |
           COUNT="${{ github.event.inputs.movie_count }}"
-          if [ -z "$COUNT" ]; then
-            COUNT="15"
-          fi
+          COUNT="${COUNT:-15}"
           CATEGORY="${{ github.event.inputs.category }}"
-          if [ -z "$CATEGORY" ]; then
-            CATEGORY="all"
-          fi
+          CATEGORY="${CATEGORY:-all}"
           echo "Fetching $COUNT new titles for category: $CATEGORY..."
-          python scripts/auto_sync.py --category "$CATEGORY" --count "$COUNT"
-          echo "Enriching real download servers for newly added titles..."
-          python scripts/enrich_real_links.py || true
-          echo "Running Phantom Sentinel link verification and self-healing..."
-          python scripts/link_sentinel.py --harvest-limit 0 || true
+          python -u scripts/auto_sync.py --category "$CATEGORY" --count "$COUNT"
+          echo "Enriching real download servers (rotating queue)..."
+          python -u scripts/enrich_real_links.py 25
+          echo "Running catalog integrity & shard synchronization pass..."
+          python -u scripts/link_sentinel.py --harvest-limit 0 --no-live-probe
+
+      - name: ✅ Pre-Commit Verification Gate
+        run: |
+          python -u scripts/verify_catalog.py
+          python -u test_scrapers_unit.py
+          node cloudflare_worker/test_frontend_sanitizer.mjs
 
       - name: 🚀 Commit and Push to Main
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/content.json data/index.json data/items/ data/mirrors.json data/health_report.json
-          
-          if git diff --staged --quiet; then
-            echo "No new movies or mirror updates to commit."
-          else
-            git commit -m "🎬 Auto-sync: Updated movies catalog & mirrors [skip ci]"
-            git pull --rebase origin main || true
-            git push origin main
-            echo "Successfully pushed latest movies to GitHub Pages!"
+
+          if [ -z "$(git status --porcelain data/content.json data/index.json data/items data/mirrors.json)" ]; then
+            echo "✨ No catalog or mirror updates needed; skipping commit."
+            exit 0
           fi
+
+          git add data/content.json data/index.json data/items/ data/mirrors.json data/health_report.json
+          git commit -m "🎬 Auto-sync: Updated movies catalog & shards [skip ci]"
+          git pull --rebase origin main
+          git push origin main
+          echo "✅ Successfully pushed verified catalog updates to GitHub Pages!"

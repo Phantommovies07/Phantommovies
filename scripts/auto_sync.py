@@ -45,7 +45,15 @@ QUALITY_ORDER = [
 # Paths (relative to phantommovies_site root)
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 REPO_ROOT = os.path.abspath(os.path.join(SCRIPT_DIR, ".."))
+if REPO_ROOT not in sys.path:
+    sys.path.insert(0, REPO_ROOT)
 CONTENT_FILE = os.path.join(REPO_ROOT, "data", "content.json")
+
+from scripts.catalog_core import (
+    build_movie_streams as generate_stream_servers,
+    build_tv_streams as generate_tv_stream_servers,
+    resolve_tmdb_ids_batch,
+)
 
 def format_duration(runtime_minutes: int) -> str:
     if not runtime_minutes or runtime_minutes <= 0:
@@ -53,77 +61,6 @@ def format_duration(runtime_minutes: int) -> str:
     hours = runtime_minutes // 60
     mins = runtime_minutes % 60
     return f"{hours}h {mins:02d}m"
-
-def generate_stream_servers(imdb_id: str, tmdb_id: str = "", playdrive_url: str = "") -> Tuple[str, List[Dict]]:
-    """Generates verified ad-free multi-server movie streaming embed links (PlayDrive Multi-Audio VIP prioritized if present)."""
-    servers = []
-    t_id = (tmdb_id or imdb_id or "").strip()
-    t_imdb = (imdb_id or tmdb_id or "").strip()
-
-    # Server 1: PlayDrive (Multi-Audio VIP Hindi - Zero ads, 5 audio tracks)
-    if playdrive_url and "playdrive.vip/e/" in playdrive_url:
-        servers.append({"name": "Server 1 (Multi-Audio VIP Hindi)", "url": playdrive_url.strip()})
-
-    # VidLink (Cleanest embed player, lowest ad profile)
-    s_vidlink = f"Server {len(servers) + 1} (VIP Ultra HD)"
-    if t_imdb:
-        servers.append({"name": s_vidlink, "url": f"https://vidlink.pro/movie/{t_imdb}?primaryColor=0284c7&autoplay=false"})
-    elif t_id:
-        servers.append({"name": s_vidlink, "url": f"https://vidlink.pro/movie/{t_id}?primaryColor=0284c7&autoplay=false"})
-
-    # CineSrc (High Speed HD)
-    s_cinesrc = f"Server {len(servers) + 1} (High Speed HD)"
-    if t_id:
-        servers.append({"name": s_cinesrc, "url": f"https://cinesrc.st/embed/movie/{t_id}"})
-    elif t_imdb:
-        servers.append({"name": s_cinesrc, "url": f"https://cinesrc.st/embed/movie/{t_imdb}"})
-
-    # AutoEmbed (Backup Server)
-    s_autoembed = f"Server {len(servers) + 1} (Backup Server)"
-    if t_imdb:
-        servers.append({"name": s_autoembed, "url": f"https://autoembed.co/movie/imdb/{t_imdb}"})
-    elif t_id:
-        servers.append({"name": s_autoembed, "url": f"https://autoembed.co/movie/tmdb/{t_id}"})
-
-    # 2Embed (Global Mirror)
-    if t_imdb:
-        s_2embed = f"Server {len(servers) + 1} (Global Mirror)"
-        servers.append({"name": s_2embed, "url": f"https://www.2embed.cc/embed/{t_imdb}"})
-
-    primary_url = servers[0]["url"] if servers else ""
-    return primary_url, servers
-
-def generate_tv_stream_servers(imdb_id: str, tmdb_id: str = "", season: int = 1, episode: int = 1) -> List[Dict]:
-    """Generates verified TV/web series streaming embed links (CineSrc, VidLink, VidSrc.me, AutoEmbed & 2Embed)."""
-    s = season or 1
-    e = episode or 1
-    servers = []
-    t_tmdb = str(tmdb_id or "").strip()
-    t_imdb = str(imdb_id or "").strip()
-    t_id = t_tmdb or t_imdb
-
-    # Server 1: CineSrc (High Speed & Indian/Asian series CDN)
-    if t_id:
-        servers.append({"name": "Server 1 (VIP Ultra HD)", "url": f"https://cinesrc.st/embed/tv/{t_id}?s={s}&e={e}"})
-
-    # Server 2: VidLink Pro (Requires numeric TMDB ID)
-    if t_tmdb.isdigit():
-        servers.append({"name": "Server 2 (High Speed HD)", "url": f"https://vidlink.pro/tv/{t_tmdb}/{s}/{e}?primaryColor=0284c7&autoplay=false"})
-
-    # Server 3: VidSrc.sh (Supports both numeric TMDB & IMDb IDs, replaces retired vidsrc.pm)
-    if t_id:
-        param_key = "tmdb" if t_tmdb.isdigit() else "imdb"
-        servers.append({"name": f"Server {len(servers) + 1} (VidSrc HD Mirror)", "url": f"https://vidsrc.sh/embed/tv?{param_key}={t_id}&season={s}&episode={e}"})
-
-    # Server 4: AutoEmbed
-    if t_imdb:
-        servers.append({"name": f"Server {len(servers) + 1} (Backup Server)", "url": f"https://autoembed.co/tv/imdb/{t_imdb}-{s}-{e}"})
-
-    # Server 5: 2Embed Backup
-    if t_imdb:
-        servers.append({"name": f"Server {len(servers) + 1} (Global Mirror)", "url": f"https://www.2embed.cc/embedtv/{t_imdb}&s={s}&e={e}"})
-
-    return servers
 
 class IMDbSearchEngine:
     """Zero-key scraper using IMDb suggestion API (AWS CloudFront CDN) for movies and TV series."""
@@ -1113,8 +1050,12 @@ def format_phantom_movie(m: Dict, category: str = "", industry: str = "") -> Dic
     now_iso = datetime.now(timezone.utc).isoformat()
     unique_id = str(int(time.time() * 1000) + hash(m.get("title", "")) % 10000)
 
-    imdb_id = m.get("imdb_id", "")
-    tmdb_id = m.get("tmdb_id", "")
+    imdb_id = str(m.get("imdb_id", "") or "").strip()
+    tmdb_id = str(m.get("tmdb_id", "") or "").strip()
+    if not tmdb_id.isdigit() and imdb_id.startswith("tt"):
+        tmdb_id = resolve_tmdb_ids_batch([imdb_id], is_series=False).get(imdb_id, "")
+        if tmdb_id:
+            m["tmdb_id"] = tmdb_id
 
     playdrive_url = m.get("playdrive_url") or (m.get("streamLink") if (m.get("streamLink") and "playdrive.vip" in m.get("streamLink")) else "")
     if not playdrive_url and m.get("title"):
@@ -1175,31 +1116,7 @@ def resolve_tv_tmdb_from_imdb(imdb_id: str) -> str:
     im = str(imdb_id or "").strip()
     if not (im.startswith("tt") and im[2:].isdigit()):
         return ""
-    try:
-        sparql = f'SELECT ?tmdb WHERE {{ ?item wdt:P345 "{im}" . ?item wdt:P4983 ?tmdb . }} LIMIT 1'
-        r = requests.get(
-            "https://query.wikidata.org/sparql",
-            params={"format": "json", "query": sparql},
-            headers={"User-Agent": "PhantomMoviesAutoSync/1.0 (https://phantommovies.online)"},
-            timeout=6,
-        )
-        if r.status_code == 200:
-            rows = r.json().get("results", {}).get("bindings", [])
-            if rows:
-                tm = str(rows[0].get("tmdb", {}).get("value") or "").strip()
-                if tm.isdigit():
-                    return tm
-    except Exception:
-        pass
-    try:
-        r = requests.get(f"https://v3-cinemeta.strem.io/meta/series/{im}.json", headers=HEADERS, timeout=5)
-        if r.status_code == 200:
-            tm = str(r.json().get("meta", {}).get("moviedb_id") or "").strip()
-            if tm.isdigit():
-                return tm
-    except Exception:
-        pass
-    return ""
+    return resolve_tmdb_ids_batch([im], is_series=True).get(im, "")
 
 
 def format_phantom_series(meta: Dict, seasons_dict: Dict[int, Dict] = None, category: str = "series") -> Dict:
@@ -1284,6 +1201,7 @@ def format_phantom_series(meta: Dict, seasons_dict: Dict[int, Dict] = None, cate
 
     norm_title = normalize_key(meta.get("title", ""))
     is_trending = norm_title in TRENDING_TITLES or meta.get("trending", False)
+    top_streams = generate_tv_stream_servers(imdb_id, tmdb_id, 1, 1)
 
     return {
         "id": unique_id,
@@ -1298,8 +1216,8 @@ def format_phantom_series(meta: Dict, seasons_dict: Dict[int, Dict] = None, cate
         "poster": poster,
         "banner": banner,
         "combined": False,
-        "streamLink": "",
-        "streams": [],
+        "streamLink": top_streams[0]["url"] if top_streams else "",
+        "streams": top_streams,
         "downloads": formatted_seasons[0]["downloads"] if formatted_seasons else [],
         "seasons": formatted_seasons,
         "trailerLink": trailer,
@@ -1321,14 +1239,9 @@ def format_phantom_series(meta: Dict, seasons_dict: Dict[int, Dict] = None, cate
 def build_kapil_show_series() -> Dict:
     """Builds The Great Indian Kapil Show with verified Season 1 & Season 2 episodes and downloads."""
     imdb_id = "tt30003786"
+    tmdb_id = resolve_tv_tmdb_from_imdb(imdb_id)
     def gen_streams(s, e):
-        return [
-            {"name": "Server 1 (HD)", "url": f"https://multiembed.mov/?video_id={imdb_id}&s={s}&e={e}"},
-            {"name": "Server 2 (Fast)", "url": f"https://player.autoembed.cc/embed/tv/{imdb_id}/{s}/{e}"},
-            {"name": "Server 3 (VIP)", "url": f"https://embed.su/embed/tv/{imdb_id}/{s}/{e}"},
-            {"name": "Server 4 (Ultra)", "url": f"https://vidsrc.cc/v2/embed/tv/{imdb_id}/{s}/{e}"},
-            {"name": "Server 5 (Cloud)", "url": f"https://player.smashystream.com/tv/{imdb_id}?s={s}&e={e}"}
-        ]
+        return generate_tv_stream_servers(imdb_id, tmdb_id, s, e)
 
     s1_episodes = [
         {"episodeNumber": 1, "title": "Ranbir Kapoor, Neetu Kapoor & Riddhima", "duration": "54m", "streams": gen_streams(1, 1), "downloads": []},
@@ -1392,14 +1305,9 @@ def build_kapil_show_series() -> Dict:
 def build_latent_show_series() -> Dict:
     """Builds India's Got Latent with verified episodes, multi-server streaming, and downloads."""
     imdb_id = "tt33094114"
+    tmdb_id = resolve_tv_tmdb_from_imdb(imdb_id)
     def gen_streams(s, e):
-        return [
-            {"name": "Server 1 (HD)", "url": f"https://multiembed.mov/?video_id={imdb_id}&s={s}&e={e}"},
-            {"name": "Server 2 (Fast)", "url": f"https://player.autoembed.cc/embed/tv/{imdb_id}/{s}/{e}"},
-            {"name": "Server 3 (VIP)", "url": f"https://embed.su/embed/tv/{imdb_id}/{s}/{e}"},
-            {"name": "Server 4 (Ultra)", "url": f"https://vidsrc.cc/v2/embed/tv/{imdb_id}/{s}/{e}"},
-            {"name": "Server 5 (Cloud)", "url": f"https://player.smashystream.com/tv/{imdb_id}?s={s}&e={e}"}
-        ]
+        return generate_tv_stream_servers(imdb_id, tmdb_id, s, e)
 
     episodes = [
         {"episodeNumber": 1, "title": "EP 01 - ft. Balraj Singh Ghai, Maheep Singh & Sidharth Sagar", "duration": "55m", "streams": gen_streams(1, 1), "downloads": []},
@@ -1722,6 +1630,10 @@ def run_auto_sync(category: str = "all", target_new_count: int = 10, tmdb_key: s
                 if not existing:
                     meta = imdb.search(clean_title, prefer_series=True)
                     if meta:
+                        # ZERO-DUPLICATE GUARD after IMDb resolution (catches alternate post titles)
+                        dup_after = dedup.find_duplicate(meta.get("title", clean_title), year=meta.get("year"), imdb_id=meta.get("imdb_id"), tmdb_id=meta.get("tmdb_id"))
+                        if dup_after:
+                            continue
                         # If IMDb confirms this is a Feature Movie (not a tvSeries), route to movie pipeline
                         if not meta.get("is_series", False):
                             print(f"  🎬 [Auto-Correct] '{clean_title}' is a Feature Film. Routing to Movie pipeline.")

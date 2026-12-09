@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T16:30:00.000000+00:00",
+  "updatedAt": "2026-12-09T16:56:29.800403+00:00",
   "downloadWorker": {
     "enabled": false,
     "url": "/api/d1",
@@ -28,39 +28,29 @@
       "status": "online"
     },
     "kmmovies": {
-      "active": "https://zm1.kmmovies.bond",
+      "active": "https://kmmovies.casa",
       "mirrors": [
-        "https://kmmovies.baby",
-        "https://kmmovies.pink",
-        "https://kmmovies.skin",
-        "https://kmmovies.hair",
-        "https://kmmovies.dad",
-        "https://kmmovies.cool",
-        "https://kmmovies.vip",
-        "https://kmmovies.lat"
-      ]
+        "https://kmmovies.casa"
+      ],
+      "latency_ms": 1619,
+      "status": "online"
     },
     "rogmovies": {
-      "active": "https://rogmovies.autos",
+      "active": "https://rogmovies.in",
       "mirrors": [
-        "https://rogmovies.autos",
-        "https://rogmovies.in",
-        "https://rogmovies.im"
+        "https://rogmovies.in"
       ],
-      "latency_ms": 115,
+      "latency_ms": 1256,
       "status": "online"
     },
     "vegamovies": {
-      "active": "https://vegamovies.lease",
+      "active": "https://vegamovies.is",
       "portal": "https://vegamovies.is",
       "mirrors": [
-        "https://vegamovies.lease",
-        "https://vegamovies.free",
-        "https://vegamovies.ph",
-        "https://vegamovies.fun",
-        "https://vegamovies.is"
+        "https://vegamovies.is",
+        "https://vegamoviez.cv"
       ],
-      "latency_ms": 120,
+      "latency_ms": 2456,
       "status": "online"
     }
   },
@@ -71,7 +61,6 @@
         "name": "Server 1 (KM Cloud Native Fast VIP)",
         "domains": [
           "https://one.kmcloud.lol",
-          "https://z1.kmphotos.cv",
           "https://cdn-files.alcyone.so"
         ],
         "movieTemplate": "/d/{id}/watch_online"
@@ -114,6 +103,7 @@
         "id": "autoembed",
         "name": "Server 5 (Backup Server)",
         "domains": [
+          "https://autoembed.me",
           "https://autoembed.co"
         ],
         "movieTemplate": "/movie/imdb/{imdb}",

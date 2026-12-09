@@ -1,142 +1,146 @@
 #!/usr/bin/env python3
 """
-═══════════════════════════════════════════════════════════════════════════════
 PHANTOM MOVIES - DYNAMIC DOMAIN & LIVE MIRROR RESOLUTION ENGINE
-═══════════════════════════════════════════════════════════════════════════════
-Automatically discovers, probes, tests, and updates live/active domains for:
-  • VegaMovies (handles meta-refresh, pages.dev, .beer -> .pics redirect chains)
-  • HDHub4u (handles base64 API at h4.suncdn.org/host/)
-  • RogMovies (handles .one, .in, .click redirect tracking)
-  • HDMovie2 / HDVB (handles P2P streaming player gateway resolution)
-  • AllMovieLand (handles link hubs and 1xcinema mirrors)
-  • KMMovies (handles multi-tld mirror rotations)
 
-Updates: phantommovies_site/data/mirrors.json
-═══════════════════════════════════════════════════════════════════════════════
+Probes and discovers active domains for:
+  - Scrapers: HDHub4u, RogMovies, VegaMovies, KMMovies
+  - Streaming providers: CineSrc, VidLink, VidSrc.sh, AutoEmbed, 2Embed
+  - Edge/Relay workers: /api/d1 and optional gatewayWorker
+
+Only writes data/mirrors.json when active domains or mirror lists actually change,
+preventing timestamp-only git churn.
 """
 
-import os
-import json
-import time
-import ssl
-import re
 import base64
-import socket
-import urllib.request
-import urllib.parse
-from datetime import datetime, timezone
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from typing import Dict, List, Optional, Tuple
-
+from datetime import datetime, timezone
+import json
+import os
+import re
+import socket
+import ssl
 import sys
+import time
+from typing import Any, Dict, List, Optional, Tuple
+import urllib.parse
+import urllib.request
 
-# Ensure UTF-8 output on Windows consoles
 if hasattr(sys.stdout, 'reconfigure'):
     sys.stdout.reconfigure(encoding='utf-8', errors='replace')
 if hasattr(sys.stderr, 'reconfigure'):
     sys.stderr.reconfigure(encoding='utf-8', errors='replace')
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-MIRRORS_FILE = os.path.join(BASE_DIR, "data", "mirrors.json")
+if BASE_DIR not in sys.path:
+    sys.path.insert(0, BASE_DIR)
+MIRRORS_FILE = os.path.join(BASE_DIR, 'data', 'mirrors.json')
 
-# In case run from root repo
-if not os.path.exists(MIRRORS_FILE):
-    alt_path = os.path.join(os.path.dirname(BASE_DIR), "phantommovies_site", "data", "mirrors.json")
-    if os.path.exists(alt_path):
-        MIRRORS_FILE = alt_path
+from scripts.catalog_core import DEAD_DOMAINS_BLACKLIST
 
 SSL_CTX = ssl.create_default_context()
 SSL_CTX.check_hostname = False
 SSL_CTX.verify_mode = ssl.CERT_NONE
 
 BROWSER_HEADERS = {
-    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36',
+    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36',
     'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8',
     'Accept-Language': 'en-US,en;q=0.9',
-    'Sec-Ch-Ua': '"Chromium";v="124", "Google Chrome";v="124"',
-    'Sec-Ch-Ua-Mobile': '?0',
-    'Sec-Ch-Ua-Platform': '"Windows"',
-    'Sec-Fetch-Dest': 'document',
-    'Sec-Fetch-Mode': 'navigate',
-    'Sec-Fetch-Site': 'none',
-    'Upgrade-Insecure-Requests': '1'
 }
 
 TARGET_REGISTRY = {
-    "hdhub4u": {
-        "name": "HDHub4u",
-        "api": "https://h4.suncdn.org/host/",
-        "gateways": [
-            "https://hdhub4u.bi",
-            "https://hdhub4u.ag",
-            "https://hdhub4u.ms"
+    'hdhub4u': {
+        'name': 'HDHub4u',
+        'kind': 'scraper',
+        'api': 'https://h4.suncdn.org/host/',
+        'gateways': ['https://hdhub4u.bi', 'https://hdhub4u.ag', 'https://hdhub4u.ms'],
+        'seeds': [
+            'https://new10.hdhub4u.cl',
+            'https://new9.hdhub4u.cl',
+            'https://hdhub4u.fast',
+            'https://hdhub4u.eco',
+            'https://hdhub4u.bi',
         ],
-        "seeds": [
-            "https://new9.hdhub4u.cl",
-            "https://new8.hdhub4u.cl",
-            "https://hdhub4u.fans",
-            "https://hdhub4u.bi"
-        ],
-        "fingerprint": r'hdhub4u'
+        'fingerprint': r'hdhub4u',
     },
-    "rogmovies": {
-        "name": "RogMovies",
-        "gateways": [
-            "https://rogmovies.one"
+    'rogmovies': {
+        'name': 'RogMovies',
+        'kind': 'scraper',
+        'gateways': ['https://rogmovies.one'],
+        'seeds': [
+            'https://rogmovies.autos',
+            'https://rogmovies.in',
+            'https://rogmovies.im',
+            'https://rogmovies.one',
         ],
-        "seeds": [
-            "https://rogmovies.one",
-            "https://rogmovies.in",
-            "https://rogmovies.shop",
-            "https://rogmovies.click",
-            "https://rogmovies.vip"
-        ],
-        "fingerprint": r'rogmovies'
+        'fingerprint': r'rogmovies',
     },
-    "allmovieland": {
-        "name": "AllMovieLand (HDVB P2P)",
-        "gateways": [
-            "https://allmovieland.link",
-            "https://1xcinema.net"
+    'vegamovies': {
+        'name': 'VegaMovies',
+        'kind': 'scraper',
+        'gateways': ['https://vegamovies.is'],
+        'seeds': [
+            'https://vegamovies.lease',
+            'https://vegamovies.free',
+            'https://vegamovies.ph',
+            'https://vegamovies.fun',
+            'https://vegamovies.is',
         ],
-        "seeds": [
-            "https://slast430did.com",
-            "https://allmovieland.link",
-            "https://1xcinema.net"
-        ],
-        "fingerprint": r'allmovieland|hdvb|cinema|play'
+        'fingerprint': r'vegamovies|vega',
     },
-    "hdmovie2": {
-        "name": "HDMovie2 (P2P HLS)",
-        "gateways": [
-            "https://hdmovie2.menu",
-            "https://hdmovie2.rest"
+    'kmmovies': {
+        'name': 'KMMovies',
+        'kind': 'scraper',
+        'gateways': [],
+        'seeds': [
+            'https://zm1.kmmovies.bond',
+            'https://kmmovies.baby',
+            'https://kmmovies.pink',
+            'https://kmmovies.skin',
+            'https://kmmovies.hair',
+            'https://kmmovies.dad',
         ],
-        "seeds": [
-            "https://gorri421kos.com",
-            "https://slast430did.com",
-            "https://hdmovie2.menu",
-            "https://hdmovie2.rest"
-        ],
-        "fingerprint": r'hdmovie2|play|stream|video'
+        'fingerprint': r'kmmovies|movies',
     },
-    "cinesrc": {
-        "name": "CineSrc (No Ads)",
-        "gateways": [],
-        "seeds": [
-            "https://cinesrc.st"
-        ],
-        "fingerprint": r'cinesrc'
+    'cinesrc': {
+        'name': 'CineSrc (VIP Ultra HD)',
+        'kind': 'streaming',
+        'gateways': [],
+        'seeds': ['https://cinesrc.st'],
+        'probe_path': '/embed/movie/27205',
+        'fingerprint': r'cinesrc|video|html',
     },
-    "vidlink": {
-        "name": "VidLink (Fast HD)",
-        "gateways": [],
-        "seeds": [
-            "https://vidlink.pro",
-            "https://vidlink.online"
-        ],
-        "fingerprint": r'vidlink'
-    }
+    'vidlink': {
+        'name': 'VidLink Pro (High Speed HD)',
+        'kind': 'streaming',
+        'gateways': [],
+        'seeds': ['https://vidlink.pro', 'https://vidlink.online'],
+        'probe_path': '/movie/tt1375666',
+        'fingerprint': r'vidlink|html',
+    },
+    'vidsrc_tv': {
+        'name': 'VidSrc.sh (VidSrc HD Mirror)',
+        'kind': 'streaming',
+        'gateways': [],
+        'seeds': ['https://vidsrc.sh'],
+        'probe_path': '/embed/tv?tmdb=101352&season=1&episode=1',
+        'fingerprint': r'vidsrc|player|html',
+    },
+    'autoembed': {
+        'name': 'AutoEmbed (Backup Server)',
+        'kind': 'streaming',
+        'gateways': [],
+        'seeds': ['https://autoembed.co'],
+        'probe_path': '/movie/imdb/tt1375666',
+        'fingerprint': r'autoembed|html',
+    },
+    '2embed': {
+        'name': '2Embed (Global Mirror)',
+        'kind': 'streaming',
+        'gateways': [],
+        'seeds': ['https://www.2embed.cc'],
+        'probe_path': '/embed/tt1375666',
+        'fingerprint': r'2embed|html',
+    },
 }
 
 
@@ -144,106 +148,98 @@ class DomainTracker:
     def __init__(self, timeout: float = 6.0):
         self.timeout = timeout
 
-    def check_url(self, url: str, fingerprint: Optional[str] = None) -> Tuple[bool, str, int, str]:
-        """
-        Tests connectivity, measures response latency, follows redirects,
-        and verifies content fingerprint.
-        Returns: (is_valid, final_url, latency_ms, status_or_reason)
-        """
-        if not url:
-            return False, "", 0, "Empty URL"
+    def check_url(
+        self,
+        url: str,
+        fingerprint: Optional[str] = None,
+        probe_path: str = '',
+        _depth: int = 0,
+    ) -> Tuple[bool, str, int, str]:
+        if not url or _depth > 3:
+            return False, '', 0, 'Empty URL or redirect loop'
 
-        clean_url = url.strip()
-        parsed = urllib.parse.urlparse(clean_url)
+        base_url = url.strip().rstrip('/')
+        parsed = urllib.parse.urlparse(base_url)
         hostname = parsed.netloc.split(':')[0]
-        
-        # 1. Fast DNS Check
+        if not hostname:
+            return False, base_url, 0, 'Invalid URL'
+
         try:
             socket.getaddrinfo(hostname, None, socket.AF_INET, socket.SOCK_STREAM)
         except Exception as e:
-            return False, clean_url, 0, f"DNS Error ({e})"
+            return False, base_url, 0, f'DNS Error ({e})'
 
-        # 2. HTTP Probing
+        target_url = base_url + probe_path if probe_path else base_url
         t0 = time.time()
         try:
-            req = urllib.request.Request(clean_url, headers=BROWSER_HEADERS)
+            req = urllib.request.Request(target_url, headers=BROWSER_HEADERS)
             with urllib.request.urlopen(req, context=SSL_CTX, timeout=self.timeout) as resp:
                 elapsed_ms = int((time.time() - t0) * 1000)
-                final_url = resp.geturl().rstrip('/')
-                
-                # Check for meta-refresh or JS redirect in body
-                raw_bytes = resp.read(8192)
-                html = raw_bytes.decode('utf-8', errors='ignore')
-                
-                # Check meta refresh tag: <meta http-equiv="refresh" content="3;url=https://...">
-                meta_match = re.search(r'content=[\'"]\d+;\s*url=([^\'"]+)[\'"]', html, re.I)
-                if meta_match:
-                    redirect_target = meta_match.group(1).strip()
-                    if redirect_target.startswith('http') and redirect_target != clean_url:
-                        # Follow meta refresh
-                        return self.check_url(redirect_target, fingerprint)
+                final_parsed = urllib.parse.urlparse(resp.geturl())
+                final_base = f'{final_parsed.scheme}://{final_parsed.netloc}'.rstrip('/')
+                if any(dead in final_base.lower() for dead in DEAD_DOMAINS_BLACKLIST):
+                    return False, final_base, elapsed_ms, 'Blacklisted target'
 
-                # Check javascript window.location redirect
-                js_match = re.search(r'window\.location(?:\.href)?\s*=\s*[\'"]([^\'"]+)[\'"]', html, re.I)
-                if js_match:
-                    js_target = js_match.group(1).strip()
-                    if js_target.startswith('http') and js_target != clean_url:
-                        return self.check_url(js_target, fingerprint)
+                html = resp.read(8192).decode('utf-8', errors='ignore')
+                if not probe_path:
+                    meta_match = re.search(r'content=[\'"]\d+;\s*url=([^\'"]+)[\'"]', html, re.I)
+                    if meta_match:
+                        redirect_target = meta_match.group(1).strip()
+                        if redirect_target.startswith('http') and redirect_target.rstrip('/') != base_url:
+                            return self.check_url(redirect_target, fingerprint, probe_path, _depth + 1)
 
-                # Verify fingerprint if specified
-                if fingerprint:
-                    if not re.search(fingerprint, html, re.I) and not re.search(fingerprint, final_url, re.I):
-                        # Some streaming embeds return minimal JSON or player shell
-                        if resp.status not in (200, 204, 301, 302):
-                            return False, final_url, elapsed_ms, "Fingerprint mismatch"
+                    js_match = re.search(r'window\.location(?:\.href)?\s*=\s*[\'"]([^\'"]+)[\'"]', html, re.I)
+                    if js_match:
+                        js_target = js_match.group(1).strip()
+                        if js_target.startswith('http') and js_target.rstrip('/') != base_url:
+                            return self.check_url(js_target, fingerprint, probe_path, _depth + 1)
 
-                return True, final_url, elapsed_ms, f"HTTP {resp.status}"
+                if resp.status >= 400:
+                    return False, final_base, elapsed_ms, f'HTTP {resp.status}'
+                if fingerprint and not probe_path:
+                    if not re.search(fingerprint, html, re.I) and not re.search(fingerprint, final_base, re.I):
+                        if resp.status not in (200, 204):
+                            return False, final_base, elapsed_ms, 'Fingerprint mismatch'
+                return True, final_base, elapsed_ms, f'HTTP {resp.status}'
 
         except urllib.error.HTTPError as e:
-            # Some CDNs or player iframes return 403 or 405 on direct root GET but are alive
             elapsed_ms = int((time.time() - t0) * 1000)
-            if e.code in (403, 405, 302, 301):
-                return True, clean_url, elapsed_ms, f"HTTP {e.code} (Alive)"
-            return False, clean_url, elapsed_ms, f"HTTP {e.code}"
+            if e.code in (403, 405, 301, 302):
+                return True, base_url, elapsed_ms, f'HTTP {e.code} (Alive)'
+            return False, base_url, elapsed_ms, f'HTTP {e.code}'
         except Exception as e:
             elapsed_ms = int((time.time() - t0) * 1000)
-            return False, clean_url, elapsed_ms, str(e)
+            return False, base_url, elapsed_ms, str(e)
 
     def resolve_api_endpoint(self, api_url: str) -> Optional[str]:
-        """Resolves dynamic base64 API endpoints (such as HDHub4u)."""
         try:
             req = urllib.request.Request(api_url, headers=BROWSER_HEADERS)
             with urllib.request.urlopen(req, context=SSL_CTX, timeout=self.timeout) as resp:
                 data = json.loads(resp.read().decode('utf-8'))
                 if 'c' in data:
                     decoded = base64.b64decode(data['c']).decode('utf-8').strip()
-                    # Strip any utm query params for clean domain
                     parsed = urllib.parse.urlparse(decoded)
-                    return f"{parsed.scheme}://{parsed.netloc}"
+                    if parsed.scheme and parsed.netloc:
+                        return f'{parsed.scheme}://{parsed.netloc}'
         except Exception as e:
-            print(f"  [API Error] {api_url}: {e}")
+            print(f'  [API Error] {api_url}: {e}')
         return None
 
-    def discover_provider(self, key: str, config: Dict) -> Dict:
-        """
-        Runs comprehensive discovery across API, gateways, and seed lists for a single provider.
-        """
-        name = config.get("name", key)
-        fingerprint = config.get("fingerprint")
-        candidates = []
+    def discover_provider(self, key: str, config: Dict[str, Any]) -> Dict[str, Any]:
+        name = config.get('name', key)
+        fingerprint = config.get('fingerprint')
+        probe_path = config.get('probe_path', '')
+        candidates: List[str] = []
 
-        # 1. Check API endpoint if present
-        if "api" in config:
-            api_res = self.resolve_api_endpoint(config["api"])
+        if 'api' in config:
+            api_res = self.resolve_api_endpoint(config['api'])
             if api_res:
                 candidates.append(api_res)
 
-        # 2. Check gateways
-        for gw in config.get("gateways", []):
-            candidates.append(gw)
-
-        # 3. Check seeds
-        for s in config.get("seeds", []):
+        for gw in config.get('gateways', []):
+            if gw not in candidates:
+                candidates.append(gw)
+        for s in config.get('seeds', []):
             if s not in candidates:
                 candidates.append(s)
 
@@ -252,46 +248,39 @@ class DomainTracker:
         min_latency = float('inf')
 
         for url in candidates:
-            valid, final_url, latency, reason = self.check_url(url, fingerprint)
-            res_entry = {
-                "source": url,
-                "resolved": final_url,
-                "online": valid,
-                "latency_ms": latency,
-                "status": reason
-            }
-            results.append(res_entry)
-
+            valid, final_url, latency, reason = self.check_url(url, fingerprint, probe_path=probe_path)
+            results.append({
+                'source': url,
+                'resolved': final_url,
+                'online': valid,
+                'latency_ms': latency,
+                'status': reason,
+            })
             if valid and latency < min_latency:
                 min_latency = latency
                 best_active = final_url
 
-        # Ensure trailing slash removed
-        if best_active:
-            best_active = best_active.rstrip('/')
-
-        # Collect all unique online working mirrors
-        working_mirrors = []
+        working_mirrors: List[str] = []
         for r in results:
-            if r["online"] and r["resolved"]:
-                clean = r["resolved"].rstrip('/')
-                if clean not in working_mirrors:
+            if r['online'] and r['resolved']:
+                clean = r['resolved'].rstrip('/')
+                if clean not in working_mirrors and not any(dead in clean.lower() for dead in DEAD_DOMAINS_BLACKLIST):
                     working_mirrors.append(clean)
 
         return {
-            "key": key,
-            "name": name,
-            "active": best_active or (working_mirrors[0] if working_mirrors else candidates[0]),
-            "latency_ms": min_latency if best_active else 0,
-            "mirrors": working_mirrors if working_mirrors else candidates,
-            "probes": results
+            'key': key,
+            'name': name,
+            'kind': config.get('kind', 'scraper'),
+            'online': bool(best_active),
+            'active': best_active.rstrip('/') if best_active else '',
+            'latency_ms': min_latency if best_active else 0,
+            'mirrors': working_mirrors,
+            'probes': results,
         }
 
-    def run_all(self, update_file: bool = True) -> Dict:
-        """Runs discovery for all registered target websites concurrently."""
+    def run_all(self, update_file: bool = True) -> Dict[str, Any]:
         print(f"[{datetime.now().strftime('%H:%M:%S')}] Starting Live Domain Resolution across {len(TARGET_REGISTRY)} providers...")
-        
-        provider_results = {}
+        provider_results: Dict[str, Any] = {}
         with ThreadPoolExecutor(max_workers=6) as executor:
             future_to_key = {
                 executor.submit(self.discover_provider, key, cfg): key
@@ -302,66 +291,74 @@ class DomainTracker:
                 try:
                     res = future.result()
                     provider_results[key] = res
-                    status_badge = "ONLINE" if res["active"] else "OFFLINE"
-                    print(f"  [+] [{status_badge}] {res['name']}: {res['active']} ({res['latency_ms']}ms) | Working mirrors: {len(res['mirrors'])}")
+                    badge = 'ONLINE' if res['online'] else 'OFFLINE'
+                    print(f"  [+] [{badge}] {res['name']}: {res['active'] or 'unreachable'} ({res['latency_ms']}ms) | Working mirrors: {len(res['mirrors'])}")
                 except Exception as e:
-                    print(f"  [-] [ERROR] {key}: {e}")
+                    print(f'  [-] [ERROR] {key}: {e}')
 
         if update_file:
             self.update_mirrors_json(provider_results)
 
         return provider_results
 
-    def update_mirrors_json(self, results: Dict) -> None:
-        """Saves verified live domains back to data/mirrors.json."""
+    def update_mirrors_json(self, results: Dict[str, Any]) -> bool:
+        """Updates data/mirrors.json ONLY when active domains/mirrors actually changed."""
         if not os.path.exists(MIRRORS_FILE):
-            print(f"  [Warning] Mirrors file not found at: {MIRRORS_FILE}")
-            return
+            print(f'  [Warning] Mirrors file not found at: {MIRRORS_FILE}')
+            return False
 
         try:
             with open(MIRRORS_FILE, 'r', encoding='utf-8') as f:
                 data = json.load(f)
 
-            data["updatedAt"] = datetime.now(timezone.utc).isoformat()
-            
-            # 1. Update Scrapers section
-            if "scrapers" not in data:
-                data["scrapers"] = {}
+            changed = False
+            scrapers = data.setdefault('scrapers', {})
+            for key, r in results.items():
+                if r.get('kind') != 'scraper' or not r.get('online'):
+                    continue
+                entry = scrapers.setdefault(key, {})
+                new_active = r['active']
+                new_mirrors = r['mirrors'] or entry.get('mirrors', [])
+                if entry.get('active') != new_active:
+                    entry['active'] = new_active
+                    changed = True
+                if entry.get('mirrors') != new_mirrors and new_mirrors:
+                    entry['mirrors'] = new_mirrors
+                    changed = True
+                entry['latency_ms'] = r['latency_ms']
+                entry['status'] = 'online'
 
-            for key in ["hdhub4u", "rogmovies"]:
-                if key in results:
-                    r = results[key]
-                    if key not in data["scrapers"]:
-                        data["scrapers"][key] = {}
-                    data["scrapers"][key]["active"] = r["active"]
-                    data["scrapers"][key]["mirrors"] = r["mirrors"]
-                    data["scrapers"][key]["latency_ms"] = r["latency_ms"]
-                    data["scrapers"][key]["status"] = "online"
-
-            # 2. Update Streaming Providers section
-            if "streaming" in data and "providers" in data["streaming"]:
-                for prov in data["streaming"]["providers"]:
-                    pid = prov.get("id")
-                    if pid in results:
-                        r = results[pid]
-                        active_dom = r["active"]
-                        # Prepend active domain to domains list if not present
-                        existing_domains = prov.get("domains", [])
-                        if active_dom and active_dom not in existing_domains:
-                            existing_domains.insert(0, active_dom)
-                        elif active_dom in existing_domains:
+            providers = ((data.get('streaming') or {}).get('providers') or [])
+            for prov in providers:
+                pid = prov.get('id')
+                cleaned_doms = [d for d in (prov.get('domains') or []) if not any(dead in d.lower() for dead in DEAD_DOMAINS_BLACKLIST)]
+                if cleaned_doms != (prov.get('domains') or []):
+                    prov['domains'] = cleaned_doms
+                    changed = True
+                if pid in results and results[pid].get('online'):
+                    active_dom = results[pid]['active']
+                    existing_domains = list(prov.get('domains') or [])
+                    if active_dom and (not existing_domains or existing_domains[0] != active_dom):
+                        if active_dom in existing_domains:
                             existing_domains.remove(active_dom)
-                            existing_domains.insert(0, active_dom)
-                        prov["domains"] = existing_domains
+                        existing_domains.insert(0, active_dom)
+                        prov['domains'] = existing_domains
+                        changed = True
 
+            if not changed:
+                print('\n[OK] mirrors.json already has optimal live domains (0 changes).')
+                return False
+
+            data['updatedAt'] = datetime.now(timezone.utc).isoformat()
             with open(MIRRORS_FILE, 'w', encoding='utf-8') as f:
                 json.dump(data, f, indent=2, ensure_ascii=False)
-
-            print(f"\n[SUCCESS] Successfully synced live domains to {MIRRORS_FILE}")
+            print(f'\n[SUCCESS] Synced updated live domains to {MIRRORS_FILE}')
+            return True
         except Exception as e:
-            print(f"[ERROR] Failed to write mirrors.json: {e}")
+            print(f'[ERROR] Failed to write mirrors.json: {e}')
+            return False
 
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     tracker = DomainTracker(timeout=7.0)
     tracker.run_all(update_file=True)
