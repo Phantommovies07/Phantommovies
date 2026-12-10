@@ -1159,8 +1159,9 @@
               "quality": "1080p Full HD",
               "size": "13.6GB",
               "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/file/9044975307",
-              "color": "#10b981"
+              "url": "https://hubcloud.mov/drive/vrazsygb9fbfjbo",
+              "color": "#10b981",
+              "direct_url": "https://hubcloud.mov/drive/vrazsygb9fbfjbo"
             },
             {
               "quality": "4K Ultra HD",
@@ -1215,7 +1216,7 @@
       "imdb_id": "tt28756872",
       "tmdb_id": "233732",
       "createdAt": "2026-12-04T10:03:37.684576+00:00",
-      "updatedAt": "2026-12-07T21:01:30.897191+00:00"
+      "updatedAt": "2026-12-10T07:47:55.465702+00:00"
     },
     {
       "id": "1796489029250",
@@ -1585,8 +1586,9 @@
               "quality": "4K Ultra HD",
               "size": "4.5GB",
               "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/file/5153737031",
-              "color": "#8b5cf6"
+              "url": "https://hubcloud.mov/drive/russ4psscrcs11a",
+              "color": "#8b5cf6",
+              "direct_url": "https://hubcloud.mov/drive/russ4psscrcs11a"
             },
             {
               "quality": "480p SD",
@@ -1613,7 +1615,7 @@
       "imdb_id": "tt0093688",
       "tmdb_id": "47850",
       "createdAt": "2026-12-05T05:28:35.494342+00:00",
-      "updatedAt": "2026-12-09T17:50:44.382737+00:00"
+      "updatedAt": "2026-12-10T07:47:43.722969+00:00"
     },
     {
       "id": "1796378623572",
@@ -1703,13 +1705,6 @@
               "color": "#10b981"
             },
             {
-              "quality": "4K Ultra HD",
-              "size": "39GB",
-              "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/packs/anhgypkt",
-              "color": "#8b5cf6"
-            },
-            {
               "quality": "720p HD",
               "size": "1.4GB",
               "server": "Fast Cloud",
@@ -1733,7 +1728,7 @@
       "imdb_id": "tt35933285",
       "tmdb_id": "281722",
       "createdAt": "2026-12-04T10:03:37.854918+00:00",
-      "updatedAt": "2026-12-07T21:01:30.896764+00:00"
+      "updatedAt": "2026-12-10T07:47:54.905879+00:00"
     },
     {
       "id": "1796414975499",
@@ -5125,8 +5120,9 @@
               "quality": "1080p Full HD",
               "size": "4.5GB",
               "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/file/2949597752",
-              "color": "#10b981"
+              "url": "https://hubcloud.mov/drive/ekeugogpdivgte1",
+              "color": "#10b981",
+              "direct_url": "https://hubcloud.mov/drive/ekeugogpdivgte1"
             },
             {
               "quality": "4K Ultra HD",
@@ -5181,7 +5177,7 @@
       "imdb_id": "tt12004706",
       "tmdb_id": "101352",
       "createdAt": "2026-10-07T18:07:55.282847+00:00",
-      "updatedAt": "2026-12-07T21:01:30.898679+00:00"
+      "updatedAt": "2026-12-10T07:47:30.968306+00:00"
     },
     {
       "id": "1796217945145",
@@ -5219,10 +5215,10 @@
         {
           "quality": "480p SD",
           "size": "590MB",
-          "server": "Fast Cloud",
-          "direct_url": "https://hubcdn.club/file/c3PRrv57zaudE8HYFmEiJ81G9",
+          "server": "R2 Direct CDN",
+          "direct_url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/e0e603199014b692123181a97a9624ee",
           "multi_url": "https://hubcdn.club/file/c3PRrv57zaudE8HYFmEiJ81G9",
-          "url": "https://hubcdn.club/file/c3PRrv57zaudE8HYFmEiJ81G9",
+          "url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/e0e603199014b692123181a97a9624ee",
           "filename": "Sense.and.Sensibility.480p.SD.mkv",
           "color": "#ffd70f"
         },
@@ -5271,7 +5267,7 @@
       "imdb_id": "tt13609648",
       "tmdb_id": "1503762",
       "createdAt": "2026-12-02T13:25:40.063800+00:00",
-      "updatedAt": "2026-12-09T18:08:37.428918+00:00"
+      "updatedAt": "2026-12-10T07:47:32.747802+00:00"
     },
     {
       "id": "1796217944104",
@@ -5515,13 +5511,6 @@
               "color": "#ffd70f"
             },
             {
-              "quality": "720p HD",
-              "size": "",
-              "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/packs/tzrzqqhh",
-              "color": "#06b6d4"
-            },
-            {
               "quality": "1080p Full HD",
               "size": "",
               "server": "Fast Cloud",
@@ -5545,7 +5534,7 @@
       "imdb_id": "tt49692512",
       "tmdb_id": "316702",
       "createdAt": "2026-12-02T13:25:35.871303+00:00",
-      "updatedAt": "2026-12-09T17:50:00.846240+00:00"
+      "updatedAt": "2026-12-10T07:47:59.131523+00:00"
     },
     {
       "id": "1796217941064",
@@ -28046,12 +28035,12 @@
         {
           "quality": "1080p Full HD",
           "size": "580MB",
-          "server": "High Speed Direct Cloud",
-          "url": "https://hubcdn.club/file/to3DLauWy9o2fa4bnY0WChVww",
+          "server": "R2 Direct CDN",
+          "url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/2e9c43f08efdba7b4a9ab31b5e172470",
           "color": "#10b981",
           "label": "Download (1080p Full HD)",
           "filename": "Moana.2026.1080p.Full.HD.mkv",
-          "direct_url": "https://hubcdn.club/file/to3DLauWy9o2fa4bnY0WChVww"
+          "direct_url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/2e9c43f08efdba7b4a9ab31b5e172470"
         }
       ],
       "seasons": [],
@@ -28068,7 +28057,7 @@
       "imdb_id": "tt27419466",
       "tmdb_id": "1108427",
       "createdAt": "2026-10-21T16:22:59.881978+00:00",
-      "updatedAt": "2026-11-09T08:28:51.790105+00:00",
+      "updatedAt": "2026-12-10T07:48:08.422034+00:00",
       "torrent": {
         "name": "Moana.2026.1080p.WEBRip.10Bit.DDP5.1.x265-NeoNoir",
         "seeders": 1381,
@@ -34159,11 +34148,11 @@
         {
           "quality": "1080p Full HD",
           "size": "420MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/zgYxVk8jdkClDE1N9txYC0ew2",
+          "server": "R2 Direct CDN",
+          "url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/35b8f05509cac6b3fa29827a37d92e20",
           "color": "#10b981",
           "filename": "The.Newton.Boys.1998.1080p.Full.HD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/zgYxVk8jdkClDE1N9txYC0ew2"
+          "direct_url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/35b8f05509cac6b3fa29827a37d92e20"
         }
       ],
       "seasons": [],
@@ -34180,7 +34169,7 @@
       "imdb_id": "tt0120769",
       "tmdb_id": "42807",
       "createdAt": "2026-10-11T23:20:53.065085+00:00",
-      "updatedAt": "2026-11-09T08:28:51.790105+00:00",
+      "updatedAt": "2026-12-10T07:47:51.465333+00:00",
       "torrent": {
         "name": "The Newton Boys 1998 1080p BluRay HEVC x265 5.1 BONE",
         "seeders": 11,
@@ -54996,7 +54985,30 @@
           "url": "https://autoembed.co/movie/imdb/tt15433600"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "5.8GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/6h4hdtnshzt5hdh",
+          "multi_url": "https://hubdrive.blog/file/1696494998",
+          "url": "https://hubcloud.mov/drive/6h4hdtnshzt5hdh",
+          "color": "#34d399",
+          "filename": "Khufiya.2023.1080p.WEB.DL.mkv"
+        },
+        {
+          "quality": "480p SD",
+          "size": "500MB",
+          "codec": "WEB-DL Clean",
+          "server": "R2 Direct CDN",
+          "direct_url": "https://hubcdn.wiki/file/xJxybfwXha3ogvueqZOs4k6vW",
+          "multi_url": "https://hubcdn.wiki/file/xJxybfwXha3ogvueqZOs4k6vW",
+          "url": "https://hubcdn.wiki/file/xJxybfwXha3ogvueqZOs4k6vW",
+          "color": "#fbbf24",
+          "filename": "Khufiya.2023.480p.WEB.DL.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Khufiya+2023+trailer",
       "description": "Khufiya (2023) starring Tabu, Ali Fazal.",
@@ -55011,7 +55023,8 @@
       "imdb_id": "tt15433600",
       "tmdb_id": "878926",
       "createdAt": "2026-10-10T10:19:46.887668+00:00",
-      "updatedAt": "2026-12-09T18:09:06.248682+00:00"
+      "updatedAt": "2026-12-10T07:47:03.707320+00:00",
+      "lastHarvestAttemptAt": "2026-12-10T07:47:03.707320+00:00"
     },
     {
       "id": "1791627593641",
@@ -57015,7 +57028,8 @@
       "imdb_id": "tt0432047",
       "tmdb_id": "14394",
       "createdAt": "2026-10-10T03:38:56.655098+00:00",
-      "updatedAt": "2026-11-09T08:28:51.798360+00:00"
+      "updatedAt": "2026-11-09T08:28:51.798360+00:00",
+      "lastHarvestAttemptAt": "2026-12-10T07:47:08.394726+00:00"
     },
     {
       "id": "1791603540708",
@@ -57241,7 +57255,8 @@
       "imdb_id": "tt2249007",
       "tmdb_id": "1423",
       "createdAt": "2026-10-10T03:38:55.496512+00:00",
-      "updatedAt": "2026-11-27T12:53:44.075479+00:00"
+      "updatedAt": "2026-11-27T12:53:44.075479+00:00",
+      "lastHarvestAttemptAt": "2026-12-10T07:47:09.631701+00:00"
     },
     {
       "id": "1791603544037",
@@ -57433,7 +57448,52 @@
           "url": "https://autoembed.co/movie/imdb/tt23052532"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "16.8GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/sketpttxsskqftn",
+          "multi_url": "https://hubcloud.mov/drive/sketpttxsskqftn",
+          "url": "https://hubcloud.mov/drive/sketpttxsskqftn",
+          "color": "#c084fc",
+          "filename": "Mark.Antony.2023.2160p.WEB.DL.mkv"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "2.4GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/xdsqpdsepjkkbaa",
+          "multi_url": "https://hubcloud.mov/drive/xdsqpdsepjkkbaa",
+          "url": "https://hubcloud.mov/drive/xdsqpdsepjkkbaa",
+          "color": "#34d399",
+          "filename": "Mark.Antony.2023.1080p.WEB.DL.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "1GB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/utgqjkl6hnivhvl",
+          "multi_url": "https://hubcloud.mov/drive/utgqjkl6hnivhvl",
+          "url": "https://hubcloud.mov/drive/utgqjkl6hnivhvl",
+          "color": "#38bdf8",
+          "filename": "Mark.Antony.2023.720p.WEB.DL.mkv"
+        },
+        {
+          "quality": "480p SD",
+          "size": "570MB",
+          "codec": "WEB-DL Clean",
+          "server": "R2 Direct CDN",
+          "direct_url": "https://hubcdn.wiki/file/GJhUTJslhK86uiHfz0kiipRzL",
+          "multi_url": "https://hubcdn.wiki/file/GJhUTJslhK86uiHfz0kiipRzL",
+          "url": "https://hubcdn.wiki/file/GJhUTJslhK86uiHfz0kiipRzL",
+          "color": "#fbbf24",
+          "filename": "Mark.Antony.2023.480p.WEB.DL.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Mark+Antony+2023+trailer",
       "description": "Mark Antony (2023) starring Vishal, S.J. Suryah.",
@@ -57448,7 +57508,8 @@
       "imdb_id": "tt23052532",
       "tmdb_id": "922087",
       "createdAt": "2026-10-09T23:44:50.230030+00:00",
-      "updatedAt": "2026-12-09T18:08:48.889396+00:00"
+      "updatedAt": "2026-12-10T07:47:10.082875+00:00",
+      "lastHarvestAttemptAt": "2026-12-10T07:47:10.082875+00:00"
     },
     {
       "id": "1791589498387",
@@ -57776,7 +57837,8 @@
       "imdb_id": "tt7441658",
       "tmdb_id": "73223",
       "createdAt": "2026-10-09T23:44:47.882006+00:00",
-      "updatedAt": "2026-11-27T12:53:53.583526+00:00"
+      "updatedAt": "2026-11-27T12:53:53.583526+00:00",
+      "lastHarvestAttemptAt": "2026-12-10T07:47:13.093272+00:00"
     },
     {
       "id": "1791589494034",
@@ -58583,7 +58645,19 @@
           "url": "https://www.2embed.cc/embed/tt0242256"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "2.5 GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/ih1cvv5wu4mvmod",
+          "multi_url": "https://hubcloud.mov/drive/ih1cvv5wu4mvmod",
+          "url": "https://hubcloud.mov/drive/ih1cvv5wu4mvmod",
+          "color": "#34d399",
+          "filename": "Alai.Payuthey.(2000).Tamil.1080P.Hd.Proper.Untouched.AV1.10Bits.Surronded.2.0.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Alai+Payuthey+2000+trailer",
       "description": "Alai Payuthey (2000) starring Madhavan, Shalini.",
@@ -58598,7 +58672,8 @@
       "imdb_id": "tt0242256",
       "tmdb_id": "49035",
       "createdAt": "2026-10-09T17:48:13.580646+00:00",
-      "updatedAt": "2026-12-09T18:08:50.705702+00:00"
+      "updatedAt": "2026-12-10T07:47:13.800629+00:00",
+      "lastHarvestAttemptAt": "2026-12-10T07:47:13.800629+00:00"
     },
     {
       "id": "1791568097631",
@@ -60426,7 +60501,8 @@
       "imdb_id": "tt0772163",
       "tmdb_id": "270856",
       "createdAt": "2026-10-09T17:48:08.152945+00:00",
-      "updatedAt": "2026-11-27T13:01:08.498729+00:00"
+      "updatedAt": "2026-11-27T13:01:08.498729+00:00",
+      "lastHarvestAttemptAt": "2026-12-10T07:47:14.521213+00:00"
     },
     {
       "id": "1791568079524",
@@ -63767,7 +63843,30 @@
           "url": "https://autoembed.co/movie/imdb/tt3679040"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "9.2GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/hnx6yv7bgxb_6e6",
+          "multi_url": "https://hubdrive.blog/file/1687496099",
+          "url": "https://hubcloud.mov/drive/hnx6yv7bgxb_6e6",
+          "color": "#c084fc",
+          "filename": "Kisi.Ka.Bhai.Kisi.Ki.Jaan.2023.2160p.WEB.DL.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "730MB",
+          "codec": "WEB-DL Clean",
+          "server": "R2 Direct CDN",
+          "direct_url": "https://hubcdn.wiki/file/svhH5N4WwaBGpd2uO5lFlOWIZ",
+          "multi_url": "https://hubcdn.wiki/file/svhH5N4WwaBGpd2uO5lFlOWIZ",
+          "url": "https://hubcdn.wiki/file/svhH5N4WwaBGpd2uO5lFlOWIZ",
+          "color": "#38bdf8",
+          "filename": "Kisi.Ka.Bhai.Kisi.Ki.Jaan.2023.720p.WEB.DL.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Kisi+Ka+Bhai+Kisi+Ki+Jaan+2023+trailer",
       "description": "Kisi Ka Bhai Kisi Ki Jaan (2023) starring Salman Khan, Pooja Hegde.",
@@ -63782,7 +63881,8 @@
       "imdb_id": "tt3679040",
       "tmdb_id": "966719",
       "createdAt": "2026-10-09T03:54:42.436849+00:00",
-      "updatedAt": "2026-12-09T17:50:39.635648+00:00"
+      "updatedAt": "2026-12-10T07:47:15.279244+00:00",
+      "lastHarvestAttemptAt": "2026-12-10T07:47:15.279244+00:00"
     },
     {
       "id": "1791518083711",
@@ -64286,7 +64386,8 @@
       "imdb_id": "tt6002232",
       "tmdb_id": "61956",
       "createdAt": "2026-10-09T03:54:40.142897+00:00",
-      "updatedAt": "2026-11-27T23:41:41.603850+00:00"
+      "updatedAt": "2026-11-27T23:41:41.603850+00:00",
+      "lastHarvestAttemptAt": "2026-12-10T07:47:22.417230+00:00"
     },
     {
       "id": "1791493043820",
@@ -69706,7 +69807,8 @@
       "imdb_id": "tt0843326",
       "tmdb_id": "31626",
       "createdAt": "2026-10-08T04:30:59.231703+00:00",
-      "updatedAt": "2026-12-09T17:49:52.990665+00:00"
+      "updatedAt": "2026-12-09T17:49:52.990665+00:00",
+      "lastHarvestAttemptAt": "2026-12-10T07:47:22.997967+00:00"
     },
     {
       "id": "1791433861452",
@@ -69751,7 +69853,8 @@
       "imdb_id": "tt0095936",
       "tmdb_id": "27964",
       "createdAt": "2026-10-08T04:30:58.654119+00:00",
-      "updatedAt": "2026-10-08T04:30:58.654119+00:00"
+      "updatedAt": "2026-10-08T04:30:58.654119+00:00",
+      "lastHarvestAttemptAt": "2026-12-10T07:47:23.690985+00:00"
     },
     {
       "id": "1791433860205",
@@ -71430,7 +71533,8 @@
       "imdb_id": "tt7465992",
       "tmdb_id": "459713",
       "createdAt": "2026-10-07T23:57:24.265752+00:00",
-      "updatedAt": "2026-11-28T17:48:34.892260+00:00"
+      "updatedAt": "2026-11-28T17:48:34.892260+00:00",
+      "lastHarvestAttemptAt": "2026-12-10T07:47:24.422578+00:00"
     },
     {
       "id": "1791417453381",
@@ -71864,7 +71968,41 @@
           "url": "https://autoembed.co/movie/imdb/tt10393870"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "1.8 GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/lytdilwtdbw6lpl",
+          "multi_url": "https://hubcloud.mov/drive/lytdilwtdbw6lpl",
+          "url": "https://hubcloud.mov/drive/lytdilwtdbw6lpl",
+          "color": "#34d399",
+          "filename": "Jayeshbhai.Jordaar.2022.1080p.Hindi.HDCAMRip.AAC.x264.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "991 MB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/3h0sqan51gnsc0t",
+          "multi_url": "https://hubcloud.mov/drive/3h0sqan51gnsc0t",
+          "url": "https://hubcloud.mov/drive/3h0sqan51gnsc0t",
+          "color": "#38bdf8",
+          "filename": "Jayeshbhai.Jordaar.2022.720p.Hindi.HDCAMRip.AAC.x264.mkv"
+        },
+        {
+          "quality": "480p SD",
+          "size": "358 MB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/0vwfb7jec1_0mve",
+          "multi_url": "https://hubcloud.mov/drive/0vwfb7jec1_0mve",
+          "url": "https://hubcloud.mov/drive/0vwfb7jec1_0mve",
+          "color": "#fbbf24",
+          "filename": "Jayeshbhai.Jordaar.2022.480p.Hindi.HDCAMRip.AAC.x264.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Jayeshbhai+Jordaar+2022+trailer",
       "description": "Jayeshbhai Jordaar (2022) starring Pratik Nanda, Ranveer Singh.",
@@ -71879,7 +72017,8 @@
       "imdb_id": "tt10393870",
       "tmdb_id": "678999",
       "createdAt": "2026-10-07T19:40:12.066400+00:00",
-      "updatedAt": "2026-12-09T17:50:41.881123+00:00"
+      "updatedAt": "2026-12-10T07:47:25.178968+00:00",
+      "lastHarvestAttemptAt": "2026-12-10T07:47:25.178968+00:00"
     },
     {
       "id": "1791402016026",
@@ -76778,7 +76917,8 @@
       "imdb_id": "tt6466208",
       "tmdb_id": "407445",
       "createdAt": "2026-10-07T19:38:44.666698+00:00",
-      "updatedAt": "2026-11-28T23:55:01.501764+00:00"
+      "updatedAt": "2026-11-28T23:55:01.501764+00:00",
+      "lastHarvestAttemptAt": "2026-12-10T07:47:25.943427+00:00"
     },
     {
       "id": "1791401932943",
@@ -80891,7 +81031,8 @@
       "imdb_id": "tt3668162",
       "tmdb_id": "268660",
       "createdAt": "2026-10-07T19:35:28.423430+00:00",
-      "updatedAt": "2026-10-07T19:35:28.423430+00:00"
+      "updatedAt": "2026-10-07T19:35:28.423430+00:00",
+      "lastHarvestAttemptAt": "2026-12-10T07:47:26.672492+00:00"
     },
     {
       "id": "1791401730458",
@@ -84775,17 +84916,7 @@
           "url": "https://www.2embed.cc/embedtv/tt11912196&s=1&e=1"
         }
       ],
-      "downloads": [
-        {
-          "quality": "720p HD",
-          "size": "1.7GB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/PrKL6JheEAja4RWJ0X19ZusUq",
-          "color": "#06b6d4",
-          "filename": "Asur.Welcome.to.Your.Dark.Side.2020.720p.HD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/PrKL6JheEAja4RWJ0X19ZusUq"
-        }
-      ],
+      "downloads": [],
       "seasons": [
         {
           "seasonNumber": 1,
@@ -84823,7 +84954,7 @@
       "imdb_id": "tt11912196",
       "tmdb_id": "668097",
       "createdAt": "2026-10-07T18:08:02.352776+00:00",
-      "updatedAt": "2026-11-09T19:57:07.432366+00:00"
+      "updatedAt": "2026-12-10T07:47:54.628923+00:00"
     },
     {
       "id": "1791396489483",
@@ -92878,17 +93009,7 @@
           "url": "https://autoembed.co/movie/imdb/tt27419420"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "460MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.club/file/KdVBeZW2MeaQOKG0GUFrCv25m",
-          "color": "#ffd70f",
-          "filename": "Street.Fighter.2026.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/KdVBeZW2MeaQOKG0GUFrCv25m"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Street+Fighter+2026+trailer",
       "description": "Street Fighter (2026) starring Jason Momoa, Noah Centineo.",
@@ -92902,7 +93023,7 @@
       "ratingSum": 0,
       "imdb_id": "tt27419420",
       "createdAt": "2026-10-06T15:12:32.781263+00:00",
-      "updatedAt": "2026-11-10T21:22:53.269465+00:00",
+      "updatedAt": "2026-12-10T07:48:09.719535+00:00",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "tmdb_id": "1153576"
@@ -96068,7 +96189,7 @@
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
     "totalMovies": 568,
-    "lastUpdated": "2026-12-10T02:02:23.917289+00:00",
+    "lastUpdated": "2026-12-10T07:48:18.935075+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -96108,7 +96229,7 @@
       "baseTorrents": 3200,
       "suffix": "+"
     },
-    "lastHealthAudit": "2026-12-09T18:09:46.897115+00:00",
+    "lastHealthAudit": "2026-12-10T07:48:18.935058+00:00",
     "catalogHealthScore": "100.0%"
   }
 }
