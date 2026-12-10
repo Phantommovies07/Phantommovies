@@ -476,10 +476,13 @@ export function convertSrtToVtt(srtText) {
   return `WEBVTT\n\n${converted.trim()}\n`;
 }
 
-function inferInlineMime(upstreamType, cleanName, resolvedUrl) {
-  const lowType = (upstreamType || '').toLowerCase();
-  if (lowType && lowType !== 'application/octet-stream' && !lowType.includes('binary')) {
-    return lowType;
+export function inferInlineMime(upstreamType, cleanName, resolvedUrl) {
+  const baseType = (upstreamType || '').split(';')[0].trim().toLowerCase();
+  if (baseType === 'video/mkv' || baseType === 'video/matroska' || baseType === 'application/x-matroska') {
+    return 'video/x-matroska';
+  }
+  if (baseType && baseType !== 'application/octet-stream' && !baseType.includes('binary')) {
+    return baseType;
   }
   const ref = `${cleanName || ''} ${resolvedUrl || ''}`.toLowerCase();
   if (/\.mp4\b|\.m4v\b/.test(ref)) return 'video/mp4';
@@ -651,10 +654,14 @@ export async function handleRequest(request) {
       ? inferInlineMime(upType, finalFilename, resolvedUrl)
       : (upType || 'application/octet-stream');
 
+    const upstreamAcceptRanges = (upstream.headers.get('accept-ranges') || '').trim().toLowerCase();
+    // Only advertise Accept-Ranges: bytes when upstream genuinely serves Range/206;
+    // otherwise Chromium aborts initial MKV playback trying to seek to end-of-file Cues.
+    const supportsRanges = upstream.status === 206 || upstreamAcceptRanges === 'bytes';
     const outHeaders = new Headers(corsHeaders({
       'Content-Type': outContentType,
       'Content-Disposition': `${dispositionType}; filename="${finalFilename}"; filename*=UTF-8''${encodeURIComponent(finalFilename)}`,
-      'Accept-Ranges': upstream.headers.get('accept-ranges') || 'bytes',
+      'Accept-Ranges': supportsRanges ? 'bytes' : 'none',
       'Cache-Control': 'private, max-age=300'
     }));
 

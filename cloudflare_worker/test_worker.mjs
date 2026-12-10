@@ -5,6 +5,7 @@ import {
   sanitizeFilename,
   isDirectMediaCandidate,
   detectArchiveExtension,
+  inferInlineMime,
   convertSrtToVtt,
   handleRequest,
   handleScheduled
@@ -71,6 +72,9 @@ async function runTests() {
   assert.equal(detectArchiveExtension('application/x-zip', '', ''), '.zip');
   assert.equal(detectArchiveExtension('application/octet-stream', 'attachment; filename="Season1.rar"', ''), '.rar');
   assert.equal(detectArchiveExtension('video/x-matroska', 'attachment; filename="Ep1.mkv"', ''), '');
+  assert.equal(inferInlineMime('video/mkv', 'Aavesham.mkv', ''), 'video/x-matroska');
+  assert.equal(inferInlineMime('application/octet-stream', 'Ep1.mkv', ''), 'video/x-matroska');
+  assert.equal(inferInlineMime('video/mp4', 'Ep1.mp4', ''), 'video/mp4');
   const vttOut = convertSrtToVtt('1\r\n00:00:01,250 --> 00:00:03,500\r\nLine 1\r\n');
   assert.ok(vttOut.startsWith('WEBVTT\n\n') && vttOut.includes('00:00:01.250 --> 00:00:03.500'));
   console.log('  [PASS] SSRF, Sanitizer & SRT->VTT unit tests');
