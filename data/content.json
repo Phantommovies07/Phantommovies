@@ -1363,8 +1363,9 @@
           "quality": "1080p Full HD",
           "size": "5GB",
           "server": "Fast Cloud",
-          "url": "https://hubdrive.blog/file/5104640268",
-          "color": "#10b981"
+          "url": "https://hubcloud.mov/drive/9bapexz0a7bzpy9",
+          "color": "#10b981",
+          "direct_url": "https://hubcloud.mov/drive/9bapexz0a7bzpy9"
         },
         {
           "quality": "4K Ultra HD",
@@ -1728,7 +1729,7 @@
       "imdb_id": "tt14379784",
       "tmdb_id": "157061",
       "createdAt": "2026-12-06T12:46:40.464915+00:00",
-      "updatedAt": "2026-12-07T21:01:30.896328+00:00"
+      "updatedAt": "2026-12-11T06:01:39.182672+00:00"
     },
     {
       "id": "1796378622398",
@@ -2554,9 +2555,9 @@
           "quality": "1080p Full HD",
           "size": "1.5GB",
           "server": "Fast Cloud",
-          "direct_url": "https://hubdrive.blog/file/2974325280",
+          "direct_url": "https://hubcloud.mov/drive/ifdgiaz1szosr59",
           "multi_url": "https://hubdrive.blog/file/2974325280",
-          "url": "https://hubdrive.blog/file/2974325280",
+          "url": "https://hubcloud.mov/drive/ifdgiaz1szosr59",
           "filename": "The.Gallerist.1080p.Full.HD.mkv",
           "color": "#10b981"
         },
@@ -2585,7 +2586,7 @@
       "imdb_id": "tt34382912",
       "tmdb_id": "1379537",
       "createdAt": "2026-12-04T20:09:33.104858+00:00",
-      "updatedAt": "2026-12-09T16:56:55.164552+00:00"
+      "updatedAt": "2026-12-11T06:00:58.436018+00:00"
     },
     {
       "id": "1796378633289",
@@ -3579,9 +3580,9 @@
           "quality": "4K Ultra HD",
           "size": "23.8GB",
           "server": "Fast Cloud",
-          "direct_url": "https://hubdrive.blog/file/8538278566",
+          "direct_url": "https://hubcloud.mov/drive/lr1rk1jiftkakal",
           "multi_url": "https://hubdrive.blog/file/8538278566",
-          "url": "https://hubdrive.blog/file/8538278566",
+          "url": "https://hubcloud.mov/drive/lr1rk1jiftkakal",
           "filename": "Bluey.4K.Ultra.HD.mkv",
           "color": "#8b5cf6"
         }
@@ -3600,7 +3601,7 @@
       "imdb_id": "tt7678620",
       "tmdb_id": "82728",
       "createdAt": "2026-12-03T17:41:57.058872+00:00",
-      "updatedAt": "2026-12-09T16:56:55.165646+00:00"
+      "updatedAt": "2026-12-11T06:00:57.605406+00:00"
     },
     {
       "id": "1796319719281",
@@ -6499,9 +6500,9 @@
           "quality": "720p HD",
           "size": "1.1GB",
           "server": "Fast Cloud",
-          "direct_url": "https://hubdrive.blog/file/2672840577",
+          "direct_url": "https://hubcloud.mov/drive/apcxar2nftvx2yd",
           "multi_url": "https://hubdrive.blog/file/2672840577",
-          "url": "https://hubdrive.blog/file/2672840577",
+          "url": "https://hubcloud.mov/drive/apcxar2nftvx2yd",
           "filename": "Hope.720p.HD.mkv",
           "color": "#06b6d4"
         },
@@ -6530,7 +6531,7 @@
       "imdb_id": "tt27369017",
       "tmdb_id": "1058424",
       "createdAt": "2026-12-02T13:25:32.235676+00:00",
-      "updatedAt": "2026-12-09T16:56:55.169259+00:00"
+      "updatedAt": "2026-12-11T06:00:56.886037+00:00"
     },
     {
       "id": "1796217939679",
@@ -37403,11 +37404,11 @@
         {
           "quality": "480p SD",
           "size": "520MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/44lB4yr9LCPh4nbgMGvgV2jLl",
+          "server": "R2 Direct CDN",
+          "url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/8bd344059fd82ed21d6f24105b5b4b94",
           "color": "#ffd70f",
           "filename": "Rascal.Does.Not.Dream.of.Bunny.Girl.Senpai.2018.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/44lB4yr9LCPh4nbgMGvgV2jLl"
+          "direct_url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/8bd344059fd82ed21d6f24105b5b4b94"
         }
       ],
       "seasons": [],
@@ -37424,7 +37425,7 @@
       "imdb_id": "tt8993398",
       "tmdb_id": "572154",
       "createdAt": "2026-10-11T10:29:03.369863+00:00",
-      "updatedAt": "2026-11-09T08:28:51.792113+00:00",
+      "updatedAt": "2026-12-11T06:00:50.530828+00:00",
       "torrent": {
         "name": "Rascal Does Not Dream of Bunny Girl Senpai S02E03 Idol Song 1080p CR WEB-DL",
         "seeders": 7,
@@ -59811,11 +59812,11 @@
         {
           "quality": "480p SD",
           "size": "430MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.club/file/BGAY8LlFWQbAhmCf62E4hU5Fi",
+          "server": "R2 Direct CDN",
+          "url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/8137c55b6ca488997e6805c49db0ff61",
           "color": "#ffd70f",
           "filename": "Baby.Do.Die.Do.2026.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/BGAY8LlFWQbAhmCf62E4hU5Fi"
+          "direct_url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/8137c55b6ca488997e6805c49db0ff61"
         }
       ],
       "seasons": [],
@@ -59832,7 +59833,7 @@
       "imdb_id": "tt37544992",
       "tmdb_id": "1512084",
       "createdAt": "2026-10-09T17:48:10.025537+00:00",
-      "updatedAt": "2026-11-09T08:28:51.798918+00:00"
+      "updatedAt": "2026-12-11T06:01:23.216175+00:00"
     },
     {
       "id": "1791568091534",
@@ -92362,12 +92363,12 @@
         {
           "quality": "480p SD",
           "size": "420MB",
-          "server": "Fast Direct Cloud",
-          "url": "https://hubcdn.club/file/ze0uwT47AHegdyNN0xFOZ8rVM",
+          "server": "R2 Direct CDN",
+          "url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/4a317614ec8b4dd16af4eadff2190d88",
           "color": "#ffd70f",
           "label": "Download (480p SD)",
           "filename": "Pooja.Meri.Jaan.2026.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/ze0uwT47AHegdyNN0xFOZ8rVM"
+          "direct_url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/4a317614ec8b4dd16af4eadff2190d88"
         }
       ],
       "seasons": [],
@@ -92384,7 +92385,7 @@
       "imdb_id": "tt21378820",
       "tmdb_id": "1220538",
       "createdAt": "2026-10-07T18:03:34.040303+00:00",
-      "updatedAt": "2026-11-09T08:28:51.806317+00:00"
+      "updatedAt": "2026-12-11T06:01:10.434063+00:00"
     },
     {
       "id": "1791396221564",
@@ -93780,17 +93781,6 @@
           "url": "https://hubcloud.mov/drive/lheeul1ucbzolzo",
           "color": "#34d399",
           "filename": "Dune.Part.Two.2024.1080p.WEB.DL.mkv"
-        },
-        {
-          "quality": "480p SD",
-          "size": "600MB",
-          "codec": "WEB-DL Clean",
-          "server": "R2 Direct CDN",
-          "direct_url": "https://hubcdn.wiki/file/vTkL7OMAtwDmvvG9G0cy9MKAC",
-          "multi_url": "https://hubcdn.wiki/file/vTkL7OMAtwDmvvG9G0cy9MKAC",
-          "url": "https://hubcdn.wiki/file/vTkL7OMAtwDmvvG9G0cy9MKAC",
-          "color": "#fbbf24",
-          "filename": "Dune.Part.Two.2024.480p.WEB.DL.mkv"
         }
       ],
       "seasons": [],
@@ -93806,7 +93796,7 @@
       "ratingSum": 0,
       "imdb_id": "tt15239678",
       "createdAt": "2026-09-27T18:26:06.574916Z",
-      "updatedAt": "2026-11-10T21:22:55.535327+00:00",
+      "updatedAt": "2026-12-11T06:01:34.255083+00:00",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "tmdb_id": "693134"
@@ -96693,7 +96683,7 @@
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
     "totalMovies": 570,
-    "lastUpdated": "2026-12-10T19:06:59.034713+00:00",
+    "lastUpdated": "2026-12-11T06:01:49.927706+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -96733,7 +96723,7 @@
       "baseTorrents": 3200,
       "suffix": "+"
     },
-    "lastHealthAudit": "2026-12-10T07:48:18.935058+00:00",
+    "lastHealthAudit": "2026-12-11T06:01:49.927680+00:00",
     "catalogHealthScore": "100.0%"
   }
 }
