@@ -1,6 +1,370 @@
 {
   "movies": [
     {
+      "id": "1796983006929",
+      "type": "movie",
+      "title": "Ankit Tiwari: Aaram De",
+      "genre": "Musicvideo",
+      "year": 2022,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNTZjZjRmMDUtNzAzZS00YTJmLTg5NTUtYTgwOWYzODNmYjBjXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BNTZjZjRmMDUtNzAzZS00YTJmLTg5NTUtYTgwOWYzODNmYjBjXkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt19883188?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt19883188?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/tt19883188"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.me/movie/imdb/tt19883188"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt19883188"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "410MB",
+          "server": "R2 Direct CDN",
+          "direct_url": "https://pub-649fcc2c96984f898e5691d52e57ee23.r2.dev/7931d731b369a9b3150bcfb40d049395",
+          "multi_url": "https://hubcdn.club/file/nfsbtjWHJJbDgfJkDi7qh03uK",
+          "url": "https://pub-649fcc2c96984f898e5691d52e57ee23.r2.dev/7931d731b369a9b3150bcfb40d049395",
+          "filename": "Ankit.Tiwari.Aaram.De.2022.2160p.mkv",
+          "color": "#8b5cf6"
+        },
+        {
+          "quality": "720p HD",
+          "size": "820MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcloud.mov/drive/ivdisawygg2nfqj",
+          "multi_url": "https://hubdrive.blog/file/1871893564",
+          "url": "https://hubcloud.mov/drive/ivdisawygg2nfqj",
+          "filename": "Ankit.Tiwari.Aaram.De.2022.720p.mkv",
+          "color": "#06b6d4"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "1.8GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcloud.mov/drive/2hjs90kh1ssum9o",
+          "multi_url": "https://hubdrive.blog/file/3229549417",
+          "url": "https://hubcloud.mov/drive/2hjs90kh1ssum9o",
+          "filename": "Ankit.Tiwari.Aaram.De.2022.1080p.mkv",
+          "color": "#10b981"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=Ankit+Tiwari:+Aaram+De+2022+trailer",
+      "description": "Ankit Tiwari: Aaram De (2022) starring Adaa Khan, Ankit Tiwari.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 6279,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt19883188",
+      "tmdb_id": "",
+      "createdAt": "2026-12-11T09:56:37.038775+00:00",
+      "updatedAt": "2026-12-11T09:56:37.038775+00:00"
+    },
+    {
+      "id": "1796982997490",
+      "type": "series",
+      "title": "DNA",
+      "genre": "Tv Series",
+      "year": 2018,
+      "duration": "",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "series",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNzE2ZTM1NmUtMWRmMy00ZGY3LWEzMWItMGE0Njg5NzAxNTAxXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BNzE2ZTM1NmUtMWRmMy00ZGY3LWEzMWItMGE0Njg5NzAxNTAxXkEyXkFqcGc@._V1_.jpg",
+      "combined": false,
+      "streamLink": "https://cinesrc.st/embed/tv/tt9502308?s=1&e=1",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://cinesrc.st/embed/tv/tt9502308?s=1&e=1"
+        },
+        {
+          "name": "Server 2 (VidSrc HD Mirror)",
+          "url": "https://vidsrc.sh/embed/tv?imdb=tt9502308&season=1&episode=1"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.me/tv/imdb/tt9502308-1-1"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embedtv/tt9502308&s=1&e=1"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "480p SD",
+          "size": "490MB",
+          "server": "Fast Cloud",
+          "url": "https://hubcdn.club/file/wvyZpI7cAM36RmvWkSinrAM3o",
+          "color": "#ffd70f"
+        },
+        {
+          "quality": "720p HD",
+          "size": "980MB",
+          "server": "Fast Cloud",
+          "url": "https://hubdrive.blog/file/2515497145",
+          "color": "#06b6d4"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "2.1GB",
+          "server": "Fast Cloud",
+          "url": "https://hubdrive.blog/file/3578619597",
+          "color": "#10b981"
+        },
+        {
+          "quality": "4K Ultra HD",
+          "size": "12.8GB",
+          "server": "Fast Cloud",
+          "url": "https://hubdrive.blog/file/9750489635",
+          "color": "#8b5cf6"
+        }
+      ],
+      "seasons": [
+        {
+          "seasonNumber": 4,
+          "title": "Season 4",
+          "combined": true,
+          "streams": [
+            {
+              "name": "Server 1 (VIP Ultra HD)",
+              "url": "https://cinesrc.st/embed/tv/tt9502308?s=4&e=1"
+            },
+            {
+              "name": "Server 2 (VidSrc HD Mirror)",
+              "url": "https://vidsrc.sh/embed/tv?imdb=tt9502308&season=4&episode=1"
+            },
+            {
+              "name": "Server 3 (Backup Server)",
+              "url": "https://autoembed.me/tv/imdb/tt9502308-4-1"
+            },
+            {
+              "name": "Server 4 (Global Mirror)",
+              "url": "https://www.2embed.cc/embedtv/tt9502308&s=4&e=1"
+            }
+          ],
+          "downloads": [
+            {
+              "quality": "480p SD",
+              "size": "490MB",
+              "server": "Fast Cloud",
+              "url": "https://hubcdn.club/file/wvyZpI7cAM36RmvWkSinrAM3o",
+              "color": "#ffd70f"
+            },
+            {
+              "quality": "720p HD",
+              "size": "980MB",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/file/2515497145",
+              "color": "#06b6d4"
+            },
+            {
+              "quality": "1080p Full HD",
+              "size": "2.1GB",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/file/3578619597",
+              "color": "#10b981"
+            },
+            {
+              "quality": "4K Ultra HD",
+              "size": "12.8GB",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/file/9750489635",
+              "color": "#8b5cf6"
+            }
+          ],
+          "episodes": []
+        }
+      ],
+      "trailerLink": "https://www.youtube.com/results?search_query=DNA+2018+trailer",
+      "description": "DNA (2018) starring Anna Kazyuchits, Alexandr Koltovoy.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 26901,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt9502308",
+      "tmdb_id": "",
+      "createdAt": "2026-12-11T09:56:27.877363+00:00",
+      "updatedAt": "2026-12-11T09:56:27.877363+00:00",
+      "lastHarvestAttemptAt": "2026-12-11T09:57:06.940564+00:00"
+    },
+    {
+      "id": "1796982992665",
+      "type": "movie",
+      "title": "Itllu Arjuna",
+      "genre": "Feature",
+      "year": 2026,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BY2JkZGIyZTYtYzVjNy00YmM2LTlmNDQtODY1ZjIyYjhjMjk0XkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BY2JkZGIyZTYtYzVjNy00YmM2LTlmNDQtODY1ZjIyYjhjMjk0XkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt39131708?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt39131708?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/1440539"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.me/movie/imdb/tt39131708"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt39131708"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "540MB",
+          "server": "R2 Direct CDN",
+          "direct_url": "https://pub-649fcc2c96984f898e5691d52e57ee23.r2.dev/3d08207962a795912188a448b81956dd",
+          "multi_url": "https://hubcdn.club/file/sCRmy5xn2fVNFWyLAK4fzSuky",
+          "url": "https://pub-649fcc2c96984f898e5691d52e57ee23.r2.dev/3d08207962a795912188a448b81956dd",
+          "filename": "Itllu.Arjuna.2026.2160p.mkv",
+          "color": "#8b5cf6"
+        },
+        {
+          "quality": "720p HD",
+          "size": "1GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcloud.mov/drive/dtllpezkuayuo43",
+          "multi_url": "https://hubdrive.blog/file/2127297170",
+          "url": "https://hubcloud.mov/drive/dtllpezkuayuo43",
+          "filename": "Itllu.Arjuna.2026.720p.mkv",
+          "color": "#06b6d4"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "2.3GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcloud.mov/drive/djewj711ovodzja",
+          "multi_url": "https://hubdrive.blog/file/2979166023",
+          "url": "https://hubcloud.mov/drive/djewj711ovodzja",
+          "filename": "Itllu.Arjuna.2026.1080p.mkv",
+          "color": "#10b981"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=Itllu+Arjuna+2026+trailer",
+      "description": "Itllu Arjuna (2026) starring Anaswara Rajan, Nagarjuna Akkineni.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 17450,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt39131708",
+      "tmdb_id": "1440539",
+      "createdAt": "2026-12-11T09:56:27.064625+00:00",
+      "updatedAt": "2026-12-11T09:56:27.064625+00:00"
+    },
+    {
+      "id": "1796982978802",
+      "type": "movie",
+      "title": "Bhogi",
+      "genre": "Feature",
+      "year": 2026,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNWEwMTZkNmYtYTBhNi00ZmU1LWExM2EtNmJlNjU2ZGM2ZTk3XkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BNWEwMTZkNmYtYTBhNi00ZmU1LWExM2EtNmJlNjU2ZGM2ZTk3XkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt33056753?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt33056753?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/1450342"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.me/movie/imdb/tt33056753"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt33056753"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "12.5GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcloud.mov/drive/docovnrx2hiponp",
+          "multi_url": "https://hubdrive.blog/file/10560262680",
+          "url": "https://hubcloud.mov/drive/docovnrx2hiponp",
+          "filename": "Bhogi.2026.1080p.mkv",
+          "color": "#10b981"
+        },
+        {
+          "quality": "4K Ultra HD",
+          "size": "18.6GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcloud.mov/drive/5bnrq9c0btogolt",
+          "multi_url": "https://hubdrive.blog/file/10478979572",
+          "url": "https://hubcloud.mov/drive/5bnrq9c0btogolt",
+          "filename": "Bhogi.2026.2160p.mkv",
+          "color": "#8b5cf6"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=Bhogi+2026+trailer",
+      "description": "Bhogi (2026) starring Dimple Hayathi, Lal.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 18816,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt33056753",
+      "tmdb_id": "1450342",
+      "createdAt": "2026-12-11T09:56:13.945309+00:00",
+      "updatedAt": "2026-12-11T09:56:13.945309+00:00"
+    },
+    {
       "id": "1796929594687",
       "type": "movie",
       "title": "I Really Love My Husband",
@@ -13484,7 +13848,8 @@
       "imdb_id": "tt1281973",
       "tmdb_id": "11436",
       "createdAt": "2026-10-30T17:32:09.993463+00:00",
-      "updatedAt": "2026-12-07T21:01:30.903128+00:00"
+      "updatedAt": "2026-12-07T21:01:30.903128+00:00",
+      "lastHarvestAttemptAt": "2026-12-11T09:57:08.238468+00:00"
     },
     {
       "id": "1794883406018",
@@ -14160,7 +14525,8 @@
       "imdb_id": "tt28450216",
       "tmdb_id": "334412",
       "createdAt": "2026-11-16T04:04:05.847525+00:00",
-      "updatedAt": "2026-12-07T21:01:30.903421+00:00"
+      "updatedAt": "2026-12-07T21:01:30.903421+00:00",
+      "lastHarvestAttemptAt": "2026-12-11T09:57:11.632433+00:00"
     },
     {
       "id": "1794423873127",
@@ -14263,7 +14629,8 @@
       "imdb_id": "tt13732684",
       "tmdb_id": "115690",
       "createdAt": "2026-11-11T19:04:32.523507+00:00",
-      "updatedAt": "2026-12-07T21:01:30.903448+00:00"
+      "updatedAt": "2026-12-07T21:01:30.903448+00:00",
+      "lastHarvestAttemptAt": "2026-12-11T09:57:13.678939+00:00"
     },
     {
       "id": "1794543886631",
@@ -14495,7 +14862,8 @@
       "imdb_id": "tt33377087",
       "tmdb_id": "",
       "createdAt": "2026-11-14T04:20:22.079950+00:00",
-      "updatedAt": "2026-12-07T21:01:30.903604+00:00"
+      "updatedAt": "2026-12-07T21:01:30.903604+00:00",
+      "lastHarvestAttemptAt": "2026-12-11T09:57:14.321332+00:00"
     },
     {
       "id": "1794606287824",
@@ -15064,7 +15432,8 @@
       "imdb_id": "tt35304338",
       "tmdb_id": "233347",
       "createdAt": "2026-11-12T12:00:33.749426+00:00",
-      "updatedAt": "2026-12-07T21:01:30.903864+00:00"
+      "updatedAt": "2026-12-07T21:01:30.903864+00:00",
+      "lastHarvestAttemptAt": "2026-12-11T09:57:15.157258+00:00"
     },
     {
       "id": "1794520745831",
@@ -15351,7 +15720,8 @@
       "imdb_id": "tt8014982",
       "tmdb_id": "291507",
       "createdAt": "2026-11-11T19:04:33.538695+00:00",
-      "updatedAt": "2026-12-07T21:01:30.903950+00:00"
+      "updatedAt": "2026-12-07T21:01:30.903950+00:00",
+      "lastHarvestAttemptAt": "2026-12-11T09:57:16.844059+00:00"
     },
     {
       "id": "1794423881489",
@@ -15866,7 +16236,8 @@
       "imdb_id": "tt23148340",
       "tmdb_id": "213562",
       "createdAt": "2026-11-09T12:23:31.819210+00:00",
-      "updatedAt": "2026-12-07T21:01:30.904152+00:00"
+      "updatedAt": "2026-12-07T21:01:30.904152+00:00",
+      "lastHarvestAttemptAt": "2026-12-11T09:57:19.364993+00:00"
     },
     {
       "id": "1794196484382",
@@ -16354,7 +16725,8 @@
       "imdb_id": "tt36849871",
       "tmdb_id": "290856",
       "createdAt": "2026-11-08T23:20:28.039096+00:00",
-      "updatedAt": "2026-12-07T21:01:30.904414+00:00"
+      "updatedAt": "2026-12-07T21:01:30.904414+00:00",
+      "lastHarvestAttemptAt": "2026-12-11T09:57:20.781757+00:00"
     },
     {
       "id": "1794158843122",
@@ -17042,7 +17414,8 @@
       "imdb_id": "tt39943756",
       "tmdb_id": "303044",
       "createdAt": "2026-11-08T10:56:48.791223+00:00",
-      "updatedAt": "2026-12-07T21:01:30.904597+00:00"
+      "updatedAt": "2026-12-07T21:01:30.904597+00:00",
+      "lastHarvestAttemptAt": "2026-12-11T09:57:23.280371+00:00"
     },
     {
       "id": "1794135417976",
@@ -17294,7 +17667,8 @@
       "imdb_id": "tt26768224",
       "tmdb_id": "222759",
       "createdAt": "2026-11-08T03:41:01.232842+00:00",
-      "updatedAt": "2026-12-07T21:01:30.904683+00:00"
+      "updatedAt": "2026-12-07T21:01:30.904683+00:00",
+      "lastHarvestAttemptAt": "2026-12-11T09:57:25.220816+00:00"
     },
     {
       "id": "1794093433782",
@@ -17592,7 +17966,8 @@
       "imdb_id": "tt27995113",
       "tmdb_id": "225385",
       "createdAt": "2026-11-07T17:13:49.063714+00:00",
-      "updatedAt": "2026-12-07T21:01:30.904773+00:00"
+      "updatedAt": "2026-12-07T21:01:30.904773+00:00",
+      "lastHarvestAttemptAt": "2026-12-11T09:57:26.743341+00:00"
     },
     {
       "id": "1794048656749",
@@ -17702,7 +18077,8 @@
       "imdb_id": "tt22647870",
       "tmdb_id": "",
       "createdAt": "2026-11-07T10:50:47.750349+00:00",
-      "updatedAt": "2026-12-07T21:01:30.904858+00:00"
+      "updatedAt": "2026-12-07T21:01:30.904858+00:00",
+      "lastHarvestAttemptAt": "2026-12-11T09:57:28.213496+00:00"
     },
     {
       "id": "1793979023321",
@@ -18025,7 +18401,8 @@
       "imdb_id": "tt2661044",
       "tmdb_id": "48866",
       "createdAt": "2026-11-06T15:30:16.876729+00:00",
-      "updatedAt": "2026-12-07T21:01:30.904988+00:00"
+      "updatedAt": "2026-12-07T21:01:30.904988+00:00",
+      "lastHarvestAttemptAt": "2026-12-11T09:57:29.716706+00:00"
     },
     {
       "id": "1793979023124",
@@ -19338,7 +19715,8 @@
       "imdb_id": "tt39098898",
       "tmdb_id": "",
       "createdAt": "2026-11-05T21:48:17.145496+00:00",
-      "updatedAt": "2026-12-07T21:01:30.905524+00:00"
+      "updatedAt": "2026-12-07T21:01:30.905524+00:00",
+      "lastHarvestAttemptAt": "2026-12-11T09:57:31.015050+00:00"
     },
     {
       "id": "1793915301706",
@@ -21507,7 +21885,8 @@
       "imdb_id": "tt45859537",
       "tmdb_id": "336241",
       "createdAt": "2026-11-02T11:53:58.718317+00:00",
-      "updatedAt": "2026-12-07T21:01:30.906288+00:00"
+      "updatedAt": "2026-12-07T21:01:30.906288+00:00",
+      "lastHarvestAttemptAt": "2026-12-11T09:57:31.932706+00:00"
     },
     {
       "id": "1793620437024",
@@ -22943,7 +23322,8 @@
       "imdb_id": "tt47743462",
       "tmdb_id": "337054",
       "createdAt": "2026-11-01T17:27:32.302535+00:00",
-      "updatedAt": "2026-12-07T21:01:30.906764+00:00"
+      "updatedAt": "2026-12-07T21:01:30.906764+00:00",
+      "lastHarvestAttemptAt": "2026-12-11T09:57:33.413987+00:00"
     },
     {
       "id": "1793554052387",
@@ -23346,7 +23726,8 @@
       "imdb_id": "tt36458668",
       "tmdb_id": "289517",
       "createdAt": "2026-10-30T15:03:19.458340+00:00",
-      "updatedAt": "2026-12-07T21:01:30.906905+00:00"
+      "updatedAt": "2026-12-07T21:01:30.906905+00:00",
+      "lastHarvestAttemptAt": "2026-12-11T09:57:35.782915+00:00"
     },
     {
       "id": "1793464618735",
@@ -23738,7 +24119,8 @@
       "imdb_id": "tt29625288",
       "tmdb_id": "243555",
       "createdAt": "2026-10-30T17:32:08.515985+00:00",
-      "updatedAt": "2026-12-07T21:01:30.907017+00:00"
+      "updatedAt": "2026-12-07T21:01:30.907017+00:00",
+      "lastHarvestAttemptAt": "2026-12-11T09:57:38.135410+00:00"
     },
     {
       "id": "1793381537755",
@@ -25006,7 +25388,8 @@
         "size": "2.1 GB",
         "magnet": "magnet:?xt=urn:btih:7CEF4FBC4FA1430E514D1EFCC5E32DB9D0741A85&dn=The%20Punisher%20One%20Last%20Kill%20%282026%29%20%5B2160p%5D%20%5BWEBRip%5D%20%5Bx265%5D%20%5B10bit%5D%20%5B5.1%5D&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "7CEF4FBC4FA1430E514D1EFCC5E32DB9D0741A85"
-      }
+      },
+      "lastHarvestAttemptAt": "2026-12-11T09:57:39.155582+00:00"
     },
     {
       "id": "1792771948987",
@@ -25181,7 +25564,8 @@
       "imdb_id": "tt37626694",
       "tmdb_id": "296721",
       "createdAt": "2026-10-23T16:12:27.059040+00:00",
-      "updatedAt": "2026-12-07T21:01:30.908099+00:00"
+      "updatedAt": "2026-12-07T21:01:30.908099+00:00",
+      "lastHarvestAttemptAt": "2026-12-11T09:57:40.188747+00:00"
     },
     {
       "id": "1792771953492",
@@ -26160,7 +26544,8 @@
       "imdb_id": "tt39387986",
       "tmdb_id": "335535",
       "createdAt": "2026-10-23T16:12:23.355927+00:00",
-      "updatedAt": "2026-11-09T08:28:51.788593+00:00"
+      "updatedAt": "2026-11-09T08:28:51.788593+00:00",
+      "lastHarvestAttemptAt": "2026-12-11T09:57:41.232821+00:00"
     },
     {
       "id": "1792771947940",
@@ -30127,7 +30512,8 @@
         "size": "494.9 MB",
         "magnet": "magnet:?xt=urn:btih:898591EC671379048AF17CB019FA89C22A175421&dn=Private%20Eyes%20West%20Coast%20S01E01%201080p%20HEVC%20x265-MeGusta&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "898591EC671379048AF17CB019FA89C22A175421"
-      }
+      },
+      "lastHarvestAttemptAt": "2026-12-11T09:57:42.288095+00:00"
     },
     {
       "id": "1792139939618",
@@ -30742,7 +31128,8 @@
         "size": "1.6 GB",
         "magnet": "magnet:?xt=urn:btih:3BAFF473F5CB5FC1742512279B67EE9899DACAAC&dn=The%20Diplomat%20US%20S04E02%201080p%20WEB%20H264-CAKES&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "3BAFF473F5CB5FC1742512279B67EE9899DACAAC"
-      }
+      },
+      "lastHarvestAttemptAt": "2026-12-11T09:57:42.897353+00:00"
     },
     {
       "id": "1792018459444",
@@ -31512,7 +31899,8 @@
         "size": "2.0 GB",
         "magnet": "magnet:?xt=urn:btih:B66FD8C9CFF3FE7F1424C0BC84BF7A11C2E80675&dn=The.Parent.Trap.1998.1080p.BluRay.x265-RARBn&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "B66FD8C9CFF3FE7F1424C0BC84BF7A11C2E80675"
-      }
+      },
+      "lastHarvestAttemptAt": "2026-12-11T09:57:45.006353+00:00"
     },
     {
       "id": "1791804696142",
@@ -96682,8 +97070,8 @@
   "settings": {
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
-    "totalMovies": 570,
-    "lastUpdated": "2026-12-11T06:01:49.927706+00:00",
+    "totalMovies": 573,
+    "lastUpdated": "2026-12-11T09:57:06.365593+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -96715,8 +97103,8 @@
       "telegramLink": "https://t.me/+RiHbn8NTbuZhMDE1",
       "buttonText": "📩 Request on Telegram"
     },
-    "totalSeries": 159,
-    "totalTitles": 729,
+    "totalSeries": 160,
+    "totalTitles": 733,
     "stats": {
       "baseTotal": 5000,
       "base4K": 1800,
