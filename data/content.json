@@ -1087,8 +1087,9 @@
           "quality": "1080p Full HD",
           "size": "6.4GB",
           "server": "Fast Cloud",
-          "url": "https://hubdrive.blog/file/6184285978",
-          "color": "#10b981"
+          "url": "https://hubcloud.mov/drive/umqciq2tf72uwok",
+          "color": "#10b981",
+          "direct_url": "https://hubcloud.mov/drive/umqciq2tf72uwok"
         },
         {
           "quality": "4K Ultra HD",
@@ -1157,7 +1158,7 @@
       "imdb_id": "tt8811306",
       "tmdb_id": "87375",
       "createdAt": "2026-12-10T02:01:54.950075+00:00",
-      "updatedAt": "2026-12-10T02:01:54.950075+00:00",
+      "updatedAt": "2026-12-11T23:49:45.656186+00:00",
       "lastHarvestAttemptAt": "2026-12-10T19:07:34.197063+00:00"
     },
     {
@@ -2059,15 +2060,17 @@
               "quality": "720p HD",
               "size": "2.1GB",
               "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/file/3489850333",
-              "color": "#06b6d4"
+              "url": "https://hubcloud.mov/drive/rss68gr89ew9cnd",
+              "color": "#06b6d4",
+              "direct_url": "https://hubcloud.mov/drive/rss68gr89ew9cnd"
             },
             {
               "quality": "1080p Full HD",
               "size": "5GB",
               "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/file/5104640268",
-              "color": "#10b981"
+              "url": "https://hubcloud.mov/drive/9bapexz0a7bzpy9",
+              "color": "#10b981",
+              "direct_url": "https://hubcloud.mov/drive/9bapexz0a7bzpy9"
             },
             {
               "quality": "4K Ultra HD",
@@ -2093,7 +2096,7 @@
       "imdb_id": "tt14379784",
       "tmdb_id": "157061",
       "createdAt": "2026-12-06T12:46:40.464915+00:00",
-      "updatedAt": "2026-12-11T06:01:39.182672+00:00"
+      "updatedAt": "2026-12-11T23:49:18.707649+00:00"
     },
     {
       "id": "1796378622398",
@@ -2136,8 +2139,9 @@
           "quality": "1080p Full HD",
           "size": "13.6GB",
           "server": "Fast Cloud",
-          "url": "https://hubdrive.blog/file/9044975307",
-          "color": "#10b981"
+          "url": "https://hubcloud.mov/drive/vrazsygb9fbfjbo",
+          "color": "#10b981",
+          "direct_url": "https://hubcloud.mov/drive/vrazsygb9fbfjbo"
         },
         {
           "quality": "4K Ultra HD",
@@ -2265,7 +2269,7 @@
       "imdb_id": "tt28756872",
       "tmdb_id": "233732",
       "createdAt": "2026-12-04T10:03:37.684576+00:00",
-      "updatedAt": "2026-12-10T07:47:55.465702+00:00",
+      "updatedAt": "2026-12-11T23:49:13.727590+00:00",
       "lastHarvestAttemptAt": "2026-12-10T19:07:36.149491+00:00"
     },
     {
@@ -3261,9 +3265,9 @@
           "quality": "1080p Full HD",
           "size": "2.1GB",
           "server": "Fast Cloud",
-          "direct_url": "https://hubdrive.blog/file/2353033275",
+          "direct_url": "https://hubcloud.mov/drive/cyf3ajadajvpdua",
           "multi_url": "https://hubdrive.blog/file/2353033275",
-          "url": "https://hubdrive.blog/file/2353033275",
+          "url": "https://hubcloud.mov/drive/cyf3ajadajvpdua",
           "filename": "Best.in.Show.1080p.Full.HD.mkv",
           "color": "#10b981"
         }
@@ -3282,7 +3286,7 @@
       "imdb_id": "tt0218839",
       "tmdb_id": "13785",
       "createdAt": "2026-12-04T10:03:38.691905+00:00",
-      "updatedAt": "2026-12-09T16:56:55.164917+00:00"
+      "updatedAt": "2026-12-11T23:49:17.827980+00:00"
     },
     {
       "id": "1796319728574",
@@ -3924,9 +3928,9 @@
           "quality": "720p HD",
           "size": "770MB",
           "server": "Fast Cloud",
-          "direct_url": "https://hubdrive.blog/file/2529079872",
+          "direct_url": "https://hubcloud.mov/drive/jjfgll1jqfjqndl",
           "multi_url": "https://hubdrive.blog/file/2529079872",
-          "url": "https://hubdrive.blog/file/2529079872",
+          "url": "https://hubcloud.mov/drive/jjfgll1jqfjqndl",
           "filename": "Bluey.720p.HD.mkv",
           "color": "#06b6d4"
         },
@@ -3965,7 +3969,7 @@
       "imdb_id": "tt7678620",
       "tmdb_id": "82728",
       "createdAt": "2026-12-03T17:41:57.058872+00:00",
-      "updatedAt": "2026-12-11T06:00:57.605406+00:00"
+      "updatedAt": "2026-12-11T23:49:07.372334+00:00"
     },
     {
       "id": "1796319719281",
@@ -20130,11 +20134,11 @@
         {
           "quality": "480p SD",
           "size": "730MB",
-          "server": "Fast Cloud",
-          "url": "https://hubcdn.club/file/IgQtp1I9kGS1pBTjxXpuEGLLU",
+          "server": "R2 Direct CDN",
+          "url": "https://pub-649fcc2c96984f898e5691d52e57ee23.r2.dev/5ccf9cb37b609d4d0f5b7f41ab339179",
           "color": "#ffd70f",
           "filename": "Ramayana.Rise.of.a.Legend.2026.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/IgQtp1I9kGS1pBTjxXpuEGLLU"
+          "direct_url": "https://pub-649fcc2c96984f898e5691d52e57ee23.r2.dev/5ccf9cb37b609d4d0f5b7f41ab339179"
         }
       ],
       "seasons": [],
@@ -20151,7 +20155,7 @@
       "imdb_id": "tt27988879",
       "tmdb_id": "656908",
       "createdAt": "2026-11-05T15:58:15.293430+00:00",
-      "updatedAt": "2026-12-09T17:00:20.711741+00:00"
+      "updatedAt": "2026-12-11T23:49:06.529591+00:00"
     },
     {
       "id": "1793853044058",
@@ -84837,17 +84841,7 @@
           "url": "https://autoembed.co/movie/imdb/tt28288786"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "560MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/SgKWZgenZzrzScG8Zy2N49QLV",
-          "color": "#ffd70f",
-          "filename": "Premalu.2024.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/SgKWZgenZzrzScG8Zy2N49QLV"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Premalu+2024+trailer",
       "description": "Premalu (2024) starring Naslen, Mamitha Baiju.",
@@ -84862,7 +84856,7 @@
       "imdb_id": "tt28288786",
       "tmdb_id": "1149791",
       "createdAt": "2026-10-07T19:03:35.832337+00:00",
-      "updatedAt": "2026-11-09T19:56:58.159409+00:00"
+      "updatedAt": "2026-12-11T23:49:27.834712+00:00"
     },
     {
       "id": "1791399820755",
@@ -93566,11 +93560,11 @@
         {
           "quality": "480p SD",
           "size": "400MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.club/file/8FkCRe2AAUFgEb8VJgntdxW7V",
+          "server": "R2 Direct CDN",
+          "url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/f5f9f10b068375a060a59d93936f42bf",
           "color": "#ffd70f",
           "filename": "Insidious.Out.of.the.Further.2026.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/8FkCRe2AAUFgEb8VJgntdxW7V"
+          "direct_url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/f5f9f10b068375a060a59d93936f42bf"
         },
         {
           "quality": "720p HD",
@@ -93596,7 +93590,7 @@
       "imdb_id": "tt32393988",
       "tmdb_id": "1291595",
       "createdAt": "2026-10-06T22:02:09.695335+00:00",
-      "updatedAt": "2026-11-10T21:22:49.593107+00:00",
+      "updatedAt": "2026-12-11T23:49:09.661347+00:00",
       "category": "bollywood_new",
       "industry": "Bollywood"
     },
@@ -96320,11 +96314,11 @@
         {
           "quality": "480p SD",
           "size": "620MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/zBNFXMuASLzhwHaplkPgaOq8L",
+          "server": "R2 Direct CDN",
+          "url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/863e7215814949d0e51f36a2c1fb5217",
           "color": "#ffd70f",
           "filename": "Korean.Kanakaraju.2026.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/zBNFXMuASLzhwHaplkPgaOq8L"
+          "direct_url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/863e7215814949d0e51f36a2c1fb5217"
         },
         {
           "quality": "720p HD",
@@ -96348,7 +96342,7 @@
       "ratingCount": 0,
       "ratingSum": 0,
       "createdAt": "2026-09-06T18:37:16.145Z",
-      "updatedAt": "2026-09-06T18:37:16.145Z",
+      "updatedAt": "2026-12-11T23:49:41.876800+00:00",
       "category": "south_new",
       "industry": "South",
       "tmdb_id": "1423253",
@@ -97071,7 +97065,7 @@
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
     "totalMovies": 573,
-    "lastUpdated": "2026-12-11T09:57:06.365593+00:00",
+    "lastUpdated": "2026-12-11T23:49:47.672480+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -97111,7 +97105,7 @@
       "baseTorrents": 3200,
       "suffix": "+"
     },
-    "lastHealthAudit": "2026-12-11T06:01:49.927680+00:00",
+    "lastHealthAudit": "2026-12-11T23:49:47.672460+00:00",
     "catalogHealthScore": "100.0%"
   }
 }
