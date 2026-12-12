@@ -1,6 +1,256 @@
 {
   "movies": [
     {
+      "id": "1797051242035",
+      "type": "movie",
+      "title": "Proxies",
+      "genre": "Feature",
+      "year": 2026,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BODg2OWExMmItNzJlNi00ZjJkLTljYmYtMGMyNGM0OWI3NmRmXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BODg2OWExMmItNzJlNi00ZjJkLTljYmYtMGMyNGM0OWI3NmRmXkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt38973703?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt38973703?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/1623160"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.me/movie/imdb/tt38973703"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt38973703"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "480p SD",
+          "size": "500MB",
+          "server": "R2 Direct CDN",
+          "direct_url": "https://pub-649fcc2c96984f898e5691d52e57ee23.r2.dev/b191c8ed3dc6b8ceed2baf8ce081f98f",
+          "multi_url": "https://hubcdn.club/file/f8JvX7eKqAcKDtwwRCovz3ov0",
+          "url": "https://pub-649fcc2c96984f898e5691d52e57ee23.r2.dev/b191c8ed3dc6b8ceed2baf8ce081f98f",
+          "filename": "Proxies.2026.480p.mkv",
+          "color": "#ffd70f"
+        },
+        {
+          "quality": "720p HD",
+          "size": "970MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcloud.mov/drive/hubx0flfyhffipu",
+          "multi_url": "https://hubdrive.blog/file/2676271723",
+          "url": "https://hubcloud.mov/drive/hubx0flfyhffipu",
+          "filename": "Proxies.2026.720p.mkv",
+          "color": "#06b6d4"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "2.1GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcloud.mov/drive/3zxizsubliu3biw",
+          "multi_url": "https://hubdrive.blog/file/3952921614",
+          "url": "https://hubcloud.mov/drive/3zxizsubliu3biw",
+          "filename": "Proxies.2026.1080p.mkv",
+          "color": "#10b981"
+        },
+        {
+          "quality": "4K Ultra HD",
+          "size": "24.4GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcloud.mov/drive/3rjpyhrezvt9rf3",
+          "multi_url": "https://hubdrive.blog/file/26184171729",
+          "url": "https://hubcloud.mov/drive/3rjpyhrezvt9rf3",
+          "filename": "Proxies.2026.2160p.mkv",
+          "color": "#8b5cf6"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=Proxies+2026+trailer",
+      "description": "Proxies (2026) starring Eduard Fernández, Mario Casas.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 14995,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt38973703",
+      "tmdb_id": "1623160",
+      "createdAt": "2026-12-12T04:54:01.458852+00:00",
+      "updatedAt": "2026-12-12T04:54:01.458852+00:00"
+    },
+    {
+      "id": "1797051245894",
+      "type": "movie",
+      "title": "Bad Day",
+      "genre": "Feature",
+      "year": 2026,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BOGJhZjdjYzUtNTk0NS00MDlhLTk5M2QtNjBmODYxMDQ4YWQxXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BOGJhZjdjYzUtNTk0NS00MDlhLTk5M2QtNjBmODYxMDQ4YWQxXkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt37593192?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt37593192?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/1515392"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.me/movie/imdb/tt37593192"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt37593192"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "480p SD",
+          "size": "400MB",
+          "server": "R2 Direct CDN",
+          "direct_url": "https://pub-649fcc2c96984f898e5691d52e57ee23.r2.dev/55cd675f2320c1e06cd51d21199686cd",
+          "multi_url": "https://hubcdn.club/file/Eu0x90kFOVClsyIgSf15ilTJc",
+          "url": "https://pub-649fcc2c96984f898e5691d52e57ee23.r2.dev/55cd675f2320c1e06cd51d21199686cd",
+          "filename": "Bad.Day.2026.480p.mkv",
+          "color": "#ffd70f"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "5.5GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcloud.mov/drive/si06qi6hww1q0vw",
+          "multi_url": "https://hubdrive.blog/file/3645091115",
+          "url": "https://hubcloud.mov/drive/si06qi6hww1q0vw",
+          "filename": "Bad.Day.2026.1080p.mkv",
+          "color": "#10b981"
+        },
+        {
+          "quality": "4K Ultra HD",
+          "size": "13.8GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcloud.mov/drive/inphpjirdjhhyjq",
+          "multi_url": "https://hubdrive.blog/file/10354207786",
+          "url": "https://hubcloud.mov/drive/inphpjirdjhhyjq",
+          "filename": "Bad.Day.2026.2160p.mkv",
+          "color": "#8b5cf6"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=Bad+Day+2026+trailer",
+      "description": "Bad Day (2026) starring Cameron Diaz, Ed O'Neill.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 6655,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt37593192",
+      "tmdb_id": "1515392",
+      "createdAt": "2026-12-12T04:53:58.160309+00:00",
+      "updatedAt": "2026-12-12T04:53:58.160309+00:00"
+    },
+    {
+      "id": "1797051241911",
+      "type": "movie",
+      "title": "O.M: Operation Mole",
+      "genre": "Feature",
+      "year": 2026,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMzhmNTM4MzEtODBmZi00YmQ1LThiMzEtMWQ2YWM0YTAxOGIzXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BMzhmNTM4MzEtODBmZi00YmQ1LThiMzEtMWQ2YWM0YTAxOGIzXkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt34515768?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt34515768?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/1384528"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.me/movie/imdb/tt34515768"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt34515768"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "480p SD",
+          "size": "750MB",
+          "server": "R2 Direct CDN",
+          "direct_url": "https://pub-649fcc2c96984f898e5691d52e57ee23.r2.dev/1535d4940eb697dd8a3dbfcf9d8a4e65",
+          "multi_url": "https://hubcdn.club/file/B10kbxrRr9lVKnDH8SyB9HuVd",
+          "url": "https://pub-649fcc2c96984f898e5691d52e57ee23.r2.dev/1535d4940eb697dd8a3dbfcf9d8a4e65",
+          "filename": "O.M.Operation.Mole.2026.480p.mkv",
+          "color": "#ffd70f"
+        },
+        {
+          "quality": "720p HD",
+          "size": "1.2GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcloud.mov/drive/uopwuwmmk7jk2pt",
+          "multi_url": "https://hubdrive.blog/file/2699107638",
+          "url": "https://hubcloud.mov/drive/uopwuwmmk7jk2pt",
+          "filename": "O.M.Operation.Mole.2026.720p.mkv",
+          "color": "#06b6d4"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "2.7GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcloud.mov/drive/avqjtwhth3qkexw",
+          "multi_url": "https://hubdrive.blog/file/2095146991",
+          "url": "https://hubcloud.mov/drive/avqjtwhth3qkexw",
+          "filename": "O.M.Operation.Mole.2026.1080p.mkv",
+          "color": "#10b981"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=O.M:+Operation+Mole+2026+trailer",
+      "description": "O.M: Operation Mole (2026) starring Mammootty, Dhanush.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 21550,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt34515768",
+      "tmdb_id": "1384528",
+      "createdAt": "2026-12-12T04:53:55.602688+00:00",
+      "updatedAt": "2026-12-12T04:53:55.602688+00:00"
+    },
+    {
       "id": "1796983006929",
       "type": "movie",
       "title": "Ankit Tiwari: Aaram De",
@@ -34240,7 +34490,8 @@
         "size": "886.0 MB",
         "magnet": "magnet:?xt=urn:btih:6EEA37E9D9349CAA8C46931D44A697DCC298553D&dn=BBC%20Earth%20One%20Planet%20Many%20Lives%205of5%20Human%201080p%20x265%20AAC%20MVGroup&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "6EEA37E9D9349CAA8C46931D44A697DCC298553D"
-      }
+      },
+      "lastHarvestAttemptAt": "2026-12-12T04:54:32.896634+00:00"
     },
     {
       "id": "1791776105105",
@@ -36161,7 +36412,8 @@
         "size": "494.9 MB",
         "magnet": "magnet:?xt=urn:btih:898591EC671379048AF17CB019FA89C22A175421&dn=Private%20Eyes%20West%20Coast%20S01E01%201080p%20HEVC%20x265-MeGusta&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "898591EC671379048AF17CB019FA89C22A175421"
-      }
+      },
+      "lastHarvestAttemptAt": "2026-12-12T04:54:34.352473+00:00"
     },
     {
       "id": "1791738523295",
@@ -36587,7 +36839,8 @@
         "size": "1.4 GB",
         "magnet": "magnet:?xt=urn:btih:6E074A298D473975C300E30B8B5100DCD3DD1BF5&dn=Bhaag%20Beanie%20Bhaag%20%282020%29%20720p%20HDRip%20Hindi%20%20S01%20%5BEP%201%20TO%206%5D%20x264&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "6E074A298D473975C300E30B8B5100DCD3DD1BF5"
-      }
+      },
+      "lastHarvestAttemptAt": "2026-12-12T04:54:35.187297+00:00"
     },
     {
       "id": "1791738514061",
@@ -37110,7 +37363,8 @@
         "size": "385.4 MB",
         "magnet": "magnet:?xt=urn:btih:07962F49A6AB11BB5D21050CE92D9ADED62E1451&dn=Masaba%20Masaba%20S02E02%20You%20Should%20See%20Me%20In%20A%20Crown%20XviD-AF&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "07962F49A6AB11BB5D21050CE92D9ADED62E1451"
-      }
+      },
+      "lastHarvestAttemptAt": "2026-12-12T04:54:36.297007+00:00"
     },
     {
       "id": "1791738500149",
@@ -37434,7 +37688,8 @@
         "size": "943.3 MB",
         "magnet": "magnet:?xt=urn:btih:99231BE7BE9B6D830FD27B8E2068F7466592CDDA&dn=Nubiles%2026%2005%2024%20Leila%20Vale%20Ready%20To%20Get%20Wet%20XXX%201080p%20MP4-WRB%20&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "99231BE7BE9B6D830FD27B8E2068F7466592CDDA"
-      }
+      },
+      "lastHarvestAttemptAt": "2026-12-12T04:54:37.144293+00:00"
     },
     {
       "id": "1791714552888",
@@ -38008,7 +38263,8 @@
         "size": "2.0 GB",
         "magnet": "magnet:?xt=urn:btih:A309FE33F73AF4A30143FB13CEAAE60C02D0F501&dn=Taj%20Mahal%201989%20S01%20Hindi%20720p%20NF%20WEBRip%20x264%20AAC%20ESubs%20-%20LOKiHD%20&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "A309FE33F73AF4A30143FB13CEAAE60C02D0F501"
-      }
+      },
+      "lastHarvestAttemptAt": "2026-12-12T04:54:37.774257+00:00"
     },
     {
       "id": "1791714541002",
@@ -42245,7 +42501,8 @@
       "imdb_id": "tt3741634",
       "tmdb_id": "61374",
       "createdAt": "2026-10-10T20:25:30.777451+00:00",
-      "updatedAt": "2026-11-26T03:42:02.188812+00:00"
+      "updatedAt": "2026-11-26T03:42:02.188812+00:00",
+      "lastHarvestAttemptAt": "2026-12-12T04:54:38.578766+00:00"
     },
     {
       "id": "1791663936426",
@@ -43307,7 +43564,8 @@
         "size": "4.4 GB",
         "magnet": "magnet:?xt=urn:btih:CA25AAA04630198340723F04434622AAB86A1B1A&dn=Murder%20She%20Wrote%20S01E02%20Deadly%20Lady%201080p%20BluRay%20FLAC2%200%20H%20264-NTb&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "CA25AAA04630198340723F04434622AAB86A1B1A"
-      }
+      },
+      "lastHarvestAttemptAt": "2026-12-12T04:54:40.000807+00:00"
     },
     {
       "id": "1791663918062",
@@ -45297,7 +45555,8 @@
       "imdb_id": "tt30460964",
       "tmdb_id": "241606",
       "createdAt": "2026-10-10T20:25:02.184227+00:00",
-      "updatedAt": "2026-10-10T20:25:02.184227+00:00"
+      "updatedAt": "2026-10-10T20:25:02.184227+00:00",
+      "lastHarvestAttemptAt": "2026-12-12T04:54:40.636906+00:00"
     },
     {
       "id": "1791663908566",
@@ -45503,7 +45762,8 @@
         "size": "7.3 GB",
         "magnet": "magnet:?xt=urn:btih:4D61CD127701F527EF1D0C3210E5CDE62B8E3857&dn=Chamak%20%282023%29%20S01%20EP01-06%201080p%20%28AAC%202.0%29%20%5BTam%2BTel%2BHindi%2BMal%2BKan%5D%20ESub&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "4D61CD127701F527EF1D0C3210E5CDE62B8E3857"
-      }
+      },
+      "lastHarvestAttemptAt": "2026-12-12T04:54:41.372515+00:00"
     },
     {
       "id": "1791663897740",
@@ -45622,7 +45882,8 @@
         "size": "2.8 GB",
         "magnet": "magnet:?xt=urn:btih:60FDADFAC9C311C8E40A0B614476625924A46667&dn=The.Village.2004.1080p.WEBRip.DDP5.1.x265.10bit-GalaxyRG265&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "60FDADFAC9C311C8E40A0B614476625924A46667"
-      }
+      },
+      "lastHarvestAttemptAt": "2026-12-12T04:54:42.451900+00:00"
     },
     {
       "id": "1791663896297",
@@ -45765,7 +46026,8 @@
         "size": "383.5 MB",
         "magnet": "magnet:?xt=urn:btih:30CCF9498C8320F50862A860A8C4EFC982EBDCE2&dn=P%20I%20Meena%20S01E07%20The%20Boat%20Called%20Ujaan%201080p%20HEVC%20x265-MeGusta&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "30CCF9498C8320F50862A860A8C4EFC982EBDCE2"
-      }
+      },
+      "lastHarvestAttemptAt": "2026-12-12T04:54:43.095255+00:00"
     },
     {
       "id": "1791663896437",
@@ -49689,7 +49951,8 @@
       "imdb_id": "tt28336217",
       "tmdb_id": "230418",
       "createdAt": "2026-10-10T20:09:55.110691+00:00",
-      "updatedAt": "2026-10-10T20:09:55.110691+00:00"
+      "updatedAt": "2026-10-10T20:09:55.110691+00:00",
+      "lastHarvestAttemptAt": "2026-12-12T04:54:43.731219+00:00"
     },
     {
       "id": "1791662991804",
@@ -52345,7 +52608,8 @@
       "imdb_id": "tt11540908",
       "tmdb_id": "133805",
       "createdAt": "2026-10-07T18:03:15.327599+00:00",
-      "updatedAt": "2026-11-27T01:53:25.735055+00:00"
+      "updatedAt": "2026-11-27T01:53:25.735055+00:00",
+      "lastHarvestAttemptAt": "2026-12-12T04:54:44.361328+00:00"
     },
     {
       "id": "1791396196605",
@@ -52503,7 +52767,8 @@
       "imdb_id": "tt47743267",
       "tmdb_id": "1643729",
       "createdAt": "2026-10-07T18:03:12.602469+00:00",
-      "updatedAt": "2026-11-27T01:53:26.748733+00:00"
+      "updatedAt": "2026-11-27T01:53:26.748733+00:00",
+      "lastHarvestAttemptAt": "2026-12-12T04:54:45.191742+00:00"
     },
     {
       "id": "1791471966974",
@@ -52631,7 +52896,8 @@
       "imdb_id": "tt35934755",
       "tmdb_id": "285322",
       "createdAt": "2026-10-08T15:05:59.909862+00:00",
-      "updatedAt": "2026-12-07T21:01:30.930791+00:00"
+      "updatedAt": "2026-12-07T21:01:30.930791+00:00",
+      "lastHarvestAttemptAt": "2026-12-12T04:54:46.030239+00:00"
     },
     {
       "id": "1791650554856",
@@ -53497,7 +53763,8 @@
       "imdb_id": "tt15471900",
       "tmdb_id": "203202",
       "createdAt": "2026-10-10T16:42:22.406524+00:00",
-      "updatedAt": "2026-12-07T21:01:30.931328+00:00"
+      "updatedAt": "2026-12-07T21:01:30.931328+00:00",
+      "lastHarvestAttemptAt": "2026-12-12T04:54:46.913633+00:00"
     },
     {
       "id": "1791650547539",
@@ -55044,7 +55311,8 @@
       "imdb_id": "tt19868374",
       "tmdb_id": "200946",
       "createdAt": "2026-10-10T10:19:51.010457+00:00",
-      "updatedAt": "2026-10-10T10:19:51.010457+00:00"
+      "updatedAt": "2026-10-10T10:19:51.010457+00:00",
+      "lastHarvestAttemptAt": "2026-12-12T04:54:48.011367+00:00"
     },
     {
       "id": "1791627593384",
@@ -55511,7 +55779,8 @@
       "imdb_id": "tt21908550",
       "tmdb_id": "200881",
       "createdAt": "2026-10-10T10:19:48.864224+00:00",
-      "updatedAt": "2026-12-07T21:01:30.932457+00:00"
+      "updatedAt": "2026-12-07T21:01:30.932457+00:00",
+      "lastHarvestAttemptAt": "2026-12-12T04:54:48.870731+00:00"
     },
     {
       "id": "1791627595853",
@@ -57199,7 +57468,8 @@
       "imdb_id": "tt29569035",
       "tmdb_id": "218539",
       "createdAt": "2026-10-10T03:38:59.748319+00:00",
-      "updatedAt": "2026-11-27T12:53:25.695520+00:00"
+      "updatedAt": "2026-11-27T12:53:25.695520+00:00",
+      "lastHarvestAttemptAt": "2026-12-12T04:54:49.960726+00:00"
     },
     {
       "id": "1791603544614",
@@ -57651,7 +57921,8 @@
       "imdb_id": "tt33083249",
       "tmdb_id": "253960",
       "createdAt": "2026-10-10T03:38:57.383324+00:00",
-      "updatedAt": "2026-11-27T12:53:32.509775+00:00"
+      "updatedAt": "2026-11-27T12:53:32.509775+00:00",
+      "lastHarvestAttemptAt": "2026-12-12T04:54:50.598696+00:00"
     },
     {
       "id": "1791603539553",
@@ -58460,7 +58731,8 @@
       "imdb_id": "tt14820482",
       "tmdb_id": "103310",
       "createdAt": "2026-10-09T23:44:49.008373+00:00",
-      "updatedAt": "2026-10-09T23:44:49.008373+00:00"
+      "updatedAt": "2026-10-09T23:44:49.008373+00:00",
+      "lastHarvestAttemptAt": "2026-12-12T04:54:51.477781+00:00"
     },
     {
       "id": "1791589491516",
@@ -58898,7 +59170,8 @@
       "imdb_id": "tt14420552",
       "tmdb_id": "126098",
       "createdAt": "2026-10-09T23:44:46.832859+00:00",
-      "updatedAt": "2026-12-07T21:01:30.934200+00:00"
+      "updatedAt": "2026-12-07T21:01:30.934200+00:00",
+      "lastHarvestAttemptAt": "2026-12-12T04:54:52.104234+00:00"
     },
     {
       "id": "1791589490831",
@@ -59347,7 +59620,8 @@
       "imdb_id": "tt12392496",
       "tmdb_id": "105759",
       "createdAt": "2026-10-09T23:44:44.577605+00:00",
-      "updatedAt": "2026-12-07T21:01:30.934422+00:00"
+      "updatedAt": "2026-12-07T21:01:30.934422+00:00",
+      "lastHarvestAttemptAt": "2026-12-12T04:54:53.162620+00:00"
     },
     {
       "id": "1791568096241",
@@ -84841,7 +85115,41 @@
           "url": "https://autoembed.co/movie/imdb/tt28288786"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "15.1GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/4qfznnqwmfkzzmy",
+          "multi_url": "https://hubcloud.mov/drive/4qfznnqwmfkzzmy",
+          "url": "https://hubcloud.mov/drive/4qfznnqwmfkzzmy",
+          "color": "#c084fc",
+          "filename": "Premalu.2024.2160p.WEB.DL.mkv"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "4.6GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/b8dfqjw7ebee9ud",
+          "multi_url": "https://hubcloud.mov/drive/b8dfqjw7ebee9ud",
+          "url": "https://hubcloud.mov/drive/b8dfqjw7ebee9ud",
+          "color": "#34d399",
+          "filename": "Premalu.2024.1080p.WEB.DL.mkv"
+        },
+        {
+          "quality": "480p SD",
+          "size": "560MB",
+          "codec": "WEB-DL Clean",
+          "server": "R2 Direct CDN",
+          "direct_url": "https://hubcdn.wiki/file/SgKWZgenZzrzScG8Zy2N49QLV",
+          "multi_url": "https://hubcdn.wiki/file/SgKWZgenZzrzScG8Zy2N49QLV",
+          "url": "https://hubcdn.wiki/file/SgKWZgenZzrzScG8Zy2N49QLV",
+          "color": "#fbbf24",
+          "filename": "Premalu.2024.480p.WEB.DL.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Premalu+2024+trailer",
       "description": "Premalu (2024) starring Naslen, Mamitha Baiju.",
@@ -84856,7 +85164,8 @@
       "imdb_id": "tt28288786",
       "tmdb_id": "1149791",
       "createdAt": "2026-10-07T19:03:35.832337+00:00",
-      "updatedAt": "2026-12-11T23:49:27.834712+00:00"
+      "updatedAt": "2026-12-12T04:54:27.147013+00:00",
+      "lastHarvestAttemptAt": "2026-12-12T04:54:27.147013+00:00"
     },
     {
       "id": "1791399820755",
@@ -97064,8 +97373,8 @@
   "settings": {
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
-    "totalMovies": 573,
-    "lastUpdated": "2026-12-11T23:49:47.672480+00:00",
+    "totalMovies": 576,
+    "lastUpdated": "2026-12-12T04:54:26.536501+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -97098,7 +97407,7 @@
       "buttonText": "📩 Request on Telegram"
     },
     "totalSeries": 160,
-    "totalTitles": 733,
+    "totalTitles": 736,
     "stats": {
       "baseTotal": 5000,
       "base4K": 1800,
