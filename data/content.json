@@ -1,6 +1,654 @@
 {
   "movies": [
     {
+      "id": "1797118447088",
+      "type": "series",
+      "title": "Signal",
+      "genre": "Tv Series",
+      "year": 2016,
+      "duration": "",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "series",
+      "poster": "https://m.media-amazon.com/images/M/MV5BN2I4NDdmMzMtOTNmNC00NDNjLWJmNzUtNzU0MDZjM2FhMzEzXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BN2I4NDdmMzMtOTNmNC00NDNjLWJmNzUtNzU0MDZjM2FhMzEzXkEyXkFqcGc@._V1_.jpg",
+      "combined": false,
+      "streamLink": "https://cinesrc.st/embed/tv/64840?s=1&e=1",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://cinesrc.st/embed/tv/64840?s=1&e=1"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://vidlink.pro/tv/64840/1/1?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 3 (VidSrc HD Mirror)",
+          "url": "https://vidsrc.sh/embed/tv?tmdb=64840&season=1&episode=1"
+        },
+        {
+          "name": "Server 4 (Backup Server)",
+          "url": "https://autoembed.me/tv/imdb/tt5332206-1-1"
+        },
+        {
+          "name": "Server 5 (Global Mirror)",
+          "url": "https://www.2embed.cc/embedtv/tt5332206&s=1&e=1"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "1080p Full HD Pack",
+          "size": "47 GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "Season Pack Cloud",
+          "direct_url": "https://hubcloud.mov/drive/ty4hujs1uyljay4",
+          "multi_url": "https://hubcloud.mov/drive/ty4hujs1uyljay4",
+          "url": "https://hubcloud.mov/drive/ty4hujs1uyljay4",
+          "color": "#34d399",
+          "filename": "Signal.S01.1080p.NF.WEB-DL.AAC2.0.x264-ZinkMovies.zip"
+        },
+        {
+          "quality": "480p SD",
+          "size": "",
+          "server": "Fast Cloud",
+          "url": "https://hubdrive.blog/packs/pzrsrjke",
+          "color": "#ffd70f"
+        },
+        {
+          "quality": "720p HD",
+          "size": "",
+          "server": "Fast Cloud",
+          "url": "https://hubdrive.blog/packs/dbehdqks",
+          "color": "#06b6d4"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "",
+          "server": "Fast Cloud",
+          "url": "https://hubdrive.blog/packs/ghabaqgu",
+          "color": "#10b981"
+        }
+      ],
+      "seasons": [
+        {
+          "seasonNumber": 1,
+          "title": "Season 1",
+          "combined": true,
+          "streams": [
+            {
+              "name": "Server 1 (VIP Ultra HD)",
+              "url": "https://cinesrc.st/embed/tv/64840?s=1&e=1"
+            },
+            {
+              "name": "Server 2 (High Speed HD)",
+              "url": "https://vidlink.pro/tv/64840/1/1?primaryColor=0284c7&autoplay=false"
+            },
+            {
+              "name": "Server 3 (VidSrc HD Mirror)",
+              "url": "https://vidsrc.sh/embed/tv?tmdb=64840&season=1&episode=1"
+            },
+            {
+              "name": "Server 4 (Backup Server)",
+              "url": "https://autoembed.me/tv/imdb/tt5332206-1-1"
+            },
+            {
+              "name": "Server 5 (Global Mirror)",
+              "url": "https://www.2embed.cc/embedtv/tt5332206&s=1&e=1"
+            }
+          ],
+          "downloads": [
+            {
+              "quality": "1080p Full HD Pack",
+              "size": "47 GB",
+              "codec": "10-Bit HEVC x265",
+              "server": "Season Pack Cloud",
+              "direct_url": "https://hubcloud.mov/drive/ty4hujs1uyljay4",
+              "multi_url": "https://hubcloud.mov/drive/ty4hujs1uyljay4",
+              "url": "https://hubcloud.mov/drive/ty4hujs1uyljay4",
+              "color": "#34d399",
+              "filename": "Signal.S01.1080p.NF.WEB-DL.AAC2.0.x264-ZinkMovies.zip"
+            },
+            {
+              "quality": "480p SD",
+              "size": "",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/packs/pzrsrjke",
+              "color": "#ffd70f"
+            },
+            {
+              "quality": "720p HD",
+              "size": "",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/packs/dbehdqks",
+              "color": "#06b6d4"
+            },
+            {
+              "quality": "1080p Full HD",
+              "size": "",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/packs/ghabaqgu",
+              "color": "#10b981"
+            }
+          ],
+          "episodes": []
+        },
+        {
+          "seasonNumber": 2,
+          "title": "Season 2",
+          "combined": false,
+          "streams": [
+            {
+              "name": "Server 1 (VIP Ultra HD)",
+              "url": "https://cinesrc.st/embed/tv/64840?s=2&e=1"
+            },
+            {
+              "name": "Server 2 (High Speed HD)",
+              "url": "https://vidlink.pro/tv/64840/2/1?primaryColor=0284c7&autoplay=false"
+            },
+            {
+              "name": "Server 3 (VidSrc HD Mirror)",
+              "url": "https://vidsrc.sh/embed/tv?tmdb=64840&season=2&episode=1"
+            },
+            {
+              "name": "Server 4 (Backup Server)",
+              "url": "https://autoembed.me/tv/imdb/tt5332206-2-1"
+            },
+            {
+              "name": "Server 5 (Global Mirror)",
+              "url": "https://www.2embed.cc/embedtv/tt5332206&s=2&e=1"
+            }
+          ],
+          "downloads": [],
+          "episodes": []
+        }
+      ],
+      "trailerLink": "https://www.youtube.com/results?search_query=Signal+2016+trailer",
+      "description": "Signal (2016) starring Lee Je-hoon, Kim Hye-su.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 17259,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt5332206",
+      "tmdb_id": "64840",
+      "createdAt": "2026-12-12T23:34:04.590299+00:00",
+      "updatedAt": "2026-12-12T23:34:06.754661+00:00",
+      "lastHarvestAttemptAt": "2026-12-12T23:34:32.193626+00:00"
+    },
+    {
+      "id": "1794227020621",
+      "type": "series",
+      "title": "Dark",
+      "genre": "Tv Series",
+      "year": 2017,
+      "duration": "",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "series",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTUzNjQ2MTY5NV5BMl5BanBnXkFtZTgwOTAzNTQxNDM@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BMTUzNjQ2MTY5NV5BMl5BanBnXkFtZTgwOTAzNTQxNDM@._V1_.jpg",
+      "combined": false,
+      "streamLink": "https://cinesrc.st/embed/tv/70523?s=1&e=1",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://cinesrc.st/embed/tv/70523?s=1&e=1"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://vidlink.pro/tv/70523/1/1?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 3 (VidSrc HD Mirror)",
+          "url": "https://vidsrc.sh/embed/tv?tmdb=70523&season=1&episode=1"
+        },
+        {
+          "name": "Server 4 (Backup Server)",
+          "url": "https://autoembed.co/tv/imdb/tt5753856-1-1"
+        },
+        {
+          "name": "Server 5 (Global Mirror)",
+          "url": "https://www.2embed.cc/embedtv/tt5753856&s=1&e=1"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "1080p Full HD Pack",
+          "size": "10 GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "Season Pack Cloud",
+          "direct_url": "https://hubcloud.mov/drive/umcgw5vq54jogoi",
+          "multi_url": "https://hubcloud.mov/drive/umcgw5vq54jogoi",
+          "url": "https://hubcloud.mov/drive/umcgw5vq54jogoi",
+          "color": "#34d399",
+          "filename": "DARK.S01.1080p.WEB-DL.English.5.1-German.5.1.ESub.x264.zip"
+        },
+        {
+          "quality": "720p HD Pack",
+          "size": "4.7 GB",
+          "codec": "WEB-DL Clean",
+          "server": "Season Pack Cloud",
+          "direct_url": "https://hubcloud.mov/drive/jq7uzix4vqwpzqn",
+          "multi_url": "https://hubcloud.mov/drive/jq7uzix4vqwpzqn",
+          "url": "https://hubcloud.mov/drive/jq7uzix4vqwpzqn",
+          "color": "#38bdf8",
+          "filename": "DARK.S01.720p.WEB-DL.English.5.1-German.5.1.ESub.x264.zip"
+        },
+        {
+          "quality": "480p SD Pack",
+          "size": "1.8 GB",
+          "codec": "WEB-DL Clean",
+          "server": "Season Pack Cloud",
+          "direct_url": "https://hubcloud.mov/drive/o00x1cx0brcwiwj",
+          "multi_url": "https://hubcloud.mov/drive/o00x1cx0brcwiwj",
+          "url": "https://hubcloud.mov/drive/o00x1cx0brcwiwj",
+          "color": "#fbbf24",
+          "filename": "DARK.S01.480p.WEB-DL.English-German.ESub.x264.zip"
+        }
+      ],
+      "seasons": [
+        {
+          "seasonNumber": 1,
+          "title": "Season 1",
+          "combined": false,
+          "streams": [
+            {
+              "name": "Server 1 (VIP Ultra HD)",
+              "url": "https://cinesrc.st/embed/tv/70523?s=1&e=1"
+            },
+            {
+              "name": "Server 2 (High Speed HD)",
+              "url": "https://vidlink.pro/tv/70523/1/1?primaryColor=0284c7&autoplay=false"
+            },
+            {
+              "name": "Server 3 (VidSrc HD Mirror)",
+              "url": "https://vidsrc.sh/embed/tv?tmdb=70523&season=1&episode=1"
+            },
+            {
+              "name": "Server 4 (Backup Server)",
+              "url": "https://autoembed.co/tv/imdb/tt5753856-1-1"
+            },
+            {
+              "name": "Server 5 (Global Mirror)",
+              "url": "https://www.2embed.cc/embedtv/tt5753856&s=1&e=1"
+            }
+          ],
+          "downloads": [
+            {
+              "quality": "1080p Full HD Pack",
+              "size": "10 GB",
+              "codec": "10-Bit HEVC x265",
+              "server": "Season Pack Cloud",
+              "direct_url": "https://hubcloud.mov/drive/umcgw5vq54jogoi",
+              "multi_url": "https://hubcloud.mov/drive/umcgw5vq54jogoi",
+              "url": "https://hubcloud.mov/drive/umcgw5vq54jogoi",
+              "color": "#34d399",
+              "filename": "DARK.S01.1080p.WEB-DL.English.5.1-German.5.1.ESub.x264.zip"
+            },
+            {
+              "quality": "720p HD Pack",
+              "size": "4.7 GB",
+              "codec": "WEB-DL Clean",
+              "server": "Season Pack Cloud",
+              "direct_url": "https://hubcloud.mov/drive/jq7uzix4vqwpzqn",
+              "multi_url": "https://hubcloud.mov/drive/jq7uzix4vqwpzqn",
+              "url": "https://hubcloud.mov/drive/jq7uzix4vqwpzqn",
+              "color": "#38bdf8",
+              "filename": "DARK.S01.720p.WEB-DL.English.5.1-German.5.1.ESub.x264.zip"
+            },
+            {
+              "quality": "480p SD Pack",
+              "size": "1.8 GB",
+              "codec": "WEB-DL Clean",
+              "server": "Season Pack Cloud",
+              "direct_url": "https://hubcloud.mov/drive/o00x1cx0brcwiwj",
+              "multi_url": "https://hubcloud.mov/drive/o00x1cx0brcwiwj",
+              "url": "https://hubcloud.mov/drive/o00x1cx0brcwiwj",
+              "color": "#fbbf24",
+              "filename": "DARK.S01.480p.WEB-DL.English-German.ESub.x264.zip"
+            },
+            {
+              "quality": "720p HD",
+              "size": "3.1GB",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/file/5000568322",
+              "color": "#06b6d4"
+            },
+            {
+              "quality": "1080p Full HD",
+              "size": "7.1GB",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/file/7225291009",
+              "color": "#10b981"
+            },
+            {
+              "quality": "4K Ultra HD",
+              "size": "76.1GB",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/packs/bsxcvegk",
+              "color": "#8b5cf6"
+            }
+          ],
+          "episodes": [
+            {
+              "episodeNumber": 3,
+              "title": "Episode 3",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/70523?s=1&e=3"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/70523/1/3?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=70523&season=1&episode=3"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt5753856-1-3"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt5753856&s=1&e=3"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "720p HD",
+                  "size": "419 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/5trql00_loipddc",
+                  "multi_url": "https://hubcloud.mov/drive/5trql00_loipddc",
+                  "url": "https://hubcloud.mov/drive/5trql00_loipddc",
+                  "color": "#38bdf8",
+                  "filename": "Dark.S01.E03.720p.WEB-DL.Hindi.Dub-English.ESub.x264.Ninja.mkv"
+                },
+                {
+                  "quality": "480p SD",
+                  "size": "156 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/jbqtw8jtwtl8pal",
+                  "multi_url": "https://hubcloud.mov/drive/jbqtw8jtwtl8pal",
+                  "url": "https://hubcloud.mov/drive/jbqtw8jtwtl8pal",
+                  "color": "#fbbf24",
+                  "filename": "Dark.S01.E03.480p.WEB-DL.Hindi.Dub-English.ESub.x264.Ninja.mkv"
+                }
+              ],
+              "streamLink": "https://cinesrc.st/embed/tv/70523?s=1&e=3"
+            },
+            {
+              "episodeNumber": 4,
+              "title": "Episode 4",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/70523?s=1&e=4"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/70523/1/4?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=70523&season=1&episode=4"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt5753856-1-4"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt5753856&s=1&e=4"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "720p HD",
+                  "size": "423 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/-srh_jfqhjcgxyg",
+                  "multi_url": "https://hubcloud.mov/drive/-srh_jfqhjcgxyg",
+                  "url": "https://hubcloud.mov/drive/-srh_jfqhjcgxyg",
+                  "color": "#38bdf8",
+                  "filename": "Dark.S01.E04.720p.WEBRip.Hindi.Dub-English.x264.Tax.mkv"
+                },
+                {
+                  "quality": "480p SD",
+                  "size": "157 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/y42wy2wjqwmg4yl",
+                  "multi_url": "https://hubcloud.mov/drive/y42wy2wjqwmg4yl",
+                  "url": "https://hubcloud.mov/drive/y42wy2wjqwmg4yl",
+                  "color": "#fbbf24",
+                  "filename": "Dark.S01.E04.480p.WEBRip.Hindi.Dub-English.x264.Tax.mkv"
+                }
+              ],
+              "streamLink": "https://cinesrc.st/embed/tv/70523?s=1&e=4"
+            },
+            {
+              "episodeNumber": 5,
+              "title": "Episode 5",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/70523?s=1&e=5"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/70523/1/5?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=70523&season=1&episode=5"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt5753856-1-5"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt5753856&s=1&e=5"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "480p SD",
+                  "size": "152 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/vacava3-w3zmj3z",
+                  "multi_url": "https://hubcloud.mov/drive/vacava3-w3zmj3z",
+                  "url": "https://hubcloud.mov/drive/vacava3-w3zmj3z",
+                  "color": "#fbbf24",
+                  "filename": "Dark.S01.E05.480p.WEBRip.Hindi.Dub-English.x264.Tax.mkv"
+                }
+              ],
+              "streamLink": "https://cinesrc.st/embed/tv/70523?s=1&e=5"
+            },
+            {
+              "episodeNumber": 6,
+              "title": "Episode 6",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/70523?s=1&e=6"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/70523/1/6?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=70523&season=1&episode=6"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.co/tv/imdb/tt5753856-1-6"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt5753856&s=1&e=6"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "720p HD",
+                  "size": "454 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/umgmtm5paxejpm5",
+                  "multi_url": "https://hubcloud.mov/drive/umgmtm5paxejpm5",
+                  "url": "https://hubcloud.mov/drive/umgmtm5paxejpm5",
+                  "color": "#38bdf8",
+                  "filename": "Dark.S01.E06.720p.WEBRip.Hindi.Dub-English.x264.Tax.mkv"
+                },
+                {
+                  "quality": "480p SD",
+                  "size": "168 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/jv0rje72v77bnvq",
+                  "multi_url": "https://hubcloud.mov/drive/jv0rje72v77bnvq",
+                  "url": "https://hubcloud.mov/drive/jv0rje72v77bnvq",
+                  "color": "#fbbf24",
+                  "filename": "Dark.S01.E06.480p.WEBRip.Hindi.Dub-English.x264.Tax.mkv"
+                }
+              ],
+              "streamLink": "https://cinesrc.st/embed/tv/70523?s=1&e=6"
+            }
+          ]
+        },
+        {
+          "seasonNumber": 2,
+          "title": "Season 2",
+          "combined": false,
+          "streams": [
+            {
+              "name": "Server 1 (VIP Ultra HD)",
+              "url": "https://cinesrc.st/embed/tv/70523?s=2&e=1"
+            },
+            {
+              "name": "Server 2 (High Speed HD)",
+              "url": "https://vidlink.pro/tv/70523/2/1?primaryColor=0284c7&autoplay=false"
+            },
+            {
+              "name": "Server 3 (VidSrc HD Mirror)",
+              "url": "https://vidsrc.sh/embed/tv?tmdb=70523&season=2&episode=1"
+            },
+            {
+              "name": "Server 4 (Backup Server)",
+              "url": "https://autoembed.me/tv/imdb/tt5753856-2-1"
+            },
+            {
+              "name": "Server 5 (Global Mirror)",
+              "url": "https://www.2embed.cc/embedtv/tt5753856&s=2&e=1"
+            }
+          ],
+          "downloads": [],
+          "episodes": []
+        }
+      ],
+      "trailerLink": "https://www.youtube.com/results?search_query=Dark+2017+trailer",
+      "description": "Dark (2017) starring Louis Hofmann, Karoline Eichhorn.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 21510,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt5753856",
+      "tmdb_id": "70523",
+      "createdAt": "2026-11-09T12:23:31.029107+00:00",
+      "updatedAt": "2026-12-12T23:34:04.326604+00:00"
+    },
+    {
+      "id": "1797118446017",
+      "type": "movie",
+      "title": "WWE Wrestlepalooza",
+      "genre": "Tv Special",
+      "year": 2026,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNzg5ZjkyOWEtOGRjYy00Mjc0LWJjYzAtN2FkMmY3YTQ2MDhjXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BNzg5ZjkyOWEtOGRjYy00Mjc0LWJjYzAtN2FkMmY3YTQ2MDhjXkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt44879082?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt44879082?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/1757585"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.me/movie/imdb/tt44879082"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt44879082"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "480p SD",
+          "size": "670MB",
+          "server": "R2 Direct CDN",
+          "direct_url": "https://pub-649fcc2c96984f898e5691d52e57ee23.r2.dev/8915f03e4b17cfd590d4bb88d9e08072",
+          "multi_url": "https://hubcdn.club/file/qlYcCRcvtZO7yfcq7i5Rdv3ET",
+          "url": "https://pub-649fcc2c96984f898e5691d52e57ee23.r2.dev/8915f03e4b17cfd590d4bb88d9e08072",
+          "filename": "WWE.Wrestlepalooza.2026.480p.mkv",
+          "color": "#ffd70f"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "10.7GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcloud.mov/drive/jhhhunhijnhupzj",
+          "multi_url": "https://hubdrive.blog/file/6706774079",
+          "url": "https://hubcloud.mov/drive/jhhhunhijnhupzj",
+          "filename": "WWE.Wrestlepalooza.2026.1080p.mkv",
+          "color": "#10b981"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=WWE+Wrestlepalooza+2026+trailer",
+      "description": "WWE Wrestlepalooza (2026) starring Chas Betts, Fergal Devitt.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 11761,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt44879082",
+      "tmdb_id": "1757585",
+      "createdAt": "2026-12-12T23:34:03.693558+00:00",
+      "updatedAt": "2026-12-12T23:34:03.693558+00:00"
+    },
+    {
       "id": "1797051242035",
       "type": "movie",
       "title": "Proxies",
@@ -867,376 +1515,6 @@
       "createdAt": "2026-12-10T19:06:23.679345+00:00",
       "updatedAt": "2026-12-12T14:57:50.994110+00:00",
       "lastHarvestAttemptAt": "2026-12-10T19:07:30.853978+00:00"
-    },
-    {
-      "id": "1794227020621",
-      "type": "series",
-      "title": "Dark",
-      "genre": "Tv Series",
-      "year": 2017,
-      "duration": "",
-      "rating": 7.5,
-      "badge": "HD",
-      "category": "series",
-      "poster": "https://m.media-amazon.com/images/M/MV5BMTUzNjQ2MTY5NV5BMl5BanBnXkFtZTgwOTAzNTQxNDM@._V1_.jpg",
-      "banner": "https://m.media-amazon.com/images/M/MV5BMTUzNjQ2MTY5NV5BMl5BanBnXkFtZTgwOTAzNTQxNDM@._V1_.jpg",
-      "combined": false,
-      "streamLink": "https://cinesrc.st/embed/tv/70523?s=1&e=1",
-      "streams": [
-        {
-          "name": "Server 1 (VIP Ultra HD)",
-          "url": "https://cinesrc.st/embed/tv/70523?s=1&e=1"
-        },
-        {
-          "name": "Server 2 (High Speed HD)",
-          "url": "https://vidlink.pro/tv/70523/1/1?primaryColor=0284c7&autoplay=false"
-        },
-        {
-          "name": "Server 3 (VidSrc HD Mirror)",
-          "url": "https://vidsrc.sh/embed/tv?tmdb=70523&season=1&episode=1"
-        },
-        {
-          "name": "Server 4 (Backup Server)",
-          "url": "https://autoembed.co/tv/imdb/tt5753856-1-1"
-        },
-        {
-          "name": "Server 5 (Global Mirror)",
-          "url": "https://www.2embed.cc/embedtv/tt5753856&s=1&e=1"
-        }
-      ],
-      "downloads": [
-        {
-          "quality": "1080p Full HD Pack",
-          "size": "10 GB",
-          "codec": "10-Bit HEVC x265",
-          "server": "Season Pack Cloud",
-          "direct_url": "https://hubcloud.mov/drive/umcgw5vq54jogoi",
-          "multi_url": "https://hubcloud.mov/drive/umcgw5vq54jogoi",
-          "url": "https://hubcloud.mov/drive/umcgw5vq54jogoi",
-          "color": "#34d399",
-          "filename": "DARK.S01.1080p.WEB-DL.English.5.1-German.5.1.ESub.x264.zip"
-        },
-        {
-          "quality": "720p HD Pack",
-          "size": "4.7 GB",
-          "codec": "WEB-DL Clean",
-          "server": "Season Pack Cloud",
-          "direct_url": "https://hubcloud.mov/drive/jq7uzix4vqwpzqn",
-          "multi_url": "https://hubcloud.mov/drive/jq7uzix4vqwpzqn",
-          "url": "https://hubcloud.mov/drive/jq7uzix4vqwpzqn",
-          "color": "#38bdf8",
-          "filename": "DARK.S01.720p.WEB-DL.English.5.1-German.5.1.ESub.x264.zip"
-        },
-        {
-          "quality": "480p SD Pack",
-          "size": "1.8 GB",
-          "codec": "WEB-DL Clean",
-          "server": "Season Pack Cloud",
-          "direct_url": "https://hubcloud.mov/drive/o00x1cx0brcwiwj",
-          "multi_url": "https://hubcloud.mov/drive/o00x1cx0brcwiwj",
-          "url": "https://hubcloud.mov/drive/o00x1cx0brcwiwj",
-          "color": "#fbbf24",
-          "filename": "DARK.S01.480p.WEB-DL.English-German.ESub.x264.zip"
-        }
-      ],
-      "seasons": [
-        {
-          "seasonNumber": 1,
-          "title": "Season 1",
-          "combined": false,
-          "streams": [
-            {
-              "name": "Server 1 (VIP Ultra HD)",
-              "url": "https://cinesrc.st/embed/tv/70523?s=1&e=1"
-            },
-            {
-              "name": "Server 2 (High Speed HD)",
-              "url": "https://vidlink.pro/tv/70523/1/1?primaryColor=0284c7&autoplay=false"
-            },
-            {
-              "name": "Server 3 (VidSrc HD Mirror)",
-              "url": "https://vidsrc.sh/embed/tv?tmdb=70523&season=1&episode=1"
-            },
-            {
-              "name": "Server 4 (Backup Server)",
-              "url": "https://autoembed.co/tv/imdb/tt5753856-1-1"
-            },
-            {
-              "name": "Server 5 (Global Mirror)",
-              "url": "https://www.2embed.cc/embedtv/tt5753856&s=1&e=1"
-            }
-          ],
-          "downloads": [
-            {
-              "quality": "1080p Full HD Pack",
-              "size": "10 GB",
-              "codec": "10-Bit HEVC x265",
-              "server": "Season Pack Cloud",
-              "direct_url": "https://hubcloud.mov/drive/umcgw5vq54jogoi",
-              "multi_url": "https://hubcloud.mov/drive/umcgw5vq54jogoi",
-              "url": "https://hubcloud.mov/drive/umcgw5vq54jogoi",
-              "color": "#34d399",
-              "filename": "DARK.S01.1080p.WEB-DL.English.5.1-German.5.1.ESub.x264.zip"
-            },
-            {
-              "quality": "720p HD Pack",
-              "size": "4.7 GB",
-              "codec": "WEB-DL Clean",
-              "server": "Season Pack Cloud",
-              "direct_url": "https://hubcloud.mov/drive/jq7uzix4vqwpzqn",
-              "multi_url": "https://hubcloud.mov/drive/jq7uzix4vqwpzqn",
-              "url": "https://hubcloud.mov/drive/jq7uzix4vqwpzqn",
-              "color": "#38bdf8",
-              "filename": "DARK.S01.720p.WEB-DL.English.5.1-German.5.1.ESub.x264.zip"
-            },
-            {
-              "quality": "480p SD Pack",
-              "size": "1.8 GB",
-              "codec": "WEB-DL Clean",
-              "server": "Season Pack Cloud",
-              "direct_url": "https://hubcloud.mov/drive/o00x1cx0brcwiwj",
-              "multi_url": "https://hubcloud.mov/drive/o00x1cx0brcwiwj",
-              "url": "https://hubcloud.mov/drive/o00x1cx0brcwiwj",
-              "color": "#fbbf24",
-              "filename": "DARK.S01.480p.WEB-DL.English-German.ESub.x264.zip"
-            },
-            {
-              "quality": "720p HD",
-              "size": "3.1GB",
-              "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/file/5000568322",
-              "color": "#06b6d4"
-            },
-            {
-              "quality": "1080p Full HD",
-              "size": "7.1GB",
-              "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/file/7225291009",
-              "color": "#10b981"
-            },
-            {
-              "quality": "4K Ultra HD",
-              "size": "76.1GB",
-              "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/packs/bsxcvegk",
-              "color": "#8b5cf6"
-            }
-          ],
-          "episodes": [
-            {
-              "episodeNumber": 3,
-              "title": "Episode 3",
-              "duration": "45m",
-              "streams": [
-                {
-                  "name": "Server 1 (VIP Ultra HD)",
-                  "url": "https://cinesrc.st/embed/tv/70523?s=1&e=3"
-                },
-                {
-                  "name": "Server 2 (High Speed HD)",
-                  "url": "https://vidlink.pro/tv/70523/1/3?primaryColor=0284c7&autoplay=false"
-                },
-                {
-                  "name": "Server 3 (VidSrc HD Mirror)",
-                  "url": "https://vidsrc.sh/embed/tv?tmdb=70523&season=1&episode=3"
-                },
-                {
-                  "name": "Server 4 (Backup Server)",
-                  "url": "https://autoembed.co/tv/imdb/tt5753856-1-3"
-                },
-                {
-                  "name": "Server 5 (Global Mirror)",
-                  "url": "https://www.2embed.cc/embedtv/tt5753856&s=1&e=3"
-                }
-              ],
-              "downloads": [
-                {
-                  "quality": "720p HD",
-                  "size": "419 MB",
-                  "codec": "WEB-DL Clean",
-                  "server": "VIP Cloud Direct",
-                  "direct_url": "https://hubcloud.mov/drive/5trql00_loipddc",
-                  "multi_url": "https://hubcloud.mov/drive/5trql00_loipddc",
-                  "url": "https://hubcloud.mov/drive/5trql00_loipddc",
-                  "color": "#38bdf8",
-                  "filename": "Dark.S01.E03.720p.WEB-DL.Hindi.Dub-English.ESub.x264.Ninja.mkv"
-                },
-                {
-                  "quality": "480p SD",
-                  "size": "156 MB",
-                  "codec": "WEB-DL Clean",
-                  "server": "VIP Cloud Direct",
-                  "direct_url": "https://hubcloud.mov/drive/jbqtw8jtwtl8pal",
-                  "multi_url": "https://hubcloud.mov/drive/jbqtw8jtwtl8pal",
-                  "url": "https://hubcloud.mov/drive/jbqtw8jtwtl8pal",
-                  "color": "#fbbf24",
-                  "filename": "Dark.S01.E03.480p.WEB-DL.Hindi.Dub-English.ESub.x264.Ninja.mkv"
-                }
-              ],
-              "streamLink": "https://cinesrc.st/embed/tv/70523?s=1&e=3"
-            },
-            {
-              "episodeNumber": 4,
-              "title": "Episode 4",
-              "duration": "45m",
-              "streams": [
-                {
-                  "name": "Server 1 (VIP Ultra HD)",
-                  "url": "https://cinesrc.st/embed/tv/70523?s=1&e=4"
-                },
-                {
-                  "name": "Server 2 (High Speed HD)",
-                  "url": "https://vidlink.pro/tv/70523/1/4?primaryColor=0284c7&autoplay=false"
-                },
-                {
-                  "name": "Server 3 (VidSrc HD Mirror)",
-                  "url": "https://vidsrc.sh/embed/tv?tmdb=70523&season=1&episode=4"
-                },
-                {
-                  "name": "Server 4 (Backup Server)",
-                  "url": "https://autoembed.co/tv/imdb/tt5753856-1-4"
-                },
-                {
-                  "name": "Server 5 (Global Mirror)",
-                  "url": "https://www.2embed.cc/embedtv/tt5753856&s=1&e=4"
-                }
-              ],
-              "downloads": [
-                {
-                  "quality": "720p HD",
-                  "size": "423 MB",
-                  "codec": "WEB-DL Clean",
-                  "server": "VIP Cloud Direct",
-                  "direct_url": "https://hubcloud.mov/drive/-srh_jfqhjcgxyg",
-                  "multi_url": "https://hubcloud.mov/drive/-srh_jfqhjcgxyg",
-                  "url": "https://hubcloud.mov/drive/-srh_jfqhjcgxyg",
-                  "color": "#38bdf8",
-                  "filename": "Dark.S01.E04.720p.WEBRip.Hindi.Dub-English.x264.Tax.mkv"
-                },
-                {
-                  "quality": "480p SD",
-                  "size": "157 MB",
-                  "codec": "WEB-DL Clean",
-                  "server": "VIP Cloud Direct",
-                  "direct_url": "https://hubcloud.mov/drive/y42wy2wjqwmg4yl",
-                  "multi_url": "https://hubcloud.mov/drive/y42wy2wjqwmg4yl",
-                  "url": "https://hubcloud.mov/drive/y42wy2wjqwmg4yl",
-                  "color": "#fbbf24",
-                  "filename": "Dark.S01.E04.480p.WEBRip.Hindi.Dub-English.x264.Tax.mkv"
-                }
-              ],
-              "streamLink": "https://cinesrc.st/embed/tv/70523?s=1&e=4"
-            },
-            {
-              "episodeNumber": 5,
-              "title": "Episode 5",
-              "duration": "45m",
-              "streams": [
-                {
-                  "name": "Server 1 (VIP Ultra HD)",
-                  "url": "https://cinesrc.st/embed/tv/70523?s=1&e=5"
-                },
-                {
-                  "name": "Server 2 (High Speed HD)",
-                  "url": "https://vidlink.pro/tv/70523/1/5?primaryColor=0284c7&autoplay=false"
-                },
-                {
-                  "name": "Server 3 (VidSrc HD Mirror)",
-                  "url": "https://vidsrc.sh/embed/tv?tmdb=70523&season=1&episode=5"
-                },
-                {
-                  "name": "Server 4 (Backup Server)",
-                  "url": "https://autoembed.co/tv/imdb/tt5753856-1-5"
-                },
-                {
-                  "name": "Server 5 (Global Mirror)",
-                  "url": "https://www.2embed.cc/embedtv/tt5753856&s=1&e=5"
-                }
-              ],
-              "downloads": [
-                {
-                  "quality": "480p SD",
-                  "size": "152 MB",
-                  "codec": "WEB-DL Clean",
-                  "server": "VIP Cloud Direct",
-                  "direct_url": "https://hubcloud.mov/drive/vacava3-w3zmj3z",
-                  "multi_url": "https://hubcloud.mov/drive/vacava3-w3zmj3z",
-                  "url": "https://hubcloud.mov/drive/vacava3-w3zmj3z",
-                  "color": "#fbbf24",
-                  "filename": "Dark.S01.E05.480p.WEBRip.Hindi.Dub-English.x264.Tax.mkv"
-                }
-              ],
-              "streamLink": "https://cinesrc.st/embed/tv/70523?s=1&e=5"
-            },
-            {
-              "episodeNumber": 6,
-              "title": "Episode 6",
-              "duration": "45m",
-              "streams": [
-                {
-                  "name": "Server 1 (VIP Ultra HD)",
-                  "url": "https://cinesrc.st/embed/tv/70523?s=1&e=6"
-                },
-                {
-                  "name": "Server 2 (High Speed HD)",
-                  "url": "https://vidlink.pro/tv/70523/1/6?primaryColor=0284c7&autoplay=false"
-                },
-                {
-                  "name": "Server 3 (VidSrc HD Mirror)",
-                  "url": "https://vidsrc.sh/embed/tv?tmdb=70523&season=1&episode=6"
-                },
-                {
-                  "name": "Server 4 (Backup Server)",
-                  "url": "https://autoembed.co/tv/imdb/tt5753856-1-6"
-                },
-                {
-                  "name": "Server 5 (Global Mirror)",
-                  "url": "https://www.2embed.cc/embedtv/tt5753856&s=1&e=6"
-                }
-              ],
-              "downloads": [
-                {
-                  "quality": "720p HD",
-                  "size": "454 MB",
-                  "codec": "WEB-DL Clean",
-                  "server": "VIP Cloud Direct",
-                  "direct_url": "https://hubcloud.mov/drive/umgmtm5paxejpm5",
-                  "multi_url": "https://hubcloud.mov/drive/umgmtm5paxejpm5",
-                  "url": "https://hubcloud.mov/drive/umgmtm5paxejpm5",
-                  "color": "#38bdf8",
-                  "filename": "Dark.S01.E06.720p.WEBRip.Hindi.Dub-English.x264.Tax.mkv"
-                },
-                {
-                  "quality": "480p SD",
-                  "size": "168 MB",
-                  "codec": "WEB-DL Clean",
-                  "server": "VIP Cloud Direct",
-                  "direct_url": "https://hubcloud.mov/drive/jv0rje72v77bnvq",
-                  "multi_url": "https://hubcloud.mov/drive/jv0rje72v77bnvq",
-                  "url": "https://hubcloud.mov/drive/jv0rje72v77bnvq",
-                  "color": "#fbbf24",
-                  "filename": "Dark.S01.E06.480p.WEBRip.Hindi.Dub-English.x264.Tax.mkv"
-                }
-              ],
-              "streamLink": "https://cinesrc.st/embed/tv/70523?s=1&e=6"
-            }
-          ]
-        }
-      ],
-      "trailerLink": "https://www.youtube.com/results?search_query=Dark+2017+trailer",
-      "description": "Dark (2017) starring Louis Hofmann, Karoline Eichhorn.",
-      "featured": false,
-      "trending": false,
-      "heroSlide": false,
-      "status": "published",
-      "active": true,
-      "views": 21510,
-      "ratingCount": 0,
-      "ratingSum": 0,
-      "imdb_id": "tt5753856",
-      "tmdb_id": "70523",
-      "createdAt": "2026-11-09T12:23:31.029107+00:00",
-      "updatedAt": "2026-12-10T19:06:23.090458+00:00"
     },
     {
       "id": "1796929591414",
@@ -64606,7 +64884,8 @@
       "imdb_id": "tt28285430",
       "tmdb_id": "230020",
       "createdAt": "2026-10-09T03:54:44.723261+00:00",
-      "updatedAt": "2026-12-07T21:01:30.937092+00:00"
+      "updatedAt": "2026-12-07T21:01:30.937092+00:00",
+      "lastHarvestAttemptAt": "2026-12-12T23:34:33.727970+00:00"
     },
     {
       "id": "1791518089222",
@@ -65206,7 +65485,8 @@
       "imdb_id": "tt11379698",
       "tmdb_id": "96312",
       "createdAt": "2026-10-09T03:54:41.984294+00:00",
-      "updatedAt": "2026-12-07T21:01:30.937399+00:00"
+      "updatedAt": "2026-12-07T21:01:30.937399+00:00",
+      "lastHarvestAttemptAt": "2026-12-12T23:34:35.008503+00:00"
     },
     {
       "id": "1791518083057",
@@ -65575,7 +65855,8 @@
       "imdb_id": "tt26750072",
       "tmdb_id": "220842",
       "createdAt": "2026-10-08T20:57:17.279556+00:00",
-      "updatedAt": "2026-10-08T20:57:17.279556+00:00"
+      "updatedAt": "2026-10-08T20:57:17.279556+00:00",
+      "lastHarvestAttemptAt": "2026-12-12T23:34:36.861610+00:00"
     },
     {
       "id": "1791493045111",
@@ -66700,7 +66981,8 @@
       "imdb_id": "tt14650074",
       "tmdb_id": "275204",
       "createdAt": "2026-10-08T20:57:11.870423+00:00",
-      "updatedAt": "2026-11-27T23:41:58.887577+00:00"
+      "updatedAt": "2026-11-27T23:41:58.887577+00:00",
+      "lastHarvestAttemptAt": "2026-12-12T23:34:37.483992+00:00"
     },
     {
       "id": "1791493022145",
@@ -70329,7 +70611,8 @@
       "imdb_id": "tt6005644",
       "tmdb_id": "69710",
       "createdAt": "2026-10-08T04:31:02.053422+00:00",
-      "updatedAt": "2026-11-28T08:15:40.403787+00:00"
+      "updatedAt": "2026-11-28T08:15:40.403787+00:00",
+      "lastHarvestAttemptAt": "2026-12-12T23:34:38.103869+00:00"
     },
     {
       "id": "1791433863845",
@@ -74916,7 +75199,8 @@
       "imdb_id": "tt22015480",
       "tmdb_id": "248259",
       "createdAt": "2026-10-07T19:38:58.848973+00:00",
-      "updatedAt": "2026-11-28T17:49:11.404924+00:00"
+      "updatedAt": "2026-11-28T17:49:11.404924+00:00",
+      "lastHarvestAttemptAt": "2026-12-12T23:34:39.284381+00:00"
     },
     {
       "id": "1791401937680",
@@ -75553,7 +75837,8 @@
       "imdb_id": "tt24364990",
       "tmdb_id": "216636",
       "createdAt": "2026-10-07T19:38:56.171258+00:00",
-      "updatedAt": "2026-10-07T19:38:56.171258+00:00"
+      "updatedAt": "2026-10-07T19:38:56.171258+00:00",
+      "lastHarvestAttemptAt": "2026-12-12T23:34:40.114226+00:00"
     },
     {
       "id": "1791401940486",
@@ -76130,7 +76415,8 @@
       "imdb_id": "tt22297178",
       "tmdb_id": "226531",
       "createdAt": "2026-10-07T19:38:52.377715+00:00",
-      "updatedAt": "2026-10-07T19:38:52.377715+00:00"
+      "updatedAt": "2026-10-07T19:38:52.377715+00:00",
+      "lastHarvestAttemptAt": "2026-12-12T23:34:40.756442+00:00"
     },
     {
       "id": "1791401932152",
@@ -76266,7 +76552,8 @@
       "imdb_id": "tt19072562",
       "tmdb_id": "235356",
       "createdAt": "2026-10-07T19:38:51.276019+00:00",
-      "updatedAt": "2026-11-28T23:54:52.391373+00:00"
+      "updatedAt": "2026-11-28T23:54:52.391373+00:00",
+      "lastHarvestAttemptAt": "2026-12-12T23:34:41.360395+00:00"
     },
     {
       "id": "1791401932320",
@@ -77353,7 +77640,8 @@
       "imdb_id": "tt9095260",
       "tmdb_id": "88177",
       "createdAt": "2026-10-07T19:38:47.687927+00:00",
-      "updatedAt": "2026-11-28T23:54:54.309052+00:00"
+      "updatedAt": "2026-11-28T23:54:54.309052+00:00",
+      "lastHarvestAttemptAt": "2026-12-12T23:34:42.000707+00:00"
     },
     {
       "id": "1791401930765",
@@ -79814,7 +80102,8 @@
       "imdb_id": "tt14392248",
       "tmdb_id": "124411",
       "createdAt": "2026-10-07T19:38:39.808065+00:00",
-      "updatedAt": "2026-12-07T21:01:30.946176+00:00"
+      "updatedAt": "2026-12-07T21:01:30.946176+00:00",
+      "lastHarvestAttemptAt": "2026-12-12T23:34:43.055975+00:00"
     },
     {
       "id": "1791401919836",
@@ -80013,7 +80302,8 @@
       "imdb_id": "tt22014226",
       "tmdb_id": "203832",
       "createdAt": "2026-10-07T19:38:38.528915+00:00",
-      "updatedAt": "2026-12-07T21:01:30.946289+00:00"
+      "updatedAt": "2026-12-07T21:01:30.946289+00:00",
+      "lastHarvestAttemptAt": "2026-12-12T23:34:44.447268+00:00"
     },
     {
       "id": "1791401926661",
@@ -81170,7 +81460,8 @@
       "imdb_id": "tt11854694",
       "tmdb_id": "100612",
       "createdAt": "2026-10-07T19:38:34.580824+00:00",
-      "updatedAt": "2026-12-07T21:01:30.947003+00:00"
+      "updatedAt": "2026-12-07T21:01:30.947003+00:00",
+      "lastHarvestAttemptAt": "2026-12-12T23:34:45.482117+00:00"
     },
     {
       "id": "1791401919425",
@@ -81335,7 +81626,8 @@
       "imdb_id": "tt13868972",
       "tmdb_id": "138211",
       "createdAt": "2026-10-07T19:38:32.844891+00:00",
-      "updatedAt": "2026-12-07T21:01:30.947104+00:00"
+      "updatedAt": "2026-12-07T21:01:30.947104+00:00",
+      "lastHarvestAttemptAt": "2026-12-12T23:34:46.508005+00:00"
     },
     {
       "id": "1791401916141",
@@ -81471,7 +81763,8 @@
       "imdb_id": "tt10530900",
       "tmdb_id": "90966",
       "createdAt": "2026-10-07T19:38:31.616284+00:00",
-      "updatedAt": "2026-11-28T23:55:26.378754+00:00"
+      "updatedAt": "2026-11-28T23:55:26.378754+00:00",
+      "lastHarvestAttemptAt": "2026-12-12T23:34:47.556251+00:00"
     },
     {
       "id": "1791401744082",
@@ -88704,7 +88997,8 @@
       "imdb_id": "tt6077448",
       "tmdb_id": "79352",
       "createdAt": "2026-10-07T18:07:53.789764+00:00",
-      "updatedAt": "2026-12-07T21:01:30.950749+00:00"
+      "updatedAt": "2026-12-07T21:01:30.950749+00:00",
+      "lastHarvestAttemptAt": "2026-12-12T23:34:48.409068+00:00"
     },
     {
       "id": "1791396473427",
@@ -93496,7 +93790,8 @@
       "tmdb_id": "203667",
       "createdAt": "2026-10-06T22:22:36.311212+00:00",
       "updatedAt": "2026-10-06T22:22:36.311212+00:00",
-      "category": "series"
+      "category": "series",
+      "lastHarvestAttemptAt": "2026-12-12T23:34:49.454613+00:00"
     },
     {
       "id": "1791325358277",
@@ -93677,7 +93972,8 @@
       "tmdb_id": "95350",
       "createdAt": "2026-10-06T22:03:19.588457+00:00",
       "updatedAt": "2026-11-10T21:22:47.597557+00:00",
-      "category": "series"
+      "category": "series",
+      "lastHarvestAttemptAt": "2026-12-12T23:34:50.513039+00:00"
     },
     {
       "id": "1791324201826",
@@ -95860,7 +96156,8 @@
       "updatedAt": "2026-12-07T21:01:30.954300+00:00",
       "category": "series",
       "imdb_id": "tt40617568",
-      "tmdb_id": "335332"
+      "tmdb_id": "335332",
+      "lastHarvestAttemptAt": "2026-12-12T23:34:51.332986+00:00"
     },
     {
       "id": "1789668060577",
@@ -96025,7 +96322,8 @@
       "updatedAt": "2026-12-07T21:01:30.954402+00:00",
       "category": "series",
       "tmdb_id": "283657",
-      "imdb_id": "tt0097441"
+      "imdb_id": "tt0097441",
+      "lastHarvestAttemptAt": "2026-12-12T23:34:52.161443+00:00"
     },
     {
       "id": "1789665325987",
@@ -96437,7 +96735,8 @@
       "updatedAt": "2026-12-07T21:01:30.954626+00:00",
       "category": "series",
       "tmdb_id": "259837",
-      "imdb_id": "tt34440854"
+      "imdb_id": "tt34440854",
+      "lastHarvestAttemptAt": "2026-12-12T23:34:52.999877+00:00"
     },
     {
       "id": "1789112122817",
@@ -96543,7 +96842,8 @@
       "updatedAt": "2026-12-07T21:01:30.954694+00:00",
       "category": "series",
       "tmdb_id": "156714",
-      "imdb_id": "tt17524566"
+      "imdb_id": "tt17524566",
+      "lastHarvestAttemptAt": "2026-12-12T23:34:53.630404+00:00"
     },
     {
       "id": "1788979669867",
@@ -97371,8 +97671,8 @@
   "settings": {
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
-    "totalMovies": 576,
-    "lastUpdated": "2026-12-12T14:58:18.055413+00:00",
+    "totalMovies": 577,
+    "lastUpdated": "2026-12-12T23:34:31.752160+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -97404,8 +97704,8 @@
       "telegramLink": "https://t.me/+RiHbn8NTbuZhMDE1",
       "buttonText": "📩 Request on Telegram"
     },
-    "totalSeries": 160,
-    "totalTitles": 736,
+    "totalSeries": 161,
+    "totalTitles": 738,
     "stats": {
       "baseTotal": 5000,
       "base4K": 1800,
