@@ -24,9 +24,9 @@
   async function getContentData() {
     if (window.PHANTOM_CONTENT_CACHE) return window.PHANTOM_CONTENT_CACHE;
     try {
-      const cached = sessionStorage.getItem('phantom_content_cache');
-      const cacheTime = sessionStorage.getItem('phantom_content_time');
-      if (cached && cacheTime && (Date.now() - Number(cacheTime) < 10 * 60 * 1000)) {
+      const cached = sessionStorage.getItem('phantom_content_cache_v7');
+      const cacheTime = sessionStorage.getItem('phantom_content_time_v7');
+      if (cached && cacheTime && (Date.now() - Number(cacheTime) < 5 * 60 * 1000)) {
         const parsed = JSON.parse(cached);
         window.PHANTOM_CONTENT_CACHE = parsed;
         return parsed;
@@ -41,18 +41,25 @@
     const data = await res.json();
     window.PHANTOM_CONTENT_CACHE = data;
     try {
-      sessionStorage.setItem('phantom_content_cache', JSON.stringify(data));
-      sessionStorage.setItem('phantom_content_time', String(Date.now()));
+      sessionStorage.setItem('phantom_content_cache_v7', JSON.stringify(data));
+      sessionStorage.setItem('phantom_content_time_v7', String(Date.now()));
     } catch (_) {}
     return data;
   }
 
+  function isWatchOrDownloadPage() {
+    const path = (window.location.pathname || '').toLowerCase();
+    return /\/(movie|series|download)\.html$/.test(path) || /[?&]id=/.test(window.location.search || '');
+  }
+
   async function loadGlobalAds() {
     try {
+      // Never inject click/popunder head scripts on watch/player/download pages
+      if (isWatchOrDownloadPage()) return;
       const data = await getContentData();
       if (!data) return;
       const ads = data.settings && data.settings.ads;
-      if (!ads || ads.enabled === false) return;
+      if (!ads || ads.enabled !== true) return;
 
       injectHeadCode('monetag-head-code', ads.monetagHead || '');
       injectHeadCode('monetag-multitag-code', ads.monetagMultitag || '');
@@ -69,78 +76,14 @@
 // ─── PHANTOM ANTI-REDIRECT & POPUP SHIELD ───
 // Permanently protects users from rogue iframe top-navigation redirects and spam popups
 (function initAntiHijackShield() {
-  let userNavigationIntent = false;
+  if (window.PhantomAdShield && window.PhantomAdShield.__initialized) return;
 
-  // Track legitimate user navigation clicks on our site
-  window.addEventListener('click', function(e) {
-    const link = e.target.closest('a, button, input');
-    if (link) {
-      userNavigationIntent = true;
-      setTimeout(() => { userNavigationIntent = false; }, 4000);
-    }
-  }, true);
+  const nativeOpen = window.__phantomNativeOpen || window.open;
+  window.__phantomNativeOpen = nativeOpen;
 
-  // Guard window.open against unprompted pop-under ads
-  const _origOpen = window.open;
-  window.open = function(url, target, features) {
-    if (!url || typeof url !== 'string') return null;
-    const clean = url.toLowerCase();
-    // Allow internal site links, magnet protocol, and valid cloud file hosts
-    // Strictly block any blacklisted rogue domains from ever opening popups
-    if (
-      clean.includes('greenmotors') ||
-      clean.includes('4khdhub') ||
-      clean.includes('azonahub') ||
-      clean.includes('linkrit.com') ||
-      clean.includes('explorclk.com') ||
-      clean.includes('kmphotos.cv') ||
-      clean.includes('magiclinks.my') ||
-      clean.includes('winexch.com')
-    ) {
-      console.warn('[Phantom Ad-Shield] BLOCKED rogue redirect attempt:', url);
-      return {
-        closed: false,
-        focus: function() {},
-        blur: function() {},
-        close: function() {},
-        location: { href: url || '' },
-        document: {}
-      };
-    }
+  let lastSafeDownloadIntentAt = 0;
 
-    if (
-      userNavigationIntent && (
-        clean.startsWith('magnet:') ||
-        clean.includes(window.location.hostname) ||
-        clean.includes('/api/dl') ||
-        clean.includes('/api/d1') ||
-        clean.includes('workers.dev') ||
-        clean.includes('.vercel.app') ||
-        clean.includes('.r2.dev') ||
-        clean.includes('r2.cloudflarestorage.com') ||
-        clean.includes('storage.googleapis.com') ||
-        clean.includes('googleusercontent.com') ||
-        clean.includes('alcyone.so') ||
-        clean.includes('hubcdn') ||
-        clean.includes('hubdrive') ||
-        clean.includes('hubcloud') ||
-        clean.includes('vcloud') ||
-        clean.includes('fastdl') ||
-        clean.includes('nexdrive') ||
-        clean.includes('vegadrive') ||
-        clean.includes('magiclinks.lol') ||
-        clean.includes('kmcloud') ||
-        clean.includes('gofile') ||
-        clean.includes('drive.google') ||
-        clean.includes('pixeldrain') ||
-        clean.includes('buzzheavier') ||
-        clean.includes('vikingfile') ||
-        clean.includes('thepiratebay')
-      )
-    ) {
-      return _origOpen.call(window, url, target, features);
-    }
-    console.warn('[Phantom Ad-Shield] Defused rogue redirect popup:', url);
+  function createMockWindow(url = '') {
     return {
       closed: false,
       focus: function() {},
@@ -149,6 +92,171 @@
       location: { href: url || '' },
       document: {}
     };
+  }
+
+  function isPlayerControlTarget(el) {
+    if (!el || typeof el.closest !== 'function') return false;
+    return Boolean(el.closest(
+      '.player-box, .player-curtain, .stream-server-btn, .failover-quick-btn, ' +
+      '.player-pill-select, .episode-item, .season-tab, .binge-next-btn, ' +
+      '.source-server-card, .stream-failover-bar, .btn-watchlist-toggle'
+    ));
+  }
+
+  function isDownloadTriggerTarget(el) {
+    if (!el || typeof el.closest !== 'function') return false;
+    return Boolean(el.closest(
+      '.btn-dl-direct, .btn-dl-multi, .download-card, .batch-dl-btn, ' +
+      '#btnPlayerQuickDl, #btnSeriesPlayerQuickDl, #movieDownloadSubBtn, #seriesDownloadSubBtn, ' +
+      'a[href][target="_blank"]'
+    ));
+  }
+
+  function markSafeIntent() {
+    lastSafeDownloadIntentAt = Date.now();
+  }
+
+  function clearSafeIntent() {
+    lastSafeDownloadIntentAt = 0;
+  }
+
+  function hasValidDownloadIntent() {
+    return Date.now() - lastSafeDownloadIntentAt < 2500;
+  }
+
+  // Track legitimate outbound download/external clicks while explicitly excluding player/option controls
+  window.addEventListener('click', function(e) {
+    const target = e.target;
+    const dlTrigger = isDownloadTriggerTarget(target);
+    if (dlTrigger) {
+      markSafeIntent();
+      return;
+    }
+    if (isPlayerControlTarget(target)) {
+      clearSafeIntent();
+    }
+  }, true);
+
+  function isBlacklistedPopupUrl(url) {
+    const clean = String(url || '').toLowerCase();
+    return (
+      clean.includes('greenmotors') ||
+      clean.includes('4khdhub') ||
+      clean.includes('azonahub') ||
+      clean.includes('linkrit.com') ||
+      clean.includes('explorclk.com') ||
+      clean.includes('kmphotos.cv') ||
+      clean.includes('magiclinks.my') ||
+      clean.includes('winexch.com') ||
+      clean.includes('inventoryidea') ||
+      clean.includes('bonuscaf') ||
+      clean.includes('gussiessmutchy') ||
+      clean.includes('tagivi') ||
+      clean.includes('profitablecpmrate') ||
+      clean.includes('highperformanceformat') ||
+      clean.includes('topcreativeformat') ||
+      clean.includes('monetag') ||
+      clean.includes('adsterra') ||
+      clean.includes('popads') ||
+      clean.includes('popcash') ||
+      clean.includes('acscdn')
+    );
+  }
+
+  function isAllowedPopupHost(clean) {
+    return (
+      clean.startsWith('magnet:') ||
+      clean.startsWith('blob:') ||
+      (window.location.hostname && clean.includes(window.location.hostname.toLowerCase())) ||
+      clean.includes('/api/dl') ||
+      clean.includes('/api/d1') ||
+      clean.includes('workers.dev') ||
+      clean.includes('.vercel.app') ||
+      clean.includes('.r2.dev') ||
+      clean.includes('r2.cloudflarestorage.com') ||
+      clean.includes('storage.googleapis.com') ||
+      clean.includes('googleusercontent.com') ||
+      clean.includes('alcyone.so') ||
+      clean.includes('hubcdn') ||
+      clean.includes('hubdrive') ||
+      clean.includes('hubcloud') ||
+      clean.includes('vcloud') ||
+      clean.includes('fastdl') ||
+      clean.includes('magiclinks.lol') ||
+      clean.includes('kmcloud') ||
+      clean.includes('gofile') ||
+      clean.includes('drive.google') ||
+      clean.includes('pixeldrain') ||
+      clean.includes('buzzheavier') ||
+      clean.includes('vikingfile') ||
+      clean.includes('thepiratebay') ||
+      clean.includes('mega.nz') ||
+      clean.includes('mediafire') ||
+      clean.includes('gdflix') ||
+      clean.includes('streamtape') ||
+      clean.includes('filepress') ||
+      clean.includes('gdtot') ||
+      clean.includes('katdrive') ||
+      clean.includes('drivehub') ||
+      clean.includes('strem.io') ||
+      clean.includes('opensubtitles')
+    );
+  }
+
+  function isPopupAllowed(url) {
+    if (!url || typeof url !== 'string') return false;
+    const trimmed = url.trim();
+    const clean = trimmed.toLowerCase();
+    if (!clean || clean === 'about:blank' || clean.startsWith('javascript:')) return false;
+
+    if (isBlacklistedPopupUrl(clean)) {
+      console.warn('[Phantom Ad-Shield] BLOCKED rogue redirect attempt:', url);
+      return false;
+    }
+
+    const active = document.activeElement;
+    if (active && (active.tagName === 'IFRAME' || active.closest('.player-box'))) {
+      console.warn('[Phantom Ad-Shield] Defused popup attempt while player embed focused:', url);
+      return false;
+    }
+
+    return hasValidDownloadIntent() && isAllowedPopupHost(clean);
+  }
+
+  function guardedOpen(url, target, features) {
+    if (isPopupAllowed(url)) {
+      return nativeOpen.call(window, url, target, features);
+    }
+    console.warn('[Phantom Ad-Shield] Defused rogue redirect popup:', url);
+    return createMockWindow(url);
+  }
+
+  window.open = guardedOpen;
+
+  if (!window.__phantomAnchorClickGuarded && typeof HTMLAnchorElement !== 'undefined') {
+    window.__phantomAnchorClickGuarded = true;
+    const origAnchorClick = HTMLAnchorElement.prototype.click;
+    HTMLAnchorElement.prototype.click = function() {
+      if (this.target === '_blank' && !this.hasAttribute('download')) {
+        const href = this.getAttribute('href') || this.href || '';
+        const lower = href.trim().toLowerCase();
+        if (!lower.startsWith('blob:') && !lower.startsWith('magnet:') && !isPopupAllowed(href)) {
+          console.warn('[Phantom Ad-Shield] Blocked synthetic popup anchor click:', href);
+          return;
+        }
+      }
+      return origAnchorClick.apply(this, arguments);
+    };
+  }
+
+  window.PhantomAdShield = {
+    __initialized: true,
+    markSafeIntent,
+    clearSafeIntent,
+    isPopupAllowed,
+    isBlacklistedPopupUrl,
+    createMockWindow,
+    open: guardedOpen
   };
 })();
 

@@ -11,6 +11,7 @@ enrich_real_links.py, and deduplicate_content.py by centralizing:
 """
 
 from collections import defaultdict
+import concurrent.futures
 import json
 import os
 import re
@@ -219,10 +220,28 @@ def build_tv_streams(
     return streams
 
 
+def _fetch_cinemeta_tmdb_id(imdb_id: str, meta_kind: str, timeout: float = 6.0) -> str:
+    """Fetches numeric TMDB ID from Stremio Cinemeta for a single IMDb ID."""
+    try:
+        cu = f'https://v3-cinemeta.strem.io/meta/{meta_kind}/{imdb_id}.json'
+        req = urllib.request.Request(cu, headers=CORE_HEADERS)
+        with urllib.request.urlopen(req, timeout=timeout, context=SSL_CTX) as resp:
+            cdata = json.loads(resp.read().decode('utf-8'))
+            tm = str((cdata.get('meta') or {}).get('moviedb_id') or '').strip()
+            if tm.isdigit():
+                return tm
+    except Exception:
+        pass
+    return ''
+
+
 def resolve_tmdb_ids_batch(imdb_ids: List[str], is_series: bool = True, timeout: float = 10.0) -> Dict[str, str]:
     """
     Zero-key batch resolver mapping IMDb IDs (`tt...`) to numeric TMDB IDs using
-    Wikidata SPARQL (P4983 for TV series, P4947 for movies) with Stremio Cinemeta fallback.
+    Wikidata SPARQL (P4983 for TV series, P4947 for movies) with concurrent
+    Stremio Cinemeta fallback. Note: for TV series (`is_series=True`), intentionally
+    does NOT fall back to movie TMDB IDs (P4947) because TV embed providers
+    (e.g. vidlink.pro/tv/{tmdb}) return HTTP 500 or wrong-show collisions on movie IDs.
     """
     clean_ids: List[str] = []
     seen = set()
@@ -247,33 +266,61 @@ def resolve_tmdb_ids_batch(imdb_ids: List[str], is_series: bool = True, timeout:
             f'?item wdt:P345 ?imdb . ?item wdt:{wd_prop} ?tmdb . }}'
         )
         url = 'https://query.wikidata.org/sparql?format=json&query=' + urllib.parse.quote(sparql)
-        try:
-            req = urllib.request.Request(url, headers=CORE_HEADERS)
-            with urllib.request.urlopen(req, timeout=timeout, context=SSL_CTX) as resp:
-                payload = json.loads(resp.read().decode('utf-8'))
-                for row in payload.get('results', {}).get('bindings', []):
-                    im = row.get('imdb', {}).get('value', '').strip()
-                    tm = row.get('tmdb', {}).get('value', '').strip()
-                    if im and tm.isdigit() and im not in resolved:
-                        resolved[im] = tm
-        except Exception:
-            pass
+        for attempt in range(2):
+            try:
+                req = urllib.request.Request(url, headers=CORE_HEADERS)
+                with urllib.request.urlopen(req, timeout=timeout, context=SSL_CTX) as resp:
+                    payload = json.loads(resp.read().decode('utf-8'))
+                    for row in payload.get('results', {}).get('bindings', []):
+                        im = row.get('imdb', {}).get('value', '').strip()
+                        tm = row.get('tmdb', {}).get('value', '').strip()
+                        if im and tm.isdigit() and im not in resolved:
+                            resolved[im] = tm
+                break
+            except Exception:
+                if attempt == 1:
+                    pass
 
-    for im in clean_ids:
-        if im in resolved:
-            continue
-        try:
-            cu = f'https://v3-cinemeta.strem.io/meta/{meta_kind}/{im}.json'
-            req = urllib.request.Request(cu, headers=CORE_HEADERS)
-            with urllib.request.urlopen(req, timeout=min(6.0, timeout), context=SSL_CTX) as resp:
-                cdata = json.loads(resp.read().decode('utf-8'))
-                tm = str(cdata.get('meta', {}).get('moviedb_id') or '').strip()
-                if tm.isdigit():
-                    resolved[im] = tm
-        except Exception:
-            pass
+    remaining = [im for im in clean_ids if im not in resolved]
+    if remaining:
+        cm_timeout = min(6.0, timeout)
+        with concurrent.futures.ThreadPoolExecutor(max_workers=min(8, len(remaining))) as pool:
+            future_map = {pool.submit(_fetch_cinemeta_tmdb_id, im, meta_kind, cm_timeout): im for im in remaining}
+            for fut in concurrent.futures.as_completed(future_map):
+                im = future_map[fut]
+                try:
+                    tm = fut.result()
+                    if tm.isdigit():
+                        resolved[im] = tm
+                except Exception:
+                    pass
 
     return resolved
+
+
+def audit_series_tmdb_ids(items: List[Dict[str, Any]], timeout: float = 10.0) -> Dict[str, Tuple[str, str]]:
+    """
+    Cross-checks existing TV series items against Wikidata P4983 + Cinemeta series
+    and returns {imdb_id: (current_tmdb_id, verified_tmdb_id)} for mismatched entries.
+    """
+    series_items = [
+        m for m in (items or [])
+        if isinstance(m, dict)
+        and m.get('type') == 'series'
+        and str(m.get('imdb_id') or '').strip().startswith('tt')
+    ]
+    if not series_items:
+        return {}
+    imdb_list = [str(m.get('imdb_id') or '').strip() for m in series_items]
+    verified = resolve_tmdb_ids_batch(imdb_list, is_series=True, timeout=timeout)
+    corrections: Dict[str, Tuple[str, str]] = {}
+    for m in series_items:
+        im = str(m.get('imdb_id') or '').strip()
+        cur = str(m.get('tmdb_id') or '').strip()
+        new_tm = verified.get(im, '')
+        if new_tm.isdigit() and cur != new_tm:
+            corrections[im] = (cur, new_tm)
+    return corrections
 
 
 def normalize_title_key(title: str) -> str:

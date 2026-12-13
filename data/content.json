@@ -586,7 +586,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BNzg5ZjkyOWEtOGRjYy00Mjc0LWJjYzAtN2FkMmY3YTQ2MDhjXkEyXkFqcGc@._V1_.jpg",
@@ -636,8 +636,8 @@
       "trailerLink": "https://www.youtube.com/results?search_query=WWE+Wrestlepalooza+2026+trailer",
       "description": "WWE Wrestlepalooza (2026) starring Chas Betts, Fergal Devitt.",
       "featured": false,
-      "trending": false,
-      "heroSlide": false,
+      "trending": true,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 11761,
@@ -656,7 +656,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BODg2OWExMmItNzJlNi00ZjJkLTljYmYtMGMyNGM0OWI3NmRmXkEyXkFqcGc@._V1_.jpg",
@@ -726,7 +726,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Proxies+2026+trailer",
       "description": "Proxies (2026) starring Eduard Fernández, Mario Casas.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -746,7 +746,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BOGJhZjdjYzUtNTk0NS00MDlhLTk5M2QtNjBmODYxMDQ4YWQxXkEyXkFqcGc@._V1_.jpg",
@@ -806,7 +806,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Bad+Day+2026+trailer",
       "description": "Bad Day (2026) starring Cameron Diaz, Ed O'Neill.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -826,7 +826,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BMzhmNTM4MzEtODBmZi00YmQ1LThiMzEtMWQ2YWM0YTAxOGIzXkEyXkFqcGc@._V1_.jpg",
@@ -886,7 +886,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=O.M:+Operation+Mole+2026+trailer",
       "description": "O.M: Operation Mole (2026) starring Mammootty, Dhanush.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -1122,7 +1122,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BY2JkZGIyZTYtYzVjNy00YmM2LTlmNDQtODY1ZjIyYjhjMjk0XkEyXkFqcGc@._V1_.jpg",
@@ -1182,7 +1182,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Itllu+Arjuna+2026+trailer",
       "description": "Itllu Arjuna (2026) starring Anaswara Rajan, Nagarjuna Akkineni.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -1202,7 +1202,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BNWEwMTZkNmYtYTBhNi00ZmU1LWExM2EtNmJlNjU2ZGM2ZTk3XkEyXkFqcGc@._V1_.jpg",
@@ -1252,8 +1252,8 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Bhogi+2026+trailer",
       "description": "Bhogi (2026) starring Dimple Hayathi, Lal.",
       "featured": false,
-      "trending": false,
-      "heroSlide": false,
+      "trending": true,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 18816,
@@ -1352,7 +1352,7 @@
       "year": 2026,
       "duration": "",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "series",
       "poster": "https://m.media-amazon.com/images/M/MV5BZjA4MzZkODgtMGQwMS00ZWJmLWFjOTYtYTFiZTNjODVkZTk0XkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BZjA4MzZkODgtMGQwMS00ZWJmLWFjOTYtYTFiZTNjODVkZTk0XkEyXkFqcGc@._V1_.jpg",
@@ -1505,7 +1505,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=The+Murder+of+JonBenét+Ramsey+2026+trailer",
       "description": "The Murder of JonBenét Ramsey (2026) starring Melissa McCarthy, Clive Owen.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -2639,7 +2639,7 @@
       "year": 2026,
       "duration": "",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "series",
       "poster": "https://m.media-amazon.com/images/M/MV5BYWM0ZjRkYzItNWViYy00YjEzLWFjN2YtYWQ4Mjk0ZGRlYzFiXkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BYWM0ZjRkYzItNWViYy00YjEzLWFjN2YtYWQ4Mjk0ZGRlYzFiXkEyXkFqcGc@._V1_.jpg",
@@ -2793,8 +2793,8 @@
       "trailerLink": "https://www.youtube.com/results?search_query=All+the+Love+Our+Hearts+Carry+2026+trailer",
       "description": "All the Love Our Hearts Carry (2026) starring Fawad Khan, Mahira Khan.",
       "featured": false,
-      "trending": false,
-      "heroSlide": false,
+      "trending": true,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 29328,
@@ -2874,7 +2874,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BYTc5MDM4MzYtMGM1MC00ZjRiLWI5NTAtMjJhNGFlYmE4N2M0XkEyXkFqcGc@._V1_.jpg",
@@ -2944,7 +2944,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Orijinal+2026+trailer",
       "description": "Orijinal (2026) starring Sreenath Bhasi, Abhiram Radhakrishnan.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -3483,7 +3483,7 @@
       "description": "The Gallerist (2026) starring Natalie Portman, Jenna Ortega.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 11186,
@@ -3660,7 +3660,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BNmRkYmFmODItYjk2Ny00MzkxLTg5NDYtZmU3MjI4MjNjNDdhXkEyXkFqcGc@._V1_.jpg",
@@ -3734,7 +3734,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Summer+Holidays+2026+trailer",
       "description": "Summer Holidays (2026) starring Vasuki Anand, Ramana Bhargav.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -4517,7 +4517,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BMmQxYWI3YzAtODg0MS00YjlhLWE3NWEtMGVjNWViYmQwZDc2XkEyXkFqcGc@._V1_.jpg",
@@ -4577,7 +4577,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=My+Crazy+Feminist+Girlfriend+2026+trailer",
       "description": "My Crazy Feminist Girlfriend (2026) starring Mei Nagano, Taisei Kido.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -4597,7 +4597,7 @@
       "year": 2026,
       "duration": "",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "series",
       "poster": "https://m.media-amazon.com/images/M/MV5BNjE5NmZhZGUtOTIxMC00NzE0LTg1NDYtMTMxM2ZjMzdiODk5XkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BNjE5NmZhZGUtOTIxMC00NzE0LTg1NDYtMTMxM2ZjMzdiODk5XkEyXkFqcGc@._V1_.jpg",
@@ -5607,7 +5607,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Pride+and+Prejudice+2026+trailer",
       "description": "Pride and Prejudice (2026) starring Emma Corrin, Olivia Colman.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -5627,7 +5627,7 @@
       "year": 2020,
       "duration": "",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "series",
       "poster": "https://m.media-amazon.com/images/M/MV5BNjMwYWMxNjYtY2I2NC00OWE0LTg4MmQtMmI5ZGI2NzU4ODhiXkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BNjMwYWMxNjYtY2I2NC00OWE0LTg4MmQtMmI5ZGI2NzU4ODhiXkEyXkFqcGc@._V1_.jpg",
@@ -6762,7 +6762,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Panchayat+2020+trailer",
       "description": "Panchayat (2020) starring Jitendra Kumar, Raghubir Yadav.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -7026,7 +7026,7 @@
       "year": 2026,
       "duration": "",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "series",
       "poster": "https://m.media-amazon.com/images/M/MV5BNzMzNzE5ZWUtZDJmNC00MWJlLWE4ZTAtYWFjZWFmYTk5NGJjXkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BNzMzNzE5ZWUtZDJmNC00MWJlLWE4ZTAtYWFjZWFmYTk5NGJjXkEyXkFqcGc@._V1_.jpg",
@@ -7112,7 +7112,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Final+Table+2026+trailer",
       "description": "Final Table (2026) starring Ahn Hyo-seop, Lee Jun-young.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -7133,7 +7133,7 @@
       "year": 2026,
       "duration": "",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "series",
       "poster": "https://m.media-amazon.com/images/M/MV5BODNhMGM3NWMtYWIwYi00ZTA2LWEyYTgtZGJhYmJkMGZkOGQ5XkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BODNhMGM3NWMtYWIwYi00ZTA2LWEyYTgtZGJhYmJkMGZkOGQ5XkEyXkFqcGc@._V1_.jpg",
@@ -7271,7 +7271,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Trinity+2026+trailer",
       "description": "Trinity (2026) starring Gugu Mbatha-Raw, Richard Madden.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -11085,8 +11085,8 @@
       "genre": "Comedy",
       "year": 2024,
       "rating": 8.4,
-      "badge": "TRENDING",
-      "trending": true,
+      "badge": "HD",
+      "trending": false,
       "views": 98450,
       "category": "series",
       "poster": "https://m.media-amazon.com/images/M/MV5BYTkxNTNhYjktMTcxNy00OTA5LThlY2ItZjM3YTFjYmQ1ZmYzXkEyXkFqcGc@._V1_.jpg",
@@ -13270,8 +13270,8 @@
       "genre": "Reality Show",
       "year": 2024,
       "rating": 9.2,
-      "badge": "TRENDING",
-      "trending": true,
+      "badge": "HD",
+      "trending": false,
       "views": 124500,
       "category": "series",
       "poster": "https://m.media-amazon.com/images/M/MV5BOTBiYzZiMzktMjNlYy00MmMxLThjNDQtMTUwY2JhMjEzZjBjXkEyXkFqcGc@._V1_.jpg",
@@ -16463,7 +16463,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BNjVhODFmODItMWRjNi00ZjNjLTg1YmQtMjdlZTZkYWFiNjJlXkEyXkFqcGc@._V1_.jpg",
@@ -16511,8 +16511,8 @@
       "trailerLink": "https://www.youtube.com/results?search_query=The+Good+Lawyer+2026+trailer",
       "description": "The Good Lawyer (2026) starring Mélanie Laurent, Carole Bouquet.",
       "featured": false,
-      "trending": false,
-      "heroSlide": false,
+      "trending": true,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 17314,
@@ -16617,7 +16617,7 @@
       "year": 2026,
       "duration": "",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "series",
       "poster": "https://m.media-amazon.com/images/M/MV5BYmQ1NzBhOWItZDRiNS00MjRlLTg5Y2EtMjI1Y2YyMDY2Y2VhXkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BYmQ1NzBhOWItZDRiNS00MjRlLTg5Y2EtMjI1Y2YyMDY2Y2VhXkEyXkFqcGc@._V1_.jpg",
@@ -16763,7 +16763,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Crystal+Lake+2026+trailer",
       "description": "Crystal Lake (2026) starring Linda Cardellini, William Catlett.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -16994,7 +16994,7 @@
       "year": 2026,
       "duration": "",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "series",
       "poster": "https://m.media-amazon.com/images/M/MV5BOTk4NThjNzgtMjVjNi00MjdjLWE1NDctMzRhNTI1Y2RiN2NkXkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BOTk4NThjNzgtMjVjNi00MjdjLWE1NDctMzRhNTI1Y2RiN2NkXkEyXkFqcGc@._V1_.jpg",
@@ -17252,7 +17252,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Marshals+2026+trailer",
       "description": "Marshals (2026) starring Luke Grimes, Ash Santos.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -20698,7 +20698,7 @@
       "year": 2026,
       "duration": "",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "series",
       "poster": "https://m.media-amazon.com/images/M/MV5BZGJlZWJhYmYtNjcwOS00OGMxLWJhODMtMGQ5ODQ5MDE0OTFmXkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BZGJlZWJhYmYtNjcwOS00OGMxLWJhODMtMGQ5ODQ5MDE0OTFmXkEyXkFqcGc@._V1_.jpg",
@@ -20859,8 +20859,8 @@
       "trailerLink": "https://www.youtube.com/results?search_query=The+Punisher:+One+Last+Kill+2026+trailer",
       "description": "The Punisher: One Last Kill (2026) starring Jon Bernthal, Judith Light.",
       "featured": false,
-      "trending": false,
-      "heroSlide": false,
+      "trending": true,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 24747,
@@ -22096,7 +22096,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BOGZjZWI1NTItOGUwZC00YWZkLWIxZWEtNzE2ZTIxODdjNmZmXkEyXkFqcGc@._V1_.jpg",
@@ -22170,7 +22170,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Resident+Evil+2026+trailer",
       "description": "Resident Evil (2026) starring Austin Abrams, Zach Cherry.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -24667,7 +24667,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BYmI2NzVhZjMtOTgzOC00ZmMxLTkzMjctNjA4YTllN2Y0NjBhXkEyXkFqcGc@._V1_.jpg",
@@ -24741,7 +24741,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=All+That+We+Never+Were+2026+trailer",
       "description": "All That We Never Were (2026) starring Maxi Iglesias, Margarida Corceiro.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -30977,18 +30977,26 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BNDgzNjc1N2ItNzg3Ny00OTU3LWFlNTItYTFmZjUwZjkwNzliXkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BNDgzNjc1N2ItNzg3Ny00OTU3LWFlNTItYTFmZjUwZjkwNzliXkEyXkFqcGc@._V1_.jpg",
       "combined": false,
-      "streamLink": "https://cinesrc.st/embed/tv/13762?s=1&e=1",
+      "streamLink": "https://cinesrc.st/embed/tv/66599?s=1&e=1",
       "streams": [
         {
           "name": "Server 1 (VIP Ultra HD)",
-          "url": "https://cinesrc.st/embed/tv/13762?s=1&e=1"
+          "url": "https://cinesrc.st/embed/tv/66599?s=1&e=1"
         },
         {
           "name": "Server 2 (High Speed HD)",
-          "url": "https://vidlink.pro/tv/13762/1/1"
+          "url": "https://vidlink.pro/tv/66599/1/1?primaryColor=0284c7&autoplay=false"
         },
         {
-          "name": "Server 3 (Backup Server)",
+          "name": "Server 3 (VidSrc HD Mirror)",
+          "url": "https://vidsrc.sh/embed/tv?tmdb=66599&season=1&episode=1"
+        },
+        {
+          "name": "Server 4 (Backup Server)",
+          "url": "https://autoembed.me/tv/imdb/tt5722298-1-1"
+        },
+        {
+          "name": "Server 5 (Global Mirror)",
           "url": "https://www.2embed.cc/embedtv/tt5722298&s=1&e=1"
         }
       ],
@@ -31040,7 +31048,7 @@
       "ratingCount": 0,
       "ratingSum": 0,
       "imdb_id": "tt5722298",
-      "tmdb_id": "13762",
+      "tmdb_id": "66599",
       "createdAt": "2026-10-15T16:03:22.039570+00:00",
       "updatedAt": "2026-11-24T23:59:01.941059+00:00",
       "torrent": {
@@ -31676,7 +31684,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BNmY1MzM2ZTMtZmJmYS00NGI2LTllYzktN2NlMGMzZGNkYjc0XkEyXkFqcGc@._V1_.jpg",
@@ -31712,7 +31720,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Enna+Vilai+2026+trailer",
       "description": "Enna Vilai (2026) starring Kamalesh, Chethan Cheenu.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -32308,18 +32316,26 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BNzYzYzEzMTYtNTgwOC00ODg3LWE0NzItMWVjMTVmMmY4OTdlXkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BNzYzYzEzMTYtNTgwOC00ODg3LWE0NzItMWVjMTVmMmY4OTdlXkEyXkFqcGc@._V1_.jpg",
       "combined": false,
-      "streamLink": "https://cinesrc.st/embed/tv/9820?s=1&e=1",
+      "streamLink": "https://cinesrc.st/embed/tv/283371?s=1&e=1",
       "streams": [
         {
           "name": "Server 1 (VIP Ultra HD)",
-          "url": "https://cinesrc.st/embed/tv/9820?s=1&e=1"
+          "url": "https://cinesrc.st/embed/tv/283371?s=1&e=1"
         },
         {
           "name": "Server 2 (High Speed HD)",
-          "url": "https://vidlink.pro/tv/9820/1/1"
+          "url": "https://vidlink.pro/tv/283371/1/1?primaryColor=0284c7&autoplay=false"
         },
         {
-          "name": "Server 3 (Backup Server)",
+          "name": "Server 3 (VidSrc HD Mirror)",
+          "url": "https://vidsrc.sh/embed/tv?tmdb=283371&season=1&episode=1"
+        },
+        {
+          "name": "Server 4 (Backup Server)",
+          "url": "https://autoembed.me/tv/imdb/tt36470958-1-1"
+        },
+        {
+          "name": "Server 5 (Global Mirror)",
           "url": "https://www.2embed.cc/embedtv/tt36470958&s=1&e=1"
         }
       ],
@@ -32427,7 +32443,7 @@
       "ratingCount": 0,
       "ratingSum": 0,
       "imdb_id": "tt36470958",
-      "tmdb_id": "9820",
+      "tmdb_id": "283371",
       "createdAt": "2026-10-13T15:27:28.995465+00:00",
       "updatedAt": "2026-11-25T00:00:28.605001+00:00",
       "torrent": {
@@ -40063,7 +40079,7 @@
       "year": 2024,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BMjQzZDExZDEtYjAxYy00ZGVhLWE4YWItNTVkZjA5ZjVjZWM3XkEyXkFqcGc@._V1_.jpg",
@@ -40111,7 +40127,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Singham+Again+2024+trailer",
       "description": "Singham Again (2024) starring Ajay Devgn, Akshay Kumar.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -40321,7 +40337,7 @@
       "year": 2024,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "4K",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BMGFhMDQ4MzMtMTUxOC00NDE0LTkzZWMtMzhhMGNiMDlhNDNmXkEyXkFqcGc@._V1_.jpg",
@@ -40380,7 +40396,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Bhool+Bhulaiyaa+3+2024+trailer",
       "description": "Bhool Bhulaiyaa 3 (2024) starring Kartik Aaryan, Triptii Dimri.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -52770,18 +52786,26 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BZTRhNGJmY2YtYjNmOC00ZTA4LThjMzktYTEwYTdkZDE0OTllXkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BZTRhNGJmY2YtYjNmOC00ZTA4LThjMzktYTEwYTdkZDE0OTllXkEyXkFqcGc@._V1_.jpg",
       "combined": false,
-      "streamLink": "https://cinesrc.st/embed/tv/133805?s=1&e=1",
+      "streamLink": "https://cinesrc.st/embed/tv/288673?s=1&e=1",
       "streams": [
         {
           "name": "Server 1 (VIP Ultra HD)",
-          "url": "https://cinesrc.st/embed/tv/133805?s=1&e=1"
+          "url": "https://cinesrc.st/embed/tv/288673?s=1&e=1"
         },
         {
           "name": "Server 2 (High Speed HD)",
-          "url": "https://vidlink.pro/tv/133805/1/1"
+          "url": "https://vidlink.pro/tv/288673/1/1?primaryColor=0284c7&autoplay=false"
         },
         {
-          "name": "Server 3 (Backup Server)",
+          "name": "Server 3 (VidSrc HD Mirror)",
+          "url": "https://vidsrc.sh/embed/tv?tmdb=288673&season=1&episode=1"
+        },
+        {
+          "name": "Server 4 (Backup Server)",
+          "url": "https://autoembed.me/tv/imdb/tt11540908-1-1"
+        },
+        {
+          "name": "Server 5 (Global Mirror)",
           "url": "https://www.2embed.cc/embedtv/tt11540908&s=1&e=1"
         }
       ],
@@ -52889,7 +52913,7 @@
       "ratingCount": 0,
       "ratingSum": 0,
       "imdb_id": "tt11540908",
-      "tmdb_id": "133805",
+      "tmdb_id": "288673",
       "createdAt": "2026-10-07T18:03:15.327599+00:00",
       "updatedAt": "2026-11-27T01:53:25.735055+00:00",
       "lastHarvestAttemptAt": "2026-12-12T04:54:44.361328+00:00"
@@ -52907,18 +52931,26 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMDk5ODRmZWYtM2YwMS00ODk3LWE1MGYtYmEzMGRkMzU5OGQ1XkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BMDk5ODRmZWYtM2YwMS00ODk3LWE1MGYtYmEzMGRkMzU5OGQ1XkEyXkFqcGc@._V1_.jpg",
       "combined": false,
-      "streamLink": "https://cinesrc.st/embed/tv/1643729?s=1&e=1",
+      "streamLink": "https://cinesrc.st/embed/tv/337653?s=1&e=1",
       "streams": [
         {
           "name": "Server 1 (VIP Ultra HD)",
-          "url": "https://cinesrc.st/embed/tv/1643729?s=1&e=1"
+          "url": "https://cinesrc.st/embed/tv/337653?s=1&e=1"
         },
         {
           "name": "Server 2 (High Speed HD)",
-          "url": "https://vidlink.pro/tv/1643729/1/1"
+          "url": "https://vidlink.pro/tv/337653/1/1?primaryColor=0284c7&autoplay=false"
         },
         {
-          "name": "Server 3 (Backup Server)",
+          "name": "Server 3 (VidSrc HD Mirror)",
+          "url": "https://vidsrc.sh/embed/tv?tmdb=337653&season=1&episode=1"
+        },
+        {
+          "name": "Server 4 (Backup Server)",
+          "url": "https://autoembed.me/tv/imdb/tt47743267-1-1"
+        },
+        {
+          "name": "Server 5 (Global Mirror)",
           "url": "https://www.2embed.cc/embedtv/tt47743267&s=1&e=1"
         }
       ],
@@ -53048,7 +53080,7 @@
       "ratingCount": 0,
       "ratingSum": 0,
       "imdb_id": "tt47743267",
-      "tmdb_id": "1643729",
+      "tmdb_id": "337653",
       "createdAt": "2026-10-07T18:03:12.602469+00:00",
       "updatedAt": "2026-11-27T01:53:26.748733+00:00",
       "lastHarvestAttemptAt": "2026-12-12T04:54:45.191742+00:00"
@@ -58893,18 +58925,26 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BZGM3OTBhOTQtOTAyMi00YzVhLTk2NjMtNTUzOGFlNDU5ZTc4XkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BZGM3OTBhOTQtOTAyMi00YzVhLTk2NjMtNTUzOGFlNDU5ZTc4XkEyXkFqcGc@._V1_.jpg",
       "combined": false,
-      "streamLink": "https://cinesrc.st/embed/tv/103310?s=1&e=1",
+      "streamLink": "https://cinesrc.st/embed/tv/127862?s=1&e=1",
       "streams": [
         {
           "name": "Server 1 (VIP Ultra HD)",
-          "url": "https://cinesrc.st/embed/tv/103310?s=1&e=1"
+          "url": "https://cinesrc.st/embed/tv/127862?s=1&e=1"
         },
         {
           "name": "Server 2 (High Speed HD)",
-          "url": "https://vidlink.pro/tv/103310/1/1"
+          "url": "https://vidlink.pro/tv/127862/1/1?primaryColor=0284c7&autoplay=false"
         },
         {
-          "name": "Server 3 (Backup Server)",
+          "name": "Server 3 (VidSrc HD Mirror)",
+          "url": "https://vidsrc.sh/embed/tv?tmdb=127862&season=1&episode=1"
+        },
+        {
+          "name": "Server 4 (Backup Server)",
+          "url": "https://autoembed.me/tv/imdb/tt14820482-1-1"
+        },
+        {
+          "name": "Server 5 (Global Mirror)",
           "url": "https://www.2embed.cc/embedtv/tt14820482&s=1&e=1"
         }
       ],
@@ -59012,7 +59052,7 @@
       "ratingCount": 0,
       "ratingSum": 0,
       "imdb_id": "tt14820482",
-      "tmdb_id": "103310",
+      "tmdb_id": "127862",
       "createdAt": "2026-10-09T23:44:49.008373+00:00",
       "updatedAt": "2026-10-09T23:44:49.008373+00:00",
       "lastHarvestAttemptAt": "2026-12-12T04:54:51.477781+00:00"
@@ -63079,18 +63119,26 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BNWU0ZTMwNzktZmViZS00NzQ0LWI3ZGItNzQ1ZThiN2Y0ZjI5XkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BNWU0ZTMwNzktZmViZS00NzQ0LWI3ZGItNzQ1ZThiN2Y0ZjI5XkEyXkFqcGc@._V1_.jpg",
       "combined": false,
-      "streamLink": "https://cinesrc.st/embed/tv/1232882?s=1&e=1",
+      "streamLink": "https://cinesrc.st/embed/tv/331750?s=1&e=1",
       "streams": [
         {
           "name": "Server 1 (VIP Ultra HD)",
-          "url": "https://cinesrc.st/embed/tv/1232882?s=1&e=1"
+          "url": "https://cinesrc.st/embed/tv/331750?s=1&e=1"
         },
         {
           "name": "Server 2 (High Speed HD)",
-          "url": "https://vidlink.pro/tv/1232882/1/1"
+          "url": "https://vidlink.pro/tv/331750/1/1?primaryColor=0284c7&autoplay=false"
         },
         {
-          "name": "Server 3 (Backup Server)",
+          "name": "Server 3 (VidSrc HD Mirror)",
+          "url": "https://vidsrc.sh/embed/tv?tmdb=331750&season=1&episode=1"
+        },
+        {
+          "name": "Server 4 (Backup Server)",
+          "url": "https://autoembed.me/tv/imdb/tt44914967-1-1"
+        },
+        {
+          "name": "Server 5 (Global Mirror)",
           "url": "https://www.2embed.cc/embedtv/tt44914967&s=1&e=1"
         }
       ],
@@ -63123,19 +63171,19 @@
               "streams": [
                 {
                   "name": "Server 1 (VIP Ultra HD)",
-                  "url": "https://cinesrc.st/embed/tv/1232882?s=1&e=1"
+                  "url": "https://cinesrc.st/embed/tv/331750?s=1&e=1"
                 },
                 {
                   "name": "Server 2 (High Speed HD)",
-                  "url": "https://vidlink.pro/tv/1232882/1/1?primaryColor=0284c7&autoplay=false"
+                  "url": "https://vidlink.pro/tv/331750/1/1?primaryColor=0284c7&autoplay=false"
                 },
                 {
                   "name": "Server 3 (VidSrc HD Mirror)",
-                  "url": "https://vidsrc.sh/embed/tv?tmdb=1232882&season=1&episode=1"
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=331750&season=1&episode=1"
                 },
                 {
                   "name": "Server 4 (Backup Server)",
-                  "url": "https://autoembed.co/tv/imdb/tt44914967-1-1"
+                  "url": "https://autoembed.me/tv/imdb/tt44914967-1-1"
                 },
                 {
                   "name": "Server 5 (Global Mirror)",
@@ -63186,19 +63234,19 @@
               "streams": [
                 {
                   "name": "Server 1 (VIP Ultra HD)",
-                  "url": "https://cinesrc.st/embed/tv/1232882?s=1&e=5"
+                  "url": "https://cinesrc.st/embed/tv/331750?s=1&e=5"
                 },
                 {
                   "name": "Server 2 (High Speed HD)",
-                  "url": "https://vidlink.pro/tv/1232882/1/5?primaryColor=0284c7&autoplay=false"
+                  "url": "https://vidlink.pro/tv/331750/1/5?primaryColor=0284c7&autoplay=false"
                 },
                 {
                   "name": "Server 3 (VidSrc HD Mirror)",
-                  "url": "https://vidsrc.sh/embed/tv?tmdb=1232882&season=1&episode=5"
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=331750&season=1&episode=5"
                 },
                 {
                   "name": "Server 4 (Backup Server)",
-                  "url": "https://autoembed.co/tv/imdb/tt44914967-1-5"
+                  "url": "https://autoembed.me/tv/imdb/tt44914967-1-5"
                 },
                 {
                   "name": "Server 5 (Global Mirror)",
@@ -63249,19 +63297,19 @@
               "streams": [
                 {
                   "name": "Server 1 (VIP Ultra HD)",
-                  "url": "https://cinesrc.st/embed/tv/1232882?s=1&e=9"
+                  "url": "https://cinesrc.st/embed/tv/331750?s=1&e=9"
                 },
                 {
                   "name": "Server 2 (High Speed HD)",
-                  "url": "https://vidlink.pro/tv/1232882/1/9?primaryColor=0284c7&autoplay=false"
+                  "url": "https://vidlink.pro/tv/331750/1/9?primaryColor=0284c7&autoplay=false"
                 },
                 {
                   "name": "Server 3 (VidSrc HD Mirror)",
-                  "url": "https://vidsrc.sh/embed/tv?tmdb=1232882&season=1&episode=9"
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=331750&season=1&episode=9"
                 },
                 {
                   "name": "Server 4 (Backup Server)",
-                  "url": "https://autoembed.co/tv/imdb/tt44914967-1-9"
+                  "url": "https://autoembed.me/tv/imdb/tt44914967-1-9"
                 },
                 {
                   "name": "Server 5 (Global Mirror)",
@@ -63312,19 +63360,19 @@
               "streams": [
                 {
                   "name": "Server 1 (VIP Ultra HD)",
-                  "url": "https://cinesrc.st/embed/tv/1232882?s=1&e=13"
+                  "url": "https://cinesrc.st/embed/tv/331750?s=1&e=13"
                 },
                 {
                   "name": "Server 2 (High Speed HD)",
-                  "url": "https://vidlink.pro/tv/1232882/1/13?primaryColor=0284c7&autoplay=false"
+                  "url": "https://vidlink.pro/tv/331750/1/13?primaryColor=0284c7&autoplay=false"
                 },
                 {
                   "name": "Server 3 (VidSrc HD Mirror)",
-                  "url": "https://vidsrc.sh/embed/tv?tmdb=1232882&season=1&episode=13"
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=331750&season=1&episode=13"
                 },
                 {
                   "name": "Server 4 (Backup Server)",
-                  "url": "https://autoembed.co/tv/imdb/tt44914967-1-13"
+                  "url": "https://autoembed.me/tv/imdb/tt44914967-1-13"
                 },
                 {
                   "name": "Server 5 (Global Mirror)",
@@ -63375,19 +63423,19 @@
               "streams": [
                 {
                   "name": "Server 1 (VIP Ultra HD)",
-                  "url": "https://cinesrc.st/embed/tv/1232882?s=1&e=17"
+                  "url": "https://cinesrc.st/embed/tv/331750?s=1&e=17"
                 },
                 {
                   "name": "Server 2 (High Speed HD)",
-                  "url": "https://vidlink.pro/tv/1232882/1/17?primaryColor=0284c7&autoplay=false"
+                  "url": "https://vidlink.pro/tv/331750/1/17?primaryColor=0284c7&autoplay=false"
                 },
                 {
                   "name": "Server 3 (VidSrc HD Mirror)",
-                  "url": "https://vidsrc.sh/embed/tv?tmdb=1232882&season=1&episode=17"
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=331750&season=1&episode=17"
                 },
                 {
                   "name": "Server 4 (Backup Server)",
-                  "url": "https://autoembed.co/tv/imdb/tt44914967-1-17"
+                  "url": "https://autoembed.me/tv/imdb/tt44914967-1-17"
                 },
                 {
                   "name": "Server 5 (Global Mirror)",
@@ -63438,19 +63486,19 @@
               "streams": [
                 {
                   "name": "Server 1 (VIP Ultra HD)",
-                  "url": "https://cinesrc.st/embed/tv/1232882?s=1&e=21"
+                  "url": "https://cinesrc.st/embed/tv/331750?s=1&e=21"
                 },
                 {
                   "name": "Server 2 (High Speed HD)",
-                  "url": "https://vidlink.pro/tv/1232882/1/21?primaryColor=0284c7&autoplay=false"
+                  "url": "https://vidlink.pro/tv/331750/1/21?primaryColor=0284c7&autoplay=false"
                 },
                 {
                   "name": "Server 3 (VidSrc HD Mirror)",
-                  "url": "https://vidsrc.sh/embed/tv?tmdb=1232882&season=1&episode=21"
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=331750&season=1&episode=21"
                 },
                 {
                   "name": "Server 4 (Backup Server)",
-                  "url": "https://autoembed.co/tv/imdb/tt44914967-1-21"
+                  "url": "https://autoembed.me/tv/imdb/tt44914967-1-21"
                 },
                 {
                   "name": "Server 5 (Global Mirror)",
@@ -63509,7 +63557,7 @@
       "ratingCount": 0,
       "ratingSum": 0,
       "imdb_id": "tt44914967",
-      "tmdb_id": "1232882",
+      "tmdb_id": "331750",
       "createdAt": "2026-10-09T11:03:28.207047+00:00",
       "updatedAt": "2026-12-07T21:01:30.936292+00:00",
       "lastHarvestAttemptAt": "2026-12-10T19:07:02.354039+00:00"
@@ -78169,18 +78217,26 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMTczNjIzNjk5N15BMl5BanBnXkFtZTgwNTAyMDk1NDM@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BMTczNjIzNjk5N15BMl5BanBnXkFtZTgwNTAyMDk1NDM@._V1_.jpg",
       "combined": false,
-      "streamLink": "https://cinesrc.st/embed/tv/407445?s=1&e=1",
+      "streamLink": "https://cinesrc.st/embed/tv/76659?s=1&e=1",
       "streams": [
         {
           "name": "Server 1 (VIP Ultra HD)",
-          "url": "https://cinesrc.st/embed/tv/407445?s=1&e=1"
+          "url": "https://cinesrc.st/embed/tv/76659?s=1&e=1"
         },
         {
           "name": "Server 2 (High Speed HD)",
-          "url": "https://vidlink.pro/tv/407445/1/1"
+          "url": "https://vidlink.pro/tv/76659/1/1?primaryColor=0284c7&autoplay=false"
         },
         {
-          "name": "Server 3 (Backup Server)",
+          "name": "Server 3 (VidSrc HD Mirror)",
+          "url": "https://vidsrc.sh/embed/tv?tmdb=76659&season=1&episode=1"
+        },
+        {
+          "name": "Server 4 (Backup Server)",
+          "url": "https://autoembed.me/tv/imdb/tt6466208-1-1"
+        },
+        {
+          "name": "Server 5 (Global Mirror)",
           "url": "https://www.2embed.cc/embedtv/tt6466208&s=1&e=1"
         }
       ],
@@ -78220,7 +78276,7 @@
       "ratingCount": 0,
       "ratingSum": 0,
       "imdb_id": "tt6466208",
-      "tmdb_id": "407445",
+      "tmdb_id": "76659",
       "createdAt": "2026-10-07T19:38:44.666698+00:00",
       "updatedAt": "2026-11-28T23:55:01.501764+00:00",
       "lastHarvestAttemptAt": "2026-12-13T11:00:49.154693+00:00"
@@ -85673,7 +85729,7 @@
       "year": 2024,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "south_new",
       "industry": "South",
       "poster": "https://m.media-amazon.com/images/M/MV5BMDVkOGEzZDgtYWU4Yi00MDA3LWE4YmQtYjQxNDgwNDYxNGU4XkEyXkFqcGc@._V1_.jpg",
@@ -85708,7 +85764,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Manjummel+Boys+2024+trailer",
       "description": "Manjummel Boys (2024) starring Soubin Shahir, Sreenath Bhasi.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -85728,7 +85784,7 @@
       "year": 2024,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "south_new",
       "industry": "South",
       "poster": "https://m.media-amazon.com/images/M/MV5BNjJjY2IxMDYtN2U0My00MzFiLWJlYzItYmJkMDg1MTg3MjhmXkEyXkFqcGc@._V1_.jpg",
@@ -85763,7 +85819,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Aavesham+2024+trailer",
       "description": "Aavesham (2024) starring Fahadh Faasil, Hipzster.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -86312,23 +86368,31 @@
       "year": 2020,
       "duration": "",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "series",
       "poster": "https://m.media-amazon.com/images/M/MV5BMDZkOGQzMjItNTliOC00NTIxLTg4ODEtNTMxZWY1OTk5ZWM0XkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BMDZkOGQzMjItNTliOC00NTIxLTg4ODEtNTMxZWY1OTk5ZWM0XkEyXkFqcGc@._V1_.jpg",
       "combined": false,
-      "streamLink": "https://cinesrc.st/embed/tv/668097?s=1&e=1",
+      "streamLink": "https://cinesrc.st/embed/tv/100911?s=1&e=1",
       "streams": [
         {
           "name": "Server 1 (VIP Ultra HD)",
-          "url": "https://cinesrc.st/embed/tv/668097?s=1&e=1"
+          "url": "https://cinesrc.st/embed/tv/100911?s=1&e=1"
         },
         {
           "name": "Server 2 (High Speed HD)",
-          "url": "https://vidlink.pro/tv/668097/1/1"
+          "url": "https://vidlink.pro/tv/100911/1/1?primaryColor=0284c7&autoplay=false"
         },
         {
-          "name": "Server 3 (Backup Server)",
+          "name": "Server 3 (VidSrc HD Mirror)",
+          "url": "https://vidsrc.sh/embed/tv?tmdb=100911&season=1&episode=1"
+        },
+        {
+          "name": "Server 4 (Backup Server)",
+          "url": "https://autoembed.me/tv/imdb/tt11912196-1-1"
+        },
+        {
+          "name": "Server 5 (Global Mirror)",
           "url": "https://www.2embed.cc/embedtv/tt11912196&s=1&e=1"
         }
       ],
@@ -86360,7 +86424,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Asur:+Welcome+to+Your+Dark+Side+2020+trailer",
       "description": "Asur: Welcome to Your Dark Side (2020) starring Arshad Warsi, Barun Sobti.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -86368,7 +86432,7 @@
       "ratingCount": 0,
       "ratingSum": 0,
       "imdb_id": "tt11912196",
-      "tmdb_id": "668097",
+      "tmdb_id": "100911",
       "createdAt": "2026-10-07T18:08:02.352776+00:00",
       "updatedAt": "2026-12-10T07:47:54.628923+00:00",
       "lastHarvestAttemptAt": "2026-12-10T19:07:07.406072+00:00"
@@ -86381,7 +86445,7 @@
       "year": 2023,
       "duration": "",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "series",
       "poster": "https://m.media-amazon.com/images/M/MV5BNDY2OWMxNzgtZGQ4Ny00ODI3LTk3MTAtYjM4N2U4ZGI3ZGY1XkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BNDY2OWMxNzgtZGQ4Ny00ODI3LTk3MTAtYjM4N2U4ZGI3ZGY1XkEyXkFqcGc@._V1_.jpg",
@@ -86826,7 +86890,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Farzi+2023+trailer",
       "description": "Farzi (2023) starring Shahid Kapoor, Vijay Sethupathi.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -87902,7 +87966,7 @@
       "year": 2019,
       "duration": "",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "series",
       "poster": "https://m.media-amazon.com/images/M/MV5BZjM3YTczOWQtNjkzNi00ZTRlLThkZWEtZjgwZGVmODhkMDU3XkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BZjM3YTczOWQtNjkzNi00ZTRlLThkZWEtZjgwZGVmODhkMDU3XkEyXkFqcGc@._V1_.jpg",
@@ -88773,7 +88837,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=The+Family+Man+2019+trailer",
       "description": "The Family Man (2019) starring Manoj Bajpayee, Samantha Ruth Prabhu.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -89015,7 +89079,7 @@
       "year": 2018,
       "duration": "",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "series",
       "poster": "https://m.media-amazon.com/images/M/MV5BZTFjMzMxZTUtYTMyNy00OWNhLTk4ODQtNGI1NjI1NjJhMzc3XkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BZTFjMzMxZTUtYTMyNy00OWNhLTk4ODQtNGI1NjI1NjJhMzc3XkEyXkFqcGc@._V1_.jpg",
@@ -90123,7 +90187,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Mirzapur+2018+trailer",
       "description": "Mirzapur (2018) starring Ali Fazal, Rasika Dugal.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -90143,7 +90207,7 @@
       "year": 2016,
       "duration": "",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "series",
       "poster": "https://m.media-amazon.com/images/M/MV5BZDIxNGVkNjgtMThhMC00YTgzLTgyYmEtODk3ZWUzY2VhZTc5XkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BZDIxNGVkNjgtMThhMC00YTgzLTgyYmEtODk3ZWUzY2VhZTc5XkEyXkFqcGc@._V1_.jpg",
@@ -90191,7 +90255,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=The+Kapil+Sharma+Show+2016+trailer",
       "description": "The Kapil Sharma Show (2016) starring Kapil Sharma, Kiku Sharda.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -92185,7 +92249,7 @@
       "year": 2021,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "south_new",
       "industry": "South",
       "poster": "https://m.media-amazon.com/images/M/MV5BOWE4YWEyNjYtMWFiNC00M2IzLWE3ZGMtMjQ0ZGEyOWI1YjAzXkEyXkFqcGc@._V1_.jpg",
@@ -92220,7 +92284,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Pushpa:+The+Rise+-+Part+1+2021+trailer",
       "description": "Pushpa: The Rise - Part 1 (2021) starring Allu Arjun, Fahadh Faasil.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -92240,7 +92304,7 @@
       "year": 2024,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "south_new",
       "industry": "South",
       "poster": "https://m.media-amazon.com/images/M/MV5BNDM3N2UzM2UtMjEwMC00NGUzLThmMmQtNGMyM2VmMDA0ZWEwXkEyXkFqcGc@._V1_.jpg",
@@ -92275,7 +92339,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Pushpa:+The+Rule+-+Part+2+2024+trailer",
       "description": "Pushpa: The Rule - Part 2 (2024) starring Allu Arjun, Rashmika Mandanna.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -92295,7 +92359,7 @@
       "year": 2024,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "south_new",
       "industry": "South",
       "poster": "https://m.media-amazon.com/images/M/MV5BYmI5NTljYWItMDhjMC00NDQwLWFhMjQtNWNjNDYzYzkwNGQ0XkEyXkFqcGc@._V1_.jpg",
@@ -92339,7 +92403,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Devara+Part+1+2024+trailer",
       "description": "Devara Part 1 (2024) starring N.T. Rama Rao Jr., Saif Ali Khan.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -92964,7 +93028,7 @@
       "year": 2016,
       "duration": "0h 45m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BNjFjOGU5NTUtZTYwNy00NDhmLTk2NjgtOTc2MTUwMTgzNTY3XkEyXkFqcGc@._V1_.jpg",
@@ -93000,7 +93064,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Animal+Kingdom+2016+trailer",
       "description": "Animal Kingdom (2016) starring Shawn Hatosy, Ben Robson.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -93020,7 +93084,7 @@
       "year": 2024,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "4K",
       "category": "south_new",
       "industry": "South",
       "poster": "https://m.media-amazon.com/images/M/MV5BMTM3ZGUwYTEtZTI5NS00ZmMyLTk2YmQtMWU4YjlhZTI3NjRjXkEyXkFqcGc@._V1_.jpg",
@@ -93068,7 +93132,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Kalki+2898+AD+2024+trailer",
       "description": "Kalki 2898 AD (2024) starring Prabhas, Amitabh Bachchan.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -93329,7 +93393,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BYWExY2JhYWItM2NlZS00ZjBkLWFkOTEtN2NiMTc5YjU0NzI3XkEyXkFqcGc@._V1_.jpg",
@@ -93365,7 +93429,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Pooja+Meri+Jaan+2026+trailer",
       "description": "Pooja Meri Jaan (2026) starring Huma Qureshi, Mrunal Thakur.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -93385,7 +93449,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BZDQ1MDhmZWQtNjdhOS00MGE0LTkxMTItN2Q4NjIyYzUzZmRlXkEyXkFqcGc@._V1_.jpg",
@@ -93421,7 +93485,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=The+End+of+Oak+Street+2026+trailer",
       "description": "The End of Oak Street (2026) starring Anne Hathaway, Ewan McGregor.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -93786,7 +93850,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Red+Queen+2024+trailer",
       "description": "Red Queen (2024) starring Victoria Luengo, Hovik Keuchkerian.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -93855,7 +93919,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Prefiero+la+Muerte+2026+trailer",
       "description": "Prefiero la Muerte (2026) starring Diego Bernal, Fernanda Castillo.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -93968,7 +94032,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Lanterns+2026+trailer",
       "description": "Lanterns (2026) starring Kyle Chandler, Aaron Pierre.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -94047,7 +94111,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Prem+Keetanu+2026+trailer",
       "description": "Prem Keetanu (2026) starring Veer Pahariya, Aafiya Syed.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -94126,7 +94190,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Drishyam:+The+Conclusion+2026+trailer",
       "description": "Drishyam: The Conclusion (2026) starring Shriya Saran, Ishita Dutta.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -94148,7 +94212,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "poster": "https://m.media-amazon.com/images/M/MV5BMTY4YjM1OGItMDlmMi00OTU1LWEzM2MtZGMyZTQ1NzhiM2VhXkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BMTY4YjM1OGItMDlmMi00OTU1LWEzM2MtZGMyZTQ1NzhiM2VhXkEyXkFqcGc@._V1_.jpg",
       "streamLink": "https://vidlink.pro/movie/tt32393988?primaryColor=0284c7&autoplay=false",
@@ -94191,7 +94255,7 @@
       "description": "Insidious: Out of the Further (2026) starring Amelia Eve, Island Austin.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 0,
@@ -94254,7 +94318,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Spider-Man:+Brand+New+Day+2026+trailer",
       "description": "Spider-Man: Brand New Day (2026) starring Tom Holland, Zendaya.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -94276,7 +94340,7 @@
       "year": 2023,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "poster": "https://m.media-amazon.com/images/M/MV5BMGExNGI1NDktOWI2Mi00NDM3LWIxMmQtNTQxYTgzMzI0MTA1XkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BMGExNGI1NDktOWI2Mi00NDM3LWIxMmQtNTQxYTgzMzI0MTA1XkEyXkFqcGc@._V1_.jpg",
       "streamLink": "https://vidlink.pro/movie/tt15354916?primaryColor=0284c7&autoplay=false",
@@ -94309,7 +94373,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Jawan+2023+trailer",
       "description": "Jawan (2023) starring Shah Rukh Khan, Nayanthara.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -94364,7 +94428,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Shaitaan+2024+trailer",
       "description": "Shaitaan (2024) starring Ajay Devgn, Madhavan.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -94419,7 +94483,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Vedaa+2024+trailer",
       "description": "Vedaa (2024) starring John Abraham, Sharvari.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -94532,7 +94596,7 @@
       "year": 2024,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "poster": "https://m.media-amazon.com/images/M/MV5BMTA1NmUxYzItZmVmNy00YmQxLTk4Y2UtZjVkMWUwMWQ5N2IxXkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BMTA1NmUxYzItZmVmNy00YmQxLTk4Y2UtZjVkMWUwMWQ5N2IxXkEyXkFqcGc@._V1_.jpg",
       "streamLink": "https://vidlink.pro/movie/tt27510174?primaryColor=0284c7&autoplay=false",
@@ -94566,7 +94630,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Stree+2+2024+trailer",
       "description": "Stree 2 (2024) starring Rajkummar Rao, Shraddha Kapoor.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -94621,7 +94685,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Khel+Khel+Mein+2024+trailer",
       "description": "Khel Khel Mein (2024) starring Akshay Kumar, Taapsee Pannu.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -94711,7 +94775,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Oppenheimer+2023+trailer",
       "description": "Oppenheimer (2023) starring Cillian Murphy, Emily Blunt.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -94779,7 +94843,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Dune:+Part+Two+2024+trailer",
       "description": "Dune: Part Two (2024) starring Timothée Chalamet, Zendaya.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -94835,7 +94899,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Interstellar+2014+trailer",
       "description": "Interstellar (2014) starring Matthew McConaughey, Anne Hathaway.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -96152,8 +96216,8 @@
       "trailerLink": "",
       "description": "Sugam joins the RPF and investigates a Tatkal scam. Hamza and Mama turn booking software into a business, facing rivalry and betrayal. Sugam arrests the agents and tracks Hamza, ending the scam before his escape to Dubai.",
       "featured": true,
-      "trending": true,
-      "heroSlide": true,
+      "trending": false,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 0,
@@ -96446,7 +96510,7 @@
       "trailerLink": "",
       "description": "Nimmi, a clever young woman, transforms her father's death into an unusual business running virtual funerals for NRIs. With her ragtag crew, she orchestrates chaotic send-offs until NRI Mickey arrives, sparking hilarious chaos and romance.",
       "featured": true,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -96510,7 +96574,7 @@
       "trailerLink": "",
       "description": "A celebrated Olympian shooter travels to America looking for a donor to help his sick child — but unexpected romance complicates his search.",
       "featured": true,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -97140,7 +97204,7 @@
       "trailerLink": "",
       "description": "Maia Marten, a brilliant London lawyer, has her life shattered by a single call on her morning run: her son has been taken. To get him back, she must keep running, obey every ruthless command, and trust no one-each second a test of how far a mother will go to save her child.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -97204,7 +97268,7 @@
       "trailerLink": "",
       "description": "Rebel Devadas joins forces with Chandra in a dangerous world where passion and peril collide. Their turbulent alliance demands bloodshed and tests loyalties as survival becomes the ultimate stake in their fight.",
       "featured": true,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -97426,7 +97490,7 @@
       "trailerLink": "",
       "description": "Haunted by a childhood romance and recollections of love lost during the 1947 Partition of India, 95-year-old Ishar Singh Grewal shares his story with his grandson Nirvair, the past unfolding through memories of migration, longing, and a romance that endures across generations.",
       "featured": true,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -97569,8 +97633,8 @@
       "trailerLink": "",
       "description": "Revolves around an uninhibited young man and his journey with finding love, pain, and confronting his past.",
       "featured": false,
-      "trending": true,
-      "heroSlide": true,
+      "trending": false,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 0,

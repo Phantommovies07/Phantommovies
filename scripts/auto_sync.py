@@ -118,7 +118,7 @@ class IMDbSearchEngine:
                 return None
             try:
                 i_year = int(year)
-                if i_year > 2026:
+                if i_year > datetime.now(timezone.utc).year:
                     return None
             except (ValueError, TypeError):
                 return None
@@ -501,6 +501,17 @@ def load_content(path: str = CONTENT_FILE) -> Dict:
 
 def save_content(data: Dict, path: str = CONTENT_FILE) -> bool:
     try:
+        # Refresh & rotate heroSlide/trending highlights before persisting content.json and shards
+        try:
+            try:
+                from scripts.build_shards import build_catalog_shards, refresh_catalog_highlights
+            except ImportError:
+                from build_shards import build_catalog_shards, refresh_catalog_highlights
+            refresh_catalog_highlights(data)
+        except Exception as re_err:
+            build_catalog_shards = None
+            print(f"[Warning] Failed to refresh catalog highlights: {re_err}")
+
         if os.path.exists(path):
             backup_path = path + ".bak"
             with open(path, "r", encoding="utf-8") as src, open(backup_path, "w", encoding="utf-8") as dst:
@@ -511,14 +522,11 @@ def save_content(data: Dict, path: str = CONTENT_FILE) -> bool:
             json.dump(data, f, indent=2, ensure_ascii=False)
 
         # Automatically rebuild catalog shards (data/index.json and data/items/*.json)
-        try:
+        if build_catalog_shards:
             try:
-                from scripts.build_shards import build_catalog_shards
-            except ImportError:
-                from build_shards import build_catalog_shards
-            build_catalog_shards(data, os.path.dirname(path))
-        except Exception as se:
-            print(f"[Warning] Failed to build catalog shards: {se}")
+                build_catalog_shards(data, os.path.dirname(path), refresh_highlights=False)
+            except Exception as se:
+                print(f"[Warning] Failed to build catalog shards: {se}")
 
         return True
     except Exception as e:
@@ -1072,7 +1080,13 @@ def format_phantom_movie(m: Dict, category: str = "", industry: str = "") -> Dic
     trailer = m.get("trailer") or f"https://www.youtube.com/results?search_query={m.get('title','').replace(' ','+')}+trailer"
 
     norm_title = normalize_key(m.get("title", ""))
-    is_trending = norm_title in TRENDING_TITLES or m.get("trending", False)
+    cur_year = datetime.now(timezone.utc).year
+    try:
+        item_year = int(m.get("year") or 0)
+    except (TypeError, ValueError):
+        item_year = 0
+    is_recent_release = item_year >= (cur_year - 1) and float(m.get("rating") or 7.5) >= 6.5
+    is_trending = norm_title in TRENDING_TITLES or bool(m.get("trending", False)) or is_recent_release
 
     downloads = m.get("downloads")
     if not downloads:
@@ -1200,7 +1214,13 @@ def format_phantom_series(meta: Dict, seasons_dict: Dict[int, Dict] = None, cate
         })
 
     norm_title = normalize_key(meta.get("title", ""))
-    is_trending = norm_title in TRENDING_TITLES or meta.get("trending", False)
+    cur_year = datetime.now(timezone.utc).year
+    try:
+        item_year = int(meta.get("year") or 0)
+    except (TypeError, ValueError):
+        item_year = 0
+    is_recent_release = item_year >= (cur_year - 1) and float(meta.get("rating") or 7.8) >= 6.5
+    is_trending = norm_title in TRENDING_TITLES or bool(meta.get("trending", False)) or is_recent_release
     top_streams = generate_tv_stream_servers(imdb_id, tmdb_id, 1, 1)
 
     return {
@@ -1734,9 +1754,21 @@ def run_auto_sync(category: str = "all", target_new_count: int = 10, tmdb_key: s
             time.sleep(0.05)
 
     # ─────────────────────────────────────────────────────────────
-    # STEP 4: Save & Commit Catalog
+    # STEP 4: Refresh Highlights (Hero Slider & Trending) & Save Catalog
     # ─────────────────────────────────────────────────────────────
-    if newly_added or updated_series_count > 0:
+    highlights_changed = False
+    try:
+        try:
+            from scripts.build_shards import refresh_catalog_highlights
+        except ImportError:
+            from build_shards import refresh_catalog_highlights
+        highlights_changed = refresh_catalog_highlights(content_data)
+        if highlights_changed:
+            print("\n🔄 Refreshed & rotated heroSlide and trending highlights for fresh releases.")
+    except Exception as he:
+        print(f"\n⚠️ Highlight refresh warning: {he}")
+
+    if newly_added or updated_series_count > 0 or highlights_changed:
         content_data["movies"] = catalog
         total_movies = sum(1 for m in catalog if m.get("type") != "series")
         total_series = sum(1 for m in catalog if m.get("type") == "series")
@@ -1750,7 +1782,7 @@ def run_auto_sync(category: str = "all", target_new_count: int = 10, tmdb_key: s
         else:
             print("\n❌ Failed to save content.json.")
     else:
-        print("\nℹ️ Catalog is completely up to date with selected categories. No new items needed.")
+        print("\nℹ️ Catalog and highlights are completely up to date. No changes needed.")
 
     return {
         "success": True,

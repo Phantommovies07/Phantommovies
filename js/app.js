@@ -48,8 +48,8 @@ let heroSlideTimer = null;
 async function getContentData() {
     if (window.PHANTOM_CONTENT_CACHE) return window.PHANTOM_CONTENT_CACHE;
     try {
-        const cached = sessionStorage.getItem('phantom_content_cache_v6');
-        const cacheTime = sessionStorage.getItem('phantom_content_time_v6');
+        const cached = sessionStorage.getItem('phantom_content_cache_v7');
+        const cacheTime = sessionStorage.getItem('phantom_content_time_v7');
         if (cached && cacheTime && (Date.now() - Number(cacheTime) < 15 * 60 * 1000)) {
             const parsed = JSON.parse(cached);
             window.PHANTOM_CONTENT_CACHE = parsed;
@@ -68,8 +68,8 @@ async function getContentData() {
             const data = await response.json();
             window.PHANTOM_CONTENT_CACHE = data;
             try {
-                sessionStorage.setItem('phantom_content_cache_v6', JSON.stringify(data));
-                sessionStorage.setItem('phantom_content_time_v6', String(Date.now()));
+                sessionStorage.setItem('phantom_content_cache_v7', JSON.stringify(data));
+                sessionStorage.setItem('phantom_content_time_v7', String(Date.now()));
             } catch (_) {}
             return data;
         }
@@ -84,8 +84,8 @@ async function getContentData() {
         const data = await response.json();
         window.PHANTOM_CONTENT_CACHE = data;
         try {
-            sessionStorage.setItem('phantom_content_cache_v6', JSON.stringify(data));
-            sessionStorage.setItem('phantom_content_time_v6', String(Date.now()));
+            sessionStorage.setItem('phantom_content_cache_v7', JSON.stringify(data));
+            sessionStorage.setItem('phantom_content_time_v7', String(Date.now()));
         } catch (_) {}
         return data;
     } catch (err) {
@@ -265,12 +265,13 @@ function updateHeroRealtimeStats() {
     const rawTotal = allMovies.length;
     const movieCount = allMovies.filter(m => m.type !== 'series').length;
     const seriesCount = allMovies.filter(m => m.type === 'series').length;
-    const fourKCount = allMovies.filter(m => 
-        (m.badge && /4k/i.test(m.badge)) || 
-        (m.title && /4k|2160p/i.test(m.title)) || 
+    const fourKCount = allMovies.filter(m =>
+        Boolean(m.has4K) ||
+        (m.badge && /4k/i.test(m.badge)) ||
+        (m.title && /4k|2160p/i.test(m.title)) ||
         (Array.isArray(m.downloads) && m.downloads.some(d => /4k|2160p/i.test(d.quality || '')))
     ).length;
-    const torrentCount = allMovies.filter(m => Boolean(m.torrent && m.torrent.magnet)).length;
+    const torrentCount = allMovies.filter(m => Boolean(m.hasTorrent || (m.torrent && m.torrent.magnet))).length;
 
     // Display counts reflecting the full Telegram + Cloud library scale
     const displayTotal = baseOffset + rawTotal;
@@ -298,9 +299,9 @@ function afterMoviesLoaded() {
         // Home-specific hero and spotlight widgets
         if (pageType === 'home') {
             updateHeroRealtimeStats();
-            const feat = allMovies.find(m => m.featured) || allMovies[0];
-            if (feat) setFeatured(feat);
             renderHeroSlider();
+            const feat = (heroSlidesList && heroSlidesList[0]) || allMovies.find(m => m.featured) || allMovies[0];
+            if (feat) setFeatured(feat);
             renderContinueWatching();
             renderWatchlist();
             renderTrending();
@@ -382,71 +383,202 @@ function setFeatured(m) {
 
 
 // ─── TRENDING & FRESH HERO SLIDES HELPERS ───
-function getTrendingMovies(limit = 10, preferredType = null) {
-    let pool = allMovies;
-    if (preferredType === 'movie') {
-        pool = allMovies.filter(m => m.type !== 'series');
-    } else if (preferredType === 'series') {
-        pool = allMovies.filter(m => m.type === 'series');
+function _hasPlayableMedia(m) {
+    return Boolean(
+        m && (
+            m.hasStreams ||
+            m.hasDownloads ||
+            m.streamLink ||
+            (Array.isArray(m.streams) && m.streams.length) ||
+            (Array.isArray(m.downloads) && m.downloads.length)
+        )
+    );
+}
+
+function _hasDownloadMedia(m) {
+    return Boolean(m && (m.hasDownloads || (Array.isArray(m.downloads) && m.downloads.length)));
+}
+
+function _getSyncTimestampMs(m) {
+    const raw = m && (m.updatedAt || m.createdAt);
+    if (!raw) return 0;
+    const ms = Date.parse(raw);
+    return Number.isFinite(ms) ? ms : 0;
+}
+
+function _getSyncFreshnessBonus(m, nowMs) {
+    const ts = _getSyncTimestampMs(m);
+    if (!ts) return 0;
+    const ageDays = Math.max(0, (nowMs - ts) / 86400000);
+    if (ageDays <= 3) return 320000;
+    if (ageDays <= 7) return 240000;
+    if (ageDays <= 14) return 160000;
+    if (ageDays <= 30) return 90000;
+    if (ageDays <= 60) return 35000;
+    return 0;
+}
+
+function _getRecencyScore(year, currentYear) {
+    const y = parseInt(year) || 0;
+    if (y <= 0 || y > currentYear) return -250000;
+    if (y === currentYear) return 420000;
+    if (y === currentYear - 1) return 320000;
+    if (y === currentYear - 2) return 180000;
+    if (y >= currentYear - 3) return 60000;
+    return 0;
+}
+
+function _getTimeSlotJitter(id, slotHours = 6) {
+    const slot = Math.floor(Date.now() / (slotHours * 3600000));
+    const s = `${slot}:${String(id || '')}`;
+    let hash = 2166136261;
+    for (let i = 0; i < s.length; i++) {
+        hash ^= s.charCodeAt(i);
+        hash = Math.imul(hash, 16777619);
+    }
+    return ((hash >>> 0) % 55000);
+}
+
+function _interleaveBalanced(moviesSorted, seriesSorted, limit, minSeries) {
+    const selected = [];
+    const seen = new Set();
+
+    let targetSeries = Math.min(seriesSorted.length, Math.max(minSeries, Math.floor(limit / 3)));
+    let targetMovies = Math.min(moviesSorted.length, limit - targetSeries);
+    if (targetMovies + targetSeries < limit) {
+        if (moviesSorted.length > targetMovies) targetMovies = Math.min(moviesSorted.length, limit - targetSeries);
+        else if (seriesSorted.length > targetSeries) targetSeries = Math.min(seriesSorted.length, limit - targetMovies);
     }
 
-    const scored = pool.map(m => {
-        const y = parseInt(m.year) || 0;
-        // Heavy recency boost for active 2024-2025 releases; penalize unreleased titles >= 2026
-        let recencyScore = 0;
-        if (y >= 2026) recencyScore = -200000;
-        else if (y === 2025) recencyScore = 380000;
-        else if (y === 2024) recencyScore = 320000;
-        else if (y === 2023) recencyScore = 140000;
-        else if (y >= 2020) recencyScore = 50000;
-        else recencyScore = 0;
+    const pickedM = moviesSorted.slice(0, targetMovies);
+    const pickedS = seriesSorted.slice(0, targetSeries);
+    let mi = 0;
+    let si = 0;
 
-        const trendBonus = (m.trending || String(m.badge || '').toUpperCase() === 'TRENDING') ? 350000 : 0;
-        const badgeBonus = ['HOT', 'NEW', '4K'].includes(String(m.badge || '').toUpperCase()) ? 150000 : 0;
-        
-        // Boost verified watchable titles (has stream or downloads)
-        const hasMediaBonus = (m.streamLink || (Array.isArray(m.streams) && m.streams.length) || (Array.isArray(m.downloads) && m.downloads.length)) ? 150000 : 0;
-        
-        // Movie priority bonus so trending prominently displays blockbuster movies
-        const movieBonus = (m.type !== 'series') ? 120000 : 0;
-        
-        const ratingScore = (parseFloat(m.rating) || 7.0) * 8000;
-        const viewsScore = Math.min(parseInt(m.views) || 0, 120000);
+    while (selected.length < limit && (mi < pickedM.length || si < pickedS.length)) {
+        for (let k = 0; k < 2; k++) {
+            if (mi < pickedM.length && selected.length < limit) {
+                const item = pickedM[mi++];
+                const id = String(item.id);
+                if (!seen.has(id)) {
+                    seen.add(id);
+                    selected.push(item);
+                }
+            }
+        }
+        if (si < pickedS.length && selected.length < limit) {
+            const item = pickedS[si++];
+            const id = String(item.id);
+            if (!seen.has(id)) {
+                seen.add(id);
+                selected.push(item);
+            }
+        }
+    }
+
+    if (selected.length < limit) {
+        const rest = [...moviesSorted, ...seriesSorted];
+        for (const item of rest) {
+            if (selected.length >= limit) break;
+            const id = String(item.id);
+            if (!seen.has(id)) {
+                seen.add(id);
+                selected.push(item);
+            }
+        }
+    }
+    return selected;
+}
+
+function getTrendingMovies(limit = 10, preferredType = null) {
+    const nowMs = Date.now();
+    const currentYear = new Date(nowMs).getFullYear();
+
+    let pool = allMovies.filter(m => m && m.active !== false && m.status !== 'draft');
+    if (preferredType === 'movie') {
+        pool = pool.filter(m => m.type !== 'series');
+    } else if (preferredType === 'series') {
+        pool = pool.filter(m => m.type === 'series');
+    }
+
+    const qualityPool = pool.filter(m => {
+        const y = parseInt(m.year) || 0;
+        const r = parseFloat(m.rating);
+        const goodRating = !Number.isFinite(r) || r === 0 ? false : r >= 5.5;
+        return y > 0 && y <= currentYear && goodRating && _hasPlayableMedia(m);
+    });
+    const activePool = qualityPool.length >= limit ? qualityPool : pool;
+
+    const scored = activePool.map(m => {
+        const recencyScore = _getRecencyScore(m.year, currentYear);
+        const freshnessScore = _getSyncFreshnessBonus(m, nowMs);
+        const badgeUpper = String(m.badge || '').toUpperCase();
+        const trendBonus = (m.trending || badgeUpper === 'TRENDING') ? 220000 : 0;
+        const badgeBonus = ['HOT', 'NEW', '4K'].includes(badgeUpper) ? 100000 : 0;
+        const hasMediaBonus = _hasPlayableMedia(m) ? 140000 : 0;
+        const hasDlBonus = _hasDownloadMedia(m) ? 45000 : 0;
+        const rVal = parseFloat(m.rating);
+        const ratingScore = ((Number.isFinite(rVal) && rVal > 0) ? rVal : 5.5) * 12000;
+        const viewsScore = Math.min(parseInt(m.views) || 0, 120000) * 0.75;
+        const rotationScore = _getTimeSlotJitter(m.id, 12);
 
         return {
             movie: m,
-            score: recencyScore + trendBonus + badgeBonus + hasMediaBonus + movieBonus + ratingScore + viewsScore
+            score: recencyScore + freshnessScore + trendBonus + badgeBonus + hasMediaBonus + hasDlBonus + ratingScore + viewsScore + rotationScore
         };
     });
 
     scored.sort((a, b) => b.score - a.score);
-    return scored.slice(0, limit).map(x => x.movie);
+
+    if (preferredType !== null) {
+        return scored.slice(0, limit).map(x => x.movie);
+    }
+
+    const moviesSorted = scored.filter(x => x.movie.type !== 'series').map(x => x.movie);
+    const seriesSorted = scored.filter(x => x.movie.type === 'series').map(x => x.movie);
+    return _interleaveBalanced(moviesSorted, seriesSorted, limit, Math.max(2, Math.floor(limit * 0.3)));
 }
 
 function getFreshHeroSlides(limit = 7) {
-    // Only select verified releases from 2024-2026 with high-quality landscape banners
+    const nowMs = Date.now();
+    const currentYear = new Date(nowMs).getFullYear();
+
     const candidates = allMovies.filter(m => {
-        const hasBanner = m.banner && m.banner.trim().length > 10;
+        if (!m || m.active === false || m.status === 'draft') return false;
+        const hasVisual = Boolean((m.banner && m.banner.trim().length > 10) || (m.poster && m.poster.trim().length > 10));
         const y = parseInt(m.year) || 0;
-        const hasMedia = Boolean(m.streamLink || (Array.isArray(m.streams) && m.streams.length) || (Array.isArray(m.downloads) && m.downloads.length));
-        return hasBanner && y >= 2024 && hasMedia;
+        const rVal = parseFloat(m.rating);
+        const goodRating = Number.isFinite(rVal) && rVal >= 6.0;
+        return hasVisual && y >= (currentYear - 2) && y <= currentYear && goodRating && _hasPlayableMedia(m);
     });
 
-    const pool = candidates.length >= limit ? candidates : allMovies.filter(m => m.banner);
-    
-    return [...pool].sort((a, b) => {
-        const aY = parseInt(a.year) || 0;
-        const bY = parseInt(b.year) || 0;
-        const aYearScore = aY === 2025 ? 400000 : (aY === 2024 ? 300000 : (aY >= 2026 ? 150000 : 0));
-        const bYearScore = bY === 2025 ? 400000 : (bY === 2024 ? 300000 : (bY >= 2026 ? 150000 : 0));
-        const aTrend = (a.trending || a.badge === 'TRENDING') ? 300000 : 0;
-        const bTrend = (b.trending || b.badge === 'TRENDING') ? 300000 : 0;
-        const aMovie = a.type !== 'series' ? 100000 : 0;
-        const bMovie = b.type !== 'series' ? 100000 : 0;
-        const aScore = aYearScore + aTrend + aMovie + (Number(a.views) || 0) + (Number(a.rating) || 0) * 1000;
-        const bScore = bYearScore + bTrend + bMovie + (Number(b.views) || 0) + (Number(b.rating) || 0) * 1000;
-        return bScore - aScore;
-    }).slice(0, limit);
+    const pool = candidates.length >= limit
+        ? candidates
+        : allMovies.filter(m => m && m.active !== false && ((m.banner && m.banner.trim().length > 10) || (m.poster && m.poster.trim().length > 10)));
+
+    const scored = pool.map(m => {
+        const recencyScore = _getRecencyScore(m.year, currentYear);
+        const freshnessScore = _getSyncFreshnessBonus(m, nowMs);
+        const hasLandscapeBanner = Boolean(m.banner && m.banner.trim().length > 10 && m.banner !== m.poster);
+        const bannerBonus = hasLandscapeBanner ? 160000 : 0;
+        const heroBonus = m.heroSlide ? 120000 : 0;
+        const trendBonus = (m.trending || String(m.badge || '').toUpperCase() === 'TRENDING') ? 100000 : 0;
+        const hasDlBonus = _hasDownloadMedia(m) ? 50000 : 0;
+        const rVal = parseFloat(m.rating);
+        const ratingScore = ((Number.isFinite(rVal) && rVal > 0) ? rVal : 5.5) * 14000;
+        const viewsScore = Math.min(parseInt(m.views) || 0, 120000) * 0.5;
+        const rotationScore = _getTimeSlotJitter(m.id, 6);
+
+        return {
+            movie: m,
+            score: recencyScore + freshnessScore + bannerBonus + heroBonus + trendBonus + hasDlBonus + ratingScore + viewsScore + rotationScore
+        };
+    });
+
+    scored.sort((a, b) => b.score - a.score);
+    const moviesSorted = scored.filter(x => x.movie.type !== 'series').map(x => x.movie);
+    const seriesSorted = scored.filter(x => x.movie.type === 'series').map(x => x.movie);
+    return _interleaveBalanced(moviesSorted, seriesSorted, limit, Math.min(3, Math.max(2, Math.floor(limit / 3))));
 }
 
 let heroSlidesList = [];
@@ -519,7 +651,7 @@ function updateHeroSpotlight(index) {
 
         const torrentEl = document.getElementById('heroTorrentBadge');
         if (torrentEl) {
-            torrentEl.style.display = (m.torrent && m.torrent.magnet) ? 'inline-flex' : 'none';
+            torrentEl.style.display = (m.hasTorrent || (m.torrent && m.torrent.magnet)) ? 'inline-flex' : 'none';
         }
 
         const viewsPill = document.getElementById('heroViewsPill');
@@ -763,7 +895,7 @@ function applyFiltersAndSort() {
     } else if (currentCategoryFilter === 'sonyliv') {
         result = result.filter(m => (m.tags && m.tags.includes('sonyliv')) || (m.description || '').toLowerCase().includes('sonyliv') || (m.category || '').toLowerCase().includes('sonyliv'));
     } else if (currentCategoryFilter === 'torrent') {
-        result = result.filter(m => Boolean(m.torrent && m.torrent.magnet));
+        result = result.filter(m => Boolean(m.hasTorrent || (m.torrent && m.torrent.magnet)));
     } else if (currentCategoryFilter === 'trending') {
         result = getTrendingMovies(100);
     }
@@ -940,8 +1072,8 @@ function movieCard(m, forceTrendingBadge = false, rankNumber = null) {
         : '';
     
     const isDual = (m.title && /dual|hindi/i.test(m.title)) || (m.tags && /dual|hindi/i.test(m.tags.join(' '))) || (m.industry === 'Bollywood' || m.industry === 'South');
-    const is4K = (m.badge && /4k/i.test(m.badge)) || (m.title && /4k|2160p/i.test(m.title)) || (Array.isArray(m.downloads) && m.downloads.some(d => /4k|2160p/i.test(d.quality || '')));
-    const hasTorrent = Boolean(m.torrent && m.torrent.magnet);
+    const is4K = Boolean(m.has4K) || (m.badge && /4k/i.test(m.badge)) || (m.title && /4k|2160p/i.test(m.title)) || (Array.isArray(m.downloads) && m.downloads.some(d => /4k|2160p/i.test(d.quality || '')));
+    const hasTorrent = Boolean(m.hasTorrent || (m.torrent && m.torrent.magnet));
     const isBluRay = (m.badge && /bluray|bdrip/i.test(m.badge)) || (m.title && /bluray|bdrip/i.test(m.title));
     const ratingTag = m.rating ? `<div class="card-pill-rating">⭐ ${m.rating}</div>` : '';
 
@@ -1601,7 +1733,7 @@ document.addEventListener('DOMContentLoaded', initSearchModalListeners);
 function renderDedicatedTrendingPage() {
     const grid = document.getElementById('trendingGridPage') || document.getElementById('movieGrid');
     if (!grid) return;
-    const trendingList = getTrendingMovies(24);
+    const trendingList = getTrendingMovies(20);
     if (!trendingList.length) {
         grid.innerHTML = '<div class="empty-state">No trending items available right now.</div>';
         return;

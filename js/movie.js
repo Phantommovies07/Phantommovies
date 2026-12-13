@@ -69,23 +69,50 @@ function initLiveWatcherTicker(movieId, baseViews) {
 
 // ─── PHANTOM ALWAYS-ACTIVE ANTI-HIJACK & POPUP SHIELD ───
 let isUserNavigatingPhantom = false;
+let lastMovieSafeIntentAt = 0;
+
 window.addEventListener('click', (e) => {
-    const navEl = e.target.closest('a, button, input, .nav-item, .search-box, .category-pill, .download-card, .btn-primary, .back-link');
-    if (navEl && !navEl.closest('.player-box')) {
-        isUserNavigatingPhantom = true;
-        setTimeout(() => { isUserNavigatingPhantom = false; }, 3500);
+    const t = e.target;
+    const isPlayerUi = t && t.closest(
+        '.player-box, .player-curtain, .stream-server-btn, .failover-quick-btn, ' +
+        '.player-pill-select, .source-server-card, .stream-failover-bar, .btn-watchlist-toggle'
+    );
+    const isDlAction = t && t.closest('.btn-dl-direct, .btn-dl-multi, .download-card, #btnPlayerQuickDl, #movieDownloadSubBtn, a[href][target="_blank"]');
+
+    if (isDlAction) {
+        lastMovieSafeIntentAt = Date.now();
+        window.PhantomAdShield?.markSafeIntent?.();
+    } else if (isPlayerUi) {
+        lastMovieSafeIntentAt = 0;
+        window.PhantomAdShield?.clearSafeIntent?.();
+    }
+
+    const navEl = t && t.closest('a[href], .nav-item, .search-box, .category-pill, .btn-primary, .back-link');
+    if (navEl && !isPlayerUi) {
+        const href = (navEl.getAttribute && navEl.getAttribute('href')) || '';
+        if (!href.startsWith('#') && !href.toLowerCase().startsWith('javascript:')) {
+            isUserNavigatingPhantom = true;
+            if (document.activeElement && document.activeElement.tagName === 'IFRAME') {
+                try { document.activeElement.blur(); } catch (_) { }
+            }
+            setTimeout(() => { isUserNavigatingPhantom = false; }, 3500);
+        }
     }
 }, true);
 
 window.addEventListener('beforeunload', (e) => {
-    if ((typeof isPlaybackStarted !== 'undefined' && isPlaybackStarted && !isUserNavigatingPhantom) ||
-        (document.activeElement && (document.activeElement.tagName === 'IFRAME' || document.activeElement.closest('.player-box')))) {
+    if (isUserNavigatingPhantom) return;
+    if (typeof isPlaybackStarted !== 'undefined' && isPlaybackStarted &&
+        document.activeElement && (document.activeElement.tagName === 'IFRAME' || document.activeElement.closest('.player-box'))) {
         e.preventDefault();
         return (e.returnValue = '');
     }
 });
 
 function createMockWindow(url = '') {
+    if (window.PhantomAdShield?.createMockWindow) {
+        return window.PhantomAdShield.createMockWindow(url);
+    }
     return {
         closed: false,
         focus: function () { },
@@ -96,32 +123,53 @@ function createMockWindow(url = '') {
     };
 }
 
-// Defuse rogue window.open calls with uBlock Origin-style mock defuser
-const _originalWindowOpen = window.open;
-window.open = function (url, target, features) {
-    if (!url || typeof url !== 'string') return createMockWindow();
-    const clean = url.toLowerCase();
-    // Neutralize known rogue ad redirect networks
+function isAllowedMoviePopupUrl(url) {
+    if (!url || typeof url !== 'string') return false;
+    const clean = url.trim().toLowerCase();
+    if (!clean || clean === 'about:blank' || clean.startsWith('javascript:')) return false;
     if (
         clean.includes('greenmotors') ||
-        clean.includes('4khdhub.one') ||
+        clean.includes('4khdhub') ||
         clean.includes('azonahub') ||
-        clean.includes('magiclinks.my') ||
         clean.includes('inventoryidea') ||
         clean.includes('bonuscaf') ||
         clean.includes('linkrit.com') ||
         clean.includes('explorclk.com') ||
         clean.includes('kmphotos.cv') ||
-        clean.includes('winexch.com')
+        clean.includes('magiclinks.my') ||
+        clean.includes('winexch.com') ||
+        clean.includes('gussiessmutchy') ||
+        clean.includes('tagivi') ||
+        clean.includes('profitablecpmrate') ||
+        clean.includes('monetag') ||
+        clean.includes('adsterra')
     ) {
-        console.warn('[Phantom Ad-Shield] Neutralized blacklisted rogue popup:', url);
-        return createMockWindow(url);
+        return false;
     }
     if (document.activeElement && (document.activeElement.tagName === 'IFRAME' || document.activeElement.closest('.player-box'))) {
-        console.warn('[Phantom Ad-Shield] Defused unauthorized popup attempt from player embed:', url);
-        return createMockWindow(url);
+        return false;
     }
-    return _originalWindowOpen.call(window, url, target, features);
+    if (Date.now() - lastMovieSafeIntentAt >= 2500) return false;
+    return (
+        clean.startsWith('magnet:') ||
+        clean.startsWith('blob:') ||
+        (window.location.hostname && clean.includes(window.location.hostname.toLowerCase())) ||
+        /\/api\/d[1l]\b|workers\.dev|\.vercel\.app|\.r2\.dev|r2\.cloudflarestorage\.com|storage\.googleapis\.com|googleusercontent\.com|alcyone\.so|hubcdn|hubdrive|hubcloud|vcloud|fastdl|magiclinks\.lol|kmcloud|gofile|drive\.google|pixeldrain|buzzheavier|vikingfile|thepiratebay|mega\.nz|mediafire|gdflix|streamtape|filepress|gdtot|katdrive|drivehub|strem\.io|opensubtitles/i.test(clean)
+    );
+}
+
+// Defuse rogue window.open calls with uBlock Origin-style mock defuser
+const _originalWindowOpen = window.__phantomNativeOpen || window.open;
+window.__phantomNativeOpen = _originalWindowOpen;
+window.open = function (url, target, features) {
+    if (window.PhantomAdShield?.open) {
+        return window.PhantomAdShield.open(url, target, features);
+    }
+    if (isAllowedMoviePopupUrl(url)) {
+        return _originalWindowOpen.call(window, url, target, features);
+    }
+    console.warn('[Phantom Ad-Shield] Defused unauthorized popup attempt:', url);
+    return createMockWindow(url);
 };
 
 // Focus recovery against click-hijacking popunders
@@ -182,6 +230,10 @@ let currentPlayerController = null;
 let currentSubtitles = [];
 let activeMovieSubLang = 'eng';
 
+function isSandboxForbiddenEmbed(url) {
+    return /vidlink\.|vidsrc\.|2embed\./i.test(url || '');
+}
+
 function playerMarkup(movie, streamUrl) {
     const streamLink = streamUrl || movie.streamLink || '';
     const trailerEmbed = getYouTubeEmbed(movie.trailerLink || '');
@@ -194,9 +246,12 @@ function playerMarkup(movie, streamUrl) {
     }
 
     if (streamLink) {
-        // Complete Sandbox Elimination: Removing sandbox completely resolves 'Please disable the sandbox' across all providers
-        // while the page-level Anti-Hijack Guard protects the parent window from rogue ad redirects.
-        return `<iframe class="stream-frame" src="${escapeHTML(streamLink)}" title="${escapeHTML(movie.title)}" allowfullscreen allow="autoplay; fullscreen; picture-in-picture; encrypted-media; accelerometer; gyroscope" referrerpolicy="no-referrer-when-downgrade"></iframe>`;
+        // Apply strict sandbox (no allow-popups, no allow-top-navigation) on compatible embeds (CineSrc, AutoEmbed, etc.),
+        // while omitting sandbox only for providers that explicitly block sandboxed frames (VidLink, VidSrc, 2Embed).
+        const sandboxAttr = isSandboxForbiddenEmbed(streamLink)
+            ? ''
+            : ' sandbox="allow-scripts allow-same-origin allow-forms allow-presentation"';
+        return `<iframe class="stream-frame" src="${escapeHTML(streamLink)}" title="${escapeHTML(movie.title)}" allowfullscreen allow="autoplay; fullscreen; picture-in-picture; encrypted-media; accelerometer; gyroscope" referrerpolicy="no-referrer-when-downgrade"${sandboxAttr}></iframe>`;
     }
 
     if (trailerEmbed) {
@@ -221,8 +276,8 @@ const SERVER_LABELS = [
 ];
 
 let DEFAULT_STREAM_PROVIDERS = [
-    { id: "vidlink", name: "Server 2 (VIP Ultra HD)", template: "https://vidlink.pro/movie/{imdb}?primaryColor=0284c7&autoplay=false", requiresImdb: false },
-    { id: "cinesrc", name: "Server 3 (High Speed HD)", template: "https://cinesrc.st/embed/movie/{id}", requiresTmdb: false },
+    { id: "cinesrc", name: "Server 2 (VIP Ultra HD)", template: "https://cinesrc.st/embed/movie/{id}", requiresTmdb: false },
+    { id: "vidlink", name: "Server 3 (High Speed HD)", template: "https://vidlink.pro/movie/{imdb}?primaryColor=0284c7&autoplay=false", requiresImdb: false },
     { id: "autoembed", name: "Server 4 (Backup Server)", template: "https://autoembed.co/movie/imdb/{imdb}", requiresImdb: true },
     { id: "2embed", name: "Server 5 (Global Mirror)", template: "https://www.2embed.cc/embed/{imdb}", requiresImdb: true }
 ];
@@ -304,10 +359,10 @@ function cleanServerLabel(name, index, url) {
     if (combined.includes('playdrive') || combined.includes('multi-audio')) {
         return "Server 1 (Multi-Audio VIP Hindi)";
     }
-    if (combined.includes('vidlink') || (/server\s*1/i.test(name) && !combined.includes('cinesrc') && !combined.includes('autoembed') && !combined.includes('2embed') && !combined.includes('playdrive') && !combined.includes('km'))) {
+    if (combined.includes('cinesrc') || (/server\s*1/i.test(name) && !combined.includes('vidlink') && !combined.includes('autoembed') && !combined.includes('2embed') && !combined.includes('playdrive') && !combined.includes('km'))) {
         return "Server 2 (VIP Ultra HD)";
     }
-    if (combined.includes('cinesrc') || (/server\s*2/i.test(name) && !combined.includes('vidlink') && !combined.includes('autoembed') && !combined.includes('2embed'))) {
+    if (combined.includes('vidlink') || (/server\s*2/i.test(name) && !combined.includes('cinesrc') && !combined.includes('autoembed') && !combined.includes('2embed'))) {
         return "Server 3 (High Speed HD)";
     }
     if (combined.includes('autoembed') || (/server\s*3/i.test(name) && !combined.includes('2embed'))) {
@@ -731,7 +786,8 @@ window.openTrailerModal = function (trailerUrl, title = 'Trailer') {
     if (!modal || !wrap) return;
 
     if (caption) caption.textContent = `${title} — Official Trailer`;
-    wrap.innerHTML = `<iframe src="${embedUrl}&autoplay=1" allow="autoplay; fullscreen; encrypted-media" allowfullscreen title="${escapeHTML(title)} trailer"></iframe>`;
+    const sep = embedUrl.includes('?') ? '&' : '?';
+    wrap.innerHTML = `<iframe src="${escapeHTML(embedUrl)}${sep}autoplay=1" allow="autoplay; fullscreen; encrypted-media" allowfullscreen title="${escapeHTML(title)} trailer"></iframe>`;
     modal.classList.add('active');
     modal.setAttribute('aria-hidden', 'false');
     document.body.style.overflow = 'hidden';
@@ -931,11 +987,11 @@ function renderDownloads(movie) {
                     <span class="dl-codec-info">${escapeHTML(codec)}</span>
                 </div>
                 <div class="dl-actions-row">
-                    <a class="btn-dl-action btn-dl-direct ${qClass}" href="${directLinkHref}" target="${directTarget}" rel="noopener noreferrer" ${dlAttr} ${directOnClick} data-filename="${escapeHTML(cleanFilename)}" title="Direct Fast Download (${escapeHTML(cleanFilename)})">
+                    <a class="btn-dl-action btn-dl-direct ${qClass}" href="${escapeHTML(directLinkHref)}" target="${directTarget}" rel="noopener noreferrer" ${dlAttr} ${directOnClick} data-filename="${escapeHTML(cleanFilename)}" title="Direct Fast Download (${escapeHTML(cleanFilename)})">
                         <span>⚡</span>
                         <span>Direct Download</span>
                     </a>
-                    <a class="btn-dl-action btn-dl-multi" href="${finalMultiUrl}" target="_blank" rel="noopener noreferrer" title="Multi Cloud Mirrors Hub (GDrive, HubCloud, Mega, Pixeldrain)">
+                    <a class="btn-dl-action btn-dl-multi" href="${escapeHTML(finalMultiUrl)}" target="_blank" rel="noopener noreferrer" title="Multi Cloud Mirrors Hub (GDrive, HubCloud, Mega, Pixeldrain)">
                         <span>🌐</span>
                         <span>Multi Download</span>
                     </a>
@@ -1335,16 +1391,12 @@ loadMovieDetail();
 // ─── ADS RENDERING ───
 function applyAds(ads, page) {
     currentAds = ads;
-    if (!ads || ads.enabled === false) return;
+    if (!ads || ads.enabled !== true) return;
 
     if (page === 'movie') {
-        insertAdBefore('#playerBox', 'ad-movie-player-top', ads.moviePlayerTop);
         insertAdBefore('.download-grid', 'ad-movie-downloads', ads.movieDownloads);
         insertAdAfter('.movie-detail-content', 'ad-movie-bottom', ads.movieBottom);
     }
-
-    renderFloatingAd(ads.floatingBottom);
-    renderPopupAd(ads.popup);
 }
 
 async function loadAndRenderAds(page) {
@@ -1404,18 +1456,7 @@ function renderFloatingAd(code) {
 }
 
 function renderPopupAd(code) {
-    if (!code || sessionStorage.getItem('popup_ad_shown')) return;
-    sessionStorage.setItem('popup_ad_shown', '1');
-    setTimeout(() => {
-        const backdrop = document.createElement('div');
-        backdrop.className = 'popup-ad-backdrop';
-        backdrop.id = 'popupAdBackdrop';
-        backdrop.innerHTML = `<div class="popup-ad-box"><button class="ad-close-btn" onclick="document.getElementById('popupAdBackdrop').remove()">×</button><div id="popupAdContent"></div></div>`;
-        document.body.appendChild(backdrop);
-        const content = document.getElementById('popupAdContent');
-        content.innerHTML = code;
-        executeAdScripts(content);
-    }, 1800);
+    return;
 }
 
 
@@ -1442,19 +1483,6 @@ function setMeta(name, content, property = false) {
 // ─── CLICK / REDIRECT ADS ───
 let currentAds = null;
 function shouldShowClickAd(frequency) {
-    if (frequency === 'every') return true;
-    if (frequency === 'session') {
-        if (sessionStorage.getItem('click_ad_shown')) return false;
-        sessionStorage.setItem('click_ad_shown', '1');
-        return true;
-    }
-    const key = 'click_ad_last_time';
-    const last = Number(localStorage.getItem(key) || 0);
-    const now = Date.now();
-    if (now - last > 10 * 60 * 1000) {
-        localStorage.setItem(key, String(now));
-        return true;
-    }
     return false;
 }
 

@@ -69,23 +69,51 @@ function initLiveWatcherTicker(movieId, baseViews) {
 
 // ─── PHANTOM ALWAYS-ACTIVE ANTI-HIJACK & POPUP SHIELD ───
 let isUserNavigatingPhantom = false;
+let lastSeriesSafeIntentAt = 0;
+
 window.addEventListener('click', (e) => {
-    const navEl = e.target.closest('a, button, input, .nav-item, .search-box, .category-pill, .download-card, .btn-primary, .back-link, .episode-item, .season-btn');
-    if (navEl && !navEl.closest('.player-box')) {
-        isUserNavigatingPhantom = true;
-        setTimeout(() => { isUserNavigatingPhantom = false; }, 3500);
+    const t = e.target;
+    const isPlayerUi = t && t.closest(
+        '.player-box, .player-curtain, .stream-server-btn, .failover-quick-btn, ' +
+        '.player-pill-select, .episode-item, .season-tab, .binge-next-btn, ' +
+        '.source-server-card, .stream-failover-bar, .btn-watchlist-toggle'
+    );
+    const isDlAction = t && t.closest('.btn-dl-direct, .btn-dl-multi, .download-card, .batch-dl-btn, #btnSeriesPlayerQuickDl, #seriesDownloadSubBtn, a[href][target="_blank"]');
+
+    if (isDlAction) {
+        lastSeriesSafeIntentAt = Date.now();
+        window.PhantomAdShield?.markSafeIntent?.();
+    } else if (isPlayerUi) {
+        lastSeriesSafeIntentAt = 0;
+        window.PhantomAdShield?.clearSafeIntent?.();
+    }
+
+    const navEl = t && t.closest('a[href], .nav-item, .search-box, .category-pill, .btn-primary, .back-link');
+    if (navEl && !isPlayerUi) {
+        const href = (navEl.getAttribute && navEl.getAttribute('href')) || '';
+        if (!href.startsWith('#') && !href.toLowerCase().startsWith('javascript:')) {
+            isUserNavigatingPhantom = true;
+            if (document.activeElement && document.activeElement.tagName === 'IFRAME') {
+                try { document.activeElement.blur(); } catch (_) { }
+            }
+            setTimeout(() => { isUserNavigatingPhantom = false; }, 3500);
+        }
     }
 }, true);
 
 window.addEventListener('beforeunload', (e) => {
-    if ((typeof isSeriesPlaying !== 'undefined' && isSeriesPlaying && !isUserNavigatingPhantom) ||
-        (document.activeElement && (document.activeElement.tagName === 'IFRAME' || document.activeElement.closest('.player-box')))) {
+    if (isUserNavigatingPhantom) return;
+    if (typeof isSeriesPlaying !== 'undefined' && isSeriesPlaying &&
+        document.activeElement && (document.activeElement.tagName === 'IFRAME' || document.activeElement.closest('.player-box'))) {
         e.preventDefault();
         return (e.returnValue = '');
     }
 });
 
 function createMockWindow(url = '') {
+    if (window.PhantomAdShield?.createMockWindow) {
+        return window.PhantomAdShield.createMockWindow(url);
+    }
     return {
         closed: false,
         focus: function() {},
@@ -96,15 +124,13 @@ function createMockWindow(url = '') {
     };
 }
 
-// Defuse rogue window.open calls with uBlock Origin-style mock defuser
-const _originalWindowOpen = window.open;
-window.open = function(url, target, features) {
-    if (!url || typeof url !== 'string') return createMockWindow();
-    const clean = url.toLowerCase();
-    // Neutralize known rogue ad redirect networks
+function isAllowedSeriesPopupUrl(url) {
+    if (!url || typeof url !== 'string') return false;
+    const clean = url.trim().toLowerCase();
+    if (!clean || clean === 'about:blank' || clean.startsWith('javascript:')) return false;
     if (
         clean.includes('greenmotors') ||
-        clean.includes('4khdhub.one') ||
+        clean.includes('4khdhub') ||
         clean.includes('azonahub') ||
         clean.includes('magiclinks.my') ||
         clean.includes('inventoryidea') ||
@@ -112,16 +138,39 @@ window.open = function(url, target, features) {
         clean.includes('linkrit.com') ||
         clean.includes('explorclk.com') ||
         clean.includes('kmphotos.cv') ||
-        clean.includes('winexch.com')
+        clean.includes('winexch.com') ||
+        clean.includes('gussiessmutchy') ||
+        clean.includes('tagivi') ||
+        clean.includes('profitablecpmrate') ||
+        clean.includes('monetag') ||
+        clean.includes('adsterra')
     ) {
-        console.warn('[Phantom Ad-Shield] Neutralized blacklisted rogue popup:', url);
-        return createMockWindow(url);
+        return false;
     }
     if (document.activeElement && (document.activeElement.tagName === 'IFRAME' || document.activeElement.closest('.player-box'))) {
-        console.warn('[Phantom Ad-Shield] Defused unauthorized popup attempt from player embed:', url);
-        return createMockWindow(url);
+        return false;
     }
-    return _originalWindowOpen.call(window, url, target, features);
+    if (Date.now() - lastSeriesSafeIntentAt >= 2500) return false;
+    return (
+        clean.startsWith('magnet:') ||
+        clean.startsWith('blob:') ||
+        (window.location.hostname && clean.includes(window.location.hostname.toLowerCase())) ||
+        /\/api\/d[1l]\b|workers\.dev|\.vercel\.app|\.r2\.dev|r2\.cloudflarestorage\.com|storage\.googleapis\.com|googleusercontent\.com|alcyone\.so|hubcdn|hubdrive|hubcloud|vcloud|fastdl|magiclinks\.lol|kmcloud|gofile|drive\.google|pixeldrain|buzzheavier|vikingfile|thepiratebay|mega\.nz|mediafire|gdflix|streamtape|filepress|gdtot|katdrive|drivehub|strem\.io|opensubtitles/i.test(clean)
+    );
+}
+
+// Defuse rogue window.open calls with uBlock Origin-style mock defuser
+const _originalWindowOpen = window.__phantomNativeOpen || window.open;
+window.__phantomNativeOpen = _originalWindowOpen;
+window.open = function(url, target, features) {
+    if (window.PhantomAdShield?.open) {
+        return window.PhantomAdShield.open(url, target, features);
+    }
+    if (isAllowedSeriesPopupUrl(url)) {
+        return _originalWindowOpen.call(window, url, target, features);
+    }
+    console.warn('[Phantom Ad-Shield] Defused unauthorized popup attempt:', url);
+    return createMockWindow(url);
 };
 
 // Focus recovery against click-hijacking popunders
@@ -150,7 +199,12 @@ function escapeHTML(value) {
 }
 
 function isDirectVideo(url) {
-    return /\.(mp4|webm|ogg|mkv)(\?|#|$)|alcyone\.so|r2\.dev|\/api\/d[1l]\b/i.test(url || '');
+    if (!url || typeof url !== 'string') return false;
+    return /\.(mp4|webm|ogg|mkv)(\?|#|$)|alcyone\.so|\.r2\.dev|r2\.cloudflarestorage\.com|storage\.googleapis\.com\/|video-downloads\.googleusercontent\.com|pixeldrain\.(?:com|dev)\/api\/file\/|\/api\/d[1l]\b/i.test(url);
+}
+
+function isSandboxForbiddenEmbed(url) {
+    return /vidlink\.|vidsrc\.|2embed\./i.test(url || '');
 }
 
 function playerMarkup(url, poster = '', title = '') {
@@ -162,9 +216,12 @@ function playerMarkup(url, poster = '', title = '') {
     }
 
     if (url) {
-        // Complete Sandbox Elimination: Removing sandbox completely resolves 'Please disable the sandbox' across all providers
-        // while the page-level Anti-Hijack Guard protects the parent window from rogue ad redirects.
-        return `<iframe class="stream-frame" src="${escapeHTML(url)}" title="${escapeHTML(title)}" allowfullscreen allow="autoplay; fullscreen; picture-in-picture; encrypted-media; accelerometer; gyroscope" referrerpolicy="no-referrer-when-downgrade"></iframe>`;
+        // Apply strict sandbox (no allow-popups, no allow-top-navigation) on compatible embeds (CineSrc, AutoEmbed, etc.),
+        // while omitting sandbox only for providers that explicitly block sandboxed frames (VidLink, VidSrc, 2Embed).
+        const sandboxAttr = isSandboxForbiddenEmbed(url)
+            ? ''
+            : ' sandbox="allow-scripts allow-same-origin allow-forms allow-presentation"';
+        return `<iframe class="stream-frame" src="${escapeHTML(url)}" title="${escapeHTML(title)}" allowfullscreen allow="autoplay; fullscreen; picture-in-picture; encrypted-media; accelerometer; gyroscope" referrerpolicy="no-referrer-when-downgrade"${sandboxAttr}></iframe>`;
     }
 
     return `<div class="stream-placeholder"><div>▶</div><p>Episode streaming link is not available.</p></div>`;
@@ -194,7 +251,7 @@ let DEFAULT_TV_PROVIDERS = [
     { id: "cinesrc", name: "Server 2 (VIP Ultra HD)", template: "https://cinesrc.st/embed/tv/{id}?s={s}&e={e}", requiresTmdb: false },
     { id: "vidlink", name: "Server 3 (High Speed HD)", template: "https://vidlink.pro/tv/{tmdb}/{s}/{e}?primaryColor=0284c7&autoplay=false", requiresNumericTmdb: true },
     { id: "vidsrc_tv", name: "Server 4 (VidSrc HD Mirror)", template: "https://vidsrc.sh/embed/tv?tmdb={id}&season={s}&episode={e}", requiresTmdb: false },
-    { id: "autoembed", name: "Server 5 (Backup Server)", template: "https://autoembed.co/tv/imdb/{imdb}-{s}-{e}", requiresImdb: true },
+    { id: "autoembed", name: "Server 5 (Backup Server)", template: "https://autoembed.me/tv/imdb/{imdb}-{s}-{e}", requiresImdb: true },
     { id: "2embed", name: "Server 6 (Global Mirror)", template: "https://www.2embed.cc/embedtv/{imdb}&s={s}&e={e}", requiresImdb: true }
 ];
 
@@ -263,7 +320,7 @@ function isAllowedStreamUrl(url) {
         const h = new URL(url, window.location.href).hostname.toLowerCase();
         if (dynamicStreamHosts.has(h)) return true;
     } catch (_) { }
-    return /playdrive\.vip|kmcloud\.lol|alcyone\.so|r2\.dev|cinesrc\.st|vidsrc\.sh|autoembed\.me|autoembed\.co|autoembed\.cc|vidlink\.pro|vidlink\.online|2embed\.cc|\/api\/d[1l]\b|vercel\.app|\.(mp4|webm|m3u8|mkv)(\?|#|$)/i.test(url);
+    return /playdrive\.vip|kmcloud\.lol|alcyone\.so|\.r2\.dev|r2\.cloudflarestorage\.com|storage\.googleapis\.com|googleusercontent\.com|pixeldrain\.(?:com|dev)\/api\/file\/|cinesrc\.st|vidsrc\.sh|autoembed\.me|autoembed\.co|autoembed\.cc|vidlink\.pro|vidlink\.online|2embed\.cc|\/api\/d[1l]\b|vercel\.app|\.(mp4|webm|m3u8|mkv)(\?|#|$)/i.test(url);
 }
 
 function cleanServerLabel(name, index, url) {
@@ -305,19 +362,23 @@ function normalizeStreams(episode) {
     else if (currentSeries?.combined) raw = seasonStreams(currentSeries);
     else if (Array.isArray(episode?.streams) && episode.streams.length) {
         raw = episode.streams.filter(s => s && s.url && isAllowedStreamUrl(s.url)).map((s, i) => ({ name: cleanServerLabel(s.name, i, s.url), url: s.url }));
+    } else if (episode?.__isSeasonFallback && Array.isArray(season?.streams) && season.streams.length) {
+        raw = seasonStreams(season);
     }
 
     const imdb = currentSeries?.imdb_id || '';
     const tmdb = currentSeries?.tmdb_id || '';
-    const sNum = season?.seasonNumber || (currentSeasonIndex + 1);
-    const eNum = episode?.episodeNumber || (currentEpisodeIndex + 1);
+    const sNum = season?.seasonNumber ?? (currentSeasonIndex + 1);
+    const eNum = episode?.episodeNumber ?? (currentEpisodeIndex + 1);
 
     const streamMap = new Map();
 
     // 0. MovieBox-style Unified Episode Stream (promote verified R2/FastDL/VCloud/Worker links to Server 1)
     const epDownloads = Array.isArray(episode?.downloads) && episode.downloads.length
         ? episode.downloads
-        : (season?.combined && Array.isArray(season?.downloads) ? season.downloads : []);
+        : ((season?.combined || episode?.__isSeasonFallback) && Array.isArray(season?.downloads) && season.downloads.length
+            ? season.downloads
+            : (episode?.__isSeasonFallback && Array.isArray(currentSeries?.downloads) ? currentSeries.downloads : []));
     const directBundle = window.PhantomPlayer?.extractDirectPlayableStreams?.(
         epDownloads,
         { title: currentSeries?.title || 'Series', s: sNum, ep: eNum }
@@ -345,8 +406,12 @@ function normalizeStreams(episode) {
         if (p.requiresNumericTmdb && !hasNumericTmdb) return;
         if (p.requiresTmdb && !tmdb) return;
         if (p.requiresImdb && !imdb) return;
-        const id = tmdb || imdb;
-        const u = p.template
+        const id = hasNumericTmdb ? tmdb : (tmdb || imdb);
+        let tmpl = p.template;
+        if (p.id === 'vidsrc_tv' && !hasNumericTmdb && imdb) {
+            tmpl = tmpl.replace(/([?&])tmdb=\{id\}/i, '$1imdb={imdb}');
+        }
+        const u = tmpl
             .replace('{id}', encodeURIComponent(id))
             .replace('{imdb}', encodeURIComponent(imdb || tmdb))
             .replace('{tmdb}', encodeURIComponent(tmdb || imdb))
@@ -357,11 +422,18 @@ function normalizeStreams(episode) {
         }
     });
 
-    // 3. Return canonical ordered streams
+    // 3. Return canonical ordered streams (preserving any extra custom servers too)
     const result = [];
+    const seenLabels = new Set();
     SERVER_LABELS.forEach(label => {
         if (streamMap.has(label)) {
             result.push(streamMap.get(label));
+            seenLabels.add(label);
+        }
+    });
+    streamMap.forEach((val, key) => {
+        if (!seenLabels.has(key)) {
+            result.push(val);
         }
     });
 
@@ -522,7 +594,7 @@ function getQualityAccent(quality = '') {
 
 function renderSeasonBatchPack(series, seasonIndex) {
     const season = getSeasons()[seasonIndex];
-    const sNum = season?.seasonNumber || (seasonIndex + 1);
+    const sNum = season?.seasonNumber ?? (seasonIndex + 1);
     const sTitle = season?.title || `Season ${sNum}`;
     const validSeasonDls = (season?.downloads || []).filter(d => d && (d.direct_url || d.url) && isValidDownloadUrl(d.direct_url || d.url));
     const hasMagnet = Boolean(series?.torrent?.magnet);
@@ -542,7 +614,7 @@ function renderSeasonBatchPack(series, seasonIndex) {
             year: series.year,
             s: sNum,
             quality: quality
-        }) : `${series.title || 'Series'}.S0${sNum}.${quality}.zip`;
+        }) : `${series.title || 'Series'}.S${String(sNum).padStart(2, '0')}.${quality}.zip`;
 
         const action = window.PhantomSanitizer?.buildDirectDownloadAction
             ? window.PhantomSanitizer.buildDirectDownloadAction(rawUrl, cleanFn)
@@ -600,6 +672,12 @@ function renderSeries(series) {
     currentSeries = series;
     currentSeasonIndex = 0;
     currentEpisodeIndex = 0;
+    currentSeriesStreamIndex = 0;
+    if (typeof testedSeriesFailedUrls !== 'undefined') testedSeriesFailedUrls.clear();
+    if (typeof seriesFailoverWatchdogTimer !== 'undefined' && seriesFailoverWatchdogTimer) {
+        clearTimeout(seriesFailoverWatchdogTimer);
+        seriesFailoverWatchdogTimer = null;
+    }
 
     const vData = getMovieViewsData(series.id, series.views);
     const detail = document.getElementById('seriesDetail');
@@ -723,8 +801,8 @@ function triggerSeriesPlayerInstantDownload() {
     if (!currentSeries) return;
     const season = (getSeasons && getSeasons()[currentSeasonIndex]) || {};
     const episode = getCurrentEpisode() || {};
-    const sNum = season?.seasonNumber || (currentSeasonIndex + 1);
-    const epNum = episode?.episodeNumber || (currentEpisodeIndex + 1);
+    const sNum = season?.seasonNumber ?? (currentSeasonIndex + 1);
+    const epNum = episode?.episodeNumber ?? (currentEpisodeIndex + 1);
 
     const activeStream = (currentStreams && currentStreams[currentSeriesStreamIndex]) || (currentStreams && currentStreams[0]) || {};
     if (activeStream?.isDirectNative && activeStream.qualities?.length) {
@@ -734,6 +812,7 @@ function triggerSeriesPlayerInstantDownload() {
             const a = document.createElement('a');
             a.href = opt.downloadHref;
             a.download = opt.downloadName;
+            if (!opt.isWorker) a.target = '_blank';
             a.rel = 'noopener noreferrer';
             document.body.appendChild(a);
             a.click();
@@ -811,8 +890,8 @@ function bindSeriesPlayerToolbar() {
     const activeStream = (currentStreams && currentStreams[currentSeriesStreamIndex]) || (currentStreams && currentStreams[0]);
     const season = getSeasons()[currentSeasonIndex];
     const ep = getCurrentEpisode();
-    const sNum = season?.seasonNumber || (currentSeasonIndex + 1);
-    const epNum = ep?.episodeNumber || (currentEpisodeIndex + 1);
+    const sNum = season?.seasonNumber ?? (currentSeasonIndex + 1);
+    const epNum = ep?.episodeNumber ?? (currentEpisodeIndex + 1);
     const subTitle = `${currentSeries?.title || 'Series'}.S${String(sNum).padStart(2, '0')}E${String(epNum).padStart(2, '0')}`;
     if (!bar || !window.PhantomPlayer) return;
     window.PhantomPlayer.bindToolbarControls({
@@ -881,7 +960,30 @@ function autoFailoverSeriesNext(reason = 'auto') {
     if (!currentStreams || currentStreams.length <= 1) return;
     if (seriesFailoverWatchdogTimer) clearTimeout(seriesFailoverWatchdogTimer);
 
-    currentSeriesStreamIndex = (currentSeriesStreamIndex + 1) % currentStreams.length;
+    const curStream = currentStreams[currentSeriesStreamIndex];
+    if (reason !== 'manual' && curStream?.url) {
+        testedSeriesFailedUrls.add(curStream.url);
+    }
+
+    let nextIdx = (currentSeriesStreamIndex + 1) % currentStreams.length;
+    if (reason !== 'manual') {
+        let foundUntested = -1;
+        for (let step = 1; step <= currentStreams.length; step++) {
+            const candIdx = (currentSeriesStreamIndex + step) % currentStreams.length;
+            const candUrl = currentStreams[candIdx]?.url;
+            if (!candUrl || !testedSeriesFailedUrls.has(candUrl)) {
+                foundUntested = candIdx;
+                break;
+            }
+        }
+        if (foundUntested === -1) {
+            updateSeriesFailoverStatus('⚠️ All automatic servers failed for this episode. Try switching server or downloading below.', false);
+            return;
+        }
+        nextIdx = foundUntested;
+    }
+
+    currentSeriesStreamIndex = nextIdx;
     const nextStream = currentStreams[currentSeriesStreamIndex];
 
     const isTimeout = reason === 'buffer_timeout';
@@ -902,7 +1004,7 @@ function renderSeasonTabs() {
     if (!tabs) return;
     tabs.innerHTML = seasons.map((season, index) => `
         <button class="season-tab ${index === currentSeasonIndex ? 'active' : ''}" onclick="selectSeason(${index})">
-            ${escapeHTML(season.title || `Season ${season.seasonNumber || index + 1}`)}
+            ${escapeHTML(season.title || `Season ${season.seasonNumber ?? (index + 1)}`)}
         </button>
     `).join('');
 }
@@ -910,6 +1012,12 @@ function renderSeasonTabs() {
 function selectSeason(index) {
     currentSeasonIndex = index;
     currentEpisodeIndex = 0;
+    currentSeriesStreamIndex = 0;
+    testedSeriesFailedUrls.clear();
+    if (seriesFailoverWatchdogTimer) {
+        clearTimeout(seriesFailoverWatchdogTimer);
+        seriesFailoverWatchdogTimer = null;
+    }
     renderSeasonTabs();
     renderEpisodes();
     updateSeasonBatchPack();
@@ -945,8 +1053,8 @@ function renderSeriesCurtain(episode, activeStream) {
     const serverLabel = activeStream ? activeStream.name : 'Server 1 (VIP Ultra HD)';
     const epTitle = episode ? (episode.title || `Episode ${currentEpisodeIndex + 1}`) : (currentSeries?.title || 'Series');
     const seasonObj = getSeasons()[currentSeasonIndex];
-    const sNum = seasonObj?.seasonNumber || (currentSeasonIndex + 1);
-    const epNum = episode?.episodeNumber || (currentEpisodeIndex + 1);
+    const sNum = seasonObj?.seasonNumber ?? (currentSeasonIndex + 1);
+    const epNum = episode?.episodeNumber ?? (currentEpisodeIndex + 1);
     const epNumStr = episode ? `Season ${sNum} • Episode ${epNum}` : `Season ${sNum}`;
     const pKey = `series:${currentSeries?.id}:s${sNum}:e${epNum}`;
     const saved = window.PhantomPlayer?.getSavedTime?.(pKey);
@@ -978,8 +1086,8 @@ function mountSeriesStream(streamObj, episode, season) {
     currentSeriesPlayerController = null;
     if (!player || !streamObj || !currentSeries) return;
 
-    const sNum = season?.seasonNumber || (currentSeasonIndex + 1);
-    const epNum = episode?.episodeNumber || (currentEpisodeIndex + 1);
+    const sNum = season?.seasonNumber ?? (currentSeasonIndex + 1);
+    const epNum = episode?.episodeNumber ?? (currentEpisodeIndex + 1);
     const title = (episode?.title) ||
         (season?.combined ? (season.title || 'Season') + ' — Combined' : currentSeries?.title);
 
@@ -1001,8 +1109,12 @@ function mountSeriesStream(streamObj, episode, season) {
             progressMeta: { type: 'series', id: currentSeries.id, season: sNum, episode: epNum },
             autoplay: true,
             onCodecFallback: () => {
-                showToast('⚠️ Switching to backup HD episode server...', 'info');
-                autoFailoverSeriesNext('auto');
+                if (currentStreams && currentStreams.length > 1) {
+                    showToast('⚠️ Switching to backup HD episode server...', 'info');
+                    autoFailoverSeriesNext('auto');
+                } else {
+                    showToast('⚠️ Direct episode stream unavailable.', 'info');
+                }
             },
             onEnded: () => {
                 if (nextSeasonIdx >= 0 && seasons[nextSeasonIdx]?.episodes?.[nextEpIdx]) {
@@ -1053,14 +1165,16 @@ function renderSeriesBingeBar() {
         return;
     }
 
-    const epNum = nextEp.episodeNumber || (nextEpIdx + 1);
-    const sNum = nextSeasonIdx + 1;
+    const epNum = nextEp.episodeNumber ?? (nextEpIdx + 1);
+    const sNum = seasons[nextSeasonIdx]?.seasonNumber ?? (nextSeasonIdx + 1);
     const epTitle = nextEp.title || `Episode ${epNum}`;
+    const sCode = String(sNum).padStart(2, '0');
+    const epCode = String(epNum).padStart(2, '0');
 
     container.innerHTML = `
         <div class="binge-bar" id="bingeBar">
             <div class="binge-info">
-                <span class="binge-badge">Up Next • S0${sNum} E${epNum}</span>
+                <span class="binge-badge">Up Next • S${sCode} E${epCode}</span>
                 <span class="binge-title">${escapeHTML(epTitle)}</span>
             </div>
             <button type="button" class="btn-primary binge-next-btn" onclick="playNextEpisode(${nextSeasonIdx}, ${nextEpIdx})">
@@ -1073,8 +1187,15 @@ function renderSeriesBingeBar() {
 function playNextEpisode(seasonIdx, epIdx) {
     if (seasonIdx !== currentSeasonIndex) {
         currentSeasonIndex = seasonIdx;
+        currentSeriesStreamIndex = 0;
+        testedSeriesFailedUrls.clear();
+        if (seriesFailoverWatchdogTimer) {
+            clearTimeout(seriesFailoverWatchdogTimer);
+            seriesFailoverWatchdogTimer = null;
+        }
         renderSeasonTabs();
         renderEpisodes();
+        updateSeasonBatchPack();
     }
     playEpisode(epIdx, true);
     const player = document.getElementById('seriesPlayerBox');
@@ -1113,7 +1234,8 @@ window.openTrailerModal = function(trailerUrl, title = 'Trailer') {
     if (!modal || !wrap) return;
 
     if (caption) caption.textContent = `${title} — Official Trailer`;
-    wrap.innerHTML = `<iframe src="${embedUrl}&autoplay=1" allow="autoplay; fullscreen; encrypted-media" allowfullscreen title="${escapeHTML(title)} trailer"></iframe>`;
+    const sep = embedUrl.includes('?') ? '&' : '?';
+    wrap.innerHTML = `<iframe src="${embedUrl}${sep}autoplay=1" allow="autoplay; fullscreen; encrypted-media" allowfullscreen title="${escapeHTML(title)} trailer"></iframe>`;
     modal.classList.add('active');
     modal.setAttribute('aria-hidden', 'false');
     document.body.style.overflow = 'hidden';
@@ -1153,9 +1275,9 @@ function renderEpisodes() {
         return;
     }
 
-    const sNum = currentSeasonIndex + 1;
+    const sNum = season?.seasonNumber ?? (currentSeasonIndex + 1);
     list.innerHTML = episodes.map((ep, index) => {
-        const epNum = ep.episodeNumber || index + 1;
+        const epNum = ep.episodeNumber ?? (index + 1);
         const watched = isEpisodeWatched(currentSeries.id, sNum, epNum);
         const watchedTag = watched ? '<span class="ep-watched-badge">✓ Watched</span>' : '';
         return `
@@ -1168,22 +1290,33 @@ function renderEpisodes() {
 }
 
 function playEpisode(index, autoStart = false) {
+    const prevSelectedName = (currentSeriesStreamIndex > 0 && currentStreams[currentSeriesStreamIndex])
+        ? currentStreams[currentSeriesStreamIndex].name
+        : '';
     currentEpisodeIndex = index;
+    testedSeriesFailedUrls.clear();
+    if (seriesFailoverWatchdogTimer) {
+        clearTimeout(seriesFailoverWatchdogTimer);
+        seriesFailoverWatchdogTimer = null;
+    }
+
     const episode = getCurrentEpisode();
     const season = getSeasons()[currentSeasonIndex];
 
     if (!episode) {
-        currentStreams = seasonStreams(season);
-        if (!currentStreams.length && (currentSeries?.imdb_id || currentSeries?.tmdb_id)) {
-            const sNum = season?.seasonNumber || (currentSeasonIndex + 1);
-            currentStreams = normalizeStreams({ episodeNumber: 1 });
-        }
+        currentStreams = normalizeStreams({ episodeNumber: 1, __isSeasonFallback: true });
     } else {
         currentStreams = normalizeStreams(episode);
     }
 
-    // Preserve user selected server index
-    if (currentSeriesStreamIndex >= currentStreams.length) {
+    // Preserve user selected server by name within the same season when available, otherwise reset to Server 1
+    if (currentSeriesStreamIndex > 0 && prevSelectedName) {
+        const matchedIdx = currentStreams.findIndex(s => s && s.name === prevSelectedName);
+        currentSeriesStreamIndex = matchedIdx >= 0 ? matchedIdx : 0;
+    } else {
+        currentSeriesStreamIndex = 0;
+    }
+    if (currentSeriesStreamIndex >= currentStreams.length || currentSeriesStreamIndex < 0) {
         currentSeriesStreamIndex = 0;
     }
     const activeStream = currentStreams[currentSeriesStreamIndex] || currentStreams[0] || null;
@@ -1211,8 +1344,8 @@ function playEpisode(index, autoStart = false) {
     renderStreamButtons();
     renderEpisodeDownloads();
 
-    const sNum = season?.seasonNumber || (currentSeasonIndex + 1);
-    const epNum = episode ? (episode.episodeNumber || index + 1) : 1;
+    const sNum = season?.seasonNumber ?? (currentSeasonIndex + 1);
+    const epNum = episode ? (episode.episodeNumber ?? (index + 1)) : 1;
 
     if (currentSeries?.imdb_id && window.PhantomPlayer) {
         const expectedSeason = currentSeasonIndex;
@@ -1220,7 +1353,7 @@ function playEpisode(index, autoStart = false) {
         window.PhantomPlayer.fetchSubtitles(currentSeries.imdb_id, sNum, epNum).then((subs) => {
             if (!currentSeries || currentSeasonIndex !== expectedSeason || currentEpisodeIndex !== expectedEp || !subs?.length) return;
             currentEpisodeSubtitles = subs;
-            if (!subs.some((s) => s.lang === activeSeriesSubLang)) {
+            if (activeSeriesSubLang && !subs.some((s) => s.lang === activeSeriesSubLang)) {
                 activeSeriesSubLang = subs[0].lang;
             }
             renderSeriesFailoverBar();
@@ -1314,10 +1447,10 @@ function renderEpisodeDownloads() {
     const grid = document.getElementById('episodeDownloads');
     const episode = getCurrentEpisode();
     const downloads = normalizeDownloads(episode);
-    const epNum = episode?.episodeNumber || (currentEpisodeIndex + 1);
+    const epNum = episode?.episodeNumber ?? (currentEpisodeIndex + 1);
     const season = getSeasons()[currentSeasonIndex];
-    const sNum = season?.seasonNumber || (currentSeasonIndex + 1);
-    const titleQ = cleanTitleForQuery(currentSeries?.title || '') + ' S0' + sNum;
+    const sNum = season?.seasonNumber ?? (currentSeasonIndex + 1);
+    const titleQ = `${cleanTitleForQuery(currentSeries?.title || '')} S${String(sNum).padStart(2, '0')}`;
 
     if (!grid) return;
 
@@ -1360,7 +1493,7 @@ function renderEpisodeDownloads() {
             ep: epNum,
             quality: quality,
             codec: codec
-        }) : `${currentSeries.title || 'Series'}.S0${sNum}E${epNum}.${quality}.mkv`;
+        }) : `${currentSeries.title || 'Series'}.S${String(sNum).padStart(2, '0')}E${String(epNum).padStart(2, '0')}.${quality}.mkv`;
 
         // Direct Download Link Resolution (Cloudflare Worker live stream or verified direct R2/CDN)
         let finalDirectUrl = directUrl || rawUrl;
@@ -1399,11 +1532,11 @@ function renderEpisodeDownloads() {
                     <span class="dl-codec-info">${escapeHTML(codec)}</span>
                 </div>
                 <div class="dl-actions-row">
-                    <a class="btn-dl-action btn-dl-direct ${qClass}" href="${directLinkHref}" target="${directTarget}" rel="noopener noreferrer" ${dlAttr} ${directOnClick} data-filename="${escapeHTML(cleanFilename)}" title="Direct Fast Download (${escapeHTML(cleanFilename)})">
+                    <a class="btn-dl-action btn-dl-direct ${qClass}" href="${escapeHTML(directLinkHref)}" target="${directTarget}" rel="noopener noreferrer" ${dlAttr} ${directOnClick} data-filename="${escapeHTML(cleanFilename)}" title="Direct Fast Download (${escapeHTML(cleanFilename)})">
                         <span>⚡</span>
                         <span>Direct Download</span>
                     </a>
-                    <a class="btn-dl-action btn-dl-multi" href="${finalMultiUrl}" target="_blank" rel="noopener noreferrer" title="Multi Cloud Mirrors Hub (GDrive, HubCloud, Mega, Pixeldrain)">
+                    <a class="btn-dl-action btn-dl-multi" href="${escapeHTML(finalMultiUrl)}" target="_blank" rel="noopener noreferrer" title="Multi Cloud Mirrors Hub (GDrive, HubCloud, Mega, Pixeldrain)">
                         <span>🌐</span>
                         <span>Multi Download</span>
                     </a>
@@ -1543,16 +1676,12 @@ loadSeriesDetail();
 // ─── ADS RENDERING ───
 function applyAds(ads, page) {
     currentAds = ads;
-    if (!ads || ads.enabled === false) return;
+    if (!ads || ads.enabled !== true) return;
 
     if (page === 'series') {
-        insertAdBefore('#seriesPlayerBox', 'ad-series-player-top', ads.seriesPlayerTop);
         insertAdBefore('#episodeDownloads', 'ad-series-downloads', ads.seriesDownloads);
         insertAdAfter('.movie-detail-content', 'ad-series-bottom', ads.seriesBottom);
     }
-
-    renderFloatingAd(ads.floatingBottom);
-    renderPopupAd(ads.popup);
 }
 
 async function loadAndRenderAds(page) {
@@ -1600,30 +1729,11 @@ function executeAdScripts(container) {
 }
 
 function renderFloatingAd(code) {
-    if (!code || document.getElementById('floatingAdSlot')) return;
-    const wrap = createAdSlot('floatingAdSlot', code, 'floating-ad-slot');
-    if (!wrap) return;
-    const close = document.createElement('button');
-    close.className = 'ad-close-btn';
-    close.textContent = '×';
-    close.onclick = () => wrap.remove();
-    wrap.appendChild(close);
-    document.body.appendChild(wrap);
+    return;
 }
 
 function renderPopupAd(code) {
-    if (!code || sessionStorage.getItem('popup_ad_shown')) return;
-    sessionStorage.setItem('popup_ad_shown', '1');
-    setTimeout(() => {
-        const backdrop = document.createElement('div');
-        backdrop.className = 'popup-ad-backdrop';
-        backdrop.id = 'popupAdBackdrop';
-        backdrop.innerHTML = `<div class="popup-ad-box"><button class="ad-close-btn" onclick="document.getElementById('popupAdBackdrop').remove()">×</button><div id="popupAdContent"></div></div>`;
-        document.body.appendChild(backdrop);
-        const content = document.getElementById('popupAdContent');
-        content.innerHTML = code;
-        executeAdScripts(content);
-    }, 1800);
+    return;
 }
 
 
@@ -1650,19 +1760,6 @@ function setMeta(name, content, property = false) {
 // ─── CLICK / REDIRECT ADS ───
 let currentAds = null;
 function shouldShowClickAd(frequency) {
-    if (frequency === 'every') return true;
-    if (frequency === 'session') {
-        if (sessionStorage.getItem('click_ad_shown')) return false;
-        sessionStorage.setItem('click_ad_shown', '1');
-        return true;
-    }
-    const key = 'click_ad_last_time';
-    const last = Number(localStorage.getItem(key) || 0);
-    const now = Date.now();
-    if (now - last > 10 * 60 * 1000) {
-        localStorage.setItem(key, String(now));
-        return true;
-    }
     return false;
 }
 
