@@ -371,7 +371,7 @@
                     try {
                         video.currentTime = saved.timeSec;
                         resumedDone = true;
-                        showPlayerOverlayPill(container, `⏱️ Last played time ${formatClockTime(saved.timeSec)}`);
+                        showPlayerOverlayPill(container, `Resumed at ${formatClockTime(saved.timeSec)}`);
                     } catch (_) { }
                 }
             }
@@ -430,7 +430,7 @@
                 if (video.textTracks && video.textTracks[0]) {
                     video.textTracks[0].mode = makeDefault ? 'showing' : 'hidden';
                 }
-                showPlayerOverlayPill(container, `💬 Subtitles loaded (${trackObj.label})`);
+                showPlayerOverlayPill(container, `Subtitles: ${trackObj.label}`);
                 return true;
             },
             disableSubtitles() {
@@ -453,7 +453,7 @@
                         try { video.currentTime = t; } catch (_) { }
                     }
                     if (!wasPaused) video.play().catch(() => { });
-                    showPlayerOverlayPill(container, `🎬 Switched to ${newLabel || 'HD'}`);
+                    showPlayerOverlayPill(container, `Quality: ${newLabel || 'HD'}`);
                 }, { once: true });
             }
         };
@@ -464,17 +464,17 @@
         if (Array.isArray(qualities) && qualities.length > 1) {
             parts.push(`
                 <select class="player-pill-select" id="${prefix}QualitySelect" aria-label="Select video quality" title="Switch playback & download quality">
-                    ${qualities.map((q, idx) => `<option value="${idx}" ${idx === activeQualityIndex ? 'selected' : ''}>🎬 ${escapeHtml(q.shortLabel)}</option>`).join('')}
+                    ${qualities.map((q, idx) => `<option value="${idx}" ${idx === activeQualityIndex ? 'selected' : ''}>${escapeHtml(q.shortLabel)}</option>`).join('')}
                 </select>
             `);
         }
         if (Array.isArray(subtitles) && subtitles.length) {
             parts.push(`
                 <select class="player-pill-select" id="${prefix}SubtitleSelect" aria-label="Select subtitles" title="Toggle subtitles">
-                    <option value="">💬 Subs: Off</option>
-                    ${subtitles.map((s) => `<option value="${escapeHtml(s.lang)}" ${s.lang === activeSubLang ? 'selected' : ''}>💬 ${escapeHtml(s.label)}</option>`).join('')}
+                    <option value="">Subtitles: Off</option>
+                    ${subtitles.map((s) => `<option value="${escapeHtml(s.lang)}" ${s.lang === activeSubLang ? 'selected' : ''}>${escapeHtml(s.label)}</option>`).join('')}
                 </select>
-                <button type="button" class="player-pill-btn" id="${prefix}DownloadSubBtn" title="Download subtitle (.srt)">⬇ .SRT</button>
+                <button type="button" class="player-pill-btn" id="${prefix}DownloadSubBtn" title="Download subtitle (.srt)">.SRT</button>
             `);
         }
         return parts.join('');

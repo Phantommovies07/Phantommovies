@@ -4,7 +4,7 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>Series Details - Phantom Movies</title>
-<meta name="description" content="Watch web series seasons, episode selector, stream with zero ads on top-tier CDN servers, and download in 1080p.">
+<meta name="description" content="Browse seasons and episodes, stream across multiple servers, and download episodes.">
 
 <!-- Google Analytics 4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-XND5TTDN7Z"></script>
@@ -22,10 +22,32 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital@1&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v=20261213_v6">
+<style>
+  .detail-shell { padding-top: 76px; }
+  .detail-info-card h1 { overflow-wrap: anywhere; word-break: break-word; line-height: 1.12; }
+  .player-curtain .curtain-content { max-width: min(92%, 720px); max-height: 100%; overflow: hidden; }
+  .player-curtain .curtain-title {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  @media (max-width: 768px) {
+    .detail-shell { padding-top: 66px; }
+    .player-curtain .curtain-content { padding: 12px 14px; gap: 6px; }
+    .player-curtain .curtain-play-btn { width: 48px; height: 48px; }
+    .player-curtain .curtain-play-btn span { font-size: 18px; }
+    .player-curtain .curtain-title { font-size: clamp(18px, 5vw, 24px); line-height: 1.1; }
+    .player-curtain .curtain-meta { font-size: 12px; gap: 6px; }
+    .player-curtain .curtain-badge { font-size: 11px; padding: 5px 12px; }
+  }
+</style>
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#0f1422">
-<script src="js/ads-loader.js?v=20261213_v5" defer></script>
+<script src="js/ads-loader.js?v=20261213_v6" defer></script>
 </head>
 <body class="movie-detail-page">
 
@@ -47,48 +69,43 @@
 </nav>
 
 <main class="detail-shell" id="seriesDetail">
-  <div class="empty-state">🎬 Loading series details & episodes...</div>
+  <div class="empty-state">Loading series details...</div>
 </main>
 
 <!-- Mobile Bottom Navigation Bar -->
 <nav class="mobile-bottom-nav" id="mobileBottomNav" aria-label="Mobile Navigation">
   <a href="index.html" class="bottom-nav-item" id="bnavHome">
-    <span class="bnav-icon">🏠</span>
     <span class="bnav-label">Home</span>
   </a>
   <a href="movies.html" class="bottom-nav-item" id="bnavMovies">
-    <span class="bnav-icon">🎬</span>
     <span class="bnav-label">Movies</span>
   </a>
   <a href="series-catalog.html" class="bottom-nav-item active" id="bnavSeries">
-    <span class="bnav-icon">📺</span>
     <span class="bnav-label">Series</span>
   </a>
   <a href="trending.html" class="bottom-nav-item" id="bnavTrending">
-    <span class="bnav-icon">🔥</span>
     <span class="bnav-label">Trending</span>
   </a>
   <a href="index.html" class="bottom-nav-item" id="bnavSearch">
-    <span class="bnav-icon">🔍</span>
     <span class="bnav-label">Search</span>
   </a>
 </nav>
 
 <footer>
  <div class="footer-bottom">
-   <p class="footer-copy">© 2026 <span>Phantom Movies</span>. Stream without limits.</p>
+   <p class="footer-copy">© 2026 <span>Phantom Movies</span>.</p>
  </div>
 </footer>
 
-<script src="js/filename-sanitizer.js?v=20261209_v1"></script>
-<script src="js/player-enhanced.js?v=20261210_v5"></script>
-<script src="js/series.js?v=20261213_v5"></script>
+<script src="js/filename-sanitizer.js?v=20261213_v6"></script>
+<script src="js/player-enhanced.js?v=20261213_v6"></script>
+<script src="js/series.js?v=20261213_v6"></script>
 <!-- Trailer Lightbox Modal -->
 <div class="trailer-modal" id="trailerModal" aria-hidden="true">
   <div class="trailer-backdrop" onclick="closeTrailerModal()"></div>
   <div class="trailer-box">
     <div class="trailer-header">
-      <span class="trailer-caption" id="trailerCaption">🎬 Official Trailer</span>
+      <span class="trailer-caption" id="trailerCaption">Official Trailer</span>
       <button class="trailer-close-btn" onclick="closeTrailerModal()" aria-label="Close Trailer">✕</button>
     </div>
     <div class="trailer-video-wrap" id="trailerVideoWrap"></div>

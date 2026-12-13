@@ -1,68 +1,4 @@
 
-// ─── REAL-TIME VIEWS ENGINE (SUBTLE & UN-HIGHLIGHTED) ───
-function formatViewNumber(num) {
-    const n = parseInt(num) || 0;
-    if (n >= 1000000) return (n / 1000000).toFixed(1) + 'M';
-    if (n >= 1000) return (n / 1000).toFixed(1) + 'K';
-    return n.toLocaleString();
-}
-
-function getMovieViewsData(movieId, baseViews) {
-    const rawBase = parseInt(baseViews) || 4500;
-    const storeKey = 'phantom_view_counts';
-    let localStore = {};
-    try {
-        localStore = JSON.parse(localStorage.getItem(storeKey) || '{}');
-    } catch (_) {}
-
-    const hash = String(movieId).split('').reduce((acc, c) => acc + c.charCodeAt(0), 0);
-    const refTime = 1730000000000;
-    const hoursElapsed = Math.max(0, (Date.now() - refTime) / (1000 * 60 * 60));
-    const hourlyRate = 1 + (hash % 4);
-    const dynamicTotal = rawBase + Math.floor(hoursElapsed * hourlyRate) + (localStore[String(movieId)] || 0);
-    const baseWatchers = Math.max(25, Math.min(480, Math.floor(dynamicTotal / 95) + (hash % 45)));
-
-    return {
-        totalViews: dynamicTotal,
-        formattedViews: formatViewNumber(dynamicTotal),
-        activeWatchers: baseWatchers
-    };
-}
-
-let liveWatcherTimer = null;
-function initLiveWatcherTicker(movieId, baseViews) {
-    if (liveWatcherTimer) clearInterval(liveWatcherTimer);
-    let { totalViews, activeWatchers } = getMovieViewsData(movieId, baseViews);
-
-    const sessionKey = 'phantom_viewed_' + movieId;
-    if (!sessionStorage.getItem(sessionKey)) {
-        sessionStorage.setItem(sessionKey, '1');
-        try {
-            const storeKey = 'phantom_view_counts';
-            const localStore = JSON.parse(localStorage.getItem(storeKey) || '{}');
-            localStore[String(movieId)] = (localStore[String(movieId)] || 0) + 1;
-            localStorage.setItem(storeKey, JSON.stringify(localStore));
-            totalViews += 1;
-        } catch (_) {}
-    }
-
-    const updateUI = (watchers, views) => {
-        const watchEl = document.getElementById('liveWatchersCount');
-        const viewEl = document.getElementById('liveViewsCount');
-        if (watchEl) watchEl.textContent = watchers.toLocaleString();
-        if (viewEl) viewEl.textContent = formatViewNumber(views);
-    };
-
-    updateUI(activeWatchers, totalViews);
-
-    liveWatcherTimer = setInterval(() => {
-        const change = (Math.random() > 0.48 ? 1 : -1) * Math.floor(Math.random() * 3);
-        activeWatchers = Math.max(15, activeWatchers + change);
-        const watchEl = document.getElementById('liveWatchersCount');
-        if (watchEl) watchEl.textContent = activeWatchers.toLocaleString();
-    }, 14000);
-}
-
 // ═══════════════════════════════════════════════════
 // PHANTOM MOVIES - SERIES DETAIL PAGE
 // ═══════════════════════════════════════════════════
@@ -237,21 +173,21 @@ function getCurrentEpisode() {
 }
 
 const SERVER_LABELS = [
-    "Server 1 (Phantom Direct HD — Zero Ads)",
-    "Server 1 (KM Cloud Native Fast VIP)",
-    "Server 1 (Multi-Audio VIP Hindi)",
-    "Server 2 (VIP Ultra HD)",
-    "Server 3 (High Speed HD)",
-    "Server 4 (VidSrc HD Mirror)",
-    "Server 5 (Backup Server)",
+    "Server 1 (Direct HD)",
+    "Server 1 (KM Cloud)",
+    "Server 1 (Multi-Audio)",
+    "Server 2 (CineSrc)",
+    "Server 3 (VidLink)",
+    "Server 4 (VidSrc)",
+    "Server 5 (Backup)",
     "Server 6 (Global Mirror)"
 ];
 
 let DEFAULT_TV_PROVIDERS = [
-    { id: "cinesrc", name: "Server 2 (VIP Ultra HD)", template: "https://cinesrc.st/embed/tv/{id}?s={s}&e={e}", requiresTmdb: false },
-    { id: "vidlink", name: "Server 3 (High Speed HD)", template: "https://vidlink.pro/tv/{tmdb}/{s}/{e}?primaryColor=0284c7&autoplay=false", requiresNumericTmdb: true },
-    { id: "vidsrc_tv", name: "Server 4 (VidSrc HD Mirror)", template: "https://vidsrc.sh/embed/tv?tmdb={id}&season={s}&episode={e}", requiresTmdb: false },
-    { id: "autoembed", name: "Server 5 (Backup Server)", template: "https://autoembed.me/tv/imdb/{imdb}-{s}-{e}", requiresImdb: true },
+    { id: "cinesrc", name: "Server 2 (CineSrc)", template: "https://cinesrc.st/embed/tv/{id}?s={s}&e={e}", requiresTmdb: false },
+    { id: "vidlink", name: "Server 3 (VidLink)", template: "https://vidlink.pro/tv/{tmdb}/{s}/{e}?primaryColor=0284c7&autoplay=false", requiresNumericTmdb: true },
+    { id: "vidsrc_tv", name: "Server 4 (VidSrc)", template: "https://vidsrc.sh/embed/tv?tmdb={id}&season={s}&episode={e}", requiresTmdb: false },
+    { id: "autoembed", name: "Server 5 (Backup)", template: "https://autoembed.me/tv/imdb/{imdb}-{s}-{e}", requiresImdb: true },
     { id: "2embed", name: "Server 6 (Global Mirror)", template: "https://www.2embed.cc/embedtv/{imdb}&s={s}&e={e}", requiresImdb: true }
 ];
 
@@ -326,22 +262,22 @@ function isAllowedStreamUrl(url) {
 function cleanServerLabel(name, index, url) {
     const combined = ((name || '') + ' ' + (url || '')).toLowerCase();
     if (combined.includes('kmphotos') || combined.includes('kmcloud') || combined.includes('alcyone') || combined.includes('r2.dev')) {
-        return "Server 1 (KM Cloud Native Fast VIP)";
+        return "Server 1 (KM Cloud)";
     }
     if (combined.includes('playdrive') || combined.includes('multi-audio')) {
-        return "Server 1 (Multi-Audio VIP Hindi)";
+        return "Server 1 (Multi-Audio)";
     }
     if (combined.includes('cinesrc') || (/server\s*1/i.test(name) && !combined.includes('vidlink') && !combined.includes('vidsrc') && !combined.includes('autoembed') && !combined.includes('2embed') && !combined.includes('playdrive') && !combined.includes('km'))) {
-        return "Server 2 (VIP Ultra HD)";
+        return "Server 2 (CineSrc)";
     }
     if (combined.includes('vidlink') || (/server\s*2/i.test(name) && !combined.includes('cinesrc') && !combined.includes('vidsrc') && !combined.includes('autoembed') && !combined.includes('2embed'))) {
-        return "Server 3 (High Speed HD)";
+        return "Server 3 (VidLink)";
     }
     if (combined.includes('vidsrc')) {
-        return "Server 4 (VidSrc HD Mirror)";
+        return "Server 4 (VidSrc)";
     }
     if (combined.includes('autoembed') || (/server\s*3/i.test(name) && !combined.includes('cinesrc') && !combined.includes('vidsrc') && !combined.includes('vidlink') && !combined.includes('2embed'))) {
-        return "Server 5 (Backup Server)";
+        return "Server 5 (Backup)";
     }
     if (combined.includes('2embed') || /server\s*[46]/i.test(name)) {
         return "Server 6 (Global Mirror)";
@@ -384,8 +320,8 @@ function normalizeStreams(episode) {
         { title: currentSeries?.title || 'Series', s: sNum, ep: eNum }
     );
     if (directBundle?.hasDirect && directBundle.defaultOption) {
-        streamMap.set('Server 1 (Phantom Direct HD — Zero Ads)', {
-            name: 'Server 1 (Phantom Direct HD — Zero Ads)',
+        streamMap.set('Server 1 (Direct HD)', {
+            name: 'Server 1 (Direct HD)',
             url: directBundle.defaultOption.streamUrl,
             isDirectNative: true,
             qualities: directBundle.options,
@@ -511,13 +447,11 @@ function renderCastChips(series) {
     return `
         <div class="cast-section">
             <div class="cast-header">
-                <span class="cast-title">🎭 STARRING CAST</span>
-                <span class="cast-hint">Click actor to discover filmography</span>
+                <span class="cast-title">Starring</span>
             </div>
             <div class="cast-chips-wrap">
                 ${cast.map(actor => `
                     <a class="cast-chip" href="movies.html?search=${encodeURIComponent(actor)}">
-                        <span class="cast-icon">👤</span>
                         <span class="cast-name">${escapeHTML(actor)}</span>
                     </a>
                 `).join('')}
@@ -527,49 +461,80 @@ function renderCastChips(series) {
 }
 
 function renderMediaSpecs(series) {
-    const isDual = (series.title && /dual|hindi/i.test(series.title)) || true;
-    const is4K = (series.badge && /4k/i.test(series.badge)) || (series.title && /4k|2160p/i.test(series.title));
-    
-    const audioSpec = isDual ? "Hindi (Clean Master DDP 5.1) + English DD 5.1" : "Original Dual Audio (Dolby Digital Plus 5.1)";
-    const videoSpec = is4K ? "4K UHD 2160p HEVC 10-Bit (Dolby Vision / HDR10+)" : "1080p FHD HEVC x265 (High Bitrate Binge Master)";
-    const sourceSpec = "Official OTT WEB-DL Master Series";
-    const subSpec = "English [Muxed & External SRT] • Multi-Subtitles";
+    const seasons = getSeasons();
+    const allDownloads = [];
+    const pushDls = (list) => {
+        if (!Array.isArray(list)) return;
+        list.forEach(d => {
+            if (d && (d.direct_url || d.url) && isValidDownloadUrl(d.direct_url || d.url)) {
+                allDownloads.push(d);
+            }
+        });
+    };
+    pushDls(series?.downloads);
+    seasons.forEach(s => {
+        pushDls(s?.downloads);
+        (s?.episodes || []).forEach(ep => pushDls(ep?.downloads));
+    });
+
+    const qualities = [...new Set(allDownloads.map(d => (d.quality || d.label || '').trim()).filter(Boolean))];
+    const codecs = [...new Set(allDownloads.map(d => (d.codec || '').trim()).filter(Boolean))];
+    const hasTorrent = Boolean(series?.torrent?.magnet);
+
+    if (!qualities.length && !codecs.length && !hasTorrent) {
+        return '';
+    }
+
+    const specItems = [];
+    if (qualities.length) {
+        specItems.push(`
+            <div class="spec-item">
+                <div class="spec-text">
+                    <span class="spec-label">Available Qualities</span>
+                    <span class="spec-val">${escapeHTML(qualities.slice(0, 6).join(' • '))}</span>
+                </div>
+            </div>
+        `);
+    }
+    if (codecs.length) {
+        specItems.push(`
+            <div class="spec-item">
+                <div class="spec-text">
+                    <span class="spec-label">Format</span>
+                    <span class="spec-val">${escapeHTML(codecs.slice(0, 3).join(' • '))}</span>
+                </div>
+            </div>
+        `);
+    }
+    if (seasons.length) {
+        const epTotal = seasons.reduce((sum, s) => sum + ((s.episodes || []).length), 0);
+        specItems.push(`
+            <div class="spec-item">
+                <div class="spec-text">
+                    <span class="spec-label">Seasons</span>
+                    <span class="spec-val">${seasons.length} Season${seasons.length > 1 ? 's' : ''}${epTotal ? ` • ${epTotal} Episode${epTotal === 1 ? '' : 's'}` : ''}</span>
+                </div>
+            </div>
+        `);
+    }
+    if (hasTorrent) {
+        specItems.push(`
+            <div class="spec-item">
+                <div class="spec-text">
+                    <span class="spec-label">Torrent</span>
+                    <span class="spec-val">${escapeHTML(series.torrent.size || 'Magnet available')}</span>
+                </div>
+            </div>
+        `);
+    }
 
     return `
         <div class="tech-specs-card">
             <div class="specs-header">
-                <span class="specs-title">⚡ MEDIA SPECIFICATIONS & AUDIO CHANNELS</span>
-                <span class="specs-badge">10-BIT HEVC</span>
+                <span class="specs-title">Media Details</span>
             </div>
             <div class="specs-grid">
-                <div class="spec-item">
-                    <span class="spec-icon">🔊</span>
-                    <div class="spec-text">
-                        <span class="spec-label">Audio Tracks</span>
-                        <span class="spec-val">${escapeHTML(audioSpec)}</span>
-                    </div>
-                </div>
-                <div class="spec-item">
-                    <span class="spec-icon">🎞️</span>
-                    <div class="spec-text">
-                        <span class="spec-label">Video Codec</span>
-                        <span class="spec-val">${escapeHTML(videoSpec)}</span>
-                    </div>
-                </div>
-                <div class="spec-item">
-                    <span class="spec-icon">📀</span>
-                    <div class="spec-text">
-                        <span class="spec-label">Master Source</span>
-                        <span class="spec-val">${escapeHTML(sourceSpec)}</span>
-                    </div>
-                </div>
-                <div class="spec-item">
-                    <span class="spec-icon">💬</span>
-                    <div class="spec-text">
-                        <span class="spec-label">Subtitles</span>
-                        <span class="spec-val">${escapeHTML(subSpec)}</span>
-                    </div>
-                </div>
+                ${specItems.join('')}
             </div>
         </div>
     `;
@@ -624,10 +589,10 @@ function renderSeasonBatchPack(series, seasonIndex) {
         return `
             <a class="download-card batch-dl-btn" href="${escapeHTML(action.href)}" target="${action.target}" rel="noopener noreferrer" ${dlAttr} data-filename="${escapeHTML(cleanFn)}" style="--download-color:${accent}">
                 <div>
-                    <strong>📦 ${escapeHTML(sTitle)} • ${escapeHTML(quality)}</strong>
+                    <strong>${escapeHTML(sTitle)} • ${escapeHTML(quality)}</strong>
                     <span>${escapeHTML(server)} • ${escapeHTML(size)}</span>
                 </div>
-                <em>Direct Pack ⬇</em>
+                <em>Direct Download</em>
             </a>
         `;
     });
@@ -636,10 +601,10 @@ function renderSeasonBatchPack(series, seasonIndex) {
         cards.push(`
             <a class="download-card batch-dl-btn" href="${escapeHTML(series.torrent.magnet)}" target="_self" style="--download-color:#a855f7">
                 <div>
-                    <strong>🧲 ${escapeHTML(sTitle)} P2P Magnet</strong>
-                    <span>${escapeHTML(series.torrent.size || 'Season Torrent')} • Direct Client Launch</span>
+                    <strong>${escapeHTML(sTitle)} Magnet</strong>
+                    <span>${escapeHTML(series.torrent.size || 'Season Torrent')}</span>
                 </div>
-                <em>Open Magnet ⬇</em>
+                <em>Open Magnet</em>
             </a>
         `);
     }
@@ -648,9 +613,8 @@ function renderSeasonBatchPack(series, seasonIndex) {
         <div class="season-batch-card">
             <div class="batch-header">
                 <div>
-                    <span class="batch-badge">📦 COMPLETE SEASON PACK</span>
-                    <h3 class="batch-title">Download ${escapeHTML(sTitle)} — Verified Direct Season Packs</h3>
-                    <p class="batch-subtitle">1-click high-speed cloud pack download for all episodes of ${escapeHTML(sTitle)}.</p>
+                    <span class="batch-badge">Season Pack</span>
+                    <h3 class="batch-title">Download ${escapeHTML(sTitle)}</h3>
                 </div>
             </div>
             <div class="batch-grid">
@@ -679,12 +643,12 @@ function renderSeries(series) {
         seriesFailoverWatchdogTimer = null;
     }
 
-    const vData = getMovieViewsData(series.id, series.views);
     const detail = document.getElementById('seriesDetail');
     const banner = series.banner || series.poster || '';
     const seasons = getSeasons();
     const episodeCount = seasons.reduce((sum, s) => sum + ((s.episodes || []).length), 0);
-    const meta = ['Series', series.genre, series.year, episodeCount ? `${episodeCount} Episodes` : '', series.rating ? `⭐ ${series.rating}` : ''].filter(Boolean).join(' • ');
+    const seasonCountText = seasons.length ? `${seasons.length} Season${seasons.length > 1 ? 's' : ''}` : '';
+    const meta = ['Series', series.genre, series.year, seasonCountText, episodeCount ? `${episodeCount} Episode${episodeCount === 1 ? '' : 's'}` : '', series.rating ? `★ ${series.rating}` : ''].filter(Boolean).join(' • ');
 
     document.title = `${series.title} - Phantom Movies`;
     updateSEOMeta(series.title, series.description || '', series.poster || series.banner || '');
@@ -702,35 +666,26 @@ function renderSeries(series) {
 
         <section class="movie-detail-content series-content-grid">
             <div class="detail-poster-card">
-                ${series.poster ? `<img src="${escapeHTML(series.poster)}" alt="${escapeHTML(series.title)} poster">` : '<div class="poster-fallback">📺</div>'}
+                ${series.poster ? `<img src="${escapeHTML(series.poster)}" alt="${escapeHTML(series.title)} poster">` : '<div class="poster-fallback">Series</div>'}
             </div>
 
             <div class="detail-info-card">
-                ${series.badge ? `<div class="feat-tag">${escapeHTML(series.badge)}</div>` : '<div class="feat-tag">📺 Series</div>'}
+                ${series.badge ? `<div class="feat-tag">${escapeHTML(series.badge)}</div>` : '<div class="feat-tag">Series</div>'}
                 <h1>${escapeHTML(series.title)}</h1>
                 <p class="detail-meta">
                     <span>${escapeHTML(meta)}</span>
-                    <span class="meta-sep">•</span>
-                    <span class="subtle-live-viewers" title="Active viewers right now">
-                        <span class="subtle-live-dot"></span>
-                        <span id="liveWatchersCount">${vData.activeWatchers}</span> watching now
-                    </span>
-                    <span class="meta-sep">•</span>
-                    <span class="subtle-views-count">
-                        <span id="liveViewsCount">${vData.formattedViews}</span> views
-                    </span>
                 </p>
                 <div style="display: flex; gap: 10px; flex-wrap: wrap; margin: 14px 0 16px;">
                     <button class="btn-watchlist-toggle" id="btnWatchlistToggle" onclick="toggleWatchlist()">
-                        <span id="watchlistIcon">🤍</span> <span id="watchlistText">Add to Watchlist</span>
+                        <span id="watchlistIcon">+</span> <span id="watchlistText">Watchlist</span>
                     </button>
                     ${series.trailerLink ? `<button class="btn-watchlist-toggle" onclick="openTrailerModal('${escapeHTML(series.trailerLink)}', '${escapeHTML(series.title)}')">
-                        <span>🎬</span> <span>Watch Trailer</span>
+                        <span>Watch Trailer</span>
                     </button>` : ''}
                 </div>
                 <p class="detail-desc">${escapeHTML(series.description || 'No description available.')}</p>
                 ${renderCastChips(series)}
-                ${(series.combined || (series.seasons || []).some(s => s.combined)) ? '<p class="detail-meta" style="margin-top:6px;">🎞 Combined: season ke sab episodes ek hi video file me hain.</p>' : ''}
+                ${(series.combined || (series.seasons || []).some(s => s.combined)) ? '<p class="detail-meta" style="margin-top:6px;">Full season combined in a single video file.</p>' : ''}
 
                 <div class="series-browser">
                     <div class="series-tabs" id="seasonTabs"></div>
@@ -774,17 +729,8 @@ let currentEpisodeSubtitles = [];
 let activeSeriesSubLang = 'eng';
 
 function getSeriesStreamStatusText(stream) {
-    if (!stream) return 'Server 1 (Auto-Failover On)';
-    if (/server\s*1/i.test(stream.name)) {
-        return `🛡️ Active: ${escapeHTML(stream.name)} — Ultra Clean Stream (Zero Pre-roll Ads)`;
-    }
-    if (/server\s*2/i.test(stream.name)) {
-        return `🚀 Active: ${escapeHTML(stream.name)} — High-Speed Multi-Audio CDN Active`;
-    }
-    if (/server\s*3/i.test(stream.name)) {
-        return `🌐 Active: ${escapeHTML(stream.name)} — Global VIP Stream Active`;
-    }
-    return `🚀 Active: ${escapeHTML(stream.name)} — High-Speed Stream`;
+    if (!stream) return 'Server 1';
+    return `Playing on ${escapeHTML(stream.name)}`;
 }
 
 function showToast(message, type = 'info') {
@@ -808,7 +754,7 @@ function triggerSeriesPlayerInstantDownload() {
     if (activeStream?.isDirectNative && activeStream.qualities?.length) {
         const opt = activeStream.qualities[activeStream.activeQualityIndex || 0] || activeStream.qualities[0];
         if (opt?.downloadHref) {
-            showToast(`⚡ Starting ${opt.shortLabel} episode download: ${opt.downloadName}`);
+            showToast(`Downloading ${opt.shortLabel}: ${opt.downloadName}`);
             const a = document.createElement('a');
             a.href = opt.downloadHref;
             a.download = opt.downloadName;
@@ -834,7 +780,7 @@ function triggerSeriesPlayerInstantDownload() {
 
     // 1. If playing direct video (native MP4/MKV or R2/Alcyone CDN)
     if (isDirectVideo(streamUrl)) {
-        showToast(`⚡ Starting direct episode download: ${cleanFn}`);
+        showToast(`Downloading ${cleanFn}`);
         if (window.PhantomSanitizer) {
             window.PhantomSanitizer.triggerDirectDownload(streamUrl, cleanFn);
         } else {
@@ -862,11 +808,11 @@ function triggerSeriesPlayerInstantDownload() {
         if (targetUrl) {
             const action = window.PhantomSanitizer?.buildDirectDownloadAction?.(targetUrl, cleanFn);
             if (action?.isDirect || window.PhantomSanitizer?.isDirectMediaUrl(targetUrl)) {
-                showToast(`⚡ Starting 1-click VIP episode download: ${cleanFn}`);
+                showToast(`Downloading ${cleanFn}`);
                 window.PhantomSanitizer.triggerDirectDownload(targetUrl, cleanFn);
                 return;
             } else {
-                showToast(`⚡ Opening verified VIP cloud download server...`);
+                showToast('Opening download mirror...');
                 window.open(targetUrl, '_blank', 'noopener,noreferrer');
                 return;
             }
@@ -875,13 +821,13 @@ function triggerSeriesPlayerInstantDownload() {
 
     // 3. Fallback: Launch magnet client directly if available
     if (currentSeries.torrent && currentSeries.torrent.magnet) {
-        showToast(`🧲 Opening high-speed torrent client...`);
+        showToast('Opening torrent client...');
         window.location.href = currentSeries.torrent.magnet;
         return;
     }
 
     // 4. Smooth scroll to streaming player (never bounce to download.html)
-    showToast(`🎬 Streaming in HD above. Episode cloud file currently synchronizing.`);
+    showToast('No direct download file available for this episode.');
     window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
@@ -903,12 +849,12 @@ function bindSeriesPlayerToolbar() {
         controllerGetter: () => currentSeriesPlayerController,
         onQualitySelected: (idx, opt) => {
             if (activeStream) activeStream.activeQualityIndex = idx;
-            showToast(`🎬 Switched episode quality to ${opt.shortLabel}`);
+            showToast(`Quality: ${opt.shortLabel}`);
         },
         onSubtitleSelected: (lang) => {
             activeSeriesSubLang = lang;
         },
-        onSubtitleDownloaded: (msg) => showToast(`💬 ${msg}`)
+        onSubtitleDownloaded: (msg) => showToast(msg)
     });
 }
 
@@ -931,10 +877,10 @@ function renderSeriesFailoverBar() {
             </div>
             <div class="failover-actions">
                 ${extrasHtml}
-                <button type="button" class="btn-player-quick-dl" id="btnSeriesPlayerQuickDl" onclick="triggerSeriesPlayerInstantDownload()" title="1-Click Direct Download Episode (Clean filename, zero ads)">
-                    <span>⚡</span> <span>Download Video</span>
+                <button type="button" class="btn-player-quick-dl" id="btnSeriesPlayerQuickDl" onclick="triggerSeriesPlayerInstantDownload()" title="Download episode">
+                    <span>Download</span>
                 </button>
-                ${(currentStreams && currentStreams.length > 1) ? `<button type="button" class="failover-quick-btn" onclick="autoFailoverSeriesNext('manual')">Switch Server ↻</button>` : ''}
+                ${(currentStreams && currentStreams.length > 1) ? `<button type="button" class="failover-quick-btn" onclick="autoFailoverSeriesNext('manual')">Switch Server</button>` : ''}
             </div>
         </div>
     `;
@@ -977,7 +923,7 @@ function autoFailoverSeriesNext(reason = 'auto') {
             }
         }
         if (foundUntested === -1) {
-            updateSeriesFailoverStatus('⚠️ All automatic servers failed for this episode. Try switching server or downloading below.', false);
+            updateSeriesFailoverStatus('Automatic servers failed for this episode. Try another server or download below.', false);
             return;
         }
         nextIdx = foundUntested;
@@ -986,9 +932,7 @@ function autoFailoverSeriesNext(reason = 'auto') {
     currentSeriesStreamIndex = nextIdx;
     const nextStream = currentStreams[currentSeriesStreamIndex];
 
-    const isTimeout = reason === 'buffer_timeout';
-    const reasonText = isTimeout ? 'Server 1 buffering. Auto-switched to' : (reason === 'manual' ? 'Switched to' : 'Auto-switched to');
-    updateSeriesFailoverStatus(`⚠️ ${reasonText} ${nextStream.name} (Live)...`, true);
+    updateSeriesFailoverStatus(`Switching to ${nextStream.name}...`, true);
 
     switchSeriesStream(currentSeriesStreamIndex, true);
 
@@ -1050,7 +994,7 @@ function setWatchProgress(id, progress, meta = {}) {
 
 function renderSeriesCurtain(episode, activeStream) {
     const backdrop = currentSeries?.banner || currentSeries?.poster || '';
-    const serverLabel = activeStream ? activeStream.name : 'Server 1 (VIP Ultra HD)';
+    const serverLabel = activeStream ? activeStream.name : 'Server 1';
     const epTitle = episode ? (episode.title || `Episode ${currentEpisodeIndex + 1}`) : (currentSeries?.title || 'Series');
     const seasonObj = getSeasons()[currentSeasonIndex];
     const sNum = seasonObj?.seasonNumber ?? (currentSeasonIndex + 1);
@@ -1059,8 +1003,8 @@ function renderSeriesCurtain(episode, activeStream) {
     const pKey = `series:${currentSeries?.id}:s${sNum}:e${epNum}`;
     const saved = window.PhantomPlayer?.getSavedTime?.(pKey);
     const resumeTag = (saved && saved.timeSec > 5)
-        ? `▶ RESUME FROM ${window.PhantomPlayer.formatClockTime(saved.timeSec)}`
-        : `▶ CLICK TO PLAY`;
+        ? `Resume at ${window.PhantomPlayer.formatClockTime(saved.timeSec)}`
+        : `Click to Play`;
     return `
         <div class="player-curtain" id="seriesPlayerCurtain" onclick="startSeriesPlayback()">
             <div class="curtain-backdrop" style="background-image: url('${escapeHTML(backdrop)}');"></div>
@@ -1072,8 +1016,7 @@ function renderSeriesCurtain(episode, activeStream) {
                     <span>${escapeHTML(currentSeries?.title || 'Series')}</span>
                     <span>•</span>
                     <span>${escapeHTML(epNumStr)}</span>
-                    <span>•</span>
-                    <span>⭐ ${escapeHTML(currentSeries?.rating || '8.5')}</span>
+                    ${currentSeries?.rating ? `<span>•</span><span>★ ${escapeHTML(currentSeries.rating)}</span>` : ''}
                 </div>
                 <div class="curtain-badge">${resumeTag} • ${escapeHTML(serverLabel)}</div>
             </div>
@@ -1110,15 +1053,15 @@ function mountSeriesStream(streamObj, episode, season) {
             autoplay: true,
             onCodecFallback: () => {
                 if (currentStreams && currentStreams.length > 1) {
-                    showToast('⚠️ Switching to backup HD episode server...', 'info');
+                    showToast('Switching to backup server...', 'info');
                     autoFailoverSeriesNext('auto');
                 } else {
-                    showToast('⚠️ Direct episode stream unavailable.', 'info');
+                    showToast('Direct episode stream unavailable.', 'info');
                 }
             },
             onEnded: () => {
                 if (nextSeasonIdx >= 0 && seasons[nextSeasonIdx]?.episodes?.[nextEpIdx]) {
-                    showToast('⏭️ Episode finished — playing next episode...');
+                    showToast('Playing next episode...');
                     setTimeout(() => {
                         if (isSeriesPlaying) playNextEpisode(nextSeasonIdx, nextEpIdx);
                     }, 2000);
@@ -1269,8 +1212,8 @@ function renderEpisodes() {
     if (!episodes.length) {
         list.innerHTML = `
             <button class="episode-item active" onclick="playEpisode(0)">
-                <strong>▶ Play ${escapeHTML(season?.title || 'Season')} — Full Stream</strong>
-                <span>All episodes in full HD player</span>
+                <strong>Play ${escapeHTML(season?.title || 'Season')}</strong>
+                <span>Full season stream</span>
             </button>`;
         return;
     }
@@ -1399,26 +1342,20 @@ function renderStreamButtons() {
     wrap.innerHTML = `
         <div class="source-server-card">
             <div class="source-server-header">
-                <span class="source-server-title">SELECT SOURCE SERVER</span>
-                <span class="source-server-count">${currentStreams.length} VERIFIED SERVERS</span>
+                <span class="source-server-title">Source Servers</span>
+                <span class="source-server-count">${currentStreams.length} available</span>
             </div>
             <div class="stream-server-row">
                 ${currentStreams.map((stream, index) => {
         const isP2P = /p2p|hdvb|mesh/i.test(stream.name);
-        const isNoAds = /no ads/i.test(stream.name);
+        const isNoAds = /direct hd/i.test(stream.name);
         const activeClass = index === currentSeriesStreamIndex ? 'active' : '';
         const extraClasses = [
             isP2P ? 'p2p' : '',
             isNoAds ? 'no-ads' : ''
         ].filter(Boolean).join(' ');
 
-        let icon = '▶';
-        if (isP2P) icon = '⚡';
-        else if (isNoAds) icon = '🛡️';
-        else icon = '🚀';
-
-        return `<button type="button" class="stream-server-btn ${activeClass} ${extraClasses}" onclick="switchSeriesStream(${index})" title="${isP2P ? 'Peer-to-Peer Accelerated (Buffer-free)' : escapeHTML(stream.name)}">
-                        <span>${icon}</span>
+        return `<button type="button" class="stream-server-btn ${activeClass} ${extraClasses}" onclick="switchSeriesStream(${index})" title="${escapeHTML(stream.name)}">
                         <span>${escapeHTML(stream.name)}</span>
                     </button>`;
     }).join('')}
@@ -1456,16 +1393,14 @@ function renderEpisodeDownloads() {
 
     if (!downloads.length && !currentSeries?.torrent) {
         grid.innerHTML = `
-            <div class="download-empty" style="text-align:center; padding: 22px 16px; color: #94a3b8; font-size: 14px; background: rgba(255,255,255,0.03); border-radius: 12px; border: 1px dashed rgba(255,255,255,0.15); line-height: 1.6;">
-                <div style="font-size: 26px; margin-bottom: 6px;">📺</div>
-                <strong style="color: #f8fafc; font-size: 15px;">Ultra HD Episode Stream Active Above</strong><br>
-                Direct cloud file mirrors for Season ${sNum} Episode ${epNum} are currently synchronizing.<br>
+            <div class="download-empty" style="text-align:center; padding: 20px 16px; color: #94a3b8; font-size: 14px; background: rgba(255,255,255,0.03); border-radius: 12px; border: 1px dashed rgba(255,255,255,0.15); line-height: 1.6;">
+                No direct episode files listed for Season ${sNum} Episode ${epNum}.
                 <div style="margin-top: 14px; display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
-                    <a href="#seriesPlayerBox" onclick="window.scrollTo({top:0, behavior:'smooth'}); return false;" class="btn-dl-action btn-dl-direct q-1080p" style="max-width:240px; padding: 10px 18px; text-decoration: none;">
-                        <span>▶</span><span>Watch Online in HD</span>
+                    <a href="#seriesPlayerBox" onclick="window.scrollTo({top:0, behavior:'smooth'}); return false;" class="btn-dl-action btn-dl-direct q-1080p" style="max-width:220px; padding: 10px 18px; text-decoration: none;">
+                        <span>Stream Above</span>
                     </a>
-                    <a href="https://thepiratebay0.org/search/${encodeURIComponent(titleQ)}/1/99/0" target="_blank" rel="noopener noreferrer" class="btn-dl-action btn-dl-multi" style="max-width:240px; padding: 10px 18px; text-decoration: none;">
-                        <span>🔍</span><span>Search Verified P2P</span>
+                    <a href="https://thepiratebay0.org/search/${encodeURIComponent(titleQ)}/1/99/0" target="_blank" rel="noopener noreferrer" class="btn-dl-action btn-dl-multi" style="max-width:220px; padding: 10px 18px; text-decoration: none;">
+                        <span>Search Torrents</span>
                     </a>
                 </div>
             </div>
@@ -1477,9 +1412,9 @@ function renderEpisodeDownloads() {
         const quality = item.quality || item.label || `Option ${index + 1}`;
         const qClass = getQualityClass(quality);
         const qMeta = getQualityAccent(quality);
-        const size = item.size || 'Cloud Fast';
-        const server = sanitizeDownloadServerName(item.server || 'Fast Cloud');
-        const codec = item.codec || (qClass === 'q-4k' ? '10-Bit HEVC x265 • Atmos 5.1' : (qClass === 'q-1080p' ? 'Full HD x264 • Dual Audio Hindi' : 'Standard WebRip • Fast Stream'));
+        const size = item.size || '';
+        const server = sanitizeDownloadServerName(item.server || 'Cloud Mirror');
+        const codec = item.codec || server;
 
         const rawUrl = (item.url && !item.url.includes('download.html') && isValidDownloadUrl(item.url)) ? item.url : '';
         const directUrl = (item.direct_url && !item.direct_url.includes('download.html') && isValidDownloadUrl(item.direct_url)) ? item.direct_url : '';
@@ -1492,7 +1427,7 @@ function renderEpisodeDownloads() {
             s: sNum,
             ep: epNum,
             quality: quality,
-            codec: codec
+            codec: item.codec || ''
         }) : `${currentSeries.title || 'Series'}.S${String(sNum).padStart(2, '0')}E${String(epNum).padStart(2, '0')}.${quality}.mkv`;
 
         // Direct Download Link Resolution (Cloudflare Worker live stream or verified direct R2/CDN)
@@ -1512,7 +1447,7 @@ function renderEpisodeDownloads() {
                 directTarget = '_self';
             } else {
                 directLinkHref = '#seriesPlayerBox';
-                directOnClick = `onclick="window.scrollTo({top:0, behavior:'smooth'}); showToast('🎬 High-speed episode player stream active above'); return false;"`;
+                directOnClick = `onclick="window.scrollTo({top:0, behavior:'smooth'}); return false;"`;
             }
         }
 
@@ -1526,19 +1461,17 @@ function renderEpisodeDownloads() {
             <div class="dl-quality-card" style="--card-accent:${qMeta.accent}; --card-glow:${qMeta.glow};">
                 <div class="dl-card-header">
                     <div class="dl-card-title-group">
-                        <span class="dl-quality-badge ${qClass}">💎 ${escapeHTML(quality)}</span>
-                        <span class="dl-size-tag">📦 ${escapeHTML(size)}</span>
+                        <span class="dl-quality-badge ${qClass}">${escapeHTML(quality)}</span>
+                        ${size ? `<span class="dl-size-tag">${escapeHTML(size)}</span>` : ''}
                     </div>
                     <span class="dl-codec-info">${escapeHTML(codec)}</span>
                 </div>
                 <div class="dl-actions-row">
-                    <a class="btn-dl-action btn-dl-direct ${qClass}" href="${escapeHTML(directLinkHref)}" target="${directTarget}" rel="noopener noreferrer" ${dlAttr} ${directOnClick} data-filename="${escapeHTML(cleanFilename)}" title="Direct Fast Download (${escapeHTML(cleanFilename)})">
-                        <span>⚡</span>
+                    <a class="btn-dl-action btn-dl-direct ${qClass}" href="${escapeHTML(directLinkHref)}" target="${directTarget}" rel="noopener noreferrer" ${dlAttr} ${directOnClick} data-filename="${escapeHTML(cleanFilename)}" title="Download (${escapeHTML(cleanFilename)})">
                         <span>Direct Download</span>
                     </a>
-                    <a class="btn-dl-action btn-dl-multi" href="${escapeHTML(finalMultiUrl)}" target="_blank" rel="noopener noreferrer" title="Multi Cloud Mirrors Hub (GDrive, HubCloud, Mega, Pixeldrain)">
-                        <span>🌐</span>
-                        <span>Multi Download</span>
+                    <a class="btn-dl-action btn-dl-multi" href="${escapeHTML(finalMultiUrl)}" target="_blank" rel="noopener noreferrer" title="Open mirror link">
+                        <span>Other Mirrors</span>
                     </a>
                 </div>
             </div>
@@ -1547,24 +1480,22 @@ function renderEpisodeDownloads() {
 
     if (currentSeries?.torrent && currentSeries.torrent.magnet) {
         const t = currentSeries.torrent;
-        const seedersText = t.seeders ? `${t.seeders} Seeders Active` : 'High Speed P2P';
+        const seedersText = t.seeders ? `${t.seeders} seeders` : 'Magnet link';
         cards.push(`
             <div class="dl-quality-card" style="--card-accent:#a855f7; --card-glow:rgba(168, 85, 247, 0.3);">
                 <div class="dl-card-header">
                     <div class="dl-card-title-group">
-                        <span class="dl-quality-badge q-4k">🧲 P2P TORRENT / MAGNET</span>
-                        <span class="dl-size-tag">📦 ${escapeHTML(t.size || 'Season Pack')}</span>
+                        <span class="dl-quality-badge q-4k">Torrent / Magnet</span>
+                        ${t.size ? `<span class="dl-size-tag">${escapeHTML(t.size)}</span>` : ''}
                     </div>
-                    <span class="dl-codec-info">${escapeHTML(seedersText)} • Instant Client Launch</span>
+                    <span class="dl-codec-info">${escapeHTML(seedersText)}</span>
                 </div>
                 <div class="dl-actions-row">
-                    <a class="btn-dl-action btn-dl-direct q-4k" href="${escapeHTML(t.magnet)}" target="_self" title="Open in Torrent Client">
-                        <span>🧲</span>
+                    <a class="btn-dl-action btn-dl-direct q-4k" href="${escapeHTML(t.magnet)}" target="_self" title="Open in torrent client">
                         <span>Open Magnet</span>
                     </a>
-                    <a class="btn-dl-action btn-dl-multi" href="https://thepiratebay0.org/search/${encodeURIComponent(titleQ)}/1/99/0" target="_blank" rel="noopener noreferrer" title="Torrent Details & Trackers">
-                        <span>📋</span>
-                        <span>Search Trackers</span>
+                    <a class="btn-dl-action btn-dl-multi" href="https://thepiratebay0.org/search/${encodeURIComponent(titleQ)}/1/99/0" target="_blank" rel="noopener noreferrer" title="Search torrents">
+                        <span>Search Torrents</span>
                     </a>
                 </div>
             </div>
@@ -1812,21 +1743,21 @@ function toggleWatchlist() {
         if (idx >= 0) {
             list.splice(idx, 1);
             if (btn) btn.classList.remove('active');
-            if (icon) icon.textContent = '🤍';
-            if (text) text.textContent = 'Add to Watchlist';
-            showToast('Removed from Watchlist');
+            if (icon) icon.textContent = '+';
+            if (text) text.textContent = 'Watchlist';
+            showToast('Removed from watchlist');
         } else {
             list.unshift({
                 id: currentSeries.id,
                 title: currentSeries.title,
                 poster: currentSeries.poster || currentSeries.banner || '',
-                rating: currentSeries.rating || '8.5',
+                rating: currentSeries.rating || '',
                 type: 'series'
             });
             if (btn) btn.classList.add('active');
-            if (icon) icon.textContent = '❤️';
+            if (icon) icon.textContent = '✓';
             if (text) text.textContent = 'In Watchlist';
-            showToast('Saved to Watchlist! ❤️');
+            showToast('Saved to watchlist');
         }
         localStorage.setItem('phantom_watchlist', JSON.stringify(list.slice(0, 30)));
     } catch (_) { }
@@ -1841,7 +1772,7 @@ function updateWatchlistButtonState() {
         const icon = document.getElementById('watchlistIcon');
         const text = document.getElementById('watchlistText');
         if (btn) btn.classList.toggle('active', exists);
-        if (icon) icon.textContent = exists ? '❤️' : '🤍';
-        if (text) text.textContent = exists ? 'In Watchlist' : 'Add to Watchlist';
+        if (icon) icon.textContent = exists ? '✓' : '+';
+        if (text) text.textContent = exists ? 'In Watchlist' : 'Watchlist';
     } catch (_) { }
 }

@@ -4,7 +4,7 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>All Movies & Blockbusters - Phantom Movies</title>
-<meta name="description" content="Explore thousands of movies in 4K UHD and 1080p. Bollywood, Hollywood Dual Audio, and South Indian cinema.">
+<meta name="description" content="Browse movies in HD and 4K quality across Bollywood, Hollywood Dual Audio, and South Indian cinema.">
 
 <!-- Google Analytics 4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-XND5TTDN7Z"></script>
@@ -22,10 +22,10 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital@1&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v=20261213_v6">
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#0f1422">
-<script src="js/ads-loader.js?v=20261213_v5" defer></script>
+<script src="js/ads-loader.js?v=20261213_v6" defer></script>
 
 <script>
   window.PHANTOM_PAGE_TYPE = 'movies';
@@ -53,34 +53,34 @@
    <li><a onclick="openSearchModal()" style="cursor:pointer;">Search</a></li>
  </ul>
  <div class="nav-right">
-   <button class="pwa-install-btn" id="pwaInstallBtn" type="button" title="Install App">📲 App</button>
-   <button class="theme-toggle" id="themeToggle" title="Toggle theme">🌙</button>
-   <button class="search-toggle" id="searchToggle" type="button" title="Search" onclick="openSearchModal()">🔍</button>
+   <button class="pwa-install-btn" id="pwaInstallBtn" type="button" title="Install App">Install App</button>
+   <button class="theme-toggle" id="themeToggle" title="Toggle theme" aria-label="Toggle theme">☾</button>
+   <button class="search-toggle" id="searchToggle" type="button" title="Search" aria-label="Search" onclick="openSearchModal()"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></button>
  </div>
 </nav>
 
 <!-- Page Header -->
 <header class="catalog-page-header">
   <h1 class="catalog-page-title">ALL <span>MOVIES</span></h1>
-  <p class="catalog-page-subtitle">Stream and fast-download thousands of blockbusters, Bollywood releases, South Indian Hindi dubbed movies, and Hollywood cinema in stunning 4K and 1080p.</p>
+  <p class="catalog-page-subtitle">Browse Bollywood, South Indian Hindi-dubbed, and Hollywood Dual Audio movies in HD and 4K.</p>
 
   <!-- Category & Sort Controls -->
   <div class="catalog-controls">
     <div class="category-tabs-bar" id="categoryTabsBar">
-      <button class="cat-tab active" data-filter="all"><span class="cat-icon">🎬</span> All Movies</button>
-      <button class="cat-tab" data-filter="bollywood_new"><span class="cat-icon">🇮🇳</span> Bollywood</button>
-      <button class="cat-tab" data-filter="south_new"><span class="cat-icon">⚡</span> South Indian (Hindi)</button>
-      <button class="cat-tab" data-filter="hollywood"><span class="cat-icon">🍿</span> Hollywood (Dual Audio)</button>
-      <button class="cat-tab" data-filter="torrent"><span class="cat-icon">🧲</span> 4K Torrents (P2P)</button>
+      <button class="cat-tab active" data-filter="all">All Movies</button>
+      <button class="cat-tab" data-filter="bollywood_new">Bollywood</button>
+      <button class="cat-tab" data-filter="south_new">South Indian (Hindi)</button>
+      <button class="cat-tab" data-filter="hollywood">Hollywood (Dual Audio)</button>
+      <button class="cat-tab" data-filter="torrent">4K Torrents</button>
     </div>
 
     <div class="sort-wrap">
       <label for="catalogSort" style="font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; margin-right: 6px;">Sort By:</label>
       <select id="catalogSort" class="catalog-sort-select" onchange="applyCatalogSort(this.value)">
-        <option value="popular">🔥 Most Popular</option>
-        <option value="rating">⭐ Highest Rated</option>
-        <option value="newest">📅 Newest Releases (2025-2026)</option>
-        <option value="title">🔤 Alphabetical (A-Z)</option>
+        <option value="popular">Most Popular</option>
+        <option value="rating">Highest Rated</option>
+        <option value="newest">Newest Releases</option>
+        <option value="title">Alphabetical (A-Z)</option>
       </select>
     </div>
   </div>
@@ -102,7 +102,7 @@
 <!-- Main Movies Grid -->
 <main class="catalog-grid-wrapper">
   <div class="movie-grid fade-in" id="movieGrid">
-    <div class="empty-state">🎬 Loading movies...</div>
+    <div class="empty-state">Loading movies...</div>
   </div>
 </main>
 
@@ -113,18 +113,18 @@
     <div class="search-modal-header">
       <button class="search-modal-back" onclick="closeSearchModal()" aria-label="Close search">←</button>
       <div class="search-modal-input-wrap">
-        <span class="search-modal-icon">🔍</span>
-        <input type="search" id="modalSearchInput" class="modal-search-input" placeholder="Search movies, web series, actors..." autocomplete="off" />
+        <span class="search-modal-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></span>
+        <input type="search" id="modalSearchInput" class="modal-search-input" placeholder="Search movies, web series, or year..." autocomplete="off" />
         <button class="search-modal-clear" id="modalSearchClear" onclick="clearModalSearch()" aria-label="Clear">✕</button>
       </div>
     </div>
     <div class="search-modal-tags" id="modalSearchTags">
-      <span class="tags-label">Trending:</span>
-      <button class="search-tag-chip" onclick="searchForTag('Stree 2')">🔥 Stree 2</button>
-      <button class="search-tag-chip" onclick="searchForTag('Jawan')">🎬 Jawan</button>
-      <button class="search-tag-chip" onclick="searchForTag('Deadpool')">⚡ Deadpool</button>
-      <button class="search-tag-chip" onclick="searchForTag('Mirzapur')">📺 Mirzapur</button>
-      <button class="search-tag-chip" onclick="searchForTag('4K')">🧲 4K UHD</button>
+      <span class="tags-label">Popular:</span>
+      <button class="search-tag-chip" onclick="searchForTag('Stree 2')">Stree 2</button>
+      <button class="search-tag-chip" onclick="searchForTag('Jawan')">Jawan</button>
+      <button class="search-tag-chip" onclick="searchForTag('Deadpool')">Deadpool</button>
+      <button class="search-tag-chip" onclick="searchForTag('Mirzapur')">Mirzapur</button>
+      <button class="search-tag-chip" onclick="searchForTag('4K')">4K UHD</button>
     </div>
     <div class="search-modal-results" id="modalSearchResults">
       <div class="search-empty-prompt">Type title, actor, or genre above to search...</div>
@@ -135,23 +135,23 @@
 <!-- Mobile Bottom Navigation Bar -->
 <nav class="mobile-bottom-nav" id="mobileBottomNav" aria-label="Mobile Navigation">
   <a href="index.html" class="bottom-nav-item" id="bnavHome">
-    <span class="bnav-icon">🏠</span>
+    <span class="bnav-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></span>
     <span class="bnav-label">Home</span>
   </a>
   <a href="movies.html" class="bottom-nav-item active" id="bnavMovies">
-    <span class="bnav-icon">🎬</span>
+    <span class="bnav-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M7 3v18M17 3v18M3 7.5h4M3 12h18M3 16.5h4M17 7.5h4M17 16.5h4"/></svg></span>
     <span class="bnav-label">Movies</span>
   </a>
   <a href="series-catalog.html" class="bottom-nav-item" id="bnavSeries">
-    <span class="bnav-icon">📺</span>
+    <span class="bnav-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="15" x="2" y="7" rx="2"/><polyline points="17 2 12 7 7 2"/></svg></span>
     <span class="bnav-label">Series</span>
   </a>
   <a href="trending.html" class="bottom-nav-item" id="bnavTrending">
-    <span class="bnav-icon">🔥</span>
+    <span class="bnav-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg></span>
     <span class="bnav-label">Trending</span>
   </a>
   <button type="button" class="bottom-nav-item" id="bnavSearch" onclick="openSearchModal()">
-    <span class="bnav-icon">🔍</span>
+    <span class="bnav-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></span>
     <span class="bnav-label">Search</span>
   </button>
 </nav>
@@ -159,17 +159,17 @@
 <!-- Footer -->
 <footer>
  <div class="footer-bottom">
-   <p class="footer-copy">© 2026 <span>Phantom Movies</span>. Stream without limits.</p>
+   <p class="footer-copy">© 2026 <span>Phantom Movies</span>.</p>
  </div>
 </footer>
 
-<script src="js/app.js?v=20261213_v5"></script>
+<script src="js/app.js?v=20261213_v6"></script>
 <!-- Trailer Lightbox Modal -->
 <div class="trailer-modal" id="trailerModal" aria-hidden="true">
   <div class="trailer-backdrop" onclick="closeTrailerModal()"></div>
   <div class="trailer-box">
     <div class="trailer-header">
-      <span class="trailer-caption" id="trailerCaption">🎬 Official Trailer</span>
+      <span class="trailer-caption" id="trailerCaption">Official Trailer</span>
       <button class="trailer-close-btn" onclick="closeTrailerModal()" aria-label="Close Trailer">✕</button>
     </div>
     <div class="trailer-video-wrap" id="trailerVideoWrap"></div>

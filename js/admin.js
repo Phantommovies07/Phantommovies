@@ -61,7 +61,7 @@ async function authenticateGitHub() {
         githubAPI.init(username, repo, token);
         const user = await githubAPI.verifyAuth();
 
-        showAlert('authAlert', `✅ Connected as @${user.login || username}! Opening Console...`, 'success');
+        showAlert('authAlert', `Connected as @${user.login || username}! Opening Console...`, 'success');
 
         setTimeout(() => {
             showContentSection();
@@ -266,7 +266,7 @@ function renderCatalogItems() {
     if (total === 0) {
         container.innerHTML = `
             <div style="background: rgba(255,255,255,0.02); border:1px dashed var(--border); border-radius:12px; padding: 48px 20px; text-align: center; color: var(--muted);">
-                <div style="font-size:36px; margin-bottom:10px;">🔍</div>
+                <div style="font-size:36px; margin-bottom:10px;">Search</div>
                 <h4 style="font-size:16px; color:var(--text); margin-bottom:6px;">No Content Found</h4>
                 <p style="font-size:13px; max-width:400px; margin:0 auto 16px;">Try adjusting your search terms or clearing the selected filters.</p>
                 <button type="button" class="btn-small btn-secondary" onclick="resetCatalogFilters()">Reset All Filters</button>
@@ -315,8 +315,8 @@ function renderCatalogItems() {
                         <span class="catalog-title">${escapeAttr(item.title)}</span>
                         ${item.year ? `<span style="color:var(--muted); font-size:13px; font-weight:600;">(${escapeAttr(item.year)})</span>` : ''}
                         ${item.badge ? `<span class="item-badge ${item.badge === 'HOT' ? 'hot' : (item.badge === 'NEW' ? 'new' : 'badge-4k')}">${escapeAttr(item.badge)}</span>` : ''}
-                        ${item.featured ? '<span class="item-badge featured">⭐ Featured</span>' : ''}
-                        ${item.trending ? '<span class="item-badge trending">🔥 Trending</span>' : ''}
+                        ${item.featured ? '<span class="item-badge featured">Featured</span>' : ''}
+                        ${item.trending ? '<span class="item-badge trending">Trending</span>' : ''}
                         ${item.status === 'draft' || item.status === 'hidden' || item.active === false ? '<span class="item-badge draft">Draft / Hidden</span>' : ''}
                         <span class="item-badge category">${escapeAttr(catBadge)}</span>
                     </div>
@@ -328,27 +328,27 @@ function renderCatalogItems() {
                         ${item.duration ? `<span class="divider">•</span><span>${escapeAttr(item.duration)}</span>` : ''}
                         ${item.rating ? `<span class="divider">•</span><span style="color:#ffd700; font-weight:700;">★ ${escapeAttr(item.rating)}</span>` : ''}
                         <span class="divider">•</span>
-                        <span>👁️ ${viewsCount}</span>
+                        <span>Views ${viewsCount}</span>
                     </div>
 
                     <div class="catalog-tags-line">
-                        ${item.imdb_id ? `<span class="tech-pill active-pill">IMDb: <a href="https://www.imdb.com/title/${escapeAttr(item.imdb_id)}/" target="_blank" style="color:inherit; text-decoration:none;">${escapeAttr(item.imdb_id)} ↗</a></span>` : ''}
+                        ${item.imdb_id ? `<span class="tech-pill active-pill">IMDb: <a href="https://www.imdb.com/title/${escapeAttr(item.imdb_id)}/" target="_blank" style="color:inherit; text-decoration:none;">${escapeAttr(item.imdb_id)}</a></span>` : ''}
                         ${item.tmdb_id ? `<span class="tech-pill">TMDb: ${escapeAttr(item.tmdb_id)}</span>` : ''}
-                        <span class="tech-pill">🎥 ${streamCount}</span>
-                        ${downloadCount ? `<span class="tech-pill">☁️ ${downloadCount}</span>` : ''}
-                        ${item.torrent && item.torrent.magnet ? `<span class="tech-pill active-pill" style="color:#2dce89; border-color:rgba(45,206,137,0.3);">🧲 Torrent (${item.torrent.seeders || 0}s • ${item.torrent.size || 'HD'})</span>` : ''}
+                        <span class="tech-pill">${streamCount} Streams</span>
+                        ${downloadCount ? `<span class="tech-pill">${downloadCount} Downloads</span>` : ''}
+                        ${item.torrent && item.torrent.magnet ? `<span class="tech-pill active-pill" style="color:#2dce89; border-color:rgba(45,206,137,0.3);">Torrent (${item.torrent.seeders || 0}s • ${item.torrent.size || 'HD'})</span>` : ''}
                     </div>
                 </div>
 
                 <div class="catalog-actions">
                     <button type="button" class="btn-small btn-secondary" data-admin-action="edit" data-id="${escapeAttr(item.id)}">
-                        ✏️ Edit
+Edit
                     </button>
                     <a href="${viewUrl}" target="_blank" class="btn-small btn-secondary" style="text-decoration:none;">
-                        👁️ View
+                        View
                     </a>
                     <button type="button" class="btn-small btn-danger" data-admin-action="delete" data-id="${escapeAttr(item.id)}" data-title="${escapeAttr(item.title)}">
-                        🗑️ Delete
+                        Delete
                     </button>
                 </div>
             </div>
@@ -443,32 +443,32 @@ function renderAdminStats(items = []) {
 
     statsContainer.innerHTML = `
         <div class="admin-stat-card">
-            <span class="stat-icon">🎬</span>
+            <span class="stat-icon">T</span>
             <strong>${total.toLocaleString()}</strong>
             <span>Total Titles</span>
         </div>
         <div class="admin-stat-card">
-            <span class="stat-icon">🎥</span>
+            <span class="stat-icon">M</span>
             <strong>${movies.toLocaleString()}</strong>
             <span>Movies</span>
         </div>
         <div class="admin-stat-card">
-            <span class="stat-icon">📺</span>
+            <span class="stat-icon">S</span>
             <strong>${series.toLocaleString()}</strong>
             <span>Web Series</span>
         </div>
         <div class="admin-stat-card">
-            <span class="stat-icon">💎</span>
+            <span class="stat-icon">4K</span>
             <strong>${total4k.toLocaleString()}</strong>
             <span>4K UHD Titles</span>
         </div>
         <div class="admin-stat-card">
-            <span class="stat-icon">🧲</span>
+            <span class="stat-icon">P2P</span>
             <strong>${torrents.toLocaleString()}</strong>
             <span>P2P Torrents</span>
         </div>
         <div class="admin-stat-card">
-            <span class="stat-icon">👁️</span>
+            <span class="stat-icon">V</span>
             <strong>${totalViews.toLocaleString()}</strong>
             <span>Base Views</span>
         </div>
@@ -485,7 +485,7 @@ async function editMovie(id) {
         populateFormForEdit(item);
         switchAdminTab('editor');
         window.scrollTo({ top: 0, behavior: 'smooth' });
-        showAlert('contentAlert', `✏️ Editing: ${item.title}`, 'info');
+        showAlert('contentAlert', `Editing: ${item.title}`, 'info');
     } catch (error) {
         showAlert('contentAlert', `❌ Edit load error: ${error.message}`, 'error');
     } finally {
@@ -575,8 +575,8 @@ function populateFormForEdit(item) {
     const cancelTop = document.getElementById('cancelEditBtn');
     const cancelBottom = document.getElementById('cancelEditBtnBottom');
 
-    if (titleH2) titleH2.textContent = `✏️ Editing: ${item.title}`;
-    if (btn) btn.textContent = '✅ Update Content';
+    if (titleH2) titleH2.textContent = `Editing: ${item.title}`;
+    if (btn) btn.textContent = 'Update Content';
     if (cancelTop) cancelTop.classList.remove('hidden');
     if (cancelBottom) cancelBottom.classList.remove('hidden');
     updateRowNumbers();
@@ -619,8 +619,8 @@ function resetMovieForm() {
     const cancelTop = document.getElementById('cancelEditBtn');
     const cancelBottom = document.getElementById('cancelEditBtnBottom');
 
-    if (titleH2) titleH2.textContent = '➕ Add New Content';
-    if (btn) btn.textContent = '🎬 Publish Content';
+    if (titleH2) titleH2.textContent = 'Add New Content';
+    if (btn) btn.textContent = 'Publish Content';
     if (cancelTop) cancelTop.classList.add('hidden');
     if (cancelBottom) cancelBottom.classList.add('hidden');
 }
@@ -710,18 +710,18 @@ document.getElementById('movieForm').addEventListener('submit', async (e) => {
             String(m.title || '').trim().toLowerCase() === movieData.title.toLowerCase() &&
             (m.type || 'movie') === movieData.type
         );
-        if (duplicate && !confirm(`⚠️ Content with title "${duplicate.title}" already exists. Save anyway?`)) {
+        if (duplicate && !confirm(`Content with title "${duplicate.title}" already exists. Save anyway?`)) {
             showSpinner(false);
             return;
         }
 
         if (editingMovieId) {
             await githubAPI.updateMovie(editingMovieId, movieData);
-            showAlert('contentAlert', '✅ Content updated successfully on GitHub!', 'success');
+            showAlert('contentAlert', 'Content updated successfully on GitHub!', 'success');
             editingMovieId = null;
         } else {
             await githubAPI.addMovie(movieData);
-            showAlert('contentAlert', '🎬 Content published successfully on GitHub!', 'success');
+            showAlert('contentAlert', 'Content published successfully on GitHub!', 'success');
         }
 
         resetMovieForm();
@@ -759,7 +759,7 @@ async function deleteMovie(id) {
     showSpinner(true);
     try {
         await githubAPI.deleteMovie(id);
-        showAlert('contentAlert', '✅ Content deleted successfully!', 'success');
+        showAlert('contentAlert', 'Content deleted successfully!', 'success');
         loadMovies();
     } catch (error) {
         showAlert('contentAlert', `❌ Delete failed: ${error.message}`, 'error');
@@ -775,7 +775,7 @@ function autoGenerateStandardStreams() {
     const type = document.getElementById('contentType')?.value || 'movie';
 
     if (!imdbId && !tmdbId) {
-        alert('⚠️ Please enter an IMDb ID (e.g. tt1375666) or TMDb ID in the fields above first to auto-generate verified streaming mirrors.');
+        alert('Please enter an IMDb ID (e.g. tt1375666) or TMDb ID in the fields above first to generate verified streaming mirrors.');
         document.getElementById('imdb_id')?.focus();
         return;
     }
@@ -801,7 +801,7 @@ function autoGenerateStandardStreams() {
     }
 
     streams.forEach(st => addStreamLink(st));
-    showAlert('contentAlert', `⚡ Generated ${streams.length} verified streams for ${imdbId || ('TMDB: ' + tmdbId)}`, 'success');
+    showAlert('contentAlert', `Generated ${streams.length} verified streams for ${imdbId || ('TMDB: ' + tmdbId)}`, 'success');
 }
 
 function toggleTorrentFields() {
@@ -905,7 +905,7 @@ function createDownloadRow(data = {}, className = 'download-row') {
         const val = (urlInput.value || '').toLowerCase();
         const isRogue = val.includes('vegamovies') || val.includes('nexdrive.beer') || val.includes('nexdrive.fit');
         if (isRogue) {
-            warningBox.textContent = '⚠️ Rogue link detected! Vegamovies/NexDrive ad redirect hubs are prohibited. Please provide direct clean cloud links (HubDrive, HubCloud, GoFile, etc.)';
+            warningBox.textContent = 'Rogue link detected! Vegamovies/NexDrive ad redirect hubs are prohibited. Please provide direct clean cloud links (HubDrive, HubCloud, GoFile, etc.)';
             warningBox.classList.add('show');
         } else {
             warningBox.classList.remove('show');
@@ -1179,7 +1179,7 @@ function saveTMDBToken() {
     const token = document.getElementById('tmdbToken')?.value.trim();
     if (token) {
         localStorage.setItem(TMDB_API_KEY_STORAGE, token);
-        showAlert('contentAlert', '✅ TMDB Token saved securely in browser!', 'success');
+        showAlert('contentAlert', 'TMDB Token saved securely in browser!', 'success');
         togglePanel('tmdbTokenBody');
     }
 }
@@ -1311,7 +1311,7 @@ async function selectTMDBResult(id, type) {
             autoGenerateStandardStreams();
         }
 
-        showAlert('contentAlert', `✅ Populated from TMDB: "${isMovie ? data.title : data.name}"`, 'success');
+        showAlert('contentAlert', `Populated from TMDB: "${isMovie ? data.title : data.name}"`, 'success');
 
     } catch (err) {
         showAlert('contentAlert', `❌ Error fetching details: ${err.message}`, 'error');
@@ -1347,7 +1347,7 @@ async function saveSiteSettings() {
             siteBaseUrl: (document.getElementById('siteBaseUrl')?.value || '').trim(),
             request: {
                 link: (document.getElementById('telegramRequestLink')?.value || '').trim(),
-                buttonText: (document.getElementById('requestButtonText')?.value || '📩 Request on Telegram').trim()
+                buttonText: (document.getElementById('requestButtonText')?.value || 'Request on Telegram').trim()
             },
             stats: {
                 baseTotal: parseInt(document.getElementById('baseTotalStats')?.value) || 5000,
@@ -1358,7 +1358,7 @@ async function saveSiteSettings() {
         };
 
         await githubAPI.updateSiteSettings(settingsData);
-        showAlert('contentAlert', '✅ Site settings updated successfully!', 'success');
+        showAlert('contentAlert', 'Site settings updated successfully!', 'success');
 
     } catch (err) {
         showAlert('contentAlert', `❌ Error saving settings: ${err.message}`, 'error');
@@ -1393,7 +1393,7 @@ async function generateSitemap() {
         xml += '</urlset>';
 
         await githubAPI.updateSitemap(xml);
-        showAlert('contentAlert', `✅ Generated sitemap with ${movies.length + 4} URLs!`, 'success');
+        showAlert('contentAlert', `Generated sitemap with ${movies.length + 4} URLs!`, 'success');
 
     } catch (err) {
         showAlert('contentAlert', `❌ Sitemap error: ${err.message}`, 'error');
@@ -1469,7 +1469,7 @@ async function loadMirrorHealth() {
 
         html += `
             </div>
-            <h3 style="font-size:16px; margin: 28px 0 10px; color:var(--primary); font-weight:700;">🎥 Verified Streaming Embed Mirrors</h3>
+            <h3 style="font-size:16px; margin: 28px 0 10px; color:var(--primary); font-weight:700;">Verified Streaming Embed Mirrors</h3>
             <div class="mirror-grid">
         `;
 
@@ -1578,7 +1578,7 @@ async function saveAdsSettings() {
     try {
         const adsData = getAdsFormData();
         await githubAPI.updateAds(adsData);
-        showAlert('contentAlert', '✅ Ads settings saved successfully!', 'success');
+        showAlert('contentAlert', 'Ads settings saved successfully!', 'success');
     } catch (err) {
         showAlert('contentAlert', `❌ Error saving ads: ${err.message}`, 'error');
     } finally {
@@ -1691,7 +1691,7 @@ function applySimpleAdSetup() {
         });
     }
 
-    showAlert('contentAlert', '✅ Ad applied to selected slots! Click "Save Ads Settings" to publish to GitHub.', 'success');
+    showAlert('contentAlert', 'Ad applied to selected slots! Click "Save Ads Settings" to publish to GitHub.', 'success');
 }
 
 // ─── BULK QUICK ADD CONTROLLER ───
@@ -1705,7 +1705,7 @@ async function runQuickAdd() {
     if (!input) return;
 
     const logEl = document.getElementById('quickAddLog');
-    if (logEl) logEl.textContent = '🚀 Starting bulk import...\n';
+    if (logEl) logEl.textContent = 'Starting bulk import...\n';
     showSpinner(true);
 
     const lines = input.split('\n').map(l => l.trim()).filter(Boolean);
@@ -1770,7 +1770,7 @@ async function runQuickAdd() {
             qaLog(`✓ Prepared "${movieData.title}" (${movieData.year})`);
 
         } catch (e) {
-            qaLog(`⚠️ Warning: TMDB lookup failed for "${title}", adding basic entry.`);
+            qaLog(`Warning: TMDB lookup failed for "${title}", adding basic entry.`);
             moviesToAdd.push({
                 type: type === 'series' ? 'series' : 'movie',
                 title: title,
@@ -1785,14 +1785,14 @@ async function runQuickAdd() {
         }
     }
 
-    qaLog(`\n💾 Committing ${moviesToAdd.length} titles to GitHub repo...`);
+    qaLog(`\nCommitting ${moviesToAdd.length} titles to GitHub repo...`);
 
     try {
         for (const item of moviesToAdd) {
             await githubAPI.addMovie(item);
         }
         qaLog('🎉 All titles published successfully!');
-        showAlert('contentAlert', `✅ Bulk published ${moviesToAdd.length} titles!`, 'success');
+        showAlert('contentAlert', `Bulk published ${moviesToAdd.length} titles!`, 'success');
         document.getElementById('quickAddInput').value = '';
         loadMovies();
     } catch (err) {
@@ -1820,7 +1820,7 @@ const DEAD_DOMAINS_CLIENT = [
 
 async function checkBrokenLinks() {
     showSpinner(true);
-    showAlert('contentAlert', '🔍 Phantom Sentinel: Scanning titles for broken streams or dead download links...', 'info');
+    showAlert('contentAlert', 'Scanning titles for broken streams or dead download links...', 'info');
 
     try {
         const content = await githubAPI.getContent();
@@ -1866,20 +1866,20 @@ async function checkBrokenLinks() {
             });
         });
 
-        let summary = `🛡️ Phantom Sentinel Audit Report (${movies.length} titles):\n\n`;
+        let summary = `Sentinel Audit Report (${movies.length} titles):\n\n`;
         if (brokenStreams.length === 0 && brokenDownloads.length === 0) {
-            summary += '✅ 100% HEALTHY! Zero broken stream links and zero dead download hosts.';
+            summary += '100% HEALTHY! Zero broken stream links and zero dead download hosts.';
             alert(summary);
-            showAlert('contentAlert', '✅ Catalog is 100% healthy. All verified servers online.', 'success');
+            showAlert('contentAlert', 'Catalog is 100% healthy. All verified servers online.', 'success');
         } else {
-            summary += `⚠️ Broken / Dead Streams Detected: ${brokenStreams.length} titles\n`;
-            summary += `⚠️ Dead / Expired Download Hosts: ${brokenDownloads.length} links\n\n`;
-            summary += 'Would you like to Auto-Heal and replace all broken links now with verified 4-server mirrors (VidLink/CineSrc/AutoEmbed/2Embed)?';
+            summary += `Broken / Dead Streams Detected: ${brokenStreams.length} titles\n`;
+            summary += `Dead / Expired Download Hosts: ${brokenDownloads.length} links\n\n`;
+            summary += 'Would you like to Heal and replace all broken links now with verified 4-server mirrors (VidLink/CineSrc/AutoEmbed/2Embed)?';
             
             if (confirm(summary)) {
                 await autoHealCatalogLinks();
             } else {
-                showAlert('contentAlert', `Found ${brokenStreams.length} broken streams and ${brokenDownloads.length} dead downloads. Click 'Auto-Heal' to repair.`, 'warning');
+                showAlert('contentAlert', `Found ${brokenStreams.length} broken streams and ${brokenDownloads.length} dead downloads. Click 'Heal' to repair.`, 'warning');
             }
         }
 
@@ -1892,7 +1892,7 @@ async function checkBrokenLinks() {
 
 async function autoHealCatalogLinks() {
     showSpinner(true);
-    showAlert('contentAlert', '⚡ Phantom Sentinel: Auto-healing broken links and replacing with verified streaming mirrors...', 'info');
+    showAlert('contentAlert', 'Healing broken links and replacing with verified streaming mirrors...', 'info');
 
     try {
         const content = await githubAPI.getContent();
@@ -2009,7 +2009,7 @@ async function autoHealCatalogLinks() {
             await githubAPI.updateFile(
                 githubAPI.contentPath,
                 updatedRaw,
-                `Phantom Sentinel: Auto-repaired ${healedStreams} streams & purged ${purgedDownloads} dead links`
+                `Sentinel: Repaired ${healedStreams} streams & purged ${purgedDownloads} dead links`
             );
 
             // Trigger background sharded sync
@@ -2020,7 +2020,7 @@ async function autoHealCatalogLinks() {
             renderAdminStats(content.movies);
             applyCatalogFiltersAndSort();
         } else {
-            showAlert('contentAlert', '✨ All titles are already 100% verified and healthy!', 'success');
+            showAlert('contentAlert', 'All titles are already verified and healthy!', 'success');
         }
 
     } catch (err) {

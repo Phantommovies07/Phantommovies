@@ -1291,10 +1291,10 @@
             </div>
             <div class="admin-header-actions">
                 <a href="./" target="_blank" class="btn-live-site">
-                    🌐 Live Website ↗
+                    Live Website
                 </a>
                 <button type="button" class="btn-logout hidden" id="logoutBtnTop" onclick="logout()">
-                    🚪 Logout
+                    Logout
                 </button>
             </div>
         </header>
@@ -1344,25 +1344,25 @@
             <!-- Navigation Tabs -->
             <nav class="admin-tabs-nav" id="adminTabsNav">
                 <button type="button" class="admin-tab-btn active" data-tab="catalog" onclick="switchAdminTab('catalog')">
-                    📋 Published Catalog <span class="tab-badge" id="catalogCountBadge">0</span>
+                    Published Catalog <span class="tab-badge" id="catalogCountBadge">0</span>
                 </button>
                 <button type="button" class="admin-tab-btn" data-tab="editor" id="tabBtnEditor" onclick="switchAdminTab('editor')">
-                    ➕ Add / Edit Content
+                    Add / Edit Content
                 </button>
                 <button type="button" class="admin-tab-btn" data-tab="bulk" onclick="switchAdminTab('bulk')">
-                    ⚡ Bulk Ingest
+                    Bulk Ingest
                 </button>
                 <button type="button" class="admin-tab-btn" data-tab="tmdb" onclick="switchAdminTab('tmdb')">
-                    🔎 TMDB Auto-Fill
+TMDB Fill
                 </button>
                 <button type="button" class="admin-tab-btn" data-tab="settings" onclick="switchAdminTab('settings')">
-                    ⚙️ Site Settings & Stats
+                    Site Settings & Stats
                 </button>
                 <button type="button" class="admin-tab-btn" data-tab="ads" onclick="switchAdminTab('ads')">
-                    💰 Ads Monetization
+                    Ads Monetization
                 </button>
                 <button type="button" class="admin-tab-btn" data-tab="mirrors" onclick="switchAdminTab('mirrors')">
-                    🌐 Live Mirror Health
+                    Live Mirror Health
                 </button>
             </nav>
 
@@ -1373,7 +1373,7 @@
                 <div class="admin-card">
                     <div class="card-header-bar">
                         <div class="card-title-group">
-                            <h2>📋 Published Content Library</h2>
+                            <h2>Published Content Library</h2>
                             <p>Instant search, filter by category/quality, sort, edit or delete any title.</p>
                         </div>
                         <button type="button" class="btn-small" onclick="createNewContentFromCatalog()">
@@ -1401,10 +1401,10 @@
                                 <button type="button" class="pill-btn active" data-filter="all" onclick="setCatalogTypeFilter('all', this)">All</button>
                                 <button type="button" class="pill-btn" data-filter="movie" onclick="setCatalogTypeFilter('movie', this)">Movies</button>
                                 <button type="button" class="pill-btn" data-filter="series" onclick="setCatalogTypeFilter('series', this)">Series</button>
-                                <button type="button" class="pill-btn" data-filter="trending" onclick="setCatalogTypeFilter('trending', this)">Trending 🔥</button>
-                                <button type="button" class="pill-btn" data-filter="featured" onclick="setCatalogTypeFilter('featured', this)">Featured ⭐</button>
-                                <button type="button" class="pill-btn" data-filter="4k" onclick="setCatalogTypeFilter('4k', this)">4K UHD 💎</button>
-                                <button type="button" class="pill-btn" data-filter="torrent" onclick="setCatalogTypeFilter('torrent', this)">P2P Torrents 🧲</button>
+                                <button type="button" class="pill-btn" data-filter="trending" onclick="setCatalogTypeFilter('trending', this)">Trending</button>
+                                <button type="button" class="pill-btn" data-filter="featured" onclick="setCatalogTypeFilter('featured', this)">Featured</button>
+                                <button type="button" class="pill-btn" data-filter="4k" onclick="setCatalogTypeFilter('4k', this)">4K UHD</button>
+                                <button type="button" class="pill-btn" data-filter="torrent" onclick="setCatalogTypeFilter('torrent', this)">P2P Torrents</button>
                                 <button type="button" class="pill-btn" data-filter="draft" onclick="setCatalogTypeFilter('draft', this)">Draft / Hidden</button>
                             </div>
 
@@ -1455,7 +1455,7 @@
                 <div class="admin-card">
                     <div class="card-header-bar">
                         <div class="card-title-group">
-                            <h2 id="formTitle">➕ Add New Content</h2>
+                            <h2 id="formTitle">Add New Content</h2>
                             <p>Publish movies or web series with verified streaming mirrors, direct cloud downloads, and P2P torrent magnets.</p>
                         </div>
                         <div class="settings-actions" style="margin-top:0;">
@@ -1553,8 +1553,8 @@
                                 <label>Badge</label>
                                 <select id="badge">
                                     <option value="">None</option>
-                                    <option value="HOT">🔥 HOT</option>
-                                    <option value="NEW">✨ NEW</option>
+                                    <option value="HOT">HOT</option>
+                                    <option value="NEW">NEW</option>
                                     <option value="4K">4K UHD</option>
                                     <option value="EXCLUSIVE">EXCLUSIVE</option>
                                     <option value="UHD">UHD</option>
@@ -1608,10 +1608,10 @@
                         <div id="movieLinksBlock">
                             <div class="dynamic-section">
                                 <div class="dynamic-header">
-                                    <label>🎥 Streaming Links (Servers)</label>
+                                    <label>Streaming Links (Servers)</label>
                                     <div class="dynamic-header-actions">
                                         <button type="button" class="btn-small btn-success" onclick="autoGenerateStandardStreams()">
-                                            ⚡ Auto-Generate 4 Verified Streams
+                                            Generate 4 Verified Streams
                                         </button>
                                         <button type="button" class="btn-small btn-secondary" onclick="addStreamLink()">
                                             ＋ Add Custom Stream
@@ -1625,7 +1625,7 @@
                             <!-- ══ DIRECT DOWNLOAD OPTIONS (WITH ROGUE PROTECTION) ══ -->
                             <div class="dynamic-section">
                                 <div class="dynamic-header">
-                                    <label>☁️ Direct Cloud Download Options</label>
+                                    <label>Direct Cloud Download Options</label>
                                     <button type="button" class="btn-small btn-secondary" onclick="addDownloadOption()">
                                         ＋ Add Download Link
                                     </button>
@@ -1638,7 +1638,7 @@
                         <!-- ══ P2P TORRENT & MAGNET OPTIONS ══ -->
                         <div class="dynamic-section" style="border-color: rgba(91, 196, 245, 0.25);">
                             <div class="dynamic-header">
-                                <label>🧲 P2P Torrent & Magnet Option</label>
+                                <label>P2P Torrent & Magnet Option</label>
                                 <div class="checkbox-group" style="margin-bottom:0;">
                                     <input type="checkbox" id="torrentEnabled" onchange="toggleTorrentFields()">
                                     <label for="torrentEnabled">Enable Torrent Card for this title</label>
@@ -1671,7 +1671,7 @@
                         <!-- ══ SERIES BUILDER BLOCK (SEASONS & EPISODES) ══ -->
                         <div class="dynamic-section hidden" id="seriesBuilderBlock">
                             <div class="dynamic-header">
-                                <label>📺 Series Seasons & Episodes</label>
+                                <label>Series Seasons & Episodes</label>
                                 <div class="dynamic-header-actions">
                                     <button type="button" class="btn-small btn-secondary" onclick="addSeason()">
                                         ＋ Add Season
@@ -1683,15 +1683,15 @@
                             <!-- Combined episodes checkbox -->
                             <div class="checkbox-group" style="margin: 10px 0 16px;">
                                 <input type="checkbox" id="combinedEpisodes" onchange="toggleCombined()">
-                                <label for="combinedEpisodes">📦 Combined Pack (All episodes packed into single links above)</label>
+                                <label for="combinedEpisodes">Combined Pack (All episodes packed into single links above)</label>
                             </div>
 
                             <!-- Bulk Episode Link Ingestion -->
                             <div class="dynamic-section" style="background: rgba(0,0,0,0.3); border-color: rgba(91,196,245,0.2);">
                                 <div class="dynamic-header">
-                                    <label>⚡ Bulk Episode Link Quick-Paste</label>
+                                    <label>Bulk Episode Link Quick-Paste</label>
                                     <button type="button" class="btn-small btn-secondary" onclick="applyBulkEpisodeLinks()">
-                                        ⚡ Apply Bulk Links
+                                        Apply Bulk Links
                                     </button>
                                 </div>
                                 <p class="helper-text">Format: <code>S1E1 | Stream | Server 1 | https://link</code> or <code>S1E1 | Download | 720p | 900MB | https://link</code></p>
@@ -1728,22 +1728,22 @@ S1E1 | Download | 720p | 900MB | https://..."></textarea>
                         <div class="checkbox-pill-grid">
                             <div class="checkbox-pill">
                                 <input type="checkbox" id="featured">
-                                <label for="featured">⭐ Featured on Homepage</label>
+                                <label for="featured">Featured on Homepage</label>
                             </div>
                             <div class="checkbox-pill">
                                 <input type="checkbox" id="trending">
-                                <label for="trending">🔥 Mark as Trending</label>
+                                <label for="trending">Mark as Trending</label>
                             </div>
                             <div class="checkbox-pill">
                                 <input type="checkbox" id="heroSlide">
-                                <label for="heroSlide">🖼️ Show in Hero Carousel Slider</label>
+                                <label for="heroSlide">Show in Hero Carousel Slider</label>
                             </div>
                         </div>
 
                         <!-- Form Submit / Cancel Bar -->
                         <div class="settings-actions">
                             <button type="submit" id="publishBtn" style="min-width: 200px;">
-                                🎬 Publish Content
+                                Publish Content
                             </button>
                             <button type="button" class="btn-secondary hidden" id="cancelEditBtnBottom" onclick="cancelEditMode()">
                                 Cancel Edit
@@ -1760,7 +1760,7 @@ S1E1 | Download | 720p | 900MB | https://..."></textarea>
                 <div class="admin-card">
                     <div class="card-header-bar">
                         <div class="card-title-group">
-                            <h2>⚡ Bulk Quick Ingest</h2>
+                            <h2>Bulk Ingest</h2>
                             <p>Import multiple titles at once. TMDB metadata and posters are auto-fetched and published in a single commit.</p>
                         </div>
                     </div>
@@ -1774,7 +1774,7 @@ S1E1 | Download | 720p | 900MB | https://..."></textarea>
                     </div>
 
                     <button type="button" class="btn-primary" onclick="runQuickAdd()">
-                        ⚡ Auto-Fill TMDB & Publish All
+                        Fill TMDB & Publish All
                     </button>
                     <div id="quickAddLog" style="margin-top:16px; font-size:12px; font-family:var(--font-mono); color: var(--muted); white-space:pre-wrap; background: rgba(0,0,0,0.3); padding: 14px; border-radius: 8px; border: 1px solid var(--border);"></div>
                 </div>
@@ -1787,7 +1787,7 @@ S1E1 | Download | 720p | 900MB | https://..."></textarea>
                 <div class="admin-card">
                     <div class="card-header-bar">
                         <div class="card-title-group">
-                            <h2>🔎 TMDB Auto-Fill & Discovery</h2>
+                            <h2>TMDB Fill & Discovery</h2>
                             <p>Search TheMovieDB official catalog. Clicking any card automatically populates Title, Poster, Backdrop, Rating, IMDb ID, TMDb ID and Synopsis into your editor.</p>
                         </div>
                         <button type="button" class="btn-small btn-secondary" onclick="togglePanel('tmdbTokenBody')">
@@ -1803,7 +1803,7 @@ S1E1 | Download | 720p | 900MB | https://..."></textarea>
                             </div>
                             <div style="display:flex; align-items:flex-end;">
                                 <button type="button" class="btn-small btn-secondary" onclick="saveTMDBToken()">
-                                    💾 Save Token
+                                    Save Token
                                 </button>
                             </div>
                         </div>
@@ -1835,15 +1835,15 @@ S1E1 | Download | 720p | 900MB | https://..."></textarea>
                 <div class="admin-card">
                     <div class="card-header-bar">
                         <div class="card-title-group">
-                            <h2>⚙️ Site Configuration & Scaled Stats</h2>
+                            <h2>Site Configuration & Stats</h2>
                             <p>Manage Telegram request links, base URL, sitemap, and live animated library statistics.</p>
                         </div>
                         <div style="display:flex; gap:8px; flex-wrap:wrap;">
                             <button type="button" class="btn-small btn-secondary" onclick="checkBrokenLinks()">
-                                🔍 Scan Links
+                                Scan Links
                             </button>
                             <button type="button" class="btn-small btn-primary" onclick="autoHealCatalogLinks()">
-                                🛡️ Auto-Heal Broken Links
+                                Heal Broken Links
                             </button>
                         </div>
                     </div>
@@ -1859,7 +1859,7 @@ S1E1 | Download | 720p | 900MB | https://..."></textarea>
                         </div>
                         <div class="form-group" style="grid-column: span 2;">
                             <label>Request Button Label</label>
-                            <input type="text" id="requestButtonText" placeholder="📩 Request on Telegram">
+                            <input type="text" id="requestButtonText" placeholder="Request on Telegram">
                         </div>
                     </div>
 
@@ -1892,10 +1892,10 @@ S1E1 | Download | 720p | 900MB | https://..."></textarea>
 
                     <div class="settings-actions">
                         <button type="button" onclick="saveSiteSettings()">
-                            💾 Save Site Settings
+                            Save Site Settings
                         </button>
                         <button type="button" class="btn-secondary" onclick="generateSitemap()">
-                            🗺️ Generate & Commit Sitemap
+                            Generate & Commit Sitemap
                         </button>
                     </div>
                 </div>
@@ -1908,7 +1908,7 @@ S1E1 | Download | 720p | 900MB | https://..."></textarea>
                 <div class="admin-card">
                     <div class="card-header-bar">
                         <div class="card-title-group">
-                            <h2>💰 Ads & Monetization Manager</h2>
+                            <h2>Ads & Monetization Manager</h2>
                             <p>Monetag MultiTag, Adsterra Social Bar, Popunder, direct link redirects, and banner slots.</p>
                         </div>
                         <div class="checkbox-group" style="margin-bottom:0;">
@@ -1920,7 +1920,7 @@ S1E1 | Download | 720p | 900MB | https://..."></textarea>
                     <!-- Simple Setup Tool -->
                     <div class="dynamic-section" style="border-color: rgba(255, 215, 0, 0.25); background: rgba(255, 215, 0, 0.025);">
                         <div class="dynamic-header">
-                            <label style="color:#ffd700;">⚡ 1-Click Fast Ad Setup</label>
+                            <label style="color:#ffd700;">Fast Ad Setup</label>
                         </div>
                         <p class="helper-text">Select ad network and ad type, paste snippet or link, check target slots, then click Apply.</p>
                         <div class="grid-2">
@@ -1947,10 +1947,10 @@ S1E1 | Download | 720p | 900MB | https://..."></textarea>
                         </div>
                         <div class="settings-actions">
                             <button type="button" class="btn-success" onclick="applySimpleAdSetup()">
-                                ✅ Apply to Selected Slots
+                                Apply to Selected Slots
                             </button>
                             <button type="button" class="btn-secondary" onclick="togglePanel('advancedAdsBody')">
-                                🛠️ Show / Hide Manual Slots
+                                Show / Hide Manual Slots
                             </button>
                         </div>
                     </div>
@@ -1958,7 +1958,7 @@ S1E1 | Download | 720p | 900MB | https://..."></textarea>
                     <!-- Manual Slots Drawer -->
                     <div class="collapsible-body collapsed" id="advancedAdsBody" style="margin-top:20px;">
                         <div class="dynamic-section">
-                            <div class="dynamic-header"><label>🌐 Global Head Scripts</label></div>
+                            <div class="dynamic-header"><label>Global Head Scripts</label></div>
                             <p class="helper-text">Injected into head tags across all public pages.</p>
                             <div class="grid-2">
                                 <div class="form-group">
@@ -1983,7 +1983,7 @@ S1E1 | Download | 720p | 900MB | https://..."></textarea>
                         </div>
 
                         <div class="dynamic-section">
-                            <div class="dynamic-header"><label>🖱️ Direct Link On-Click Redirect</label></div>
+                            <div class="dynamic-header"><label>Direct Link On-Click Redirect</label></div>
                             <p class="helper-text">Opens high-CPM Adsterra direct link on user download or stream click.</p>
                             <div class="checkbox-group">
                                 <input type="checkbox" id="clickAdEnabled">
@@ -2066,7 +2066,7 @@ S1E1 | Download | 720p | 900MB | https://..."></textarea>
 
                     <div class="settings-actions">
                         <button type="button" onclick="saveAdsSettings()">
-                            💾 Save Ads Settings
+                            Save Ads Settings
                         </button>
                         <button type="button" class="btn-secondary" onclick="clearAdsSettings()">
                             🧹 Clear All Ad Codes
@@ -2082,11 +2082,11 @@ S1E1 | Download | 720p | 900MB | https://..."></textarea>
                 <div class="admin-card">
                     <div class="card-header-bar">
                         <div class="card-title-group">
-                            <h2>🌐 Scraper & Player Mirror Health</h2>
+                            <h2>Scraper & Player Mirror Health</h2>
                             <p>Real-time status of upstream scrapers and embed streaming providers synced via mirrors.json.</p>
                         </div>
                         <button type="button" class="btn-small btn-secondary" onclick="loadMirrorHealth()">
-                            🔄 Refresh Mirrors
+                            Refresh Mirrors
                         </button>
                     </div>
 

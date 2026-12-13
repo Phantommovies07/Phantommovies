@@ -1,32 +1,10 @@
 
-// ─── REAL-TIME VIEWS ENGINE (SUBTLE & UN-HIGHLIGHTED) ───
+// ─── VIEWS FORMATTER ───
 function formatViewNumber(num) {
     const n = parseInt(num) || 0;
     if (n >= 1000000) return (n / 1000000).toFixed(1) + 'M';
     if (n >= 1000) return (n / 1000).toFixed(1) + 'K';
     return n.toLocaleString();
-}
-
-function getMovieViewsData(movieId, baseViews) {
-    const rawBase = parseInt(baseViews) || 4500;
-    const storeKey = 'phantom_view_counts';
-    let localStore = {};
-    try {
-        localStore = JSON.parse(localStorage.getItem(storeKey) || '{}');
-    } catch (_) {}
-
-    const hash = String(movieId).split('').reduce((acc, c) => acc + c.charCodeAt(0), 0);
-    const refTime = 1730000000000;
-    const hoursElapsed = Math.max(0, (Date.now() - refTime) / (1000 * 60 * 60));
-    const hourlyRate = 1 + (hash % 4);
-    const dynamicTotal = rawBase + Math.floor(hoursElapsed * hourlyRate) + (localStore[String(movieId)] || 0);
-    const baseWatchers = Math.max(25, Math.min(480, Math.floor(dynamicTotal / 95) + (hash % 45)));
-
-    return {
-        totalViews: dynamicTotal,
-        formattedViews: formatViewNumber(dynamicTotal),
-        activeWatchers: baseWatchers
-    };
 }
 
 // ═══════════════════════════════════════════════════
@@ -256,12 +234,6 @@ function animateHeroCounter(elementId, targetValue, duration = 1200, suffix = '+
 }
 
 function updateHeroRealtimeStats() {
-    const statsCfg = siteSettings.stats || {};
-    const baseOffset = typeof statsCfg.baseTotal === 'number' ? statsCfg.baseTotal : 5000;
-    const base4kOffset = typeof statsCfg.base4K === 'number' ? statsCfg.base4K : 1800;
-    const baseTorrentOffset = typeof statsCfg.baseTorrents === 'number' ? statsCfg.baseTorrents : 3200;
-    const statSuffix = statsCfg.suffix !== undefined ? statsCfg.suffix : '+';
-
     const rawTotal = allMovies.length;
     const movieCount = allMovies.filter(m => m.type !== 'series').length;
     const seriesCount = allMovies.filter(m => m.type === 'series').length;
@@ -273,21 +245,13 @@ function updateHeroRealtimeStats() {
     ).length;
     const torrentCount = allMovies.filter(m => Boolean(m.hasTorrent || (m.torrent && m.torrent.magnet))).length;
 
-    // Display counts reflecting the full Telegram + Cloud library scale
-    const displayTotal = baseOffset + rawTotal;
-    const display4K = base4kOffset + fourKCount;
-    const displayTorrent = baseTorrentOffset + torrentCount;
-
-    const displayMovies = Math.floor(baseOffset * 0.78) + movieCount;
-    const displaySeries = Math.floor(baseOffset * 0.22) + seriesCount;
-
-    animateHeroCounter('heroTotalCount', displayTotal, 1200, statSuffix);
-    animateHeroCounter('hero4KCount', display4K, 1200, statSuffix);
-    animateHeroCounter('heroTorrentCount', displayTorrent, 1200, statSuffix);
+    animateHeroCounter('heroTotalCount', rawTotal, 900, '');
+    animateHeroCounter('hero4KCount', fourKCount, 900, '');
+    animateHeroCounter('heroTorrentCount', torrentCount, 900, '');
 
     const labelEl = document.getElementById('heroTotalLabel');
     if (labelEl) {
-        labelEl.textContent = `Library (${displayMovies.toLocaleString()}+ Movies • ${displaySeries.toLocaleString()}+ Series)`;
+        labelEl.textContent = `${movieCount.toLocaleString()} Movies · ${seriesCount.toLocaleString()} Series`;
     }
 }
 
@@ -592,7 +556,7 @@ function renderTrending() {
 
     const trending = getTrendingMovies(10);
     if (!trending.length) {
-        grid.innerHTML = '<div class="empty-state">🔥 No trending titles yet</div>';
+        grid.innerHTML = '<div class="empty-state">No trending titles available.</div>';
         return;
     }
 
@@ -625,11 +589,11 @@ function updateHeroSpotlight(index) {
     const tagEl = document.getElementById('heroTag');
     if (tagEl) {
         if (m.type === 'series') {
-            tagEl.textContent = '📺 Featured Series';
-        } else if (m.badge) {
-            tagEl.textContent = `🔥 ${m.badge}`;
+            tagEl.textContent = 'Featured Series';
+        } else if (m.badge && m.badge.toUpperCase() !== 'HD') {
+            tagEl.textContent = m.badge;
         } else {
-            tagEl.textContent = '🔥 Spotlight Blockbuster';
+            tagEl.textContent = 'Featured Movie';
         }
     }
 
@@ -638,16 +602,16 @@ function updateHeroSpotlight(index) {
     if (metaRow) {
         metaRow.style.display = 'flex';
         const ratingEl = document.getElementById('heroRating');
-        if (ratingEl) ratingEl.textContent = `⭐ ${m.rating || '8.5'}`;
+        if (ratingEl) ratingEl.textContent = `★ ${m.rating || 'N/A'}`;
 
         const yearEl = document.getElementById('heroYear');
-        if (yearEl) yearEl.textContent = `${m.year || '2025'}`;
+        if (yearEl) yearEl.textContent = `${m.year || ''}`;
 
         const durEl = document.getElementById('heroDuration');
-        if (durEl) durEl.textContent = `${m.duration || (m.type === 'series' ? 'Web Series' : '2h 15m')}`;
+        if (durEl) durEl.textContent = `${m.duration || (m.type === 'series' ? 'Series' : 'Feature')}`;
 
         const qualityEl = document.getElementById('heroQuality');
-        if (qualityEl) qualityEl.textContent = `${m.quality || m.badge || '4K UHD'}`;
+        if (qualityEl) qualityEl.textContent = `${m.has4K ? '4K UHD' : (m.quality || m.badge || 'HD')}`;
 
         const torrentEl = document.getElementById('heroTorrentBadge');
         if (torrentEl) {
@@ -655,24 +619,22 @@ function updateHeroSpotlight(index) {
         }
 
         const viewsPill = document.getElementById('heroViewsPill');
-        const watchersEl = document.getElementById('heroLiveWatchers');
-        if (viewsPill && watchersEl) {
-            const vData = getMovieViewsData(m.id, m.views);
-            watchersEl.textContent = vData.activeWatchers.toLocaleString();
-            viewsPill.style.display = 'inline-flex';
+        if (viewsPill) {
+            viewsPill.style.display = 'none';
         }
     }
 
     // 4. Description
     const descEl = document.getElementById('heroDesc');
     if (descEl) {
-        descEl.textContent = m.description || `Stream or fast download ${m.title} in ultra-crisp 4K quality with multi-server and P2P torrent acceleration.`;
+        const metaSummary = [m.genre, m.year, m.type === 'series' ? 'Web Series' : 'Movie'].filter(Boolean).join(' · ');
+        descEl.textContent = m.description || `${m.title}${metaSummary ? ` (${metaSummary})` : ''} — available to stream or download.`;
     }
 
     // 5. Watchlist Button Status
     const isSaved = getWatchlist().some(x => String(x.id) === String(m.id));
     const wlIcon = document.getElementById('heroWatchlistIcon');
-    if (wlIcon) wlIcon.textContent = isSaved ? '❤️' : '🔖';
+    if (wlIcon) wlIcon.textContent = isSaved ? '♥' : '+';
     const wlBtn = document.getElementById('heroWatchlistBtn');
     if (wlBtn) wlBtn.title = isSaved ? 'Remove from Watchlist' : 'Add to Watchlist';
 
@@ -702,7 +664,7 @@ function renderHeroSlider() {
         slider.innerHTML = heroSlidesList.map((m, index) => {
             const banner = m.banner || m.poster || '';
             return `<div class="hero-slide ${index === 0 ? 'active' : ''}" data-id="${m.id}" data-idx="${index}" onclick="goToHeroSlide(${index})">
-                ${banner ? `<img src="${banner}" alt="${m.title}" loading="lazy">` : '<div class="slide-fallback">🎬</div>'}
+                ${banner ? `<img src="${banner}" alt="${m.title}" loading="lazy">` : '<div class="slide-fallback">HD</div>'}
                 <div class="slide-overlay"><span>${m.type === 'series' ? 'Series' : 'Movie'}</span></div>
             </div>`;
         }).join('');
@@ -774,7 +736,7 @@ function toggleHeroWatchlist() {
             poster: m.poster || m.banner || '',
             rating: m.rating || '8.5'
         });
-        showToast('Added to Watchlist ❤️');
+        showToast('Added to Watchlist');
     }
     localStorage.setItem('phantom_watchlist', JSON.stringify(list));
     renderWatchlist();
@@ -792,7 +754,7 @@ function renderMobileSpotlight(items) {
     stack.innerHTML = spotlight.map((m, index) => {
         const img = m.poster || m.banner || '';
         return `<button class="spotlight-card spotlight-${index + 1}" type="button" onclick="openMoviePageById('${m.id}')" aria-label="Open ${m.title}">
-            ${img ? `<img src="${img}" alt="${m.title}">` : '<span>🎬</span>'}
+            ${img ? `<img src="${img}" alt="${m.title}">` : '<span>HD</span>'}
         </button>`;
     }).join('') + '<div class="spotlight-glow"></div>';
 }
@@ -938,10 +900,10 @@ function setupRequestButton() {
     const link = request.telegramLink || siteSettings.telegramLink || '';
     if (link) {
         btn.href = link;
-        btn.textContent = request.buttonText || '📩 Request on Telegram';
+        btn.textContent = (request.buttonText || 'Request on Telegram').replace(/^[\u{1F300}-\u{1FAFF}\s]+/u, '').trim() || 'Request on Telegram';
     } else {
         btn.href = 'admin.html';
-        btn.textContent = '📩 Request Link Coming Soon';
+        btn.textContent = 'Request Link Coming Soon';
         btn.removeAttribute('target');
     }
 }
@@ -979,7 +941,7 @@ function initThemeToggle() {
 function applyTheme(theme) {
     document.body.classList.toggle('light-theme', theme === 'light');
     const btn = document.getElementById('themeToggle');
-    if (btn) btn.textContent = theme === 'light' ? '☀️' : '🌙';
+    if (btn) btn.textContent = theme === 'light' ? '☀' : '☾';
 }
 
 // ─── RENDER MOVIES (PROGRESSIVE CHUNKED RENDERING) ───
@@ -999,7 +961,7 @@ function renderMovies(movies, reset = true) {
     }
 
     if (!currentFilteredMovies || currentFilteredMovies.length === 0) {
-        grid.innerHTML = '<div class="empty-state">🎬 No movies found</div>';
+        grid.innerHTML = '<div class="empty-state">No titles found.</div>';
         return;
     }
 
@@ -1022,7 +984,7 @@ function renderMovies(movies, reset = true) {
             sentinel.style.display = 'flex';
             sentinel.style.alignItems = 'center';
             sentinel.style.justifyContent = 'center';
-            sentinel.innerHTML = '<span style="color:var(--muted);font-size:12px;letter-spacing:1px;opacity:0.8;">⚡ Scroll to reveal more titles</span>';
+            sentinel.innerHTML = '<span style="color:var(--muted);font-size:12px;letter-spacing:1px;opacity:0.8;">Scroll to load more</span>';
             grid.appendChild(sentinel);
 
             setupScrollObserver(sentinel);
@@ -1075,7 +1037,7 @@ function movieCard(m, forceTrendingBadge = false, rankNumber = null) {
     const is4K = Boolean(m.has4K) || (m.badge && /4k/i.test(m.badge)) || (m.title && /4k|2160p/i.test(m.title)) || (Array.isArray(m.downloads) && m.downloads.some(d => /4k|2160p/i.test(d.quality || '')));
     const hasTorrent = Boolean(m.hasTorrent || (m.torrent && m.torrent.magnet));
     const isBluRay = (m.badge && /bluray|bdrip/i.test(m.badge)) || (m.title && /bluray|bdrip/i.test(m.title));
-    const ratingTag = m.rating ? `<div class="card-pill-rating">⭐ ${m.rating}</div>` : '';
+    const ratingTag = m.rating ? `<div class="card-pill-rating">★ ${m.rating}</div>` : '';
 
     const pills = [];
     if (is4K) {
@@ -1084,7 +1046,7 @@ function movieCard(m, forceTrendingBadge = false, rankNumber = null) {
         pills.push('<span class="card-pill card-pill-source">BluRay</span>');
     }
     if (isDual) pills.push('<span class="card-pill card-pill-dual">Dual Audio</span>');
-    if (hasTorrent && pills.length < 2) pills.push('<span class="card-pill card-pill-torrent">🧲 Torrent</span>');
+    if (hasTorrent && pills.length < 2) pills.push('<span class="card-pill card-pill-torrent">Torrent</span>');
 
     const pillStack = pills.length ? `<div class="card-pill-stack">${pills.join('')}</div>` : '';
     const rankEl = rankNumber ? `<div class="trending-rank-number">${rankNumber}</div>` : '';
@@ -1092,6 +1054,7 @@ function movieCard(m, forceTrendingBadge = false, rankNumber = null) {
     const progressBar = (wp && wp.progress > 0)
         ? `<div class="card-progress-bar"><div class="card-progress-fill" style="width: ${wp.progress}%"></div></div>`
         : '';
+    const viewsMeta = (parseInt(m.views) || 0) > 0 ? ` · ${formatViewNumber(m.views)} views` : '';
 
     return `<div class="movie-card" data-id="${m.id}">
         <div class="movie-poster">
@@ -1108,7 +1071,7 @@ function movieCard(m, forceTrendingBadge = false, rankNumber = null) {
         </div>
         <div class="movie-info">
             <div class="movie-name">${m.title}</div>
-            <div style="font-size:10px;color:var(--muted)">${m.type === 'series' ? 'Series' : 'Movie'} • ${m.genre || 'Unknown'} • ${m.year || 'N/A'} • 👁️ ${formatViewNumber(m.views || 4500)}</div>
+            <div style="font-size:10px;color:var(--muted)">${m.type === 'series' ? 'Series' : 'Movie'} · ${m.genre || 'Cinema'} · ${m.year || 'N/A'}${viewsMeta}</div>
         </div>
     </div>`;
 }
@@ -1180,15 +1143,15 @@ function initRichSearch() {
             searchResults.innerHTML = matches.map((m, idx) => `
                 <div class="search-item" data-id="${m.id}" data-idx="${idx}">
                     <div class="search-thumb">
-                        ${m.poster ? `<img src="${m.poster}" alt="${m.title}">` : '🎬'}
+                        ${m.poster ? `<img src="${m.poster}" alt="${m.title}">` : 'HD'}
                     </div>
                     <div>
                         <div class="search-meta-title">${m.title}</div>
                         <div class="search-meta-sub">
-                            <span>${m.type === 'series' ? '📺 Series' : '🎬 Movie'}</span>
-                            <span>•</span>
+                            <span>${m.type === 'series' ? 'Series' : 'Movie'}</span>
+                            <span>·</span>
                             <span>${m.year || 'N/A'}</span>
-                            ${m.rating ? `<span>• ⭐ ${m.rating}</span>` : ''}
+                            ${m.rating ? `<span>· ★ ${m.rating}</span>` : ''}
                         </div>
                     </div>
                 </div>
@@ -1340,7 +1303,7 @@ function renderWatchlist() {
                 <img class="shelf-poster" src="${item.poster || item.banner || ''}" alt="${item.title}" loading="lazy">
                 <div class="shelf-info">
                     <div class="shelf-title">${item.title}</div>
-                    <div class="shelf-sub"><span style="color:#f87171;">❤️ Saved</span><span>⭐ ${item.rating || '8.5'}</span></div>
+                    <div class="shelf-sub"><span>Saved</span><span>${item.rating ? `★ ${item.rating}` : ''}</span></div>
                 </div>
             </div>
         `;
@@ -1484,14 +1447,11 @@ if (document.readyState === 'loading') {
 }
 
 // ─── CONSOLE INFO ───
-console.log('%c🎬 Phantom Movies', 'font-size:20px;color:#5bc4f5;font-weight:bold');
-console.log('%cJSON-Based CMS System Active', 'color:#2dce89');
-console.log('%cAdmin Panel: admin.html', 'color:#7a8fa8');
-
+console.log('%cPhantom Movies', 'font-size:18px;color:#5bc4f5;font-weight:bold');
 
 // ─── ADS RENDERING ───
 function applyAds(ads, page) {
-    if (!ads || ads.enabled === false) return;
+    if (!ads || ads.enabled !== true) return;
 
     if (page === 'home') {
         insertAdAfter('.hero', 'ad-home-top', ads.homeTop);
@@ -1663,20 +1623,19 @@ function executeModalSearch(query) {
     resultsEl.innerHTML = matches.map(m => {
         const isSeries = m.type === 'series';
         const targetUrl = (isSeries ? 'series.html?id=' : 'movie.html?id=') + encodeURIComponent(m.id);
-        const ratingStr = m.rating ? `⭐ ${m.rating}` : '⭐ 8.0';
-        const typeStr = isSeries ? '📺 Series' : '🎬 Movie';
+        const ratingStr = m.rating ? `★ ${m.rating}` : '';
+        const typeStr = isSeries ? 'Series' : 'Movie';
         const badgeStr = m.badge || (m.year ? `${m.year}` : 'HD');
         const img = m.poster || m.banner || '';
         return `
             <div class="modal-result-item" onclick="location.href='${targetUrl}'">
-                <img class="modal-result-thumb" src="${safeEscapeHTML(img)}" alt="${safeEscapeHTML(m.title)}" loading="lazy" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 140%22 fill=%22%23222%22><text x=%2250%%22 y=%2250%%22 text-anchor=%22middle%22 fill=%22%23666%22 font-size=%2224%22>🎬</text></svg>'">
+                <img class="modal-result-thumb" src="${safeEscapeHTML(img)}" alt="${safeEscapeHTML(m.title)}" loading="lazy" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 140%22 fill=%22%23222%22><text x=%2250%%22 y=%2250%%22 text-anchor=%22middle%22 fill=%22%23666%22 font-size=%2216%22>HD</text></svg>'">
                 <div class="modal-result-info">
                     <div class="modal-result-title">${safeEscapeHTML(m.title)}</div>
                     <div class="modal-result-meta">
                         <span>${typeStr}</span>
-                        <span>•</span>
-                        <span>${ratingStr}</span>
-                        ${m.genre ? `<span>•</span><span>${safeEscapeHTML(m.genre)}</span>` : ''}
+                        ${ratingStr ? `<span>·</span><span>${ratingStr}</span>` : ''}
+                        ${m.genre ? `<span>·</span><span>${safeEscapeHTML(m.genre)}</span>` : ''}
                         <span class="modal-result-badge">${safeEscapeHTML(badgeStr)}</span>
                     </div>
                 </div>

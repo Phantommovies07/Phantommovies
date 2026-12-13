@@ -4,7 +4,7 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>Download Movie - Phantom Movies</title>
-<meta name="description" content="High speed cloud download for movies and series in full HD.">
+<meta name="description" content="Download links and mirror options on Phantom Movies.">
 
 <!-- Resource Hints & Preconnect -->
 <link rel="preconnect" href="https://m.media-amazon.com" crossorigin>
@@ -13,10 +13,10 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital@1&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v=20261213_v6">
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#0f1422">
-<script src="js/ads-loader.js?v=20261213_v5" defer></script>
+<script src="js/ads-loader.js?v=20261213_v6" defer></script>
 
 <style>
 .download-page-wrap {
@@ -260,10 +260,10 @@
 <div class="download-page-wrap">
     <div class="download-box" id="downloadBox">
         <img class="download-poster-thumb" id="dlPoster" src="" alt="Poster" style="display:none;">
-        <h1 class="dl-title" id="dlTitle">Generating Link...</h1>
+        <h1 class="dl-title" id="dlTitle">Preparing Download...</h1>
         <div class="dl-meta" id="dlMeta">
             <span class="dl-badge" id="dlQualityBadge">HD</span>
-            <span id="dlSizeBadge">⚡ Fast Cloud</span>
+            <span id="dlSizeBadge">Cloud Mirror</span>
         </div>
 
         <!-- Ad Slot: Download Top -->
@@ -271,66 +271,64 @@
 
         <div class="timer-box" id="timerBox">
             <div class="timer-num" id="countdownNum">3</div>
-            <div class="timer-label" id="timerLabel">Please wait while your high-speed cloud link is being generated...</div>
+            <div class="timer-label" id="timerLabel">Preparing download links...</div>
             <div class="progress-bar-wrap">
                 <div class="progress-bar-fill" id="progressFill" style="width: 33%;"></div>
             </div>
-            <button id="skipTimerBtn" type="button" style="display:inline-block; margin-top:14px; background:rgba(91,196,245,0.12); border:1px solid rgba(91,196,245,0.3); color:#5bc4f5; font-size:12px; font-weight:700; padding:6px 18px; border-radius:20px; cursor:pointer; transition:all 0.2s;">⚡ Instant Access (Skip Wait)</button>
+            <button id="skipTimerBtn" type="button" style="display:inline-block; margin-top:14px; background:rgba(91,196,245,0.12); border:1px solid rgba(91,196,245,0.3); color:#5bc4f5; font-size:12px; font-weight:700; padding:6px 18px; border-radius:20px; cursor:pointer; transition:all 0.2s;">Skip Wait</button>
         </div>
 
         <div id="noDlNotice" style="display:none; text-align:center; padding: 22px 18px; background: rgba(255,255,255,0.03); border: 1px dashed rgba(255,255,255,0.18); border-radius: 12px; margin-bottom: 20px;">
-            <div style="font-size: 32px; margin-bottom: 10px;">⚡</div>
-            <div style="font-weight: 700; font-size: 16px; color: #fff; margin-bottom: 6px;">Direct Cloud Mirrors Updating</div>
-            <p style="font-size: 13px; color: var(--muted); line-height: 1.5; margin: 0 0 18px 0;">Automated 10 Gbps cloud download mirrors are currently being refreshed for this title. You do not need to wait — you can stream this title right now in Full 1080p HD without interruptions!</p>
+            <div style="font-weight: 700; font-size: 16px; color: #fff; margin-bottom: 6px;">No Direct Download Mirrors Yet</div>
+            <p style="font-size: 13px; color: var(--muted); line-height: 1.5; margin: 0 0 18px 0;">Direct file links are not available for this title yet. You can watch it directly in the online player.</p>
             <a id="noticeWatchBtn" href="#" class="dl-server-btn dl-server-primary" style="justify-content: center; text-decoration: none; margin: 0 auto; max-width: 360px;">
-                <span>🎬 Watch in Full HD Stream (Instant Play)</span>
+                <span>Watch Online</span>
                 <em>Stream</em>
             </a>
         </div>
 
         <div class="links-container" id="linksContainer">
             <a class="dl-server-btn dl-server-primary" id="btnServer1" href="#" target="_blank" rel="noopener noreferrer">
-                <span>🚀 Fast Cloud Server 1 (Instant Download)</span>
-                <em>10 Gbps</em>
-            </a>
-            <a class="dl-server-btn dl-server-secondary" id="btnServer2" href="#" target="_blank" rel="noopener noreferrer">
-                <span>⚡ High Speed Cloud Mirror (Server 2)</span>
+                <span>Direct Download (Server 1)</span>
                 <em>Direct</em>
             </a>
+            <a class="dl-server-btn dl-server-secondary" id="btnServer2" href="#" target="_blank" rel="noopener noreferrer">
+                <span>Mirror Server 2</span>
+                <em>Mirror</em>
+            </a>
             <a class="dl-server-btn dl-server-secondary" id="btnServer3" href="#" target="_blank" rel="noopener noreferrer" style="border-color: rgba(255, 215, 15, 0.35); color: #ffd70f; background: rgba(255, 215, 15, 0.08);">
-                <span>🌐 Multi-Quality Cloud Mirror (Server 3)</span>
+                <span>Mirror Server 3</span>
                 <em>Mirror</em>
             </a>
 
-            <!-- P2P High-Speed Torrent & Magnet Box -->
+            <!-- P2P Torrent & Magnet Box -->
             <div class="dl-torrent-card" id="torrentBox" style="display:none;">
                 <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; flex-wrap: wrap; gap: 8px;">
                     <div style="display: flex; align-items: center; gap: 10px;">
-                        <span style="font-size: 22px; filter: drop-shadow(0 2px 8px rgba(139,92,246,0.5));">🧲</span>
                         <div>
-                            <div style="font-weight: 700; font-size: 15px; color: #fff;">Direct P2P Torrent & Magnet</div>
-                            <div style="font-size: 12px; color: #a78bfa;" id="torrentMeta">4K / 1080p Ultra High-Speed • Client Direct</div>
+                            <div style="font-weight: 700; font-size: 15px; color: #fff;">Torrent & Magnet</div>
+                            <div style="font-size: 12px; color: #a78bfa;" id="torrentMeta">Direct Magnet Link</div>
                         </div>
                     </div>
                     <span class="dl-badge" id="torrentSeedersBadge" style="background: rgba(45, 206, 137, 0.15); color: #2dce89; border-color: rgba(45, 206, 137, 0.3);">
-                        ⚡ <span id="torrentSeedersCount">30+</span> Seeders
+                        <span id="torrentSeedersCount"></span> Seeders
                     </span>
                 </div>
                 <div style="font-size: 12px; color: #cbd5e1; margin-bottom: 14px; font-family: monospace; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; background: rgba(0,0,0,0.3); padding: 7px 12px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06);" id="torrentReleaseName">
-                    Resolving verified magnet...
+                    Magnet link
                 </div>
                 <div style="display: flex; gap: 10px; flex-wrap: wrap;">
                     <a class="dl-server-btn btn-torrent-magnet" id="btnMagnetOpen" href="#" style="flex: 1; min-width: 210px; padding: 12px 18px; justify-content: center; gap: 8px; border: none; text-decoration: none;">
-                        <span>🧲 Open in Torrent Client (qBit / uTorrent / Stremio)</span>
+                        <span>Open in Torrent Client</span>
                     </a>
                     <button type="button" class="btn-copy-magnet" id="btnCopyMagnet">
-                        <span id="copyMagnetIcon">📋</span> <span id="copyMagnetText">Copy Magnet</span>
+                        <span id="copyMagnetText">Copy Magnet</span>
                     </button>
                 </div>
             </div>
 
             <a class="dl-server-btn dl-server-secondary" id="btnWatchOnline" href="#" style="background: rgba(45, 206, 137, 0.12); border-color: rgba(45, 206, 137, 0.3); color: #2dce89;">
-                <span>🎬 Watch Online Now (HD Player Active)</span>
+                <span>Watch Online</span>
                 <em>Play</em>
             </a>
         </div>
@@ -342,7 +340,7 @@
     </div>
 </div>
 
-<script src="js/filename-sanitizer.js?v=20261209_v1"></script>
+<script src="js/filename-sanitizer.js?v=20261213_v6"></script>
 <script>
 // --- GLOBAL ACTIVE MIRRORS & STATE ---
 let currentMovie = null;
@@ -425,7 +423,7 @@ function startCountdownTimer() {
         type: params.type
     }) : (params.filename || 'Movie.mkv');
 
-    // Direct Download Mode: Instant bypass for true 1-click download experience
+    // Direct Download Mode
     if (isDirect) {
         revealDownloadLinks();
         const autoLink = document.getElementById('btnServer1')?.href;
@@ -532,7 +530,6 @@ function setupTorrentBox(movie, params) {
     const openBtn = document.getElementById('btnMagnetOpen');
     const copyBtn = document.getElementById('btnCopyMagnet');
     const copyText = document.getElementById('copyMagnetText');
-    const copyIcon = document.getElementById('copyMagnetIcon');
 
     if (!box) return;
 
@@ -541,15 +538,15 @@ function setupTorrentBox(movie, params) {
 
     if (torrent && magnetUrl) {
         box.style.display = 'block';
-        if (nameEl) nameEl.textContent = torrent.name || `${movie.title || 'Movie'} 1080p WebRip`;
-        if (badgeEl) badgeEl.style.display = 'inline-block';
-        if (countEl) countEl.textContent = `${torrent.seeders || 30}+`;
-        if (metaEl) metaEl.textContent = `${torrent.size ? torrent.size + ' • ' : ''}4K / 1080p Ultra High-Speed • Client Instant Launch`;
+        if (nameEl) nameEl.textContent = torrent.name || `${movie.title || 'Movie'}`;
+        if (badgeEl) badgeEl.style.display = torrent.seeders ? 'inline-block' : 'none';
+        if (countEl && torrent.seeders) countEl.textContent = `${torrent.seeders}`;
+        if (metaEl) metaEl.textContent = `${torrent.size ? torrent.size + ' • ' : ''}Direct Magnet Link`;
         if (openBtn) {
             openBtn.href = magnetUrl;
             openBtn.target = '_self';
             openBtn.removeAttribute('download');
-            openBtn.querySelector('span').textContent = '🧲 Open in Torrent Client (qBit / uTorrent / Flud / Stremio)';
+            openBtn.querySelector('span').textContent = 'Open in Torrent Client';
         }
         if (copyBtn) {
             copyBtn.style.display = 'flex';
@@ -557,14 +554,12 @@ function setupTorrentBox(movie, params) {
                 e.preventDefault();
                 try {
                     await navigator.clipboard.writeText(magnetUrl);
-                    if (copyText) copyText.textContent = 'Copied!';
-                    if (copyIcon) copyIcon.textContent = '✅';
+                    if (copyText) copyText.textContent = 'Copied';
                     setTimeout(() => {
                         if (copyText) copyText.textContent = 'Copy Magnet';
-                        if (copyIcon) copyIcon.textContent = '📋';
                     }, 2500);
                 } catch (_) {
-                    prompt('Copy Torrent Magnet Link:', magnetUrl);
+                    prompt('Copy Magnet Link:', magnetUrl);
                 }
             };
         }
@@ -573,13 +568,13 @@ function setupTorrentBox(movie, params) {
         const titleQuery = cleanTitleForQuery(rawTitle);
         if (titleQuery) {
             box.style.display = 'block';
-            if (nameEl) nameEl.textContent = `${titleQuery} • Multi-Peer High-Speed P2P Network`;
+            if (nameEl) nameEl.textContent = titleQuery;
             if (badgeEl) badgeEl.style.display = 'none';
-            if (metaEl) metaEl.textContent = 'Verified Torrent Mirrors (1337x / TPB Direct Search)';
+            if (metaEl) metaEl.textContent = 'Search Torrent Mirrors';
             if (openBtn) {
                 openBtn.href = `https://thepiratebay0.org/search/${encodeURIComponent(titleQuery)}/1/99/0`;
                 openBtn.target = '_blank';
-                openBtn.querySelector('span').textContent = '🔍 Search Verified Torrent Mirrors (1337x / TPB)';
+                openBtn.querySelector('span').textContent = 'Search Torrents';
             }
             if (copyBtn) copyBtn.style.display = 'none';
         }
@@ -596,7 +591,7 @@ function applyInitialParams(params) {
 
     let initialTitle = params.title || '';
     if (params.type === 'series') {
-        const sText = params.s ? `S0${params.s}` : 'S01';
+        const sText = params.s ? `S${String(params.s).padStart(2, '0')}` : 'S01';
         const epText = params.ep ? `EP ${params.ep}` : '';
         if (initialTitle) initialTitle = `${initialTitle} (${[sText, epText].filter(Boolean).join(' ')})`.trim();
     }
@@ -605,7 +600,7 @@ function applyInitialParams(params) {
         dlTitle.textContent = initialTitle;
         document.title = `Download ${initialTitle} (${(params.quality || 'HD').toUpperCase()}) - Phantom Movies`;
     } else {
-        dlTitle.textContent = 'Preparing High-Speed Download...';
+        dlTitle.textContent = 'Preparing Download...';
     }
 
     if (params.poster) {
@@ -614,7 +609,7 @@ function applyInitialParams(params) {
     }
 
     if (dlQuality) dlQuality.textContent = (params.quality || 'HD').toUpperCase();
-    if (dlSize) dlSize.textContent = params.size || '⚡ 10 Gbps Cloud';
+    if (dlSize) dlSize.textContent = params.size || 'Cloud Mirror';
 
     const watchUrl = (params.type === 'series' ? 'series.html?id=' : 'movie.html?id=') + encodeURIComponent(params.id || '');
     const btnWatch = document.getElementById('btnWatchOnline');
@@ -655,26 +650,26 @@ function applyInitialParams(params) {
         btn1.setAttribute('data-filename', cleanFn);
 
         if (isDirect) {
-            btn1.querySelector('span').textContent = `⚡ Direct Fast Download (Final Link - ${qLabel})`;
+            btn1.querySelector('span').textContent = `Direct Download (${qLabel})`;
             btn2.href = initialDlUrl;
             if (isMedia) {
                 btn2.setAttribute('download', cleanFn);
             } else {
                 btn2.removeAttribute('download');
             }
-            btn2.querySelector('span').textContent = `🌐 Multi-Cloud Mirrors Hub (${qLabel})`;
+            btn2.querySelector('span').textContent = `Other Mirrors (${qLabel})`;
         } else {
-            btn1.querySelector('span').textContent = `🌐 Multi-Cloud Mirrors Hub (GDrive, HubCloud, Mega - ${qLabel})`;
+            btn1.querySelector('span').textContent = `Download Mirrors (${qLabel})`;
             btn2.href = initialDlUrl;
             if (isMedia) {
                 btn2.setAttribute('download', cleanFn);
             } else {
                 btn2.removeAttribute('download');
             }
-            btn2.querySelector('span').textContent = `⚡ High Speed Cloud Mirror 2 (Direct Download)`;
+            btn2.querySelector('span').textContent = `Direct Mirror (${qLabel})`;
         }
         btn3.href = watchUrl;
-        btn3.querySelector('span').textContent = '🎬 Watch Online in HD (Zero Ads • Instant Play)';
+        btn3.querySelector('span').textContent = 'Watch Online';
     } else {
         const rawTitle = params.title || params.id || '';
         const titleQuery = cleanTitleForQuery(rawTitle);
@@ -683,14 +678,14 @@ function applyInitialParams(params) {
         btn1.href = watchUrl;
         btn1.target = '_self';
         btn1.removeAttribute('download');
-        btn1.querySelector('span').textContent = `🎬 Watch Online in Full HD (Zero Ads • Instant Play)`;
-        btn1.querySelector('em').textContent = 'Play HD';
+        btn1.querySelector('span').textContent = 'Watch Online';
+        btn1.querySelector('em').textContent = 'Play';
 
         btn2.href = torrentSearchUrl;
         btn2.target = '_blank';
         btn2.removeAttribute('download');
-        btn2.querySelector('span').textContent = `🧲 Search Verified Torrent & P2P Mirrors (${qLabel})`;
-        btn2.querySelector('em').textContent = 'Direct P2P';
+        btn2.querySelector('span').textContent = `Search Torrents (${qLabel})`;
+        btn2.querySelector('em').textContent = 'Torrents';
 
         btn3.href = watchUrl;
         btn3.target = '_self';
@@ -746,7 +741,7 @@ async function enrichPage() {
             let displayTitle = currentMovie.title;
             if (params.type === 'series' || currentMovie.type === 'series') {
                 const epText = params.ep ? `EP ${params.ep}` : '';
-                const sText = params.s ? `S0${params.s}` : 'S01';
+                const sText = params.s ? `S${String(params.s).padStart(2, '0')}` : 'S01';
                 displayTitle = `${currentMovie.title} (${[sText, epText].filter(Boolean).join(' ')})`.trim();
             }
 
@@ -840,25 +835,25 @@ async function enrichPage() {
                     btn1.removeAttribute('download');
                 }
                 btn1.setAttribute('data-filename', finalCleanFn);
-                btn1.querySelector('span').textContent = `🚀 Fast Cloud Server 1 (Direct Download - ${qLabel})`;
+                btn1.querySelector('span').textContent = `Direct Download (${qLabel})`;
                 btn1.querySelector('em').textContent = 'Download';
             } else if (currentMovie.torrent && currentMovie.torrent.magnet) {
                 btn1.href = currentMovie.torrent.magnet;
                 btn1.target = '_self';
                 btn1.removeAttribute('download');
-                btn1.querySelector('span').textContent = `🧲 Direct P2P Torrent / Magnet (Client Launch - ${qLabel})`;
-                btn1.querySelector('em').textContent = 'Instant P2P';
+                btn1.querySelector('span').textContent = `Open Magnet (${qLabel})`;
+                btn1.querySelector('em').textContent = 'Magnet';
             } else if (stream1) {
                 btn1.href = stream1;
                 btn1.target = '_blank';
                 btn1.removeAttribute('download');
-                btn1.querySelector('span').textContent = `🚀 High Speed VIP Stream & Player (Server 1 - ${qLabel})`;
-                btn1.querySelector('em').textContent = 'Watch Stream';
+                btn1.querySelector('span').textContent = `Stream Server 1 (${qLabel})`;
+                btn1.querySelector('em').textContent = 'Stream';
             } else {
                 btn1.href = torrentSearchUrl;
                 btn1.target = '_blank';
                 btn1.removeAttribute('download');
-                btn1.querySelector('span').textContent = `🔍 Verified Cloud Mirror Search (${qLabel} Direct)`;
+                btn1.querySelector('span').textContent = `Search Torrents (${qLabel})`;
                 btn1.querySelector('em').textContent = 'Search';
             }
 
@@ -873,31 +868,31 @@ async function enrichPage() {
                     btn2.removeAttribute('download');
                 }
                 btn2.setAttribute('data-filename', finalCleanFn);
-                btn2.querySelector('span').textContent = '⚡ High Speed Cloud Mirror 2 (Direct Download)';
+                btn2.querySelector('span').textContent = 'Mirror Server 2';
                 btn2.querySelector('em').textContent = 'Download';
             } else if (stream2) {
                 btn2.href = stream2;
                 btn2.target = '_blank';
                 btn2.removeAttribute('download');
-                btn2.querySelector('span').textContent = '⚡ Multi-Audio VIP CDN Mirror (Server 2)';
-                btn2.querySelector('em').textContent = 'Watch Stream';
+                btn2.querySelector('span').textContent = 'Stream Server 2';
+                btn2.querySelector('em').textContent = 'Stream';
             } else if (currentMovie.torrent && currentMovie.torrent.magnet && primaryUrl) {
                 btn2.href = currentMovie.torrent.magnet;
                 btn2.target = '_self';
                 btn2.removeAttribute('download');
-                btn2.querySelector('span').textContent = '🧲 Direct P2P Torrent / Magnet (Zero Ads)';
-                btn2.querySelector('em').textContent = 'Instant P2P';
+                btn2.querySelector('span').textContent = 'Open Magnet Link';
+                btn2.querySelector('em').textContent = 'Magnet';
             } else if (titleQuery) {
                 btn2.href = torrentSearchUrl;
                 btn2.target = '_blank';
                 btn2.removeAttribute('download');
-                btn2.querySelector('span').textContent = '⚡ Verified P2P Torrent Network (1337x / TPB)';
-                btn2.querySelector('em').textContent = 'Direct P2P';
+                btn2.querySelector('span').textContent = 'Search Torrents';
+                btn2.querySelector('em').textContent = 'Torrents';
             } else {
                 btn2.href = watchUrl;
                 btn2.target = '_self';
                 btn2.removeAttribute('download');
-                btn2.querySelector('span').textContent = '⚡ Watch Online in HD (Instant Play)';
+                btn2.querySelector('span').textContent = 'Watch Online';
                 btn2.querySelector('em').textContent = 'Play';
             }
 
@@ -905,29 +900,29 @@ async function enrichPage() {
             if (tertiaryUrl) {
                 btn3.href = tertiaryUrl;
                 btn3.target = '_blank';
-                btn3.querySelector('span').textContent = '🌐 Ultra HD VIP Mirror 3 (Direct Download)';
+                btn3.querySelector('span').textContent = 'Mirror Server 3';
                 btn3.querySelector('em').textContent = 'Download';
             } else if (stream3) {
                 btn3.href = stream3;
                 btn3.target = '_blank';
                 btn3.removeAttribute('download');
-                btn3.querySelector('span').textContent = '🎬 Global Ultra HD Backup Stream (Server 3)';
-                btn3.querySelector('em').textContent = 'Watch HD';
+                btn3.querySelector('span').textContent = 'Stream Server 3';
+                btn3.querySelector('em').textContent = 'Stream';
             } else {
                 btn3.href = watchUrl;
                 btn3.target = '_self';
                 btn3.removeAttribute('download');
-                btn3.querySelector('span').textContent = '🎬 Watch Online in Full HD (Zero Ads • Instant Play)';
-                btn3.querySelector('em').textContent = 'Play HD';
+                btn3.querySelector('span').textContent = 'Watch Online';
+                btn3.querySelector('em').textContent = 'Play';
             }
 
-            // Hydrate P2P Torrent & Magnet with verified catalog data
+            // Hydrate Torrent & Magnet with catalog data
             setupTorrentBox(currentMovie, params);
         }
 
         // Ad injection
         const ads = settings.ads;
-        if (ads && ads.enabled !== false) {
+        if (ads && ads.enabled === true) {
             const topSlot = document.getElementById('ad-download-top');
             if (topSlot && ads.movieDownloads) topSlot.innerHTML = ads.movieDownloads;
             const btmSlot = document.getElementById('ad-download-bottom');

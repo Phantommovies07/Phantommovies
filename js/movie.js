@@ -1,68 +1,3 @@
-
-// ─── REAL-TIME VIEWS ENGINE (SUBTLE & UN-HIGHLIGHTED) ───
-function formatViewNumber(num) {
-    const n = parseInt(num) || 0;
-    if (n >= 1000000) return (n / 1000000).toFixed(1) + 'M';
-    if (n >= 1000) return (n / 1000).toFixed(1) + 'K';
-    return n.toLocaleString();
-}
-
-function getMovieViewsData(movieId, baseViews) {
-    const rawBase = parseInt(baseViews) || 4500;
-    const storeKey = 'phantom_view_counts';
-    let localStore = {};
-    try {
-        localStore = JSON.parse(localStorage.getItem(storeKey) || '{}');
-    } catch (_) { }
-
-    const hash = String(movieId).split('').reduce((acc, c) => acc + c.charCodeAt(0), 0);
-    const refTime = 1730000000000;
-    const hoursElapsed = Math.max(0, (Date.now() - refTime) / (1000 * 60 * 60));
-    const hourlyRate = 1 + (hash % 4);
-    const dynamicTotal = rawBase + Math.floor(hoursElapsed * hourlyRate) + (localStore[String(movieId)] || 0);
-    const baseWatchers = Math.max(25, Math.min(480, Math.floor(dynamicTotal / 95) + (hash % 45)));
-
-    return {
-        totalViews: dynamicTotal,
-        formattedViews: formatViewNumber(dynamicTotal),
-        activeWatchers: baseWatchers
-    };
-}
-
-let liveWatcherTimer = null;
-function initLiveWatcherTicker(movieId, baseViews) {
-    if (liveWatcherTimer) clearInterval(liveWatcherTimer);
-    let { totalViews, activeWatchers } = getMovieViewsData(movieId, baseViews);
-
-    const sessionKey = 'phantom_viewed_' + movieId;
-    if (!sessionStorage.getItem(sessionKey)) {
-        sessionStorage.setItem(sessionKey, '1');
-        try {
-            const storeKey = 'phantom_view_counts';
-            const localStore = JSON.parse(localStorage.getItem(storeKey) || '{}');
-            localStore[String(movieId)] = (localStore[String(movieId)] || 0) + 1;
-            localStorage.setItem(storeKey, JSON.stringify(localStore));
-            totalViews += 1;
-        } catch (_) { }
-    }
-
-    const updateUI = (watchers, views) => {
-        const watchEl = document.getElementById('liveWatchersCount');
-        const viewEl = document.getElementById('liveViewsCount');
-        if (watchEl) watchEl.textContent = watchers.toLocaleString();
-        if (viewEl) viewEl.textContent = formatViewNumber(views);
-    };
-
-    updateUI(activeWatchers, totalViews);
-
-    liveWatcherTimer = setInterval(() => {
-        const change = (Math.random() > 0.48 ? 1 : -1) * Math.floor(Math.random() * 3);
-        activeWatchers = Math.max(15, activeWatchers + change);
-        const watchEl = document.getElementById('liveWatchersCount');
-        if (watchEl) watchEl.textContent = activeWatchers.toLocaleString();
-    }, 14000);
-}
-
 // ═══════════════════════════════════════════════════
 // PHANTOM MOVIES - MOVIE DETAIL PAGE
 // ═══════════════════════════════════════════════════
@@ -264,21 +199,21 @@ function playerMarkup(movie, streamUrl) {
     </div>`;
 }
 
-// Streamlined, verified stream server providers (high availability & fast CDN playback)
+// Streamlined stream server providers
 const SERVER_LABELS = [
-    "Server 1 (Phantom Direct HD — Zero Ads)",
-    "Server 1 (KM Cloud Native Fast VIP)",
-    "Server 1 (Multi-Audio VIP Hindi)",
-    "Server 2 (VIP Ultra HD)",
-    "Server 3 (High Speed HD)",
-    "Server 4 (Backup Server)",
+    "Server 1 (Direct HD)",
+    "Server 1 (KM Cloud)",
+    "Server 1 (Multi-Audio)",
+    "Server 2 (CineSrc)",
+    "Server 3 (VidLink)",
+    "Server 4 (Backup)",
     "Server 5 (Global Mirror)"
 ];
 
 let DEFAULT_STREAM_PROVIDERS = [
-    { id: "cinesrc", name: "Server 2 (VIP Ultra HD)", template: "https://cinesrc.st/embed/movie/{id}", requiresTmdb: false },
-    { id: "vidlink", name: "Server 3 (High Speed HD)", template: "https://vidlink.pro/movie/{imdb}?primaryColor=0284c7&autoplay=false", requiresImdb: false },
-    { id: "autoembed", name: "Server 4 (Backup Server)", template: "https://autoembed.co/movie/imdb/{imdb}", requiresImdb: true },
+    { id: "cinesrc", name: "Server 2 (CineSrc)", template: "https://cinesrc.st/embed/movie/{id}", requiresTmdb: false },
+    { id: "vidlink", name: "Server 3 (VidLink)", template: "https://vidlink.pro/movie/{imdb}?primaryColor=0284c7&autoplay=false", requiresImdb: false },
+    { id: "autoembed", name: "Server 4 (Backup)", template: "https://autoembed.co/movie/imdb/{imdb}", requiresImdb: true },
     { id: "2embed", name: "Server 5 (Global Mirror)", template: "https://www.2embed.cc/embed/{imdb}", requiresImdb: true }
 ];
 
@@ -354,19 +289,19 @@ function isAllowedStreamUrl(url) {
 function cleanServerLabel(name, index, url) {
     const combined = ((name || '') + ' ' + (url || '')).toLowerCase();
     if (combined.includes('kmphotos') || combined.includes('kmcloud') || combined.includes('alcyone') || combined.includes('r2.dev')) {
-        return "Server 1 (KM Cloud Native Fast VIP)";
+        return "Server 1 (KM Cloud)";
     }
     if (combined.includes('playdrive') || combined.includes('multi-audio')) {
-        return "Server 1 (Multi-Audio VIP Hindi)";
+        return "Server 1 (Multi-Audio)";
     }
     if (combined.includes('cinesrc') || (/server\s*1/i.test(name) && !combined.includes('vidlink') && !combined.includes('autoembed') && !combined.includes('2embed') && !combined.includes('playdrive') && !combined.includes('km'))) {
-        return "Server 2 (VIP Ultra HD)";
+        return "Server 2 (CineSrc)";
     }
     if (combined.includes('vidlink') || (/server\s*2/i.test(name) && !combined.includes('cinesrc') && !combined.includes('autoembed') && !combined.includes('2embed'))) {
-        return "Server 3 (High Speed HD)";
+        return "Server 3 (VidLink)";
     }
     if (combined.includes('autoembed') || (/server\s*3/i.test(name) && !combined.includes('2embed'))) {
-        return "Server 4 (Backup Server)";
+        return "Server 4 (Backup)";
     }
     if (combined.includes('2embed') || /server\s*[45]/i.test(name)) {
         return "Server 5 (Global Mirror)";
@@ -377,21 +312,21 @@ function cleanServerLabel(name, index, url) {
 function normalizeStreams(movie) {
     const rawStreams = Array.isArray(movie.streams) && movie.streams.length
         ? movie.streams.filter(item => item && item.url && isAllowedStreamUrl(item.url))
-        : (movie.streamLink && isAllowedStreamUrl(movie.streamLink) ? [{ name: 'Server 1 (VIP Ultra HD)', url: movie.streamLink }] : []);
+        : (movie.streamLink && isAllowedStreamUrl(movie.streamLink) ? [{ name: 'Server 2 (CineSrc)', url: movie.streamLink }] : []);
 
     const imdb = movie.imdb_id || '';
     const tmdb = movie.tmdb_id || '';
 
     const streamMap = new Map();
 
-    // 0. MovieBox-style Unified Direct Stream (promote verified R2/FastDL/VCloud/Worker streams to Server 1)
+    // 0. Unified Direct Stream (promote verified R2/FastDL/VCloud/Worker streams to Server 1)
     const directBundle = window.PhantomPlayer?.extractDirectPlayableStreams?.(
         normalizeDownloads(movie),
         { title: movie.title, year: movie.year }
     );
     if (directBundle?.hasDirect && directBundle.defaultOption) {
-        streamMap.set('Server 1 (Phantom Direct HD — Zero Ads)', {
-            name: 'Server 1 (Phantom Direct HD — Zero Ads)',
+        streamMap.set('Server 1 (Direct HD)', {
+            name: 'Server 1 (Direct HD)',
             url: directBundle.defaultOption.streamUrl,
             isDirectNative: true,
             qualities: directBundle.options,
@@ -437,17 +372,8 @@ let failoverWatchdogTimer = null;
 let testedFailedUrls = new Set();
 
 function getStreamStatusText(stream) {
-    if (!stream) return 'Server 1 (Auto-Failover On)';
-    if (/server\s*1/i.test(stream.name)) {
-        return `🛡️ Active: ${escapeHTML(stream.name)} — Ultra Clean Stream (Zero Pre-roll Ads)`;
-    }
-    if (/server\s*2/i.test(stream.name)) {
-        return `🚀 Active: ${escapeHTML(stream.name)} — High-Speed Multi-Audio CDN Active`;
-    }
-    if (/server\s*3/i.test(stream.name)) {
-        return `🌐 Active: ${escapeHTML(stream.name)} — Global VIP Stream Active`;
-    }
-    return `🚀 Active: ${escapeHTML(stream.name)} — High-Speed Stream`;
+    if (!stream) return 'Select a server';
+    return `Playing on ${escapeHTML(stream.name)}`;
 }
 
 function showToast(message, type = 'info') {
@@ -466,7 +392,7 @@ function triggerPlayerInstantDownload() {
     if (activeStream?.isDirectNative && activeStream.qualities?.length) {
         const opt = activeStream.qualities[activeStream.activeQualityIndex || 0] || activeStream.qualities[0];
         if (opt?.downloadHref) {
-            showToast(`⚡ Starting ${opt.shortLabel} direct download: ${opt.downloadName}`);
+            showToast(`Starting ${opt.shortLabel} download: ${opt.downloadName}`);
             const a = document.createElement('a');
             a.href = opt.downloadHref;
             a.download = opt.downloadName;
@@ -490,7 +416,7 @@ function triggerPlayerInstantDownload() {
 
     // 1. If playing direct video (native MP4/MKV or R2/Alcyone CDN)
     if (isDirectVideo(streamUrl)) {
-        showToast(`⚡ Starting direct stream download: ${cleanFn}`);
+        showToast(`Starting download: ${cleanFn}`);
         if (window.PhantomSanitizer) {
             window.PhantomSanitizer.triggerDirectDownload(streamUrl, cleanFn);
         } else {
@@ -506,7 +432,7 @@ function triggerPlayerInstantDownload() {
         return;
     }
 
-    // 2. Check if movie has verified downloads with a direct URL
+    // 2. Check if movie has downloads with a direct URL
     const dls = normalizeDownloads(currentMovie);
     let bestDl = dls.find(d => d.direct_url && !d.direct_url.includes('download.html') && isValidDownloadUrl(d.direct_url));
     if (!bestDl) {
@@ -518,11 +444,11 @@ function triggerPlayerInstantDownload() {
         if (targetUrl) {
             const action = window.PhantomSanitizer?.buildDirectDownloadAction?.(targetUrl, cleanFn);
             if (action?.isDirect || window.PhantomSanitizer?.isDirectMediaUrl(targetUrl)) {
-                showToast(`⚡ Starting 1-click VIP download: ${cleanFn}`);
+                showToast(`Starting download: ${cleanFn}`);
                 window.PhantomSanitizer.triggerDirectDownload(targetUrl, cleanFn);
                 return;
             } else {
-                showToast(`⚡ Opening verified VIP cloud download server...`);
+                showToast('Opening download mirror...');
                 window.open(targetUrl, '_blank', 'noopener,noreferrer');
                 return;
             }
@@ -531,13 +457,13 @@ function triggerPlayerInstantDownload() {
 
     // 3. Fallback: Launch magnet client directly if available
     if (currentMovie.torrent && currentMovie.torrent.magnet) {
-        showToast(`🧲 Opening high-speed torrent client...`);
+        showToast('Opening magnet link...');
         window.location.href = currentMovie.torrent.magnet;
         return;
     }
 
-    // 4. Smooth scroll to streaming player (never bounce to download.html)
-    showToast(`🎬 Streaming in HD above. Cloud file currently synchronizing.`);
+    // 4. Fallback message
+    showToast('No direct file available — stream above or use download options below.');
     window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
@@ -558,10 +484,10 @@ function renderFailoverBar() {
             </div>
             <div class="failover-actions">
                 ${extrasHtml}
-                <button type="button" class="btn-player-quick-dl" id="btnPlayerQuickDl" onclick="triggerPlayerInstantDownload()" title="1-Click Direct Download Video (Clean filename, zero ads)">
-                    <span>⚡</span> <span>Download Video</span>
+                <button type="button" class="btn-player-quick-dl" id="btnPlayerQuickDl" onclick="triggerPlayerInstantDownload()" title="Download Video">
+                    <span>Download</span>
                 </button>
-                ${(currentStreams && currentStreams.length > 1) ? `<button type="button" class="failover-quick-btn" onclick="autoFailoverNext('manual')">Switch Server ↻</button>` : ''}
+                ${(currentStreams && currentStreams.length > 1) ? `<button type="button" class="failover-quick-btn" onclick="autoFailoverNext('manual')">Switch Server</button>` : ''}
             </div>
         </div>
     `;
@@ -592,12 +518,12 @@ function bindMoviePlayerToolbar() {
         controllerGetter: () => currentPlayerController,
         onQualitySelected: (idx, opt) => {
             if (activeStream) activeStream.activeQualityIndex = idx;
-            showToast(`🎬 Switched quality to ${opt.shortLabel}`);
+            showToast(`Switched quality to ${opt.shortLabel}`);
         },
         onSubtitleSelected: (lang) => {
             activeMovieSubLang = lang;
         },
-        onSubtitleDownloaded: (msg) => showToast(`💬 ${msg}`)
+        onSubtitleDownloaded: (msg) => showToast(msg)
     });
 }
 
@@ -624,8 +550,8 @@ function autoFailoverNext(reason = 'auto') {
     const nextStream = currentStreams[currentStreamIndex];
 
     const isTimeout = reason === 'buffer_timeout';
-    const reasonText = isTimeout ? 'Server 1 buffering. Auto-switched to' : (reason === 'manual' ? 'Switched to' : 'Auto-switched to');
-    updateFailoverStatus(`⚠️ ${reasonText} ${nextStream.name} (Live)...`, true);
+    const reasonText = isTimeout ? 'Server buffering — switched to' : (reason === 'manual' ? 'Switched to' : 'Switched to');
+    updateFailoverStatus(`${reasonText} ${nextStream.name}...`, true);
 
     switchStream(currentStreamIndex, true);
 
@@ -639,26 +565,20 @@ function renderStreamButtons() {
     return `
         <div class="source-server-card">
             <div class="source-server-header">
-                <span class="source-server-title">SELECT SOURCE SERVER</span>
-                <span class="source-server-count">${currentStreams.length} VERIFIED SERVERS</span>
+                <span class="source-server-title">Source Servers</span>
+                <span class="source-server-count">${currentStreams.length} available</span>
             </div>
             <div class="stream-server-row">
                 ${currentStreams.map((stream, index) => {
         const isP2P = /p2p|hdvb|mesh/i.test(stream.name);
-        const isNoAds = /no ads/i.test(stream.name);
+        const isDirect = stream.isDirectNative || /direct/i.test(stream.name);
         const activeClass = index === currentStreamIndex ? 'active' : '';
         const extraClasses = [
             isP2P ? 'p2p' : '',
-            isNoAds ? 'no-ads' : ''
+            isDirect ? 'no-ads' : ''
         ].filter(Boolean).join(' ');
 
-        let icon = '▶';
-        if (isP2P) icon = '⚡';
-        else if (isNoAds) icon = '🛡️';
-        else icon = '🚀';
-
-        return `<button type="button" class="stream-server-btn ${activeClass} ${extraClasses}" onclick="switchStream(${index})" title="${isP2P ? 'Peer-to-Peer Accelerated (Buffer-free)' : escapeHTML(stream.name)}">
-                        <span>${icon}</span>
+        return `<button type="button" class="stream-server-btn ${activeClass} ${extraClasses}" onclick="switchStream(${index})" title="${escapeHTML(stream.name)}">
                         <span>${escapeHTML(stream.name)}</span>
                     </button>`;
     }).join('')}
@@ -694,11 +614,16 @@ function setWatchProgress(id, progress, meta = {}) {
 
 function renderMovieCurtain(movie, activeStream) {
     const backdrop = movie.banner || movie.poster || '';
-    const serverLabel = activeStream ? activeStream.name : 'Server 1 (VIP Ultra HD)';
+    const serverLabel = activeStream ? activeStream.name : 'Server 2 (CineSrc)';
     const saved = window.PhantomPlayer?.getSavedTime?.('movie:' + movie.id);
     const resumeTag = (saved && saved.timeSec > 5)
-        ? `▶ RESUME FROM ${window.PhantomPlayer.formatClockTime(saved.timeSec)}`
-        : `▶ CLICK TO PLAY`;
+        ? `Resume at ${window.PhantomPlayer.formatClockTime(saved.timeSec)}`
+        : 'Click to Play';
+    const curtainMeta = [
+        movie.year || '',
+        movie.duration || '',
+        movie.rating ? `★ ${movie.rating}` : ''
+    ].filter(Boolean).map(v => `<span>${escapeHTML(v)}</span>`).join('<span>•</span>');
     return `
         <div class="player-curtain" id="playerCurtain" onclick="startMoviePlayback()">
             <div class="curtain-backdrop" style="background-image: url('${escapeHTML(backdrop)}');"></div>
@@ -706,14 +631,8 @@ function renderMovieCurtain(movie, activeStream) {
             <div class="curtain-content">
                 <div class="curtain-play-btn"><span class="play-ico">▶</span></div>
                 <div class="curtain-title">${escapeHTML(movie.title)}</div>
-                <div class="curtain-meta">
-                    <span>${escapeHTML(movie.year || '2025')}</span>
-                    <span>•</span>
-                    <span>${escapeHTML(movie.duration || 'Full Movie')}</span>
-                    <span>•</span>
-                    <span>⭐ ${escapeHTML(movie.rating || '8.5')}</span>
-                </div>
-                <div class="curtain-badge">${resumeTag} • ${escapeHTML(serverLabel)}</div>
+                ${curtainMeta ? `<div class="curtain-meta">${curtainMeta}</div>` : ''}
+                <div class="curtain-badge">${escapeHTML(resumeTag)} • ${escapeHTML(serverLabel)}</div>
             </div>
         </div>
     `;
@@ -739,7 +658,7 @@ function mountMovieStream(streamObj) {
                 if (durSec > 0) setWatchProgress(currentMovie.id, (timeSec / durSec) * 100, { title: currentMovie.title, type: 'movie' });
             },
             onCodecFallback: () => {
-                showToast('⚠️ Switching to backup HD stream server...', 'info');
+                showToast('Switching to backup stream server...', 'info');
                 autoFailoverNext('auto');
             }
         });
@@ -914,15 +833,14 @@ function renderDownloads(movie) {
         const titleQ = cleanTitleForQuery(movie.title || '');
         return `
             <div class="download-empty" style="text-align:center; padding: 24px 16px; color: #94a3b8; font-size: 14px; background: rgba(255,255,255,0.03); border-radius: 12px; border: 1px dashed rgba(255,255,255,0.15); line-height: 1.6;">
-                <div style="font-size: 26px; margin-bottom: 6px;">🎬</div>
-                <strong style="color: #f8fafc; font-size: 15px;">Ultra HD Streaming is Live Above</strong><br>
-                Direct cloud file mirrors are currently synchronizing for this title.<br>
+                <strong style="color: #f8fafc; font-size: 15px;">No Direct Downloads Available</strong><br>
+                You can watch this title using the stream servers above or search torrent mirrors.<br>
                 <div style="margin-top: 14px; display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
                     <a href="#mainNav" onclick="window.scrollTo({top:0, behavior:'smooth'}); return false;" class="btn-dl-action btn-dl-direct q-1080p" style="max-width:240px; padding: 10px 18px; text-decoration: none;">
-                        <span>▶</span><span>Watch Online in HD</span>
+                        <span>Watch Above</span>
                     </a>
                     <a href="https://thepiratebay0.org/search/${encodeURIComponent(titleQ)}/1/99/0" target="_blank" rel="noopener noreferrer" class="btn-dl-action btn-dl-multi" style="max-width:240px; padding: 10px 18px; text-decoration: none;">
-                        <span>🔍</span><span>Search Verified P2P</span>
+                        <span>Search Torrents</span>
                     </a>
                 </div>
             </div>
@@ -933,20 +851,20 @@ function renderDownloads(movie) {
         const quality = item.quality || item.label || `Option ${index + 1}`;
         const qClass = getQualityClass(quality);
         const qMeta = getQualityAccent(quality);
-        const size = item.size || 'Cloud Fast';
-        const server = sanitizeDownloadServerName(item.server || 'Fast Cloud');
-        const codec = item.codec || (qClass === 'q-4k' ? '10-Bit HEVC x265 • Atmos 5.1' : (qClass === 'q-1080p' ? 'Full HD x264 • Dual Audio Hindi' : 'Standard WebRip • Fast Stream'));
+        const size = item.size || '';
+        const server = sanitizeDownloadServerName(item.server || '');
+        const codec = item.codec || server;
 
         const rawUrl = (item.url && !item.url.includes('download.html') && isValidDownloadUrl(item.url)) ? item.url : '';
         const directUrl = (item.direct_url && !item.direct_url.includes('download.html') && isValidDownloadUrl(item.direct_url)) ? item.direct_url : '';
         const multiUrl = (item.multi_url && !item.multi_url.includes('download.html') && isValidDownloadUrl(item.multi_url)) ? item.multi_url : rawUrl;
 
-        // Generate pristine clean filename stripping competitor branding (KatDrama, VegaMovies, KMMOVIES, HDHub4u, etc.)
+        // Generate clean filename stripping third-party release tags
         const cleanFilename = window.PhantomSanitizer ? window.PhantomSanitizer.cleanFilename(item.filename || '', {
             title: movie.title,
             year: movie.year,
             quality: quality,
-            codec: codec
+            codec: item.codec || ''
         }) : `${movie.title || 'Movie'}.${quality}.mkv`;
 
         // Direct Download Link Resolution (Cloudflare Worker live stream or verified direct R2/CDN)
@@ -966,7 +884,7 @@ function renderDownloads(movie) {
                 directTarget = '_self';
             } else {
                 directLinkHref = '#mainNav';
-                directOnClick = `onclick="window.scrollTo({top:0, behavior:'smooth'}); showToast('🎬 High-speed player stream active above'); return false;"`;
+                directOnClick = `onclick="window.scrollTo({top:0, behavior:'smooth'}); showToast('Stream active in player above'); return false;"`;
             }
         }
 
@@ -981,19 +899,17 @@ function renderDownloads(movie) {
             <div class="dl-quality-card" style="--card-accent:${qMeta.accent}; --card-glow:${qMeta.glow};">
                 <div class="dl-card-header">
                     <div class="dl-card-title-group">
-                        <span class="dl-quality-badge ${qClass}">💎 ${escapeHTML(quality)}</span>
-                        <span class="dl-size-tag">📦 ${escapeHTML(size)}</span>
+                        <span class="dl-quality-badge ${qClass}">${escapeHTML(quality)}</span>
+                        ${size ? `<span class="dl-size-tag">${escapeHTML(size)}</span>` : ''}
                     </div>
-                    <span class="dl-codec-info">${escapeHTML(codec)}</span>
+                    ${codec ? `<span class="dl-codec-info">${escapeHTML(codec)}</span>` : ''}
                 </div>
                 <div class="dl-actions-row">
-                    <a class="btn-dl-action btn-dl-direct ${qClass}" href="${escapeHTML(directLinkHref)}" target="${directTarget}" rel="noopener noreferrer" ${dlAttr} ${directOnClick} data-filename="${escapeHTML(cleanFilename)}" title="Direct Fast Download (${escapeHTML(cleanFilename)})">
-                        <span>⚡</span>
+                    <a class="btn-dl-action btn-dl-direct ${qClass}" href="${escapeHTML(directLinkHref)}" target="${directTarget}" rel="noopener noreferrer" ${dlAttr} ${directOnClick} data-filename="${escapeHTML(cleanFilename)}" title="Direct Download (${escapeHTML(cleanFilename)})">
                         <span>Direct Download</span>
                     </a>
-                    <a class="btn-dl-action btn-dl-multi" href="${escapeHTML(finalMultiUrl)}" target="_blank" rel="noopener noreferrer" title="Multi Cloud Mirrors Hub (GDrive, HubCloud, Mega, Pixeldrain)">
-                        <span>🌐</span>
-                        <span>Multi Download</span>
+                    <a class="btn-dl-action btn-dl-multi" href="${escapeHTML(finalMultiUrl)}" target="_blank" rel="noopener noreferrer" title="Other Mirrors">
+                        <span>Other Mirrors</span>
                     </a>
                 </div>
             </div>
@@ -1002,25 +918,23 @@ function renderDownloads(movie) {
 
     if (movie.torrent && movie.torrent.magnet) {
         const t = movie.torrent;
-        const seedersText = t.seeders ? `${t.seeders} Seeders Active` : 'High Speed P2P';
+        const seedersText = t.seeders ? `${t.seeders} seeders` : 'Magnet link';
         const titleQ = cleanTitleForQuery(movie.title || '');
         cards.push(`
             <div class="dl-quality-card" style="--card-accent:#a855f7; --card-glow:rgba(168, 85, 247, 0.3);">
                 <div class="dl-card-header">
                     <div class="dl-card-title-group">
-                        <span class="dl-quality-badge q-4k">🧲 P2P TORRENT / MAGNET</span>
-                        <span class="dl-size-tag">📦 ${escapeHTML(t.size || 'Full Pack')}</span>
+                        <span class="dl-quality-badge q-4k">Torrent / Magnet</span>
+                        ${t.size ? `<span class="dl-size-tag">${escapeHTML(t.size)}</span>` : ''}
                     </div>
-                    <span class="dl-codec-info">${escapeHTML(seedersText)} • Instant Client Launch</span>
+                    <span class="dl-codec-info">${escapeHTML(seedersText)}</span>
                 </div>
                 <div class="dl-actions-row">
                     <a class="btn-dl-action btn-dl-direct q-4k" href="${escapeHTML(t.magnet)}" target="_self" title="Open in Torrent Client">
-                        <span>🧲</span>
                         <span>Open Magnet</span>
                     </a>
-                    <a class="btn-dl-action btn-dl-multi" href="https://thepiratebay0.org/search/${encodeURIComponent(titleQ)}/1/99/0" target="_blank" rel="noopener noreferrer" title="Torrent Details & Trackers">
-                        <span>📋</span>
-                        <span>Search Trackers</span>
+                    <a class="btn-dl-action btn-dl-multi" href="https://thepiratebay0.org/search/${encodeURIComponent(titleQ)}/1/99/0" target="_blank" rel="noopener noreferrer" title="Search Torrents">
+                        <span>Search Torrents</span>
                     </a>
                 </div>
             </div>
@@ -1031,7 +945,7 @@ function renderDownloads(movie) {
 }
 
 
-// ─── MEDIA SPECIFICATIONS & CAST CHIPS ───
+// ─── MEDIA DETAILS & CAST CHIPS ───
 function extractCastList(item) {
     if (Array.isArray(item.cast) && item.cast.length) return item.cast;
     const desc = item.description || '';
@@ -1048,13 +962,11 @@ function renderCastChips(movie) {
     return `
         <div class="cast-section">
             <div class="cast-header">
-                <span class="cast-title">🎭 STARRING CAST</span>
-                <span class="cast-hint">Click actor to discover filmography</span>
+                <span class="cast-title">Starring</span>
             </div>
             <div class="cast-chips-wrap">
                 ${cast.map(actor => `
                     <a class="cast-chip" href="movies.html?search=${encodeURIComponent(actor)}">
-                        <span class="cast-icon">👤</span>
                         <span class="cast-name">${escapeHTML(actor)}</span>
                     </a>
                 `).join('')}
@@ -1064,49 +976,34 @@ function renderCastChips(movie) {
 }
 
 function renderMediaSpecs(movie) {
-    const isDual = (movie.title && /dual|hindi/i.test(movie.title)) || (movie.industry === 'Bollywood' || movie.industry === 'South') || true;
-    const is4K = (movie.badge && /4k/i.test(movie.badge)) || (movie.title && /4k|2160p/i.test(movie.title)) || (Array.isArray(movie.downloads) && movie.downloads.some(d => /4k/i.test(d.quality || '')));
+    const dls = normalizeDownloads(movie);
+    const qualities = Array.from(new Set(dls.map(d => (d.quality || d.label || '').trim()).filter(Boolean)));
+    const sizes = Array.from(new Set(dls.map(d => (d.size || '').trim()).filter(Boolean)));
+    const codecs = Array.from(new Set(dls.map(d => (d.codec || '').trim()).filter(Boolean)));
+    const lang = (movie.language || '').trim();
 
-    const audioSpec = isDual ? "Hindi (Clean Master DDP 5.1) + English DD 5.1" : "Original Dual Audio (Dolby Digital Plus 5.1)";
-    const videoSpec = is4K ? "4K UHD 2160p HEVC 10-Bit (HDR10+ / Dolby Vision)" : "1080p Full HD HEVC x265 (High Dynamic Bitrate)";
-    const sourceSpec = is4K ? "Official 4K UHD Master Remux" : "Official Studio WEB-DL Master";
-    const subSpec = "English [Muxed & External SRT] • Multi-Language";
+    const rows = [];
+    if (qualities.length) rows.push({ label: 'Qualities', val: qualities.join(', ') });
+    if (sizes.length) rows.push({ label: 'File Sizes', val: sizes.join(' / ') });
+    if (codecs.length) rows.push({ label: 'Format', val: codecs[0] });
+    if (lang) rows.push({ label: 'Language', val: lang });
+    else if (movie.industry) rows.push({ label: 'Category', val: movie.industry });
+
+    if (!rows.length) return '';
 
     return `
         <div class="tech-specs-card">
             <div class="specs-header">
-                <span class="specs-title">⚡ MEDIA SPECIFICATIONS & AUDIO CHANNELS</span>
-                <span class="specs-badge">10-BIT HEVC</span>
+                <span class="specs-title">Media Details</span>
             </div>
             <div class="specs-grid">
+                ${rows.map(r => `
                 <div class="spec-item">
-                    <span class="spec-icon">🔊</span>
                     <div class="spec-text">
-                        <span class="spec-label">Audio Tracks</span>
-                        <span class="spec-val">${escapeHTML(audioSpec)}</span>
+                        <span class="spec-label">${escapeHTML(r.label)}</span>
+                        <span class="spec-val">${escapeHTML(r.val)}</span>
                     </div>
-                </div>
-                <div class="spec-item">
-                    <span class="spec-icon">🎞️</span>
-                    <div class="spec-text">
-                        <span class="spec-label">Video Codec</span>
-                        <span class="spec-val">${escapeHTML(videoSpec)}</span>
-                    </div>
-                </div>
-                <div class="spec-item">
-                    <span class="spec-icon">📀</span>
-                    <div class="spec-text">
-                        <span class="spec-label">Master Source</span>
-                        <span class="spec-val">${escapeHTML(sourceSpec)}</span>
-                    </div>
-                </div>
-                <div class="spec-item">
-                    <span class="spec-icon">💬</span>
-                    <div class="spec-text">
-                        <span class="spec-label">Subtitles</span>
-                        <span class="spec-val">${escapeHTML(subSpec)}</span>
-                    </div>
-                </div>
+                </div>`).join('')}
             </div>
         </div>
     `;
@@ -1122,10 +1019,9 @@ function renderMovie(movie) {
     activeMovieSubLang = 'eng';
     isPlaybackStarted = false;
 
-    const vData = getMovieViewsData(movie.id, movie.views);
     const detail = document.getElementById('movieDetail');
     const banner = movie.banner || movie.poster || '';
-    const meta = [movie.genre, movie.year, movie.duration, movie.rating ? `⭐ ${movie.rating}` : ''].filter(Boolean).join(' • ');
+    const meta = [movie.genre, movie.year, movie.duration, movie.rating ? `★ ${movie.rating}` : '', movie.industry].filter(Boolean).join(' • ');
 
     document.title = `${movie.title} - Phantom Movies`;
     updateSEOMeta(movie.title, movie.description || '', movie.poster || movie.banner || '');
@@ -1145,30 +1041,19 @@ function renderMovie(movie) {
 
         <section class="movie-detail-content">
             <div class="detail-poster-card">
-                ${movie.poster ? `<img src="${escapeHTML(movie.poster)}" alt="${escapeHTML(movie.title)} poster">` : '<div class="poster-fallback">🎬</div>'}
+                ${movie.poster ? `<img src="${escapeHTML(movie.poster)}" alt="${escapeHTML(movie.title)} poster">` : '<div class="poster-fallback">No Poster</div>'}
             </div>
 
             <div class="detail-info-card">
                 ${movie.badge ? `<div class="feat-tag">${escapeHTML(movie.badge)}</div>` : ''}
                 <h1>${escapeHTML(movie.title)}</h1>
-                <p class="detail-meta">
-                    <span>${escapeHTML(meta)}</span>
-                    <span class="meta-sep">•</span>
-                    <span class="subtle-live-viewers" title="Active viewers right now">
-                        <span class="subtle-live-dot"></span>
-                        <span id="liveWatchersCount">${vData.activeWatchers}</span> watching now
-                    </span>
-                    <span class="meta-sep">•</span>
-                    <span class="subtle-views-count">
-                        <span id="liveViewsCount">${vData.formattedViews}</span> views
-                    </span>
-                </p>
+                ${meta ? `<p class="detail-meta"><span>${escapeHTML(meta)}</span></p>` : ''}
                 <div style="display: flex; gap: 10px; flex-wrap: wrap; margin: 14px 0 16px;">
                     <button class="btn-watchlist-toggle" id="btnWatchlistToggle" onclick="toggleWatchlist()">
-                        <span id="watchlistIcon">🤍</span> <span id="watchlistText">Add to Watchlist</span>
+                        <span id="watchlistIcon">+</span> <span id="watchlistText">Watchlist</span>
                     </button>
                     ${movie.trailerLink ? `<button class="btn-watchlist-toggle" onclick="openTrailerModal('${escapeHTML(movie.trailerLink)}', '${escapeHTML(movie.title)}')">
-                        <span>🎬</span> <span>Watch Trailer</span>
+                        <span>Watch Trailer</span>
                     </button>` : ''}
                 </div>
                 <p class="detail-desc">${escapeHTML(movie.description || 'No description available.')}</p>
@@ -1177,7 +1062,7 @@ function renderMovie(movie) {
                 ${renderMediaSpecs(movie)}
 
                 <div class="download-section">
-                    <div class="sec-title">DOWNLOAD <span>OPTIONS</span></div>
+                    <div class="sec-title">Download <span>Options</span></div>
                     <div class="download-grid">
                         ${renderDownloads(movie)}
                     </div>
@@ -1255,21 +1140,21 @@ function toggleWatchlist() {
         if (idx >= 0) {
             list.splice(idx, 1);
             if (btn) btn.classList.remove('active');
-            if (icon) icon.textContent = '🤍';
-            if (text) text.textContent = 'Add to Watchlist';
+            if (icon) icon.textContent = '+';
+            if (text) text.textContent = 'Watchlist';
             showToast('Removed from Watchlist');
         } else {
             list.unshift({
                 id: currentMovie.id,
                 title: currentMovie.title,
                 poster: currentMovie.poster || currentMovie.banner || '',
-                rating: currentMovie.rating || '8.5',
+                rating: currentMovie.rating || '',
                 type: 'movie'
             });
             if (btn) btn.classList.add('active');
-            if (icon) icon.textContent = '❤️';
+            if (icon) icon.textContent = '✓';
             if (text) text.textContent = 'In Watchlist';
-            showToast('Saved to Watchlist! ❤️');
+            showToast('Saved to Watchlist');
         }
         localStorage.setItem('phantom_watchlist', JSON.stringify(list.slice(0, 30)));
     } catch (_) { }
@@ -1284,8 +1169,8 @@ function updateWatchlistButtonState() {
         const icon = document.getElementById('watchlistIcon');
         const text = document.getElementById('watchlistText');
         if (btn) btn.classList.toggle('active', exists);
-        if (icon) icon.textContent = exists ? '❤️' : '🤍';
-        if (text) text.textContent = exists ? 'In Watchlist' : 'Add to Watchlist';
+        if (icon) icon.textContent = exists ? '✓' : '+';
+        if (text) text.textContent = exists ? 'In Watchlist' : 'Watchlist';
     } catch (_) { }
 }
 
