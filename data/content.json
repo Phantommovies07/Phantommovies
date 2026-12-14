@@ -1,6 +1,166 @@
 {
   "movies": [
     {
+      "id": "1797217216033",
+      "type": "movie",
+      "title": "Klara and the Sun",
+      "genre": "Feature",
+      "year": 2026,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "TRENDING",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNjQ1YzgwMTMtZDRhNC00MDE0LWFmODctM2ZlNjg5MmNiMDI1XkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BNjQ1YzgwMTMtZDRhNC00MDE0LWFmODctM2ZlNjg5MmNiMDI1XkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt14371256?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt14371256?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/858035"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.me/movie/imdb/tt14371256"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt14371256"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "480p SD",
+          "size": "460MB",
+          "server": "R2 Direct CDN",
+          "direct_url": "https://pub-649fcc2c96984f898e5691d52e57ee23.r2.dev/895dc91cd5999a3c96303116cdb59975",
+          "multi_url": "https://hubcdn.club/file/YRNhVg6qcAj4QpwBzd5Nqz2c8",
+          "url": "https://pub-649fcc2c96984f898e5691d52e57ee23.r2.dev/895dc91cd5999a3c96303116cdb59975",
+          "filename": "Klara.and.the.Sun.2026.480p.mkv",
+          "color": "#ffd70f"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "8.2GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcloud.mov/drive/gnwn8gtvxugixwx",
+          "multi_url": "https://hubdrive.blog/file/4746359466",
+          "url": "https://hubcloud.mov/drive/gnwn8gtvxugixwx",
+          "filename": "Klara.and.the.Sun.2026.1080p.mkv",
+          "color": "#10b981"
+        },
+        {
+          "quality": "4K Ultra HD",
+          "size": "21GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcloud.mov/drive/wwn9rap11punca3",
+          "multi_url": "https://hubdrive.blog/file/16269499365",
+          "url": "https://hubcloud.mov/drive/wwn9rap11punca3",
+          "filename": "Klara.and.the.Sun.2026.2160p.mkv",
+          "color": "#8b5cf6"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=Klara+and+the+Sun+2026+trailer",
+      "description": "Klara and the Sun (2026) starring Jenna Ortega, Amy Adams.",
+      "featured": false,
+      "trending": true,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 68919,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt14371256",
+      "tmdb_id": "858035",
+      "createdAt": "2026-12-14T03:00:11.758515+00:00",
+      "updatedAt": "2026-12-14T03:00:11.758515+00:00"
+    },
+    {
+      "id": "1797217212501",
+      "type": "movie",
+      "title": "Paayum Oli Nee Yenakku",
+      "genre": "Feature",
+      "year": 2023,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNDM0OTgwMmMtZTJlMy00NTRmLWEwMzYtMGExMWU3Y2FmZjE1XkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BNDM0OTgwMmMtZTJlMy00NTRmLWEwMzYtMGExMWU3Y2FmZjE1XkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt15029754?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt15029754?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/893514"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.me/movie/imdb/tt15029754"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt15029754"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "480p SD",
+          "size": "460MB",
+          "server": "R2 Direct CDN",
+          "direct_url": "https://pub-649fcc2c96984f898e5691d52e57ee23.r2.dev/443f496b630fb31f3c032065dff49c83",
+          "multi_url": "https://hubcdn.club/file/WaFo2Gbi7wGro5rLRr2kKBq5U",
+          "url": "https://pub-649fcc2c96984f898e5691d52e57ee23.r2.dev/443f496b630fb31f3c032065dff49c83",
+          "filename": "Paayum.Oli.Nee.Yenakku.2023.480p.mkv",
+          "color": "#ffd70f"
+        },
+        {
+          "quality": "720p HD",
+          "size": "750MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcloud.mov/drive/f48rl4r2lr4zh4h",
+          "multi_url": "https://hubdrive.blog/file/2272977014",
+          "url": "https://hubcloud.mov/drive/f48rl4r2lr4zh4h",
+          "filename": "Paayum.Oli.Nee.Yenakku.2023.720p.mkv",
+          "color": "#06b6d4"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "1.7GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcloud.mov/drive/jbrb2saesoncjoh",
+          "multi_url": "https://hubdrive.blog/file/3469765524",
+          "url": "https://hubcloud.mov/drive/jbrb2saesoncjoh",
+          "filename": "Paayum.Oli.Nee.Yenakku.2023.1080p.mkv",
+          "color": "#10b981"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=Paayum+Oli+Nee+Yenakku+2023+trailer",
+      "description": "Paayum Oli Nee Yenakku (2023) starring Vikram Prabhu, Vani Bhojan.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 23158,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt15029754",
+      "tmdb_id": "893514",
+      "createdAt": "2026-12-14T03:00:09.381237+00:00",
+      "updatedAt": "2026-12-14T03:00:09.381237+00:00"
+    },
+    {
       "id": "1797118447088",
       "type": "series",
       "title": "Signal",
@@ -727,7 +887,7 @@
       "description": "Proxies (2026) starring Eduard Fernández, Mario Casas.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 14995,
@@ -746,7 +906,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "4K",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BOGJhZjdjYzUtNTk0NS00MDlhLTk5M2QtNjBmODYxMDQ4YWQxXkEyXkFqcGc@._V1_.jpg",
@@ -806,7 +966,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Bad+Day+2026+trailer",
       "description": "Bad Day (2026) starring Cameron Diaz, Ed O'Neill.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -1253,7 +1413,7 @@
       "description": "Bhogi (2026) starring Dimple Hayathi, Lal.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 18816,
@@ -1506,7 +1666,7 @@
       "description": "The Murder of JonBenét Ramsey (2026) starring Melissa McCarthy, Clive Owen.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 25082,
@@ -1516,7 +1676,7 @@
       "tmdb_id": "270596",
       "createdAt": "2026-12-10T19:06:23.679345+00:00",
       "updatedAt": "2026-12-13T07:40:37.356070+00:00",
-      "lastHarvestAttemptAt": "2026-12-10T19:07:30.853978+00:00"
+      "lastHarvestAttemptAt": "2026-12-14T03:00:53.164398+00:00"
     },
     {
       "id": "1796929591414",
@@ -1692,7 +1852,7 @@
       "tmdb_id": "87375",
       "createdAt": "2026-12-10T02:01:54.950075+00:00",
       "updatedAt": "2026-12-13T07:40:47.869730+00:00",
-      "lastHarvestAttemptAt": "2026-12-10T19:07:34.197063+00:00"
+      "lastHarvestAttemptAt": "2026-12-14T03:00:55.226522+00:00"
     },
     {
       "id": "1796806247127",
@@ -1998,7 +2158,7 @@
       "tmdb_id": "233717",
       "createdAt": "2026-12-07T05:31:02.148349+00:00",
       "updatedAt": "2026-12-07T21:01:30.896016+00:00",
-      "lastHarvestAttemptAt": "2026-12-10T19:07:35.165819+00:00"
+      "lastHarvestAttemptAt": "2026-12-14T03:00:55.884702+00:00"
     },
     {
       "id": "1796621463834",
@@ -2794,7 +2954,7 @@
       "description": "All the Love Our Hearts Carry (2026) starring Fawad Khan, Mahira Khan.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 29328,
@@ -2804,7 +2964,7 @@
       "tmdb_id": "233732",
       "createdAt": "2026-12-04T10:03:37.684576+00:00",
       "updatedAt": "2026-12-12T14:58:05.613709+00:00",
-      "lastHarvestAttemptAt": "2026-12-10T19:07:36.149491+00:00"
+      "lastHarvestAttemptAt": "2026-12-14T03:00:56.534341+00:00"
     },
     {
       "id": "1796489029250",
@@ -2874,7 +3034,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "4K",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BYTc5MDM4MzYtMGM1MC00ZjRiLWI5NTAtMjJhNGFlYmE4N2M0XkEyXkFqcGc@._V1_.jpg",
@@ -2944,8 +3104,8 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Orijinal+2026+trailer",
       "description": "Orijinal (2026) starring Sreenath Bhasi, Abhiram Radhakrishnan.",
       "featured": false,
-      "trending": true,
-      "heroSlide": false,
+      "trending": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 14995,
@@ -3208,7 +3368,7 @@
       "tmdb_id": "47850",
       "createdAt": "2026-12-05T05:28:35.494342+00:00",
       "updatedAt": "2026-12-13T07:40:44.364738+00:00",
-      "lastHarvestAttemptAt": "2026-12-10T19:07:39.230419+00:00"
+      "lastHarvestAttemptAt": "2026-12-14T03:00:58.671980+00:00"
     },
     {
       "id": "1796378623572",
@@ -3322,7 +3482,7 @@
       "tmdb_id": "281722",
       "createdAt": "2026-12-04T10:03:37.854918+00:00",
       "updatedAt": "2026-12-10T07:47:54.905879+00:00",
-      "lastHarvestAttemptAt": "2026-12-10T19:07:40.209716+00:00"
+      "lastHarvestAttemptAt": "2026-12-14T03:00:59.328822+00:00"
     },
     {
       "id": "1796414975499",
@@ -3412,7 +3572,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BOGYzMjBiYmYtOWM3NC00OWViLTg1MDYtNjhmMDdkNmNhZDMxXkEyXkFqcGc@._V1_.jpg",
@@ -3482,8 +3642,8 @@
       "trailerLink": "https://www.youtube.com/results?search_query=The+Gallerist+2026+trailer",
       "description": "The Gallerist (2026) starring Natalie Portman, Jenna Ortega.",
       "featured": false,
-      "trending": false,
-      "heroSlide": true,
+      "trending": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 11186,
@@ -5608,7 +5768,7 @@
       "description": "Pride and Prejudice (2026) starring Emma Corrin, Olivia Colman.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 28515,
@@ -7123,7 +7283,7 @@
       "tmdb_id": "316702",
       "createdAt": "2026-12-02T13:25:35.871303+00:00",
       "updatedAt": "2026-12-12T14:57:46.865188+00:00",
-      "lastHarvestAttemptAt": "2026-12-10T19:07:41.171768+00:00"
+      "lastHarvestAttemptAt": "2026-12-14T03:00:59.974877+00:00"
     },
     {
       "id": "1796217941064",
@@ -7282,7 +7442,7 @@
       "tmdb_id": "294607",
       "createdAt": "2026-12-02T13:25:35.703733+00:00",
       "updatedAt": "2026-12-13T07:40:48.603911+00:00",
-      "lastHarvestAttemptAt": "2026-12-10T19:07:42.051356+00:00"
+      "lastHarvestAttemptAt": "2026-12-14T03:01:00.644316+00:00"
     },
     {
       "id": "1796217934979",
@@ -7362,7 +7522,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BZjE3ZDI0MmItMDIyMC00NzU2LTk2OTQtZTUxYTlkMjlkNmY3XkEyXkFqcGc@._V1_.jpg",
@@ -7422,8 +7582,8 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Hope+2026+trailer",
       "description": "Hope (2026) starring Hwang Jung-min, Zo In-sung.",
       "featured": false,
-      "trending": false,
-      "heroSlide": false,
+      "trending": true,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 9514,
@@ -8380,7 +8540,7 @@
       "tmdb_id": "80707",
       "createdAt": "2026-11-25T13:45:59.176654+00:00",
       "updatedAt": "2026-12-07T21:01:30.899516+00:00",
-      "lastHarvestAttemptAt": "2026-12-10T19:07:44.272790+00:00"
+      "lastHarvestAttemptAt": "2026-12-14T03:01:02.270837+00:00"
     },
     {
       "id": "1795576580099",
@@ -10254,7 +10414,7 @@
       "tmdb_id": "259909",
       "createdAt": "2026-10-31T22:57:11.444356+00:00",
       "updatedAt": "2026-12-07T21:01:30.900552+00:00",
-      "lastHarvestAttemptAt": "2026-12-10T19:07:45.715411+00:00"
+      "lastHarvestAttemptAt": "2026-12-14T03:01:03.385142+00:00"
     },
     {
       "id": "1791627574973",
@@ -10389,7 +10549,7 @@
       "tmdb_id": "247718",
       "createdAt": "2026-10-10T10:19:32.445970+00:00",
       "updatedAt": "2026-11-18T21:27:32.623583+00:00",
-      "lastHarvestAttemptAt": "2026-12-10T19:07:48.442656+00:00"
+      "lastHarvestAttemptAt": "2026-12-14T03:01:05.223379+00:00"
     },
     {
       "id": "1793720408191",
@@ -13844,7 +14004,7 @@
       "year": 2026,
       "duration": "",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "series",
       "poster": "https://m.media-amazon.com/images/M/MV5BNWY3ZjliZTUtYjc5Yy00YTEzLWE2NDQtMWUxNGU1NDgyMjRiXkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BNWY3ZjliZTUtYjc5Yy00YTEzLWE2NDQtMWUxNGU1NDgyMjRiXkEyXkFqcGc@._V1_.jpg",
@@ -14137,7 +14297,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Love+in+Disguise+2026+trailer",
       "description": "Love in Disguise (2026) starring Yim Si-wan, Seol In-ah.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -16463,7 +16623,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "4K",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BNjVhODFmODItMWRjNi00ZjNjLTg1YmQtMjdlZTZkYWFiNjJlXkEyXkFqcGc@._V1_.jpg",
@@ -16511,7 +16671,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=The+Good+Lawyer+2026+trailer",
       "description": "The Good Lawyer (2026) starring Mélanie Laurent, Carole Bouquet.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": true,
       "status": "published",
       "active": true,
@@ -16617,7 +16777,7 @@
       "year": 2026,
       "duration": "",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "4K",
       "category": "series",
       "poster": "https://m.media-amazon.com/images/M/MV5BYmQ1NzBhOWItZDRiNS00MjRlLTg5Y2EtMjI1Y2YyMDY2Y2VhXkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BYmQ1NzBhOWItZDRiNS00MjRlLTg5Y2EtMjI1Y2YyMDY2Y2VhXkEyXkFqcGc@._V1_.jpg",
@@ -16763,7 +16923,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Crystal+Lake+2026+trailer",
       "description": "Crystal Lake (2026) starring Linda Cardellini, William Catlett.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -20639,7 +20799,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BYWE4NWVmZjItN2Y0ZC00YmMzLThhNWEtM2VkZjA3MmFlNjdmXkEyXkFqcGc@._V1_.jpg",
@@ -20678,7 +20838,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Ramayana:+Rise+of+a+Legend+2026+trailer",
       "description": "Ramayana: Rise of a Legend (2026) starring Sai Pallavi, Ranbir Kapoor.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -20860,7 +21020,7 @@
       "description": "The Punisher: One Last Kill (2026) starring Jon Bernthal, Judith Light.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 24747,
@@ -24338,7 +24498,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BMjIwMzMwMmQtZTFhYS00ZTBjLWI3ODQtYjZhNzlmYTdhZjFjXkEyXkFqcGc@._V1_.jpg",
@@ -24377,7 +24537,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Zombeid+2026+trailer",
       "description": "Zombeid (2026) starring Fahad Mustafa, Mehwish Hayat.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -31684,7 +31844,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BNmY1MzM2ZTMtZmJmYS00NGI2LTllYzktN2NlMGMzZGNkYjc0XkEyXkFqcGc@._V1_.jpg",
@@ -31720,7 +31880,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Enna+Vilai+2026+trailer",
       "description": "Enna Vilai (2026) starring Kamalesh, Chethan Cheenu.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -60633,7 +60793,7 @@
       "tmdb_id": "136460",
       "createdAt": "2026-10-09T17:48:11.605255+00:00",
       "updatedAt": "2026-12-07T21:01:30.934628+00:00",
-      "lastHarvestAttemptAt": "2026-12-10T19:06:59.508481+00:00"
+      "lastHarvestAttemptAt": "2026-12-14T03:00:41.699463+00:00"
     },
     {
       "id": "1791568096181",
@@ -60777,7 +60937,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "south_new",
       "industry": "South",
       "poster": "https://m.media-amazon.com/images/M/MV5BNjQwMDg0NzctMTA4Zi00YzJhLTlmYTQtYmQ2MDI3YTM5NTg0XkEyXkFqcGc@._V1_.jpg",
@@ -60812,7 +60972,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Baby+Do+Die+Do+2026+trailer",
       "description": "Baby Do Die Do (2026) starring Huma Qureshi, Sikandar Kher.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -63560,7 +63720,7 @@
       "tmdb_id": "331750",
       "createdAt": "2026-10-09T11:03:28.207047+00:00",
       "updatedAt": "2026-12-07T21:01:30.936292+00:00",
-      "lastHarvestAttemptAt": "2026-12-10T19:07:02.354039+00:00"
+      "lastHarvestAttemptAt": "2026-12-14T03:00:43.190297+00:00"
     },
     {
       "id": "1791543811049",
@@ -86435,7 +86595,7 @@
       "tmdb_id": "100911",
       "createdAt": "2026-10-07T18:08:02.352776+00:00",
       "updatedAt": "2026-12-10T07:47:54.628923+00:00",
-      "lastHarvestAttemptAt": "2026-12-10T19:07:07.406072+00:00"
+      "lastHarvestAttemptAt": "2026-12-14T03:00:44.224499+00:00"
     },
     {
       "id": "1791396489483",
@@ -87956,7 +88116,7 @@
       "tmdb_id": "111188",
       "createdAt": "2026-10-07T18:07:56.474684+00:00",
       "updatedAt": "2026-11-30T00:40:15.622220+00:00",
-      "lastHarvestAttemptAt": "2026-12-10T19:07:09.111394+00:00"
+      "lastHarvestAttemptAt": "2026-12-14T03:00:45.403579+00:00"
     },
     {
       "id": "1791396479113",
@@ -90266,7 +90426,7 @@
       "tmdb_id": "66465",
       "createdAt": "2026-10-07T18:07:52.357170+00:00",
       "updatedAt": "2026-12-01T06:03:03.958996+00:00",
-      "lastHarvestAttemptAt": "2026-12-10T19:07:10.907111+00:00"
+      "lastHarvestAttemptAt": "2026-12-14T03:00:46.567159+00:00"
     },
     {
       "id": "1791396458589",
@@ -91495,7 +91655,7 @@
       "tmdb_id": "19666",
       "createdAt": "2026-10-07T18:06:34.308804+00:00",
       "updatedAt": "2026-10-07T18:06:34.308804+00:00",
-      "lastHarvestAttemptAt": "2026-12-10T19:07:12.815325+00:00"
+      "lastHarvestAttemptAt": "2026-12-14T03:00:47.703324+00:00"
     },
     {
       "id": "1791396395117",
@@ -92674,7 +92834,7 @@
       "tmdb_id": "300507",
       "createdAt": "2026-10-07T18:04:53.535039+00:00",
       "updatedAt": "2026-11-30T14:12:27.994954+00:00",
-      "lastHarvestAttemptAt": "2026-12-10T19:07:14.018907+00:00"
+      "lastHarvestAttemptAt": "2026-12-14T03:00:48.580628+00:00"
     },
     {
       "id": "1791396300360",
@@ -93268,7 +93428,7 @@
       "tmdb_id": "55808",
       "createdAt": "2026-10-07T18:03:48.779153+00:00",
       "updatedAt": "2026-10-07T18:03:48.779153+00:00",
-      "lastHarvestAttemptAt": "2026-12-10T19:07:20.186265+00:00"
+      "lastHarvestAttemptAt": "2026-12-14T03:00:49.715798+00:00"
     },
     {
       "id": "1791396222136",
@@ -93393,7 +93553,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BYWExY2JhYWItM2NlZS00ZjBkLWFkOTEtN2NiMTc5YjU0NzI3XkEyXkFqcGc@._V1_.jpg",
@@ -93429,7 +93589,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Pooja+Meri+Jaan+2026+trailer",
       "description": "Pooja Meri Jaan (2026) starring Huma Qureshi, Mrunal Thakur.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -93931,7 +94091,7 @@
       "createdAt": "2026-10-06T22:22:36.915549+00:00",
       "updatedAt": "2026-10-06T22:22:36.915549+00:00",
       "category": "series",
-      "lastHarvestAttemptAt": "2026-12-10T19:07:21.432031+00:00"
+      "lastHarvestAttemptAt": "2026-12-14T03:00:50.866762+00:00"
     },
     {
       "id": "1791324201294",
@@ -94255,7 +94415,7 @@
       "description": "Insidious: Out of the Further (2026) starring Amelia Eve, Island Austin.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 0,
@@ -94505,7 +94665,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "4K",
       "poster": "https://m.media-amazon.com/images/M/MV5BYjhlN2EyNGUtY2U4YS00ZTQ3LTg0NTgtNGIxZmVhMDlmMjIyXkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BYjhlN2EyNGUtY2U4YS00ZTQ3LTg0NTgtNGIxZmVhMDlmMjIyXkEyXkFqcGc@._V1_.jpg",
       "streamLink": "https://vidlink.pro/movie/tt27419420?primaryColor=0284c7&autoplay=false",
@@ -94573,7 +94733,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Street+Fighter+2026+trailer",
       "description": "Street Fighter (2026) starring Jason Momoa, Noah Centineo.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -96960,7 +97120,7 @@
       "industry": "Bollywood",
       "tmdb_id": "1127384",
       "imdb_id": "tt29516222",
-      "lastHarvestAttemptAt": "2026-12-10T19:07:29.593839+00:00"
+      "lastHarvestAttemptAt": "2026-12-14T03:00:52.003474+00:00"
     },
     {
       "id": "1788719836145",
@@ -97742,8 +97902,8 @@
   "settings": {
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
-    "totalMovies": 577,
-    "lastUpdated": "2026-12-13T07:41:14.659442+00:00",
+    "totalMovies": 579,
+    "lastUpdated": "2026-12-14T03:00:41.309994+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -97776,7 +97936,7 @@
       "buttonText": "📩 Request on Telegram"
     },
     "totalSeries": 161,
-    "totalTitles": 738,
+    "totalTitles": 740,
     "stats": {
       "baseTotal": 5000,
       "base4K": 1800,
