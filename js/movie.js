@@ -1025,6 +1025,16 @@ function renderMovie(movie) {
 
     document.title = `${movie.title} - Phantom Movies`;
     updateSEOMeta(movie.title, movie.description || '', movie.poster || movie.banner || '');
+    // Set canonical URL
+    const canonicalLink = document.querySelector('link[rel="canonical"]');
+    if (canonicalLink) {
+      canonicalLink.href = `https://phantommovies.online/movie.html?id=${encodeURIComponent(movie.id)}`;
+    } else {
+      const link = document.createElement('link');
+      link.rel = 'canonical';
+      link.href = `https://phantommovies.online/movie.html?id=${encodeURIComponent(movie.id)}`;
+      document.head.appendChild(link);
+    }
 
     detail.innerHTML = `
         <section class="watch-section">

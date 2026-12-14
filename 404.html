@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page Not Found - Phantom Movies</title>
+  <meta name="description" content="The page you are looking for does not exist.">
+  <meta name="robots" content="noindex, nofollow">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=20261214_v7">
+  <script src="js/icons.js?v=20261214_v7"></script>
+</head>
+<body>
+  <nav id="mainNav">
+    <a class="logo" href="index.html">
+      <div class="logo-icon"></div>PHANTOM<span>MOVIES</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="movies.html">Movies</a></li>
+      <li><a href="series-catalog.html">Web Series</a></li>
+      <li><a href="trending.html">Trending</a></li>
+      <li><a onclick="openSearchModal()" style="cursor:pointer;">Search</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="theme-toggle" id="themeToggle" title="Toggle theme" aria-label="Toggle theme" data-icon="moon"></button>
+      <button class="search-toggle" id="searchToggle" type="button" title="Search" aria-label="Search" onclick="openSearchModal()" data-icon="search"></button>
+    </div>
+  </nav>
+
+  <main style="min-height: 60vh; display: flex; align-items: center; justify-content: center; padding: 60px 20px;">
+    <div style="text-align: center; max-width: 480px;">
+      <div style="font-size: 96px; font-weight: 800; color: var(--primary); margin-bottom: 16px; font-family: 'Bebas Neue', sans-serif; line-height: 1;">404</div>
+      <h1 style="font-family: 'Bebas Neue', sans-serif; font-size: clamp(28px, 5vw, 42px); letter-spacing: 1px; margin-bottom: 12px; color: var(--text);">Page Not Found</h1>
+      <p style="color: var(--muted); font-size: 16px; line-height: 1.6; margin-bottom: 28px;">The page you are looking for does not exist or has been moved.</p>
+      <div style="display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;">
+        <a href="index.html" class="btn-primary" data-icon="home">Home</a>
+        <a href="movies.html" class="btn-secondary-main" data-icon="film">Movies</a>
+        <a href="series-catalog.html" class="btn-secondary-main" data-icon="tv">Series</a>
+        <a href="trending.html" class="btn-secondary-main" data-icon="flame">Trending</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2026 <span>Phantom Movies</span>. Stream without limits.</p>
+    </div>
+  </footer>
+
+  <script src="js/icons.js?v=20261214_v7"></script>
+  <script src="js/ads-loader.js?v=20261214_v7" defer></script>
+</body>
+</html>

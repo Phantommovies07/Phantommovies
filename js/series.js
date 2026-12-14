@@ -652,6 +652,16 @@ function renderSeries(series) {
 
     document.title = `${series.title} - Phantom Movies`;
     updateSEOMeta(series.title, series.description || '', series.poster || series.banner || '');
+    // Set canonical URL
+    const canonicalLink = document.querySelector('link[rel="canonical"]');
+    if (canonicalLink) {
+      canonicalLink.href = `https://phantommovies.online/series.html?id=${encodeURIComponent(series.id)}`;
+    } else {
+      const link = document.createElement('link');
+      link.rel = 'canonical';
+      link.href = `https://phantommovies.online/series.html?id=${encodeURIComponent(series.id)}`;
+      document.head.appendChild(link);
+    }
 
     detail.innerHTML = `
         <section class="watch-section">

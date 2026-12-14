@@ -220,23 +220,33 @@ async function runTests() {
     assert.ok(subType.includes('text/vtt'));
     assert.ok(subText.startsWith('WEBVTT'));
 
-    // Test Vercel->Cloudflare 302 handoff mode directly
-    const handoffLiveSrv = http.createServer((req, res) => serveNodeRequest(req, res, { handoffBase: 'https://phantommovies.online/api/d1' }));
-    await new Promise((resolve) => handoffLiveSrv.listen(0, '127.0.0.1', resolve));
-    try {
-      const hlPort = handoffLiveSrv.address().port;
-      const rHandoff = await fetch(`http://127.0.0.1:${hlPort}/api/dl?url=${encodeURIComponent('https://hubcloud.mov/drive/ybhmpryo1wphgpm')}&name=Kapil.S05E05.1080p.mkv&disposition=inline`, { redirect: 'manual' });
-      const loc = rHandoff.headers.get('location') || '';
-      console.log(`  [Vercel->CF 302 Handoff HubCloud] status=${rHandoff.status} loc=${loc.slice(0, 75)}`);
-      assert.equal(rHandoff.status, 302);
-      assert.ok(loc.startsWith('https://phantommovies.online/api/d1?url='), 'Must hand off resolved CDN stream to /api/d1');
-      assert.ok(loc.includes('disposition=inline'));
+  // Test Vercel->Cloudflare 302 handoff mode directly
+  const handoffLiveSrv = http.createServer((req, res) => serveNodeRequest(req, res, { handoffBase: 'https://phantommovies.online/api/d1' }));
+  await new Promise((resolve) => handoffLiveSrv.listen(0, '127.0.0.1', resolve));
+  try {
+    const hlPort = handoffLiveSrv.address().port;
+    const rHandoff = await fetch(`http://127.0.0.1:${hlPort}/api/dl?url=${encodeURIComponent('https://hubcloud.mov/drive/ybhmpryo1wphgpm')}&name=Kapil.S05E05.1080p.mkv&disposition=inline`, { redirect: 'manual' });
+    const loc = rHandoff.headers.get('location') || '';
+    const cc = rHandoff.headers.get('cache-control') || '';
+    console.log(`  [Vercel->CF 302 Handoff HubCloud] status=${rHandoff.status} loc=${loc.slice(0, 75)} cc=${cc}`);
+    assert.equal(rHandoff.status, 302);
+    assert.ok(loc.startsWith('https://phantommovies.online/api/d1?url='), 'Must hand off resolved CDN stream to /api/d1');
+    assert.ok(loc.includes('disposition=inline'));
+    assert.ok(cc.includes('s-maxage=180'), 'Must cache 302 at edge with s-maxage=180');
+    assert.ok(!cc.includes('no-store'), 'Must not be no-store when nocache absent');
 
-      const rHandoffZip = await fetch(`http://127.0.0.1:${hlPort}/api/dl?url=${encodeURIComponent('https://hubcloud.mov/drive/i3ok5onru5yvqy1')}&name=Oh.My.Ghost.Clients.mkv&disposition=inline`, { redirect: 'manual' });
-      assert.equal(rHandoffZip.status, 502, 'Handoff must reject .zip inline playback cleanly with 502');
-    } finally {
-      await new Promise((resolve) => handoffLiveSrv.close(resolve));
-    }
+    const rHandoffZip = await fetch(`http://127.0.0.1:${hlPort}/api/dl?url=${encodeURIComponent('https://hubcloud.mov/drive/i3ok5onru5yvqy1')}&name=Oh.My.Ghost.Clients.mkv&disposition=inline`, { redirect: 'manual' });
+    assert.equal(rHandoffZip.status, 502, 'Handoff must reject .zip inline playback cleanly with 502');
+
+    // Test nocache parameter forces no-store
+    const rHandoffNocache = await fetch(`http://127.0.0.1:${hlPort}/api/dl?url=${encodeURIComponent('https://hubcloud.mov/drive/ybhmpryo1wphgpm')}&name=Kapil.S05E05.1080p.mkv&disposition=inline&nocache=1`, { redirect: 'manual' });
+    const ccNocache = rHandoffNocache.headers.get('cache-control') || '';
+    console.log(`  [Vercel->CF 302 Handoff with nocache] status=${rHandoffNocache.status} cc=${ccNocache}`);
+    assert.equal(rHandoffNocache.status, 302);
+    assert.ok(ccNocache.includes('no-store'), 'Must be no-store when nocache=1 present');
+  } finally {
+    await new Promise((resolve) => handoffLiveSrv.close(resolve));
+  }
   } finally {
     await new Promise((resolve) => srv.close(resolve));
   }

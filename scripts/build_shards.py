@@ -4,6 +4,7 @@ import sys
 import time
 import hashlib
 from datetime import datetime, timezone
+from urllib.parse import quote
 
 if hasattr(sys.stdout, 'reconfigure'):
     sys.stdout.reconfigure(encoding='utf-8')
@@ -395,6 +396,127 @@ def build_catalog_shards(
     print(f"✅ Generated {written_count} item shards in {items_dir} (pruned {pruned_orphans} orphan shard(s))")
     return new_index_size, written_count
 
+    print(f"✅ Generated data/index.json: {new_index_size:,} bytes (was {orig_size:,} bytes, {(1 - new_index_size/orig_size)*100:.1f}% reduction)")
+    print(f"✅ Generated {written_count} item shards in {items_dir} (pruned {pruned_orphans} orphan shard(s))")
+    return new_index_size, written_count
+
+
+def _escape_xml(s: str) -> str:
+    """Escape string for XML."""
+    if not s:
+        return ''
+    return s.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;').replace('"', '&quot;').replace("'", '&apos;')
+
+
+def _format_lastmod(ts_val) -> str:
+    """Format timestamp as YYYY-MM-DD for sitemap lastmod."""
+    if not ts_val:
+        return datetime.now(timezone.utc).strftime('%Y-%m-%d')
+    try:
+        ts = _parse_iso_ts(ts_val)
+        if ts > 0:
+            dt = datetime.fromtimestamp(ts, tz=timezone.utc)
+            return dt.strftime('%Y-%m-%d')
+    except Exception:
+        pass
+    return datetime.now(timezone.utc).strftime('%Y-%m-%d')
+
+
+def generate_sitemap(content_data: dict, base_url: str = 'https://phantommovies.online') -> str:
+    """Generate sitemap.xml content from catalog data."""
+    movies = content_data.get('movies', [])
+    settings = content_data.get('settings', {})
+    site_url = (settings.get('siteBaseUrl') or base_url).rstrip('/')
+    
+    # Static main pages
+    today = datetime.now(timezone.utc).strftime('%Y-%m-%d')
+    static_pages = [
+        {'url': site_url, 'changefreq': 'hourly', 'priority': '1.0', 'lastmod': today},
+        {'url': f'{site_url}/movies.html', 'changefreq': 'hourly', 'priority': '0.9', 'lastmod': today},
+        {'url': f'{site_url}/series-catalog.html', 'changefreq': 'hourly', 'priority': '0.9', 'lastmod': today},
+        {'url': f'{site_url}/trending.html', 'changefreq': 'hourly', 'priority': '0.9', 'lastmod': today},
+        {'url': f'{site_url}/about.html', 'changefreq': 'monthly', 'priority': '0.5', 'lastmod': today},
+        {'url': f'{site_url}/contact.html', 'changefreq': 'monthly', 'priority': '0.5', 'lastmod': today},
+        {'url': f'{site_url}/privacy.html', 'changefreq': 'yearly', 'priority': '0.3', 'lastmod': today},
+        {'url': f'{site_url}/terms.html', 'changefreq': 'yearly', 'priority': '0.3', 'lastmod': today},
+        {'url': f'{site_url}/copyright-policy.html', 'changefreq': 'yearly', 'priority': '0.3', 'lastmod': today},
+    ]
+    
+    urls = []
+    
+    # Add static pages
+    for page in static_pages:
+        urls.append(page)
+    
+    # Add catalog detail pages
+    for m in movies:
+        if not m or not m.get('id'):
+            continue
+        if m.get('active') is False or m.get('status') == 'draft':
+            continue
+        
+        mid = str(m.get('id'))
+        m_type = m.get('type', 'movie')
+        url = f'{site_url}/{"series.html" if m.get("type") == "series" else "movie.html"}?id={quote(mid)}'
+        
+        # Use updatedAt > createdAt > now for lastmod
+        lastmod_ts = max(
+            _parse_iso_ts(m.get('updatedAt', '')),
+            _parse_iso_ts(m.get('createdAt', ''))
+        )
+        lastmod = _format_lastmod(lastmod_ts)
+        
+        # Priority: hero/trending > featured > recent > older
+        priority = '0.5'
+        if m.get('heroSlide') or m.get('trending'):
+            priority = '0.8'
+        elif m.get('featured'):
+            priority = '0.7'
+        elif m.get('badge', '').lower() in ('trending', 'hot', 'new'):
+            priority = '0.75'
+        
+        # Changefreq: trending/hero = daily, recent = weekly, older = monthly
+        changefreq = 'monthly'
+        if m.get('heroSlide') or m.get('trending'):
+            changefreq = 'daily'
+        elif m.get('featured') or m.get('badge', '').lower() in ('trending', 'hot', 'new'):
+            changefreq = 'daily'
+        elif m.get('type') == 'series':
+            changefreq = 'weekly'
+        
+        urls.append({
+            'url': url,
+            'changefreq': changefreq,
+            'priority': priority,
+            'lastmod': lastmod
+        })
+    
+    # Build XML
+    xml_lines = ['<?xml version="1.0" encoding="UTF-8"?>']
+    xml_lines.append('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">')
+    
+    for u in urls:
+        xml_lines.append('  <url>')
+        xml_lines.append(f'    <loc>{_escape_xml(u["url"])}</loc>')
+        xml_lines.append(f'    <lastmod>{u["lastmod"]}</lastmod>')
+        xml_lines.append(f'    <changefreq>{u["changefreq"]}</changefreq>')
+        xml_lines.append(f'    <priority>{u["priority"]}</priority>')
+        xml_lines.append('  </url>')
+    
+    xml_lines.append('</urlset>')
+    return '\n'.join(xml_lines)
+
+
+def write_sitemap(content_data: dict, data_dir: str, base_url: str = 'https://phantommovies.online') -> str:
+    """Generate and write sitemap.xml to data_dir."""
+    sitemap_content = generate_sitemap(content_data)
+    sitemap_path = os.path.join(data_dir, 'sitemap.xml')
+    with open(sitemap_path, 'w', encoding='utf-8') as f:
+        f.write(sitemap_content)
+    print(f"✅ Generated sitemap.xml: {os.path.getsize(sitemap_path):,} bytes")
+    return sitemap_path
+
+
 if __name__ == '__main__':
     script_dir = os.path.dirname(os.path.abspath(__file__))
     site_dir = os.path.abspath(os.path.join(script_dir, '..'))
@@ -409,4 +531,5 @@ if __name__ == '__main__':
         data = json.load(f)
 
     build_catalog_shards(data, data_dir, refresh_highlights=True, sync_content_json=True)
+    write_sitemap(data, data_dir)
 

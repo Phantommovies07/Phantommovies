@@ -71,10 +71,15 @@ export async function serveNodeRequest(req, res, options = {}) {
             cfUrl.searchParams.set('url', j.resolvedUrl);
             if (j.filename) cfUrl.searchParams.set('name', j.filename);
             if (isInlinePlay) cfUrl.searchParams.set('disposition', 'inline');
+            
+            // Determine Cache-Control: no-store if ?nocache present, otherwise cache at edge
+            const hasNocache = fullUrl.searchParams.has('nocache');
+            const cacheControl = hasNocache ? 'no-store' : 'public, s-maxage=180, stale-while-revalidate=60';
+            
             res.writeHead(302, {
               Location: cfUrl.toString(),
               'Access-Control-Allow-Origin': '*',
-              'Cache-Control': 'no-store'
+              'Cache-Control': cacheControl
             });
             res.end();
             return;
