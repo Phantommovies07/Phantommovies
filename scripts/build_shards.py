@@ -507,10 +507,10 @@ def generate_sitemap(content_data: dict, base_url: str = 'https://phantommovies.
     return '\n'.join(xml_lines)
 
 
-def write_sitemap(content_data: dict, data_dir: str, base_url: str = 'https://phantommovies.online') -> str:
-    """Generate and write sitemap.xml to data_dir."""
+def write_sitemap(content_data: dict, site_dir: str, base_url: str = 'https://phantommovies.online') -> str:
+    """Generate and write sitemap.xml to site root."""
     sitemap_content = generate_sitemap(content_data)
-    sitemap_path = os.path.join(data_dir, 'sitemap.xml')
+    sitemap_path = os.path.join(site_dir, 'sitemap.xml')
     with open(sitemap_path, 'w', encoding='utf-8') as f:
         f.write(sitemap_content)
     print(f"✅ Generated sitemap.xml: {os.path.getsize(sitemap_path):,} bytes")
@@ -531,5 +531,5 @@ if __name__ == '__main__':
         data = json.load(f)
 
     build_catalog_shards(data, data_dir, refresh_highlights=True, sync_content_json=True)
-    write_sitemap(data, data_dir)
+    write_sitemap(data, site_dir)
 

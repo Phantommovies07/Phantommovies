@@ -2,11 +2,11 @@ User-agent: *
 Disallow: /admin.html
 Disallow: /download.html
 Disallow: /api/
-Disallow: /js/
 Disallow: /cloudflare_worker/
 Disallow: /non_cloudflare_resolver/
 Disallow: /scripts/
-Disallow: /data/
+Disallow: /js/github-api.js
+Disallow: /data/content.json
 Allow: /
 
 Sitemap: https://phantommovies.online/sitemap.xml
