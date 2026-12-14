@@ -129,7 +129,7 @@ TARGET_REGISTRY = {
         'name': 'AutoEmbed (Backup Server)',
         'kind': 'streaming',
         'gateways': [],
-        'seeds': ['https://autoembed.co'],
+        'seeds': ['https://autoembed.me'],
         'probe_path': '/movie/imdb/tt1375666',
         'fingerprint': r'autoembed|html',
     },

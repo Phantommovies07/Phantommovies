@@ -354,7 +354,7 @@
                 fallbackFired = true;
                 if (onCodecFallback) onCodecFallback();
             }
-        }, 18000);
+        }, 25000);
         const clearStallTimer = () => {
             metadataLoaded = true;
             if (stallTimer) {

@@ -213,7 +213,7 @@ const SERVER_LABELS = [
 let DEFAULT_STREAM_PROVIDERS = [
     { id: "cinesrc", name: "Server 2 (CineSrc)", template: "https://cinesrc.st/embed/movie/{id}", requiresTmdb: false },
     { id: "vidlink", name: "Server 3 (VidLink)", template: "https://vidlink.pro/movie/{imdb}?primaryColor=0284c7&autoplay=false", requiresImdb: false },
-    { id: "autoembed", name: "Server 4 (Backup)", template: "https://autoembed.co/movie/imdb/{imdb}", requiresImdb: true },
+    { id: "autoembed", name: "Server 4 (Backup)", template: "https://autoembed.me/movie/imdb/{imdb}", requiresImdb: true },
     { id: "2embed", name: "Server 5 (Global Mirror)", template: "https://www.2embed.cc/embed/{imdb}", requiresImdb: true }
 ];
 

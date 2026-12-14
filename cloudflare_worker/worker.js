@@ -498,9 +498,10 @@ async function handleSubtitleRequest(reqUrl) {
   }
   const format = (reqUrl.searchParams.get('format') || 'vtt').toLowerCase();
   const subName = sanitizeFilename((reqUrl.searchParams.get('name') || 'Subtitles.srt').replace(/\.(mkv|mp4|avi)$/i, '')).replace(/\.[^.]+$/, '') + `.${format === 'srt' ? 'srt' : 'vtt'}`;
-  const resp = await fetch(subUrl, { headers: { 'User-Agent': UA, 'Accept': '*/*' }, redirect: 'follow', signal: AbortSignal.timeout(8000) });
+  const resp = await fetch(subUrl, { headers: { 'User-Agent': UA, 'Accept': '*/*' }, redirect: 'follow', signal: AbortSignal.timeout(15000) });
   if (!resp.ok) {
-    return jsonResponse({ ok: false, error: `Upstream subtitle HTTP ${resp.status}` }, 502);
+    const errText = await resp.text().catch(() => '');
+    return jsonResponse({ ok: false, error: `Upstream subtitle HTTP ${resp.status}: ${errText.slice(0, 200)}` }, 502);
   }
   const text = await resp.text();
   if (format === 'srt') {

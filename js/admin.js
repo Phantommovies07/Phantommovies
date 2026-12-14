@@ -789,14 +789,14 @@ function autoGenerateStandardStreams() {
         if (imdbId) streams.push({ name: 'Server 1 (VIP Ultra HD)', url: `https://vidlink.pro/movie/${imdbId}?primaryColor=0284c7&autoplay=false` });
         else if (tmdbId) streams.push({ name: 'Server 1 (VIP Ultra HD)', url: `https://vidlink.pro/movie/${tmdbId}?primaryColor=0284c7&autoplay=false` });
         if (imdbId || tmdbId) streams.push({ name: 'Server 2 (High Speed HD)', url: `https://cinesrc.st/embed/movie/${tmdbId || imdbId}` });
-        if (imdbId) streams.push({ name: 'Server 3 (Backup Server)', url: `https://autoembed.co/movie/imdb/${imdbId}` });
+        if (imdbId) streams.push({ name: 'Server 3 (Backup Server)', url: `https://autoembed.me/movie/imdb/${imdbId}` });
         if (imdbId) streams.push({ name: 'Server 4 (Global Mirror)', url: `https://www.2embed.cc/embed/${imdbId}` });
     } else {
         const tvId = tmdbId || imdbId;
         if (tvId) streams.push({ name: 'Server 1 (VIP Ultra HD)', url: `https://cinesrc.st/embed/tv/${tvId}?s=1&e=1` });
         if (/^\d+$/.test(tmdbId)) streams.push({ name: 'Server 2 (High Speed HD)', url: `https://vidlink.pro/tv/${tmdbId}/1/1?primaryColor=0284c7&autoplay=false` });
         if (tvId) streams.push({ name: 'Server 3 (VidSrc HD Mirror)', url: `https://vidsrc.sh/embed/tv?${/^\d+$/.test(tmdbId) ? 'tmdb' : 'imdb'}=${tvId}&season=1&episode=1` });
-        if (imdbId) streams.push({ name: 'Server 4 (Backup Server)', url: `https://autoembed.co/tv/imdb/${imdbId}-1-1` });
+        if (imdbId) streams.push({ name: 'Server 4 (Backup Server)', url: `https://autoembed.me/tv/imdb/${imdbId}-1-1` });
         if (imdbId) streams.push({ name: 'Server 5 (Global Mirror)', url: `https://www.2embed.cc/embedtv/${imdbId}&s=1&e=1` });
     }
 
@@ -1924,7 +1924,7 @@ async function autoHealCatalogLinks() {
                         newStreams.push({ name: 'Server 2 (High Speed HD)', url: `https://cinesrc.st/embed/movie/${activeId}` });
                     }
                     if (activeImdb) {
-                        newStreams.push({ name: 'Server 3 (Backup Server)', url: `https://autoembed.co/movie/imdb/${activeImdb}` });
+                        newStreams.push({ name: 'Server 3 (Backup Server)', url: `https://autoembed.me/movie/imdb/${activeImdb}` });
                         newStreams.push({ name: 'Server 4 (Global Mirror)', url: `https://www.2embed.cc/embed/${activeImdb}` });
                     }
                     if (newStreams.length > 0) {
@@ -1948,7 +1948,7 @@ async function autoHealCatalogLinks() {
                     s1Streams.push({ name: `Server ${s1Streams.length + 1} (VidSrc HD Mirror)`, url: `https://vidsrc.sh/embed/tv?${hasNumericTmdb ? 'tmdb' : 'imdb'}=${activeId}&season=1&episode=1` });
                 }
                 if (activeImdb) {
-                    s1Streams.push({ name: `Server ${s1Streams.length + 1} (Backup Server)`, url: `https://autoembed.co/tv/imdb/${activeImdb}-1-1` });
+                    s1Streams.push({ name: `Server ${s1Streams.length + 1} (Backup Server)`, url: `https://autoembed.me/tv/imdb/${activeImdb}-1-1` });
                     s1Streams.push({ name: `Server ${s1Streams.length + 1} (Global Mirror)`, url: `https://www.2embed.cc/embedtv/${activeImdb}&s=1&e=1` });
                 }
                 if (s1Streams.length > 0) {
@@ -1974,7 +1974,7 @@ async function autoHealCatalogLinks() {
                         seasonStreams.push({ name: `Server ${seasonStreams.length + 1} (VidSrc HD Mirror)`, url: `https://vidsrc.sh/embed/tv?${hasNumericTmdb ? 'tmdb' : 'imdb'}=${activeId}&season=${sNum}&episode=1` });
                     }
                     if (activeImdb) {
-                        seasonStreams.push({ name: `Server ${seasonStreams.length + 1} (Backup Server)`, url: `https://autoembed.co/tv/imdb/${activeImdb}-${sNum}-1` });
+                        seasonStreams.push({ name: `Server ${seasonStreams.length + 1} (Backup Server)`, url: `https://autoembed.me/tv/imdb/${activeImdb}-${sNum}-1` });
                         seasonStreams.push({ name: `Server ${seasonStreams.length + 1} (Global Mirror)`, url: `https://www.2embed.cc/embedtv/${activeImdb}&s=${sNum}&e=1` });
                     }
                     if (!season.streams || season.streams.length === 0 || season.streams.some(st => DEAD_DOMAINS_CLIENT.some(d => (st.url || '').toLowerCase().includes(d)))) {
