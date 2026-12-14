@@ -31,10 +31,11 @@
     rel="stylesheet" />
 
   <!-- Main CSS -->
-  <link rel="stylesheet" href="css/style.css?v=20261213_v6">
+  <link rel="stylesheet" href="css/style.css?v=20261214_v7">
   <link rel="manifest" href="manifest.json">
   <meta name="theme-color" content="#0f1422">
-  <script src="js/ads-loader.js?v=20261213_v6" defer></script>
+  <script src="js/icons.js?v=20261214_v7"></script>
+  <script src="js/ads-loader.js?v=20261214_v7" defer></script>
 
   <script>
     window.PHANTOM_PAGE_TYPE = 'home';
@@ -66,9 +67,9 @@
     </ul>
     <div class="nav-right">
       <button class="pwa-install-btn" id="pwaInstallBtn" type="button" title="Install App">Install App</button>
-      <button class="theme-toggle" id="themeToggle" title="Toggle theme" aria-label="Toggle theme">☾</button>
+      <button class="theme-toggle" id="themeToggle" title="Toggle theme" aria-label="Toggle theme" data-icon="moon"></button>
       <button class="search-toggle" id="searchToggle" type="button" title="Search" aria-label="Search"
-        onclick="openSearchModal()"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></button>
+        onclick="openSearchModal()" data-icon="search"></button>
     </div>
   </nav>
 
@@ -90,14 +91,14 @@
       <p class="hero-desc" id="heroDesc">Browse movies and web series in HD and 4K with direct streaming and downloads.</p>
       <div class="hero-actions">
         <button class="btn-primary" id="heroPlayBtn" onclick="watchCurrentHeroSlide()">
-          <span class="play-ico"></span> Start Watching
+          <span class="pm-ico" data-icon="play"></span> Start Watching
         </button>
         <button class="btn-secondary-main" id="heroDlBtn" onclick="downloadCurrentHeroSlide()">
-          <span>↓ Download</span>
+          <span class="pm-ico" data-icon="download"></span> Download
         </button>
         <button class="btn-secondary-main btn-icon-only" id="heroWatchlistBtn" onclick="toggleHeroWatchlist()"
           title="Add to Watchlist">
-          <span id="heroWatchlistIcon">+</span>
+          <span id="heroWatchlistIcon" data-icon="bookmark"></span>
         </button>
       </div>
       <div class="hero-indicators" id="heroIndicators"></div>
@@ -216,13 +217,13 @@
     <div class="search-modal-backdrop" onclick="closeSearchModal()"></div>
     <div class="search-modal-box">
       <div class="search-modal-header">
-        <button class="search-modal-back" onclick="closeSearchModal()" aria-label="Close search">←</button>
+        <button class="search-modal-back" onclick="closeSearchModal()" aria-label="Close search" data-icon="arrow-left"></button>
         <div class="search-modal-input-wrap">
-          <span class="search-modal-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></span>
+          <span class="search-modal-icon" data-icon="search"></span>
           <input type="search" id="modalSearchInput" class="modal-search-input"
             placeholder="Search movies, web series, or year..." autocomplete="off" />
           <button class="search-modal-clear" id="modalSearchClear" onclick="clearModalSearch()"
-            aria-label="Clear">✕</button>
+            aria-label="Clear" data-icon="x"></button>
         </div>
       </div>
       <div class="search-modal-tags" id="modalSearchTags">
@@ -310,7 +311,7 @@
     <div class="trailer-box">
       <div class="trailer-header">
         <span class="trailer-caption" id="trailerCaption">Official Trailer</span>
-        <button class="trailer-close-btn" onclick="closeTrailerModal()" aria-label="Close Trailer">✕</button>
+        <button class="trailer-close-btn" onclick="closeTrailerModal()" aria-label="Close Trailer" data-icon="x"></button>
       </div>
       <div class="trailer-video-wrap" id="trailerVideoWrap"></div>
     </div>

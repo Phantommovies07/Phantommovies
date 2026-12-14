@@ -13,10 +13,11 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital@1&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="css/style.css?v=20261213_v6">
-<link rel="manifest" href="manifest.json">
-<meta name="theme-color" content="#0f1422">
-<script src="js/ads-loader.js?v=20261213_v6" defer></script>
+  <link rel="stylesheet" href="css/style.css?v=20261214_v7">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0f1422">
+  <script src="js/icons.js?v=20261214_v7"></script>
+  <script src="js/ads-loader.js?v=20261214_v7" defer></script>
 
 <style>
 .download-page-wrap {
@@ -252,9 +253,9 @@
    <li><a href="index.html#movies">Browse</a></li>
    <li><a href="index.html#trendingSection">Trending</a></li>
  </ul>
- <div class="nav-right">
-   <a class="btn-secondary-main" href="index.html" style="font-size:12px;padding:6px 14px;">← Back</a>
- </div>
+  <div class="nav-right">
+    <a class="btn-secondary-main" href="index.html" style="font-size:12px;padding:6px 14px;" data-icon="arrow-left"> Back</a>
+  </div>
 </nav>
 
 <div class="download-page-wrap">
@@ -275,7 +276,7 @@
             <div class="progress-bar-wrap">
                 <div class="progress-bar-fill" id="progressFill" style="width: 33%;"></div>
             </div>
-            <button id="skipTimerBtn" type="button" style="display:inline-block; margin-top:14px; background:rgba(91,196,245,0.12); border:1px solid rgba(91,196,245,0.3); color:#5bc4f5; font-size:12px; font-weight:700; padding:6px 18px; border-radius:20px; cursor:pointer; transition:all 0.2s;">Skip Wait</button>
+            <button id="skipTimerBtn" type="button" style="display:inline-block; margin-top:14px; background:rgba(91,196,245,0.12); border:1px solid rgba(91,196,245,0.3); color:#5bc4f5; font-size:12px; font-weight:700; padding:6px 18px; border-radius:20px; cursor:pointer; transition:all 0.2s;" data-icon="skip-forward"> Skip Wait</button>
         </div>
 
         <div id="noDlNotice" style="display:none; text-align:center; padding: 22px 18px; background: rgba(255,255,255,0.03); border: 1px dashed rgba(255,255,255,0.18); border-radius: 12px; margin-bottom: 20px;">
@@ -289,16 +290,16 @@
 
         <div class="links-container" id="linksContainer">
             <a class="dl-server-btn dl-server-primary" id="btnServer1" href="#" target="_blank" rel="noopener noreferrer">
-                <span>Direct Download (Server 1)</span>
-                <em>Direct</em>
+                <span data-icon="download"></span><span>Direct Download (Server 1)</span>
+                <em data-icon="download"></em>
             </a>
             <a class="dl-server-btn dl-server-secondary" id="btnServer2" href="#" target="_blank" rel="noopener noreferrer">
-                <span>Mirror Server 2</span>
-                <em>Mirror</em>
+                <span data-icon="server"></span><span>Mirror Server 2</span>
+                <em data-icon="server"></em>
             </a>
             <a class="dl-server-btn dl-server-secondary" id="btnServer3" href="#" target="_blank" rel="noopener noreferrer" style="border-color: rgba(255, 215, 15, 0.35); color: #ffd70f; background: rgba(255, 215, 15, 0.08);">
-                <span>Mirror Server 3</span>
-                <em>Mirror</em>
+                <span data-icon="server"></span><span>Mirror Server 3</span>
+                <em data-icon="server"></em>
             </a>
 
             <!-- P2P Torrent & Magnet Box -->
@@ -319,28 +320,28 @@
                 </div>
                 <div style="display: flex; gap: 10px; flex-wrap: wrap;">
                     <a class="dl-server-btn btn-torrent-magnet" id="btnMagnetOpen" href="#" style="flex: 1; min-width: 210px; padding: 12px 18px; justify-content: center; gap: 8px; border: none; text-decoration: none;">
-                        <span>Open in Torrent Client</span>
+                        <span data-icon="magnet"></span><span>Open in Torrent Client</span>
                     </a>
                     <button type="button" class="btn-copy-magnet" id="btnCopyMagnet">
-                        <span id="copyMagnetText">Copy Magnet</span>
+                        <span data-icon="copy"></span><span id="copyMagnetText">Copy Magnet</span>
                     </button>
                 </div>
             </div>
 
             <a class="dl-server-btn dl-server-secondary" id="btnWatchOnline" href="#" style="background: rgba(45, 206, 137, 0.12); border-color: rgba(45, 206, 137, 0.3); color: #2dce89;">
-                <span>Watch Online</span>
-                <em>Play</em>
+                <span data-icon="play"></span><span>Watch Online</span>
+                <em data-icon="play"></em>
             </a>
         </div>
 
         <!-- Ad Slot: Download Bottom -->
         <div id="ad-download-bottom" class="ad-slot" style="margin-top:20px;"></div>
 
-        <a class="back-link" id="backToMovie" href="index.html">← Return to Movie Details</a>
+        <a class="back-link" id="backToMovie" href="index.html" data-icon="arrow-left"> Return to Movie Details</a>
     </div>
 </div>
 
-<script src="js/filename-sanitizer.js?v=20261213_v6"></script>
+<script src="js/filename-sanitizer.js?v=20261214_v7"></script>
 <script>
 // --- GLOBAL ACTIVE MIRRORS & STATE ---
 let currentMovie = null;

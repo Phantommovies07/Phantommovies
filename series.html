@@ -22,8 +22,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital@1&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="css/style.css?v=20261213_v6">
-<style>
+  <link rel="stylesheet" href="css/style.css?v=20261214_v7">
+  <style>
   .detail-shell { padding-top: 76px; }
   .detail-info-card h1 { overflow-wrap: anywhere; word-break: break-word; line-height: 1.12; }
   .player-curtain .curtain-content { max-width: min(92%, 720px); max-height: 100%; overflow: hidden; }
@@ -45,9 +45,10 @@
     .player-curtain .curtain-badge { font-size: 11px; padding: 5px 12px; }
   }
 </style>
-<link rel="manifest" href="manifest.json">
-<meta name="theme-color" content="#0f1422">
-<script src="js/ads-loader.js?v=20261213_v6" defer></script>
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0f1422">
+  <script src="js/icons.js?v=20261214_v7"></script>
+  <script src="js/ads-loader.js?v=20261214_v7" defer></script>
 </head>
 <body class="movie-detail-page">
 
@@ -63,33 +64,38 @@
    <li><a href="series-catalog.html" class="active">Web Series</a></li>
    <li><a href="trending.html">Trending</a></li>
  </ul>
- <div class="nav-right">
-   <a class="btn-primary nav-home-btn" href="series-catalog.html">← All Series</a>
- </div>
+    <div class="nav-right">
+      <a class="btn-primary nav-home-btn" href="series-catalog.html" data-icon="arrow-left"> All Series</a>
+    </div>
 </nav>
 
 <main class="detail-shell" id="seriesDetail">
   <div class="empty-state">Loading series details...</div>
 </main>
 
-<!-- Mobile Bottom Navigation Bar -->
-<nav class="mobile-bottom-nav" id="mobileBottomNav" aria-label="Mobile Navigation">
-  <a href="index.html" class="bottom-nav-item" id="bnavHome">
-    <span class="bnav-label">Home</span>
-  </a>
-  <a href="movies.html" class="bottom-nav-item" id="bnavMovies">
-    <span class="bnav-label">Movies</span>
-  </a>
-  <a href="series-catalog.html" class="bottom-nav-item active" id="bnavSeries">
-    <span class="bnav-label">Series</span>
-  </a>
-  <a href="trending.html" class="bottom-nav-item" id="bnavTrending">
-    <span class="bnav-label">Trending</span>
-  </a>
-  <a href="index.html" class="bottom-nav-item" id="bnavSearch">
-    <span class="bnav-label">Search</span>
-  </a>
-</nav>
+  <!-- Mobile Bottom Navigation Bar -->
+  <nav class="mobile-bottom-nav" id="mobileBottomNav" aria-label="Mobile Navigation">
+    <a href="index.html" class="bottom-nav-item" id="bnavHome">
+      <span class="bnav-icon" data-icon="home"></span>
+      <span class="bnav-label">Home</span>
+    </a>
+    <a href="movies.html" class="bottom-nav-item" id="bnavMovies">
+      <span class="bnav-icon" data-icon="film"></span>
+      <span class="bnav-label">Movies</span>
+    </a>
+    <a href="series-catalog.html" class="bottom-nav-item active" id="bnavSeries">
+      <span class="bnav-icon" data-icon="tv"></span>
+      <span class="bnav-label">Series</span>
+    </a>
+    <a href="trending.html" class="bottom-nav-item" id="bnavTrending">
+      <span class="bnav-icon" data-icon="flame"></span>
+      <span class="bnav-label">Trending</span>
+    </a>
+    <a href="index.html" class="bottom-nav-item" id="bnavSearch">
+      <span class="bnav-icon" data-icon="search"></span>
+      <span class="bnav-label">Search</span>
+    </a>
+  </nav>
 
 <footer>
  <div class="footer-bottom">
@@ -97,20 +103,20 @@
  </div>
 </footer>
 
-<script src="js/filename-sanitizer.js?v=20261213_v6"></script>
-<script src="js/player-enhanced.js?v=20261213_v6"></script>
-<script src="js/series.js?v=20261213_v6"></script>
-<!-- Trailer Lightbox Modal -->
-<div class="trailer-modal" id="trailerModal" aria-hidden="true">
-  <div class="trailer-backdrop" onclick="closeTrailerModal()"></div>
-  <div class="trailer-box">
-    <div class="trailer-header">
-      <span class="trailer-caption" id="trailerCaption">Official Trailer</span>
-      <button class="trailer-close-btn" onclick="closeTrailerModal()" aria-label="Close Trailer">✕</button>
+  <script src="js/filename-sanitizer.js?v=20261214_v7"></script>
+  <script src="js/player-enhanced.js?v=20261214_v7"></script>
+  <script src="js/series.js?v=20261214_v7"></script>
+  <!-- Trailer Lightbox Modal -->
+  <div class="trailer-modal" id="trailerModal" aria-hidden="true">
+    <div class="trailer-backdrop" onclick="closeTrailerModal()"></div>
+    <div class="trailer-box">
+      <div class="trailer-header">
+        <span class="trailer-caption" id="trailerCaption">Official Trailer</span>
+        <button class="trailer-close-btn" onclick="closeTrailerModal()" aria-label="Close Trailer" data-icon="x"></button>
+      </div>
+      <div class="trailer-video-wrap" id="trailerVideoWrap"></div>
     </div>
-    <div class="trailer-video-wrap" id="trailerVideoWrap"></div>
   </div>
-</div>
 
 </body>
 </html>

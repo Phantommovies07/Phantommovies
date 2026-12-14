@@ -19,6 +19,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <script src="js/icons.js?v=20261214_v7"></script>
+    <script src="js/ads-loader.js?v=20261214_v7" defer></script>
     <style>
         *, *::before, *::after {
             box-sizing: border-box;
@@ -1290,10 +1292,10 @@
                 <span class="admin-badge">Admin Console v2.5</span>
             </div>
             <div class="admin-header-actions">
-                <a href="./" target="_blank" class="btn-live-site">
+                <a href="./" target="_blank" class="btn-live-site" data-icon="external-link">
                     Live Website
                 </a>
-                <button type="button" class="btn-logout hidden" id="logoutBtnTop" onclick="logout()">
+                <button type="button" class="btn-logout hidden" id="logoutBtnTop" onclick="logout()" data-icon="lock">
                     Logout
                 </button>
             </div>
@@ -1327,8 +1329,8 @@
                 </div>
             </div>
             
-            <button type="button" onclick="authenticateGitHub()" id="authBtn">
-                🔐 Connect & Unlock Console
+            <button type="button" onclick="authenticateGitHub()" id="authBtn" data-icon="lock">
+                Connect & Unlock Console
             </button>
         </div>
 
@@ -1385,14 +1387,11 @@ TMDB Fill
                     <div class="catalog-toolbar">
                         <div class="catalog-search-row">
                             <div class="search-box-wrap">
-                                <svg class="search-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                    <circle cx="11" cy="11" r="8"></circle>
-                                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-                                </svg>
+                                <span class="search-icon-svg" data-icon="search"></span>
                                 <input type="text" id="catalogSearchInput" placeholder="Live search by title, year, genre, IMDb ID (tt...) or TMDb ID..." oninput="handleCatalogSearch(this.value)">
                             </div>
-                            <button type="button" class="btn-small btn-secondary" onclick="resetCatalogFilters()">
-                                ↺ Reset
+                            <button type="button" class="btn-small btn-secondary" onclick="resetCatalogFilters()" data-icon="refresh">
+                                Reset
                             </button>
                         </div>
 
@@ -1459,11 +1458,11 @@ TMDB Fill
                             <p>Publish movies or web series with verified streaming mirrors, direct cloud downloads, and P2P torrent magnets.</p>
                         </div>
                         <div class="settings-actions" style="margin-top:0;">
-                            <button type="button" class="btn-secondary hidden" id="cancelEditBtn" onclick="cancelEditMode()">
-                                ✕ Cancel Edit
+                            <button type="button" class="btn-secondary hidden" id="cancelEditBtn" onclick="cancelEditMode()" data-icon="x">
+                                Cancel Edit
                             </button>
-                            <button type="button" class="btn-secondary" onclick="resetMovieForm()">
-                                ↺ Reset Form
+                            <button type="button" class="btn-secondary" onclick="resetMovieForm()" data-icon="refresh">
+                                Reset Form
                             </button>
                         </div>
                     </div>
@@ -1740,15 +1739,15 @@ S1E1 | Download | 720p | 900MB | https://..."></textarea>
                             </div>
                         </div>
 
-                        <!-- Form Submit / Cancel Bar -->
-                        <div class="settings-actions">
-                            <button type="submit" id="publishBtn" style="min-width: 200px;">
-                                Publish Content
-                            </button>
-                            <button type="button" class="btn-secondary hidden" id="cancelEditBtnBottom" onclick="cancelEditMode()">
-                                Cancel Edit
-                            </button>
-                        </div>
+                         <!-- Form Submit / Cancel Bar -->
+                         <div class="settings-actions">
+                             <button type="submit" id="publishBtn" style="min-width: 200px;" data-icon="check">
+                                 Publish Content
+                             </button>
+                             <button type="button" class="btn-secondary hidden" id="cancelEditBtnBottom" onclick="cancelEditMode()" data-icon="x">
+                                 Cancel Edit
+                             </button>
+                         </div>
                     </form>
                 </div>
             </div>
@@ -1802,9 +1801,9 @@ S1E1 | Download | 720p | 900MB | https://..."></textarea>
                                 <input type="password" id="tmdbToken" placeholder="Paste TMDB Read Access Token">
                             </div>
                             <div style="display:flex; align-items:flex-end;">
-                                <button type="button" class="btn-small btn-secondary" onclick="saveTMDBToken()">
-                                    Save Token
-                                </button>
+                        <button type="button" class="btn-small btn-secondary" onclick="saveTMDBToken()" data-icon="save">
+                            Save Token
+                        </button>
                             </div>
                         </div>
                     </div>
@@ -1814,7 +1813,7 @@ S1E1 | Download | 720p | 900MB | https://..."></textarea>
                             <label>Search TMDB Database</label>
                             <input type="text" id="tmdbSearchInput" placeholder="Enter movie or series title (e.g. Interstellar, Stranger Things)..." onkeydown="if(event.key==='Enter'){event.preventDefault(); searchTMDB();}">
                         </div>
-                        <button type="button" onclick="searchTMDB()">
+                        <button type="button" onclick="searchTMDB()" data-icon="search">
                             Search TMDB
                         </button>
                     </div>
@@ -1839,10 +1838,10 @@ S1E1 | Download | 720p | 900MB | https://..."></textarea>
                             <p>Manage Telegram request links, base URL, sitemap, and live animated library statistics.</p>
                         </div>
                         <div style="display:flex; gap:8px; flex-wrap:wrap;">
-                            <button type="button" class="btn-small btn-secondary" onclick="checkBrokenLinks()">
+                            <button type="button" class="btn-small btn-secondary" onclick="checkBrokenLinks()" data-icon="search">
                                 Scan Links
                             </button>
-                            <button type="button" class="btn-small btn-primary" onclick="autoHealCatalogLinks()">
+                            <button type="button" class="btn-small btn-primary" onclick="autoHealCatalogLinks()" data-icon="shield">
                                 Heal Broken Links
                             </button>
                         </div>
@@ -1890,14 +1889,14 @@ S1E1 | Download | 720p | 900MB | https://..."></textarea>
                         </div>
                     </div>
 
-                    <div class="settings-actions">
-                        <button type="button" onclick="saveSiteSettings()">
-                            Save Site Settings
-                        </button>
-                        <button type="button" class="btn-secondary" onclick="generateSitemap()">
-                            Generate & Commit Sitemap
-                        </button>
-                    </div>
+                        <div class="settings-actions">
+                            <button type="button" onclick="saveSiteSettings()" data-icon="save">
+                                Save Site Settings
+                            </button>
+                            <button type="button" class="btn-secondary" onclick="generateSitemap()" data-icon="file-text">
+                                Generate & Commit Sitemap
+                            </button>
+                        </div>
                 </div>
             </div>
 
@@ -1946,12 +1945,12 @@ S1E1 | Download | 720p | 900MB | https://..."></textarea>
                             <div class="placement-grid" id="simpleAdPlacements"></div>
                         </div>
                         <div class="settings-actions">
-                            <button type="button" class="btn-success" onclick="applySimpleAdSetup()">
-                                Apply to Selected Slots
-                            </button>
-                            <button type="button" class="btn-secondary" onclick="togglePanel('advancedAdsBody')">
-                                Show / Hide Manual Slots
-                            </button>
+                        <button type="button" class="btn-success" onclick="applySimpleAdSetup()" data-icon="check">
+                            Apply to Selected Slots
+                        </button>
+                        <button type="button" class="btn-small btn-secondary" onclick="togglePanel('advancedAdsBody')" data-icon="chevron-down">
+                            Show / Hide Manual Slots
+                        </button>
                         </div>
                     </div>
 
@@ -2065,11 +2064,11 @@ S1E1 | Download | 720p | 900MB | https://..."></textarea>
                     </div>
 
                     <div class="settings-actions">
-                        <button type="button" onclick="saveAdsSettings()">
+                        <button type="button" onclick="saveAdsSettings()" data-icon="save">
                             Save Ads Settings
                         </button>
-                        <button type="button" class="btn-secondary" onclick="clearAdsSettings()">
-                            🧹 Clear All Ad Codes
+                        <button type="button" class="btn-secondary" onclick="clearAdsSettings()" data-icon="trash-2">
+                            Clear All Ad Codes
                         </button>
                     </div>
                 </div>
@@ -2085,7 +2084,7 @@ S1E1 | Download | 720p | 900MB | https://..."></textarea>
                             <h2>Scraper & Player Mirror Health</h2>
                             <p>Real-time status of upstream scrapers and embed streaming providers synced via mirrors.json.</p>
                         </div>
-                        <button type="button" class="btn-small btn-secondary" onclick="loadMirrorHealth()">
+                        <button type="button" class="btn-small btn-secondary" onclick="loadMirrorHealth()" data-icon="refresh">
                             Refresh Mirrors
                         </button>
                     </div>
@@ -2100,7 +2099,8 @@ S1E1 | Download | 720p | 900MB | https://..."></textarea>
     </div>
 
     <!-- Scripts -->
-    <script src="js/github-api.js"></script>
-    <script src="js/admin.js"></script>
+    <script src="js/icons.js?v=20261214_v7"></script>
+    <script src="js/github-api.js?v=20261214_v7"></script>
+    <script src="js/admin.js?v=20261214_v7"></script>
 </body>
 </html>
