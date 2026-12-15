@@ -340,13 +340,6 @@
               "filename": "Signal.S01.1080p.NF.WEB-DL.AAC2.0.x264-ZinkMovies.zip"
             },
             {
-              "quality": "480p SD",
-              "size": "",
-              "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/packs/pzrsrjke",
-              "color": "#ffd70f"
-            },
-            {
               "quality": "720p HD",
               "size": "",
               "server": "Fast Cloud",
@@ -406,7 +399,7 @@
       "imdb_id": "tt5332206",
       "tmdb_id": "64840",
       "createdAt": "2026-12-12T23:34:04.590299+00:00",
-      "updatedAt": "2026-12-12T23:34:06.754661+00:00",
+      "updatedAt": "2026-12-15T02:22:44.759748+00:00",
       "lastHarvestAttemptAt": "2026-12-12T23:34:32.193626+00:00"
     },
     {
@@ -3934,9 +3927,9 @@
           "quality": "720p HD",
           "size": "860MB",
           "server": "Fast Cloud",
-          "direct_url": "https://hubdrive.blog/file/2519869683",
+          "direct_url": "https://hubcloud.mov/drive/77afzddfbxfrunp",
           "multi_url": "https://hubdrive.blog/file/2519869683",
-          "url": "https://hubdrive.blog/file/2519869683",
+          "url": "https://hubcloud.mov/drive/77afzddfbxfrunp",
           "filename": "Summer.Holidays.720p.HD.mkv",
           "color": "#06b6d4"
         },
@@ -3975,7 +3968,7 @@
       "imdb_id": "tt43089752",
       "tmdb_id": "1803837",
       "createdAt": "2026-12-04T10:03:41.160781+00:00",
-      "updatedAt": "2026-12-12T14:57:46.496019+00:00"
+      "updatedAt": "2026-12-15T02:22:27.150124+00:00"
     },
     {
       "id": "1796378620875",
@@ -4112,8 +4105,9 @@
           "quality": "1080p Full HD",
           "size": "1.7GB",
           "server": "Fast Cloud",
-          "url": "https://hubdrive.blog/file/3048055614",
-          "color": "#10b981"
+          "url": "https://hubcloud.mov/drive/b6xvadv1www21vw",
+          "color": "#10b981",
+          "direct_url": "https://hubcloud.mov/drive/b6xvadv1www21vw"
         },
         {
           "quality": "4K Ultra HD",
@@ -4648,7 +4642,7 @@
       "imdb_id": "tt36912546",
       "tmdb_id": "233221",
       "createdAt": "2026-12-03T17:42:00.283672+00:00",
-      "updatedAt": "2026-12-07T21:01:30.897364+00:00"
+      "updatedAt": "2026-12-15T02:22:30.200328+00:00"
     },
     {
       "id": "1796319725170",
@@ -7822,9 +7816,9 @@
           "quality": "4K Ultra HD",
           "size": "13.6GB",
           "server": "Fast Cloud",
-          "direct_url": "https://hubdrive.blog/file/14114255598",
+          "direct_url": "https://hubcloud.mov/drive/2cc24yacva1lyyo",
           "multi_url": "https://hubdrive.blog/file/14114255598",
-          "url": "https://hubdrive.blog/file/14114255598",
+          "url": "https://hubcloud.mov/drive/2cc24yacva1lyyo",
           "filename": "The.Man.with.the.Bag.4K.Ultra.HD.mkv",
           "color": "#8b5cf6"
         }
@@ -7843,7 +7837,7 @@
       "imdb_id": "tt16995302",
       "tmdb_id": "1137888",
       "createdAt": "2026-12-02T13:25:30.184369+00:00",
-      "updatedAt": "2026-12-09T16:56:55.169540+00:00"
+      "updatedAt": "2026-12-15T02:22:26.426449+00:00"
     },
     {
       "id": "1796131420619",
@@ -20522,11 +20516,11 @@
         {
           "quality": "480p SD",
           "size": "460MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.club/file/cilQoVRzmwnnpUlCsoi7wKafU",
+          "server": "R2 Direct CDN",
+          "url": "https://pub-649fcc2c96984f898e5691d52e57ee23.r2.dev/120dd1cac9fc65e7c2d1e2105f4ba8ec",
           "color": "#ffd70f",
           "filename": "The.Vvaan.Force.of.the.Forrest.2026.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/cilQoVRzmwnnpUlCsoi7wKafU"
+          "direct_url": "https://pub-649fcc2c96984f898e5691d52e57ee23.r2.dev/120dd1cac9fc65e7c2d1e2105f4ba8ec"
         },
         {
           "quality": "720p HD",
@@ -20552,7 +20546,7 @@
       "imdb_id": "tt34498564",
       "tmdb_id": "1384514",
       "createdAt": "2026-11-05T21:48:14.645329+00:00",
-      "updatedAt": "2026-12-09T17:00:20.710771+00:00"
+      "updatedAt": "2026-12-15T02:23:00.598971+00:00"
     },
     {
       "id": "1793915302142",
@@ -25385,11 +25379,11 @@
         {
           "quality": "480p SD",
           "size": "360MB",
-          "server": "Fast Cloud",
-          "url": "https://hubcdn.club/file/l5AttnDi2dbtObPRZvwsuGzGS",
+          "server": "R2 Direct CDN",
+          "url": "https://pub-649fcc2c96984f898e5691d52e57ee23.r2.dev/f7bf269bd235d48a86c7411807463ccd",
           "color": "#ffd70f",
           "filename": "The.Strangers.Chapter.3.2026.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/l5AttnDi2dbtObPRZvwsuGzGS"
+          "direct_url": "https://pub-649fcc2c96984f898e5691d52e57ee23.r2.dev/f7bf269bd235d48a86c7411807463ccd"
         }
       ],
       "seasons": [],
@@ -25406,7 +25400,7 @@
       "imdb_id": "tt28682323",
       "tmdb_id": "1010755",
       "createdAt": "2026-10-30T17:32:14.828549+00:00",
-      "updatedAt": "2026-12-09T17:27:25.231875+00:00"
+      "updatedAt": "2026-12-15T02:22:19.553281+00:00"
     },
     {
       "id": "1793381543277",
@@ -27527,11 +27521,11 @@
         {
           "quality": "480p SD",
           "size": "430MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.club/file/ejU06DxqOewwNTF8rf35qQUb7",
+          "server": "R2 Direct CDN",
+          "url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/379e4e1c65c388dc77d72cf9b7994fa7",
           "color": "#ffd70f",
           "filename": "Gajab.Raat.2026.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/ejU06DxqOewwNTF8rf35qQUb7"
+          "direct_url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/379e4e1c65c388dc77d72cf9b7994fa7"
         },
         {
           "quality": "720p HD",
@@ -27557,7 +27551,7 @@
       "imdb_id": "tt39631280",
       "tmdb_id": "1453407",
       "createdAt": "2026-10-23T08:58:31.117820+00:00",
-      "updatedAt": "2026-11-09T08:28:51.788593+00:00"
+      "updatedAt": "2026-12-15T02:22:43.014469+00:00"
     },
     {
       "id": "1792745919321",
@@ -38125,11 +38119,11 @@
         {
           "quality": "480p SD",
           "size": "350MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.club/file/NdYXh5WkC3QR5dAgcyVUf9bCP",
+          "server": "R2 Direct CDN",
+          "url": "https://pub-649fcc2c96984f898e5691d52e57ee23.r2.dev/86c6fbcabe6ba88ceae9b3d809e9ab4f",
           "color": "#ffd70f",
           "filename": "Leila.2019.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/NdYXh5WkC3QR5dAgcyVUf9bCP"
+          "direct_url": "https://pub-649fcc2c96984f898e5691d52e57ee23.r2.dev/86c6fbcabe6ba88ceae9b3d809e9ab4f"
         }
       ],
       "seasons": [
@@ -38211,7 +38205,7 @@
       "imdb_id": "tt9337588",
       "tmdb_id": "89545",
       "createdAt": "2026-10-11T17:08:11.097674+00:00",
-      "updatedAt": "2026-12-07T21:01:30.918742+00:00",
+      "updatedAt": "2026-12-15T02:22:41.522866+00:00",
       "torrent": {
         "name": "Nubiles 26 05 24 Leila Vale Ready To Get Wet XXX 1080p MP4-WRB ",
         "seeders": 36,
@@ -54419,17 +54413,7 @@
           "url": "https://autoembed.co/movie/imdb/tt1230165"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "590MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/sVI0R11O6f6xlcIAj0vVluWwE",
-          "color": "#ffd70f",
-          "filename": "Rock.On.2008.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/sVI0R11O6f6xlcIAj0vVluWwE"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Rock+On!!+2008+trailer",
       "description": "Rock On!! (2008) starring Arjun Rampal, Farhan Akhtar.",
@@ -54444,7 +54428,7 @@
       "imdb_id": "tt1230165",
       "tmdb_id": "19672",
       "createdAt": "2026-10-10T16:42:21.119784+00:00",
-      "updatedAt": "2026-10-10T16:42:21.119784+00:00"
+      "updatedAt": "2026-12-15T02:22:58.765079+00:00"
     },
     {
       "id": "1791650547179",
@@ -82857,11 +82841,11 @@
         {
           "quality": "480p SD",
           "size": "560MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.club/file/OKFYaoQw4qrXRtKEHDQkaY3CA",
+          "server": "R2 Direct CDN",
+          "url": "https://pub-0be00833ff0b4efbae63822bdf570da8.r2.dev/a0af402bf7e1a568e987633408a83dd7",
           "color": "#ffd70f",
           "filename": "Ratsasan.2018.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/OKFYaoQw4qrXRtKEHDQkaY3CA"
+          "direct_url": "https://pub-0be00833ff0b4efbae63822bdf570da8.r2.dev/a0af402bf7e1a568e987633408a83dd7"
         },
         {
           "quality": "720p HD",
@@ -82887,7 +82871,7 @@
       "imdb_id": "tt7060344",
       "tmdb_id": "412862",
       "createdAt": "2026-10-07T19:35:22.897286+00:00",
-      "updatedAt": "2026-10-07T19:35:22.897286+00:00"
+      "updatedAt": "2026-12-15T02:22:18.084466+00:00"
     },
     {
       "id": "1791401725090",
@@ -85771,17 +85755,6 @@
       ],
       "downloads": [
         {
-          "quality": "4K Ultra HD",
-          "size": "500MB",
-          "codec": "10-Bit HEVC x265",
-          "server": "R2 Direct CDN",
-          "direct_url": "https://hubcdn.wiki/file/jZNCJDDcWc4XZfK9enptWiPZL",
-          "multi_url": "https://hubcdn.wiki/file/jZNCJDDcWc4XZfK9enptWiPZL",
-          "url": "https://hubcdn.wiki/file/jZNCJDDcWc4XZfK9enptWiPZL",
-          "color": "#c084fc",
-          "filename": "Bramayugam.2024.2160p.WEB.DL.mkv"
-        },
-        {
           "quality": "1080p Full HD",
           "size": "2.7 GB",
           "codec": "10-Bit HEVC x265",
@@ -85829,7 +85802,7 @@
       "imdb_id": "tt27431598",
       "tmdb_id": "1166133",
       "createdAt": "2026-10-07T19:03:34.210336+00:00",
-      "updatedAt": "2026-11-09T19:56:58.970479+00:00"
+      "updatedAt": "2026-12-15T02:22:26.086867+00:00"
     },
     {
       "id": "1791399822926",
@@ -97963,7 +97936,7 @@
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
     "totalMovies": 580,
-    "lastUpdated": "2026-12-14T20:16:36.461175+00:00",
+    "lastUpdated": "2026-12-15T02:23:02.855979+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -98003,7 +97976,7 @@
       "baseTorrents": 3200,
       "suffix": "+"
     },
-    "lastHealthAudit": "2026-12-14T03:55:24.576068+00:00",
+    "lastHealthAudit": "2026-12-15T02:23:02.855958+00:00",
     "catalogHealthScore": "100.0%"
   }
 }
