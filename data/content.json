@@ -1,265 +1,6 @@
 {
   "movies": [
     {
-      "id": "1797411795380",
-      "type": "movie",
-      "title": "Bandaa Singh Chaudhary",
-      "genre": "Feature",
-      "year": 2024,
-      "duration": "2h 00m",
-      "rating": 7.5,
-      "badge": "HD",
-      "category": "bollywood_new",
-      "industry": "Bollywood",
-      "poster": "https://m.media-amazon.com/images/M/MV5BZDdjYTE1ZTItNGQyYy00YzM1LWE0MjMtYWU1ZWZjMGM0ZjNmXkEyXkFqcGc@._V1_.jpg",
-      "banner": "https://m.media-amazon.com/images/M/MV5BZDdjYTE1ZTItNGQyYy00YzM1LWE0MjMtYWU1ZWZjMGM0ZjNmXkEyXkFqcGc@._V1_.jpg",
-      "streamLink": "https://vidlink.pro/movie/tt33529930?primaryColor=0284c7&autoplay=false",
-      "streams": [
-        {
-          "name": "Server 1 (VIP Ultra HD)",
-          "url": "https://vidlink.pro/movie/tt33529930?primaryColor=0284c7&autoplay=false"
-        },
-        {
-          "name": "Server 2 (High Speed HD)",
-          "url": "https://cinesrc.st/embed/movie/1221191"
-        },
-        {
-          "name": "Server 3 (Backup Server)",
-          "url": "https://autoembed.me/movie/imdb/tt33529930"
-        },
-        {
-          "name": "Server 4 (Global Mirror)",
-          "url": "https://www.2embed.cc/embed/tt33529930"
-        }
-      ],
-      "downloads": [
-        {
-          "quality": "4K Ultra HD",
-          "size": "400MB",
-          "server": "R2 Direct CDN",
-          "direct_url": "https://pub-649fcc2c96984f898e5691d52e57ee23.r2.dev/f898333ac27f8afe2f2e8649958d71de",
-          "multi_url": "https://hubcdn.club/file/FSdWWIw1sXZf11IYuMF0BAMgo",
-          "url": "https://pub-649fcc2c96984f898e5691d52e57ee23.r2.dev/f898333ac27f8afe2f2e8649958d71de",
-          "filename": "Bandaa.Singh.Chaudhary.2024.2160p.mkv",
-          "color": "#8b5cf6"
-        },
-        {
-          "quality": "720p HD",
-          "size": "660MB",
-          "server": "Fast Cloud",
-          "direct_url": "https://hubcloud.mov/drive/jq8acwmjxjjjj5i",
-          "multi_url": "https://hubdrive.blog/file/1835381745",
-          "url": "https://hubcloud.mov/drive/jq8acwmjxjjjj5i",
-          "filename": "Bandaa.Singh.Chaudhary.2024.720p.mkv",
-          "color": "#06b6d4"
-        },
-        {
-          "quality": "1080p Full HD",
-          "size": "1.5GB",
-          "server": "Fast Cloud",
-          "direct_url": "https://hubcloud.mov/drive/7girfuhorwrhzrf",
-          "multi_url": "https://hubdrive.blog/file/2215797084",
-          "url": "https://hubcloud.mov/drive/7girfuhorwrhzrf",
-          "filename": "Bandaa.Singh.Chaudhary.2024.1080p.mkv",
-          "color": "#10b981"
-        }
-      ],
-      "seasons": [],
-      "trailerLink": "https://www.youtube.com/results?search_query=Bandaa+Singh+Chaudhary+2024+trailer",
-      "description": "Bandaa Singh Chaudhary (2024) starring Arshad Warsi, Alisha Chopra.",
-      "featured": false,
-      "trending": false,
-      "heroSlide": false,
-      "status": "published",
-      "active": true,
-      "views": 24641,
-      "ratingCount": 0,
-      "ratingSum": 0,
-      "imdb_id": "tt33529930",
-      "tmdb_id": "1221191",
-      "createdAt": "2026-12-16T09:03:12.369869+00:00",
-      "updatedAt": "2026-12-16T09:03:12.369869+00:00"
-    },
-    {
-      "id": "1797118447088",
-      "type": "series",
-      "title": "Signal",
-      "genre": "Tv Series",
-      "year": 2016,
-      "duration": "",
-      "rating": 7.5,
-      "badge": "HD",
-      "category": "series",
-      "poster": "https://m.media-amazon.com/images/M/MV5BN2I4NDdmMzMtOTNmNC00NDNjLWJmNzUtNzU0MDZjM2FhMzEzXkEyXkFqcGc@._V1_.jpg",
-      "banner": "https://m.media-amazon.com/images/M/MV5BN2I4NDdmMzMtOTNmNC00NDNjLWJmNzUtNzU0MDZjM2FhMzEzXkEyXkFqcGc@._V1_.jpg",
-      "combined": false,
-      "streamLink": "https://cinesrc.st/embed/tv/64840?s=1&e=1",
-      "streams": [
-        {
-          "name": "Server 1 (VIP Ultra HD)",
-          "url": "https://cinesrc.st/embed/tv/64840?s=1&e=1"
-        },
-        {
-          "name": "Server 2 (High Speed HD)",
-          "url": "https://vidlink.pro/tv/64840/1/1?primaryColor=0284c7&autoplay=false"
-        },
-        {
-          "name": "Server 3 (VidSrc HD Mirror)",
-          "url": "https://vidsrc.sh/embed/tv?tmdb=64840&season=1&episode=1"
-        },
-        {
-          "name": "Server 4 (Backup Server)",
-          "url": "https://autoembed.me/tv/imdb/tt5332206-1-1"
-        },
-        {
-          "name": "Server 5 (Global Mirror)",
-          "url": "https://www.2embed.cc/embedtv/tt5332206&s=1&e=1"
-        }
-      ],
-      "downloads": [
-        {
-          "quality": "1080p Full HD Pack",
-          "size": "47 GB",
-          "codec": "10-Bit HEVC x265",
-          "server": "Season Pack Cloud",
-          "direct_url": "https://hubcloud.mov/drive/ty4hujs1uyljay4",
-          "multi_url": "https://hubcloud.mov/drive/ty4hujs1uyljay4",
-          "url": "https://hubcloud.mov/drive/ty4hujs1uyljay4",
-          "color": "#34d399",
-          "filename": "Signal.S01.1080p.NF.WEB-DL.AAC2.0.x264-ZinkMovies.zip"
-        },
-        {
-          "quality": "480p SD",
-          "size": "",
-          "server": "Fast Cloud",
-          "url": "https://hubdrive.blog/packs/pzrsrjke",
-          "color": "#ffd70f"
-        },
-        {
-          "quality": "720p HD",
-          "size": "",
-          "server": "Fast Cloud",
-          "url": "https://hubdrive.blog/packs/dbehdqks",
-          "color": "#06b6d4"
-        },
-        {
-          "quality": "1080p Full HD",
-          "size": "",
-          "server": "Fast Cloud",
-          "url": "https://hubdrive.blog/packs/ghabaqgu",
-          "color": "#10b981"
-        }
-      ],
-      "seasons": [
-        {
-          "seasonNumber": 1,
-          "title": "Season 1",
-          "combined": true,
-          "streams": [
-            {
-              "name": "Server 1 (VIP Ultra HD)",
-              "url": "https://cinesrc.st/embed/tv/64840?s=1&e=1"
-            },
-            {
-              "name": "Server 2 (High Speed HD)",
-              "url": "https://vidlink.pro/tv/64840/1/1?primaryColor=0284c7&autoplay=false"
-            },
-            {
-              "name": "Server 3 (VidSrc HD Mirror)",
-              "url": "https://vidsrc.sh/embed/tv?tmdb=64840&season=1&episode=1"
-            },
-            {
-              "name": "Server 4 (Backup Server)",
-              "url": "https://autoembed.me/tv/imdb/tt5332206-1-1"
-            },
-            {
-              "name": "Server 5 (Global Mirror)",
-              "url": "https://www.2embed.cc/embedtv/tt5332206&s=1&e=1"
-            }
-          ],
-          "downloads": [
-            {
-              "quality": "1080p Full HD Pack",
-              "size": "47 GB",
-              "codec": "10-Bit HEVC x265",
-              "server": "Season Pack Cloud",
-              "direct_url": "https://hubcloud.mov/drive/ty4hujs1uyljay4",
-              "multi_url": "https://hubcloud.mov/drive/ty4hujs1uyljay4",
-              "url": "https://hubcloud.mov/drive/ty4hujs1uyljay4",
-              "color": "#34d399",
-              "filename": "Signal.S01.1080p.NF.WEB-DL.AAC2.0.x264-ZinkMovies.zip"
-            },
-            {
-              "quality": "720p HD",
-              "size": "",
-              "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/packs/dbehdqks",
-              "color": "#06b6d4"
-            },
-            {
-              "quality": "1080p Full HD",
-              "size": "",
-              "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/packs/ghabaqgu",
-              "color": "#10b981"
-            },
-            {
-              "quality": "480p SD",
-              "size": "",
-              "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/packs/pzrsrjke",
-              "color": "#ffd70f"
-            }
-          ],
-          "episodes": []
-        },
-        {
-          "seasonNumber": 2,
-          "title": "Season 2",
-          "combined": false,
-          "streams": [
-            {
-              "name": "Server 1 (VIP Ultra HD)",
-              "url": "https://cinesrc.st/embed/tv/64840?s=2&e=1"
-            },
-            {
-              "name": "Server 2 (High Speed HD)",
-              "url": "https://vidlink.pro/tv/64840/2/1?primaryColor=0284c7&autoplay=false"
-            },
-            {
-              "name": "Server 3 (VidSrc HD Mirror)",
-              "url": "https://vidsrc.sh/embed/tv?tmdb=64840&season=2&episode=1"
-            },
-            {
-              "name": "Server 4 (Backup Server)",
-              "url": "https://autoembed.me/tv/imdb/tt5332206-2-1"
-            },
-            {
-              "name": "Server 5 (Global Mirror)",
-              "url": "https://www.2embed.cc/embedtv/tt5332206&s=2&e=1"
-            }
-          ],
-          "downloads": [],
-          "episodes": []
-        }
-      ],
-      "trailerLink": "https://www.youtube.com/results?search_query=Signal+2016+trailer",
-      "description": "Signal (2016) starring Lee Je-hoon, Kim Hye-su.",
-      "featured": false,
-      "trending": false,
-      "heroSlide": false,
-      "status": "published",
-      "active": true,
-      "views": 17259,
-      "ratingCount": 0,
-      "ratingSum": 0,
-      "imdb_id": "tt5332206",
-      "tmdb_id": "64840",
-      "createdAt": "2026-12-12T23:34:04.590299+00:00",
-      "updatedAt": "2026-12-15T17:49:24.560427+00:00",
-      "lastHarvestAttemptAt": "2026-12-16T09:03:53.280988+00:00"
-    },
-    {
       "id": "1797356960321",
       "type": "series",
       "title": "The Good Doctor",
@@ -854,6 +595,13 @@
               "server": "Fast Cloud",
               "url": "https://hubdrive.blog/file/33706253996",
               "color": "#8b5cf6"
+            },
+            {
+              "quality": "480p SD",
+              "size": "",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/packs/rtmpdcqb",
+              "color": "#ffd70f"
             }
           ],
           "episodes": []
@@ -872,7 +620,854 @@
       "imdb_id": "tt6470478",
       "tmdb_id": "71712",
       "createdAt": "2026-12-15T17:49:18.265054+00:00",
-      "updatedAt": "2026-12-16T17:28:04.615361+00:00"
+      "updatedAt": "2026-12-16T20:39:27.444069+00:00"
+    },
+    {
+      "id": "1797453563872",
+      "type": "movie",
+      "title": "Dune: Part Three",
+      "genre": "Feature",
+      "year": 2026,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "TRENDING",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNDhiOTAwMjktZDc0ZS00MzVmLWFkNzktOGEzZTdlNzcyNDAxXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BNDhiOTAwMjktZDc0ZS00MzVmLWFkNzktOGEzZTdlNzcyNDAxXkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt31378509?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt31378509?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/1170608"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.me/movie/imdb/tt31378509"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt31378509"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "480p SD",
+          "size": "510MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcloud.mov/drive/kqkivvlszmqppmb",
+          "multi_url": "https://hubdrive.blog/file/2291502958",
+          "url": "https://hubcloud.mov/drive/kqkivvlszmqppmb",
+          "filename": "Dune.Part.Three.2026.480p.mkv",
+          "color": "#ffd70f"
+        },
+        {
+          "quality": "720p HD",
+          "size": "1.2GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcloud.mov/drive/wslehrkwuhk5dua",
+          "multi_url": "https://hubdrive.blog/file/2506523137",
+          "url": "https://hubcloud.mov/drive/wslehrkwuhk5dua",
+          "filename": "Dune.Part.Three.2026.720p.mkv",
+          "color": "#06b6d4"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "2.8GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcloud.mov/drive/sqqyn9911pqyyvs",
+          "multi_url": "https://hubdrive.blog/file/3778848648",
+          "url": "https://hubcloud.mov/drive/sqqyn9911pqyyvs",
+          "filename": "Dune.Part.Three.2026.1080p.mkv",
+          "color": "#10b981"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=Dune:+Part+Three+2026+trailer",
+      "description": "Dune: Part Three (2026) starring Timothée Chalamet, Zendaya.",
+      "featured": false,
+      "trending": true,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 49473,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt31378509",
+      "tmdb_id": "1170608",
+      "createdAt": "2026-12-16T20:39:23.115901+00:00",
+      "updatedAt": "2026-12-16T20:39:23.115901+00:00"
+    },
+    {
+      "id": "1797453564746",
+      "type": "series",
+      "title": "Beast Games",
+      "genre": "Tv Series",
+      "year": 2024,
+      "duration": "",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "series",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNmRlMTY1YmQtYjU0MC00M2ZlLWI5MTEtMDlmNDQ2YmFhZmU4XkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BNmRlMTY1YmQtYjU0MC00M2ZlLWI5MTEtMDlmNDQ2YmFhZmU4XkEyXkFqcGc@._V1_.jpg",
+      "combined": false,
+      "streamLink": "https://cinesrc.st/embed/tv/249522?s=1&e=1",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://cinesrc.st/embed/tv/249522?s=1&e=1"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://vidlink.pro/tv/249522/1/1?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 3 (VidSrc HD Mirror)",
+          "url": "https://vidsrc.sh/embed/tv?tmdb=249522&season=1&episode=1"
+        },
+        {
+          "name": "Server 4 (Backup Server)",
+          "url": "https://autoembed.me/tv/imdb/tt31812476-1-1"
+        },
+        {
+          "name": "Server 5 (Global Mirror)",
+          "url": "https://www.2embed.cc/embedtv/tt31812476&s=1&e=1"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "1080p Full HD Pack",
+          "size": "11 GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "Season Pack Cloud",
+          "direct_url": "https://hubcloud.mov/drive/1rbmmarcaj1mbrl",
+          "multi_url": "https://hubcloud.mov/drive/1rbmmarcaj1mbrl",
+          "url": "https://hubcloud.mov/drive/1rbmmarcaj1mbrl",
+          "color": "#34d399",
+          "filename": "Beast.Games.S01.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264.zip"
+        },
+        {
+          "quality": "720p HD Pack",
+          "size": "4.9 GB",
+          "codec": "WEB-DL Clean",
+          "server": "Season Pack Cloud",
+          "direct_url": "https://hubcloud.mov/drive/llfaipioixoonyd",
+          "multi_url": "https://hubcloud.mov/drive/llfaipioixoonyd",
+          "url": "https://hubcloud.mov/drive/llfaipioixoonyd",
+          "color": "#38bdf8",
+          "filename": "Beast.Games.S01.720p.WEB-DL.Hindi.2.0-English.5.1.ESub.x264.zip"
+        },
+        {
+          "quality": "480p SD Pack",
+          "size": "1.9 GB",
+          "codec": "WEB-DL Clean",
+          "server": "Season Pack Cloud",
+          "direct_url": "https://hubcloud.mov/drive/zblmnmhuo2hz1al",
+          "multi_url": "https://hubcloud.mov/drive/zblmnmhuo2hz1al",
+          "url": "https://hubcloud.mov/drive/zblmnmhuo2hz1al",
+          "color": "#fbbf24",
+          "filename": "Beast.Games.S01.480p.WEB-DL.Hindi-English.ESub.x264.zip"
+        }
+      ],
+      "seasons": [
+        {
+          "seasonNumber": 1,
+          "title": "Season 1",
+          "combined": false,
+          "streams": [
+            {
+              "name": "Server 1 (VIP Ultra HD)",
+              "url": "https://cinesrc.st/embed/tv/249522?s=1&e=1"
+            },
+            {
+              "name": "Server 2 (High Speed HD)",
+              "url": "https://vidlink.pro/tv/249522/1/1?primaryColor=0284c7&autoplay=false"
+            },
+            {
+              "name": "Server 3 (VidSrc HD Mirror)",
+              "url": "https://vidsrc.sh/embed/tv?tmdb=249522&season=1&episode=1"
+            },
+            {
+              "name": "Server 4 (Backup Server)",
+              "url": "https://autoembed.me/tv/imdb/tt31812476-1-1"
+            },
+            {
+              "name": "Server 5 (Global Mirror)",
+              "url": "https://www.2embed.cc/embedtv/tt31812476&s=1&e=1"
+            }
+          ],
+          "downloads": [
+            {
+              "quality": "1080p Full HD Pack",
+              "size": "11 GB",
+              "codec": "10-Bit HEVC x265",
+              "server": "Season Pack Cloud",
+              "direct_url": "https://hubcloud.mov/drive/1rbmmarcaj1mbrl",
+              "multi_url": "https://hubcloud.mov/drive/1rbmmarcaj1mbrl",
+              "url": "https://hubcloud.mov/drive/1rbmmarcaj1mbrl",
+              "color": "#34d399",
+              "filename": "Beast.Games.S01.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264.zip"
+            },
+            {
+              "quality": "720p HD Pack",
+              "size": "4.9 GB",
+              "codec": "WEB-DL Clean",
+              "server": "Season Pack Cloud",
+              "direct_url": "https://hubcloud.mov/drive/llfaipioixoonyd",
+              "multi_url": "https://hubcloud.mov/drive/llfaipioixoonyd",
+              "url": "https://hubcloud.mov/drive/llfaipioixoonyd",
+              "color": "#38bdf8",
+              "filename": "Beast.Games.S01.720p.WEB-DL.Hindi.2.0-English.5.1.ESub.x264.zip"
+            },
+            {
+              "quality": "480p SD Pack",
+              "size": "1.9 GB",
+              "codec": "WEB-DL Clean",
+              "server": "Season Pack Cloud",
+              "direct_url": "https://hubcloud.mov/drive/zblmnmhuo2hz1al",
+              "multi_url": "https://hubcloud.mov/drive/zblmnmhuo2hz1al",
+              "url": "https://hubcloud.mov/drive/zblmnmhuo2hz1al",
+              "color": "#fbbf24",
+              "filename": "Beast.Games.S01.480p.WEB-DL.Hindi-English.ESub.x264.zip"
+            }
+          ],
+          "episodes": [
+            {
+              "episodeNumber": 5,
+              "title": "Episode 5",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/249522?s=1&e=5"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/249522/1/5?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=249522&season=1&episode=5"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt31812476-1-5"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt31812476&s=1&e=5"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "1080p Full HD",
+                  "size": "1.2 GB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/wfozfdewddfssf9",
+                  "multi_url": "https://hubcloud.mov/drive/wfozfdewddfssf9",
+                  "url": "https://hubcloud.mov/drive/wfozfdewddfssf9",
+                  "color": "#34d399",
+                  "filename": "Beast.Games.S01.E05.WebRip.1080p.Hindi.English.DD.2.0.x264.ESub.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 9,
+              "title": "Episode 9",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/249522?s=1&e=9"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/249522/1/9?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=249522&season=1&episode=9"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt31812476-1-9"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt31812476&s=1&e=9"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "1080p Full HD",
+                  "size": "1.3 GB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/haveuhufvb9f4bf",
+                  "multi_url": "https://hubcloud.mov/drive/haveuhufvb9f4bf",
+                  "url": "https://hubcloud.mov/drive/haveuhufvb9f4bf",
+                  "color": "#34d399",
+                  "filename": "Beast.Games.S01.E09.[MovieLinkBD.Com].WebRip.1080p.Hindi.English.DD.2.0.x264.ESub.mkv"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "seasonNumber": 2,
+          "title": "Season 2",
+          "combined": true,
+          "streams": [
+            {
+              "name": "Server 1 (VIP Ultra HD)",
+              "url": "https://cinesrc.st/embed/tv/249522?s=2&e=1"
+            },
+            {
+              "name": "Server 2 (High Speed HD)",
+              "url": "https://vidlink.pro/tv/249522/2/1?primaryColor=0284c7&autoplay=false"
+            },
+            {
+              "name": "Server 3 (VidSrc HD Mirror)",
+              "url": "https://vidsrc.sh/embed/tv?tmdb=249522&season=2&episode=1"
+            },
+            {
+              "name": "Server 4 (Backup Server)",
+              "url": "https://autoembed.me/tv/imdb/tt31812476-2-1"
+            },
+            {
+              "name": "Server 5 (Global Mirror)",
+              "url": "https://www.2embed.cc/embedtv/tt31812476&s=2&e=1"
+            }
+          ],
+          "downloads": [
+            {
+              "quality": "1080p Full HD Pack",
+              "size": "7.6 GB",
+              "codec": "10-Bit HEVC x265",
+              "server": "Season Pack Cloud",
+              "direct_url": "https://hubcloud.mov/drive/nnq5h5mxc1gnghy",
+              "multi_url": "https://hubcloud.mov/drive/nnq5h5mxc1gnghy",
+              "url": "https://hubcloud.mov/drive/nnq5h5mxc1gnghy",
+              "color": "#34d399",
+              "filename": "Beast.Games.S02.1080p.AMZN.WEB-DL.Multi.Audio.DDP.2.0.AV1-CC-RiPS.zip"
+            },
+            {
+              "quality": "720p HD Pack",
+              "size": "13 GB",
+              "codec": "WEB-DL Clean",
+              "server": "Season Pack Cloud",
+              "direct_url": "https://hubcloud.mov/drive/bbtkkm049u0kv0e",
+              "multi_url": "https://hubcloud.mov/drive/bbtkkm049u0kv0e",
+              "url": "https://hubcloud.mov/drive/bbtkkm049u0kv0e",
+              "color": "#38bdf8",
+              "filename": "Beast.Games.S02.720p.AMZN.WEB-DL.Multi.Audio.DDP.2.0.H264-CMZy-GÖN.zip"
+            },
+            {
+              "quality": "480p SD Pack",
+              "size": "2.2 GB",
+              "codec": "WEB-DL Clean",
+              "server": "Season Pack Cloud",
+              "direct_url": "https://hubcloud.mov/drive/hbllv2b22rm2em9",
+              "multi_url": "https://hubcloud.mov/drive/hbllv2b22rm2em9",
+              "url": "https://hubcloud.mov/drive/hbllv2b22rm2em9",
+              "color": "#fbbf24",
+              "filename": "Beast.Games.S02.480p.WEB-DL.Hindi-English.ESub.x264.zip"
+            }
+          ],
+          "episodes": []
+        },
+        {
+          "seasonNumber": 3,
+          "title": "Season 3",
+          "combined": false,
+          "streams": [
+            {
+              "name": "Server 1 (VIP Ultra HD)",
+              "url": "https://cinesrc.st/embed/tv/249522?s=3&e=1"
+            },
+            {
+              "name": "Server 2 (High Speed HD)",
+              "url": "https://vidlink.pro/tv/249522/3/1?primaryColor=0284c7&autoplay=false"
+            },
+            {
+              "name": "Server 3 (VidSrc HD Mirror)",
+              "url": "https://vidsrc.sh/embed/tv?tmdb=249522&season=3&episode=1"
+            },
+            {
+              "name": "Server 4 (Backup Server)",
+              "url": "https://autoembed.me/tv/imdb/tt31812476-3-1"
+            },
+            {
+              "name": "Server 5 (Global Mirror)",
+              "url": "https://www.2embed.cc/embedtv/tt31812476&s=3&e=1"
+            }
+          ],
+          "downloads": [],
+          "episodes": []
+        }
+      ],
+      "trailerLink": "https://www.youtube.com/results?search_query=Beast+Games+2024+trailer",
+      "description": "Beast Games (2024) starring MrBeast, Nolan Hansen.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 17374,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt31812476",
+      "tmdb_id": "249522",
+      "createdAt": "2026-12-16T20:39:18.501984+00:00",
+      "updatedAt": "2026-12-16T20:39:18.501984+00:00"
+    },
+    {
+      "id": "1797453557605",
+      "type": "series",
+      "title": "Messi's World Cup: The Rise of a Legend",
+      "genre": "Tv Mini-Series",
+      "year": 2024,
+      "duration": "",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "series",
+      "poster": "https://m.media-amazon.com/images/M/MV5BY2U4NWNkOTktNjI1NS00Zjg0LThlM2UtZjBlYjhmMzQzYjUxXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BY2U4NWNkOTktNjI1NS00Zjg0LThlM2UtZjBlYjhmMzQzYjUxXkEyXkFqcGc@._V1_.jpg",
+      "combined": false,
+      "streamLink": "https://cinesrc.st/embed/tv/237890?s=1&e=1",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://cinesrc.st/embed/tv/237890?s=1&e=1"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://vidlink.pro/tv/237890/1/1?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 3 (VidSrc HD Mirror)",
+          "url": "https://vidsrc.sh/embed/tv?tmdb=237890&season=1&episode=1"
+        },
+        {
+          "name": "Server 4 (Backup Server)",
+          "url": "https://autoembed.me/tv/imdb/tt27972462-1-1"
+        },
+        {
+          "name": "Server 5 (Global Mirror)",
+          "url": "https://www.2embed.cc/embedtv/tt27972462&s=1&e=1"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "6.4GB",
+          "server": "Fast Cloud",
+          "url": "https://hubdrive.blog/file/6487912632",
+          "color": "#10b981"
+        },
+        {
+          "quality": "4K Ultra HD",
+          "size": "23.9GB",
+          "server": "Fast Cloud",
+          "url": "https://hubdrive.blog/file/17522459564",
+          "color": "#8b5cf6"
+        }
+      ],
+      "seasons": [
+        {
+          "seasonNumber": 4,
+          "title": "Season 4",
+          "combined": true,
+          "streams": [
+            {
+              "name": "Server 1 (VIP Ultra HD)",
+              "url": "https://cinesrc.st/embed/tv/237890?s=4&e=1"
+            },
+            {
+              "name": "Server 2 (High Speed HD)",
+              "url": "https://vidlink.pro/tv/237890/4/1?primaryColor=0284c7&autoplay=false"
+            },
+            {
+              "name": "Server 3 (VidSrc HD Mirror)",
+              "url": "https://vidsrc.sh/embed/tv?tmdb=237890&season=4&episode=1"
+            },
+            {
+              "name": "Server 4 (Backup Server)",
+              "url": "https://autoembed.me/tv/imdb/tt27972462-4-1"
+            },
+            {
+              "name": "Server 5 (Global Mirror)",
+              "url": "https://www.2embed.cc/embedtv/tt27972462&s=4&e=1"
+            }
+          ],
+          "downloads": [
+            {
+              "quality": "1080p Full HD",
+              "size": "6.4GB",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/file/6487912632",
+              "color": "#10b981"
+            },
+            {
+              "quality": "4K Ultra HD",
+              "size": "23.9GB",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/file/17522459564",
+              "color": "#8b5cf6"
+            }
+          ],
+          "episodes": []
+        }
+      ],
+      "trailerLink": "https://www.youtube.com/results?search_query=Messi's+World+Cup:+The+Rise+of+a+Legend+2024+trailer",
+      "description": "Messi's World Cup: The Rise of a Legend (2024) starring Mariana van Zeller, Lionel Messi.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 23245,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt27972462",
+      "tmdb_id": "237890",
+      "createdAt": "2026-12-16T20:39:10.511893+00:00",
+      "updatedAt": "2026-12-16T20:39:10.511893+00:00",
+      "lastHarvestAttemptAt": "2026-12-16T20:40:03.947498+00:00"
+    },
+    {
+      "id": "1797453549359",
+      "type": "movie",
+      "title": "ENE Repeat",
+      "genre": "Feature",
+      "year": 2026,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "TRENDING",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNGNiNGM0OTYtYmRjZC00MDhmLTg3Y2QtZmIxOGUxNjIzY2I5XkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BNGNiNGM0OTYtYmRjZC00MDhmLTg3Y2QtZmIxOGUxNjIzY2I5XkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt37501891?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt37501891?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/1505644"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.me/movie/imdb/tt37501891"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt37501891"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "9.1GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcloud.mov/drive/qb1wl6886wgw69a",
+          "multi_url": "https://hubdrive.blog/file/3683734992",
+          "url": "https://hubcloud.mov/drive/qb1wl6886wgw69a",
+          "filename": "ENE.Repeat.2026.1080p.mkv",
+          "color": "#10b981"
+        },
+        {
+          "quality": "4K Ultra HD",
+          "size": "21.3GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcloud.mov/drive/hyzpzx1zsz8gxh0",
+          "multi_url": "https://hubdrive.blog/file/11944092576",
+          "url": "https://hubcloud.mov/drive/hyzpzx1zsz8gxh0",
+          "filename": "ENE.Repeat.2026.2160p.mkv",
+          "color": "#8b5cf6"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=ENE+Repeat+2026+trailer",
+      "description": "ENE Repeat (2026) starring Vishwak Sen, Anil Ravipudi.",
+      "featured": false,
+      "trending": true,
+      "heroSlide": true,
+      "status": "published",
+      "active": true,
+      "views": 87415,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt37501891",
+      "tmdb_id": "1505644",
+      "createdAt": "2026-12-16T20:39:07.072682+00:00",
+      "updatedAt": "2026-12-16T20:39:07.072682+00:00"
+    },
+    {
+      "id": "1797411795380",
+      "type": "movie",
+      "title": "Bandaa Singh Chaudhary",
+      "genre": "Feature",
+      "year": 2024,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZDdjYTE1ZTItNGQyYy00YzM1LWE0MjMtYWU1ZWZjMGM0ZjNmXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BZDdjYTE1ZTItNGQyYy00YzM1LWE0MjMtYWU1ZWZjMGM0ZjNmXkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt33529930?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt33529930?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/1221191"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.me/movie/imdb/tt33529930"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt33529930"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "400MB",
+          "server": "R2 Direct CDN",
+          "direct_url": "https://pub-649fcc2c96984f898e5691d52e57ee23.r2.dev/f898333ac27f8afe2f2e8649958d71de",
+          "multi_url": "https://hubcdn.club/file/FSdWWIw1sXZf11IYuMF0BAMgo",
+          "url": "https://pub-649fcc2c96984f898e5691d52e57ee23.r2.dev/f898333ac27f8afe2f2e8649958d71de",
+          "filename": "Bandaa.Singh.Chaudhary.2024.2160p.mkv",
+          "color": "#8b5cf6"
+        },
+        {
+          "quality": "720p HD",
+          "size": "660MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcloud.mov/drive/jq8acwmjxjjjj5i",
+          "multi_url": "https://hubdrive.blog/file/1835381745",
+          "url": "https://hubcloud.mov/drive/jq8acwmjxjjjj5i",
+          "filename": "Bandaa.Singh.Chaudhary.2024.720p.mkv",
+          "color": "#06b6d4"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "1.5GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcloud.mov/drive/7girfuhorwrhzrf",
+          "multi_url": "https://hubdrive.blog/file/2215797084",
+          "url": "https://hubcloud.mov/drive/7girfuhorwrhzrf",
+          "filename": "Bandaa.Singh.Chaudhary.2024.1080p.mkv",
+          "color": "#10b981"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=Bandaa+Singh+Chaudhary+2024+trailer",
+      "description": "Bandaa Singh Chaudhary (2024) starring Arshad Warsi, Alisha Chopra.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 24641,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt33529930",
+      "tmdb_id": "1221191",
+      "createdAt": "2026-12-16T09:03:12.369869+00:00",
+      "updatedAt": "2026-12-16T09:03:12.369869+00:00"
+    },
+    {
+      "id": "1797118447088",
+      "type": "series",
+      "title": "Signal",
+      "genre": "Tv Series",
+      "year": 2016,
+      "duration": "",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "series",
+      "poster": "https://m.media-amazon.com/images/M/MV5BN2I4NDdmMzMtOTNmNC00NDNjLWJmNzUtNzU0MDZjM2FhMzEzXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BN2I4NDdmMzMtOTNmNC00NDNjLWJmNzUtNzU0MDZjM2FhMzEzXkEyXkFqcGc@._V1_.jpg",
+      "combined": false,
+      "streamLink": "https://cinesrc.st/embed/tv/64840?s=1&e=1",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://cinesrc.st/embed/tv/64840?s=1&e=1"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://vidlink.pro/tv/64840/1/1?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 3 (VidSrc HD Mirror)",
+          "url": "https://vidsrc.sh/embed/tv?tmdb=64840&season=1&episode=1"
+        },
+        {
+          "name": "Server 4 (Backup Server)",
+          "url": "https://autoembed.me/tv/imdb/tt5332206-1-1"
+        },
+        {
+          "name": "Server 5 (Global Mirror)",
+          "url": "https://www.2embed.cc/embedtv/tt5332206&s=1&e=1"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "1080p Full HD Pack",
+          "size": "47 GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "Season Pack Cloud",
+          "direct_url": "https://hubcloud.mov/drive/ty4hujs1uyljay4",
+          "multi_url": "https://hubcloud.mov/drive/ty4hujs1uyljay4",
+          "url": "https://hubcloud.mov/drive/ty4hujs1uyljay4",
+          "color": "#34d399",
+          "filename": "Signal.S01.1080p.NF.WEB-DL.AAC2.0.x264-ZinkMovies.zip"
+        },
+        {
+          "quality": "480p SD",
+          "size": "",
+          "server": "Fast Cloud",
+          "url": "https://hubdrive.blog/packs/pzrsrjke",
+          "color": "#ffd70f"
+        },
+        {
+          "quality": "720p HD",
+          "size": "",
+          "server": "Fast Cloud",
+          "url": "https://hubdrive.blog/packs/dbehdqks",
+          "color": "#06b6d4"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "",
+          "server": "Fast Cloud",
+          "url": "https://hubdrive.blog/packs/ghabaqgu",
+          "color": "#10b981"
+        }
+      ],
+      "seasons": [
+        {
+          "seasonNumber": 1,
+          "title": "Season 1",
+          "combined": true,
+          "streams": [
+            {
+              "name": "Server 1 (VIP Ultra HD)",
+              "url": "https://cinesrc.st/embed/tv/64840?s=1&e=1"
+            },
+            {
+              "name": "Server 2 (High Speed HD)",
+              "url": "https://vidlink.pro/tv/64840/1/1?primaryColor=0284c7&autoplay=false"
+            },
+            {
+              "name": "Server 3 (VidSrc HD Mirror)",
+              "url": "https://vidsrc.sh/embed/tv?tmdb=64840&season=1&episode=1"
+            },
+            {
+              "name": "Server 4 (Backup Server)",
+              "url": "https://autoembed.me/tv/imdb/tt5332206-1-1"
+            },
+            {
+              "name": "Server 5 (Global Mirror)",
+              "url": "https://www.2embed.cc/embedtv/tt5332206&s=1&e=1"
+            }
+          ],
+          "downloads": [
+            {
+              "quality": "1080p Full HD Pack",
+              "size": "47 GB",
+              "codec": "10-Bit HEVC x265",
+              "server": "Season Pack Cloud",
+              "direct_url": "https://hubcloud.mov/drive/ty4hujs1uyljay4",
+              "multi_url": "https://hubcloud.mov/drive/ty4hujs1uyljay4",
+              "url": "https://hubcloud.mov/drive/ty4hujs1uyljay4",
+              "color": "#34d399",
+              "filename": "Signal.S01.1080p.NF.WEB-DL.AAC2.0.x264-ZinkMovies.zip"
+            },
+            {
+              "quality": "720p HD",
+              "size": "",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/packs/dbehdqks",
+              "color": "#06b6d4"
+            },
+            {
+              "quality": "1080p Full HD",
+              "size": "",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/packs/ghabaqgu",
+              "color": "#10b981"
+            },
+            {
+              "quality": "480p SD",
+              "size": "",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/packs/pzrsrjke",
+              "color": "#ffd70f"
+            }
+          ],
+          "episodes": []
+        },
+        {
+          "seasonNumber": 2,
+          "title": "Season 2",
+          "combined": false,
+          "streams": [
+            {
+              "name": "Server 1 (VIP Ultra HD)",
+              "url": "https://cinesrc.st/embed/tv/64840?s=2&e=1"
+            },
+            {
+              "name": "Server 2 (High Speed HD)",
+              "url": "https://vidlink.pro/tv/64840/2/1?primaryColor=0284c7&autoplay=false"
+            },
+            {
+              "name": "Server 3 (VidSrc HD Mirror)",
+              "url": "https://vidsrc.sh/embed/tv?tmdb=64840&season=2&episode=1"
+            },
+            {
+              "name": "Server 4 (Backup Server)",
+              "url": "https://autoembed.me/tv/imdb/tt5332206-2-1"
+            },
+            {
+              "name": "Server 5 (Global Mirror)",
+              "url": "https://www.2embed.cc/embedtv/tt5332206&s=2&e=1"
+            }
+          ],
+          "downloads": [],
+          "episodes": []
+        }
+      ],
+      "trailerLink": "https://www.youtube.com/results?search_query=Signal+2016+trailer",
+      "description": "Signal (2016) starring Lee Je-hoon, Kim Hye-su.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 17259,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt5332206",
+      "tmdb_id": "64840",
+      "createdAt": "2026-12-12T23:34:04.590299+00:00",
+      "updatedAt": "2026-12-15T17:49:24.560427+00:00",
+      "lastHarvestAttemptAt": "2026-12-16T09:03:53.280988+00:00"
     },
     {
       "id": "1797279373975",
@@ -1013,7 +1608,7 @@
       "description": "Klara and the Sun (2026) starring Jenna Ortega, Amy Adams.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 68919,
@@ -1733,7 +2328,7 @@
       "description": "Bad Day (2026) starring Cameron Diaz, Ed O'Neill.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 6655,
@@ -9096,7 +9691,7 @@
       "tmdb_id": "295261",
       "createdAt": "2026-11-30T05:28:16.116271+00:00",
       "updatedAt": "2026-12-07T21:01:30.899430+00:00",
-      "lastHarvestAttemptAt": "2026-12-13T11:00:34.219621+00:00"
+      "lastHarvestAttemptAt": "2026-12-16T20:39:52.010134+00:00"
     },
     {
       "id": "1796016491853",
@@ -18919,7 +19514,7 @@
       "description": "WWE Crown Jewel (2026) starring Joe Anoa'i, Gionna Daddio.",
       "featured": false,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 22087,
@@ -19172,7 +19767,7 @@
       "description": "The Dark Heaven (2026) starring Riythvika Panneerselvam, Nizhalgal Ravi.",
       "featured": false,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 22705,
@@ -19906,7 +20501,7 @@
       "description": "Nooru Kodi Vaanavil (2026) starring Harish Kalyan, Siddhi Idnani.",
       "featured": false,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 24795,
@@ -22895,7 +23490,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BMTcyZGI2NWQtOTU3NS00NTEyLTliNDItNTQyNmFkMGZmZGQzXkEyXkFqcGc@._V1_.jpg",
@@ -22934,7 +23529,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Primetime+2026+trailer",
       "description": "Primetime (2026) starring Robert Pattinson, Merritt Wever.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -24542,7 +25137,7 @@
       "tmdb_id": "314939",
       "createdAt": "2026-10-31T22:57:13.247246+00:00",
       "updatedAt": "2026-12-07T21:01:30.906704+00:00",
-      "lastHarvestAttemptAt": "2026-12-13T11:00:36.104770+00:00"
+      "lastHarvestAttemptAt": "2026-12-16T20:40:00.887980+00:00"
     },
     {
       "id": "1793554058829",
@@ -26043,7 +26638,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BZGQ2ZDJlMjgtYmMwNi00MjAxLWIzOWYtMzE0YTFjZWYyNmEzXkEyXkFqcGc@._V1_.jpg",
@@ -26082,7 +26677,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=The+Strangers:+Chapter+3+2026+trailer",
       "description": "The Strangers: Chapter 3 (2026) starring Hannah Galway, Ema Horvath.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -31998,7 +32593,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BNjIyYjlmOTAtYTMzZC00OTM1LWE5YWUtZWMzZTQ1OWEyYWIzXkEyXkFqcGc@._V1_.jpg",
@@ -32033,7 +32628,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Masterplan+2026+trailer",
       "description": "Masterplan (2026) starring Stanley Tucci, Victor Belmondo.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -73995,7 +74590,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BYjdjYjVkY2ItOGM4Yy00OGQ3LTg3ZDAtNmYzMWZkYzg3NGZhXkEyXkFqcGc@._V1_.jpg",
@@ -74030,8 +74625,8 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Mandaadi+2026+trailer",
       "description": "Mandaadi (2026) starring Soori, Mahima Nambiar.",
       "featured": false,
-      "trending": true,
-      "heroSlide": true,
+      "trending": false,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 21944,
@@ -77520,7 +78115,7 @@
       "tmdb_id": "235356",
       "createdAt": "2026-10-07T19:38:51.276019+00:00",
       "updatedAt": "2026-11-28T23:54:52.391373+00:00",
-      "lastHarvestAttemptAt": "2026-12-12T23:34:41.360395+00:00"
+      "lastHarvestAttemptAt": "2026-12-16T20:40:07.635404+00:00"
     },
     {
       "id": "1791401932320",
@@ -78608,7 +79203,7 @@
       "tmdb_id": "88177",
       "createdAt": "2026-10-07T19:38:47.687927+00:00",
       "updatedAt": "2026-11-28T23:54:54.309052+00:00",
-      "lastHarvestAttemptAt": "2026-12-12T23:34:42.000707+00:00"
+      "lastHarvestAttemptAt": "2026-12-16T20:40:08.401315+00:00"
     },
     {
       "id": "1791401930765",
@@ -81078,7 +81673,7 @@
       "tmdb_id": "124411",
       "createdAt": "2026-10-07T19:38:39.808065+00:00",
       "updatedAt": "2026-12-07T21:01:30.946176+00:00",
-      "lastHarvestAttemptAt": "2026-12-12T23:34:43.055975+00:00"
+      "lastHarvestAttemptAt": "2026-12-16T20:40:10.319271+00:00"
     },
     {
       "id": "1791401919836",
@@ -81278,7 +81873,7 @@
       "tmdb_id": "203832",
       "createdAt": "2026-10-07T19:38:38.528915+00:00",
       "updatedAt": "2026-12-07T21:01:30.946289+00:00",
-      "lastHarvestAttemptAt": "2026-12-12T23:34:44.447268+00:00"
+      "lastHarvestAttemptAt": "2026-12-16T20:40:15.238482+00:00"
     },
     {
       "id": "1791401926661",
@@ -82436,7 +83031,7 @@
       "tmdb_id": "100612",
       "createdAt": "2026-10-07T19:38:34.580824+00:00",
       "updatedAt": "2026-12-07T21:01:30.947003+00:00",
-      "lastHarvestAttemptAt": "2026-12-12T23:34:45.482117+00:00"
+      "lastHarvestAttemptAt": "2026-12-16T20:40:18.410621+00:00"
     },
     {
       "id": "1791401919425",
@@ -82602,7 +83197,7 @@
       "tmdb_id": "138211",
       "createdAt": "2026-10-07T19:38:32.844891+00:00",
       "updatedAt": "2026-12-07T21:01:30.947104+00:00",
-      "lastHarvestAttemptAt": "2026-12-12T23:34:46.508005+00:00"
+      "lastHarvestAttemptAt": "2026-12-16T20:40:20.346226+00:00"
     },
     {
       "id": "1791401916141",
@@ -82739,7 +83334,7 @@
       "tmdb_id": "90966",
       "createdAt": "2026-10-07T19:38:31.616284+00:00",
       "updatedAt": "2026-11-28T23:55:26.378754+00:00",
-      "lastHarvestAttemptAt": "2026-12-12T23:34:47.556251+00:00"
+      "lastHarvestAttemptAt": "2026-12-16T20:40:26.253228+00:00"
     },
     {
       "id": "1791401744082",
@@ -89970,7 +90565,7 @@
       "tmdb_id": "79352",
       "createdAt": "2026-10-07T18:07:53.789764+00:00",
       "updatedAt": "2026-12-07T21:01:30.950749+00:00",
-      "lastHarvestAttemptAt": "2026-12-12T23:34:48.409068+00:00"
+      "lastHarvestAttemptAt": "2026-12-16T20:40:29.078851+00:00"
     },
     {
       "id": "1791396473427",
@@ -94763,7 +95358,7 @@
       "createdAt": "2026-10-06T22:22:36.311212+00:00",
       "updatedAt": "2026-10-06T22:22:36.311212+00:00",
       "category": "series",
-      "lastHarvestAttemptAt": "2026-12-12T23:34:49.454613+00:00"
+      "lastHarvestAttemptAt": "2026-12-16T20:40:30.726497+00:00"
     },
     {
       "id": "1791325358277",
@@ -94945,7 +95540,7 @@
       "createdAt": "2026-10-06T22:03:19.588457+00:00",
       "updatedAt": "2026-11-10T21:22:47.597557+00:00",
       "category": "series",
-      "lastHarvestAttemptAt": "2026-12-12T23:34:50.513039+00:00"
+      "lastHarvestAttemptAt": "2026-12-16T20:40:34.632828+00:00"
     },
     {
       "id": "1791324201826",
@@ -97129,7 +97724,7 @@
       "category": "series",
       "imdb_id": "tt40617568",
       "tmdb_id": "335332",
-      "lastHarvestAttemptAt": "2026-12-12T23:34:51.332986+00:00"
+      "lastHarvestAttemptAt": "2026-12-16T20:40:35.574655+00:00"
     },
     {
       "id": "1789668060577",
@@ -97295,7 +97890,7 @@
       "category": "series",
       "tmdb_id": "283657",
       "imdb_id": "tt0097441",
-      "lastHarvestAttemptAt": "2026-12-12T23:34:52.161443+00:00"
+      "lastHarvestAttemptAt": "2026-12-16T20:40:37.466004+00:00"
     },
     {
       "id": "1789665325987",
@@ -97708,7 +98303,7 @@
       "category": "series",
       "tmdb_id": "259837",
       "imdb_id": "tt34440854",
-      "lastHarvestAttemptAt": "2026-12-12T23:34:52.999877+00:00"
+      "lastHarvestAttemptAt": "2026-12-16T20:40:39.471173+00:00"
     },
     {
       "id": "1789112122817",
@@ -97815,7 +98410,7 @@
       "category": "series",
       "tmdb_id": "156714",
       "imdb_id": "tt17524566",
-      "lastHarvestAttemptAt": "2026-12-12T23:34:53.630404+00:00"
+      "lastHarvestAttemptAt": "2026-12-16T20:40:42.503594+00:00"
     },
     {
       "id": "1788979669867",
@@ -97914,7 +98509,7 @@
       "description": "Follows a Rayalaseema youth named Kanakaraju whose life upends when a vessel from Korea brings a spirit that possesses him, transforming him into Korean Kanakaraju.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 0,
@@ -98643,8 +99238,8 @@
   "settings": {
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
-    "totalMovies": 581,
-    "lastUpdated": "2026-12-16T17:28:17.988096+00:00",
+    "totalMovies": 583,
+    "lastUpdated": "2026-12-16T20:39:51.572422+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -98676,8 +99271,8 @@
       "telegramLink": "https://t.me/+RiHbn8NTbuZhMDE1",
       "buttonText": "📩 Request on Telegram"
     },
-    "totalSeries": 162,
-    "totalTitles": 743,
+    "totalSeries": 164,
+    "totalTitles": 747,
     "stats": {
       "baseTotal": 5000,
       "base4K": 1800,
