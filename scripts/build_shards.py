@@ -394,10 +394,8 @@ def build_catalog_shards(
 
     print(f"✅ Generated data/index.json: {new_index_size:,} bytes (was {orig_size:,} bytes, {(1 - new_index_size/orig_size)*100:.1f}% reduction)")
     print(f"✅ Generated {written_count} item shards in {items_dir} (pruned {pruned_orphans} orphan shard(s))")
-    return new_index_size, written_count
-
-    print(f"✅ Generated data/index.json: {new_index_size:,} bytes (was {orig_size:,} bytes, {(1 - new_index_size/orig_size)*100:.1f}% reduction)")
-    print(f"✅ Generated {written_count} item shards in {items_dir} (pruned {pruned_orphans} orphan shard(s))")
+    site_dir = os.path.abspath(os.path.join(base_data_dir, '..'))
+    write_sitemap(content_data, site_dir)
     return new_index_size, written_count
 
 
@@ -409,11 +407,11 @@ def _escape_xml(s: str) -> str:
 
 
 def _format_lastmod(ts_val) -> str:
-    """Format timestamp as YYYY-MM-DD for sitemap lastmod."""
+    """Format timestamp (epoch float/int or ISO string) as YYYY-MM-DD for sitemap lastmod."""
     if not ts_val:
         return datetime.now(timezone.utc).strftime('%Y-%m-%d')
     try:
-        ts = _parse_iso_ts(ts_val)
+        ts = float(ts_val) if isinstance(ts_val, (int, float)) else _parse_iso_ts(ts_val)
         if ts > 0:
             dt = datetime.fromtimestamp(ts, tz=timezone.utc)
             return dt.strftime('%Y-%m-%d')
@@ -531,5 +529,4 @@ if __name__ == '__main__':
         data = json.load(f)
 
     build_catalog_shards(data, data_dir, refresh_highlights=True, sync_content_json=True)
-    write_sitemap(data, site_dir)
 

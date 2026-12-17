@@ -87,7 +87,7 @@ jobs:
             exit 0
           fi
 
-          git add data/content.json data/index.json data/items/ data/mirrors.json data/health_report.json
+          git add data/content.json data/index.json data/items/ data/mirrors.json data/health_report.json sitemap.xml
           git commit -m "🎬 Auto-sync: Updated movies catalog & shards [skip ci]"
           git pull --rebase origin main
           git push origin main

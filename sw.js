@@ -1,9 +1,10 @@
 // Phantom Movies - PWA Service Worker
-const CACHE_NAME = 'phantom-cache-v3';
+const CACHE_NAME = 'phantom-cache-v4';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
   './css/style.css',
+  './js/icons.js',
   './js/app.js',
   './manifest.json'
 ];
