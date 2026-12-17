@@ -1162,7 +1162,10 @@ function toggleWatchlist() {
                 type: 'movie'
             });
             if (btn) btn.classList.add('active');
-            if (icon) icon.textContent = '✓';
+            if (icon) {
+                if (window.PhantomIcons && window.PhantomIcons.set) window.PhantomIcons.set(icon, 'check', 16);
+                else icon.textContent = '✓';
+            }
             if (text) text.textContent = 'In Watchlist';
             showToast('Saved to Watchlist');
         }
@@ -1179,7 +1182,10 @@ function updateWatchlistButtonState() {
         const icon = document.getElementById('watchlistIcon');
         const text = document.getElementById('watchlistText');
         if (btn) btn.classList.toggle('active', exists);
-        if (icon) icon.textContent = exists ? '✓' : '+';
+        if (icon) {
+            if (window.PhantomIcons && window.PhantomIcons.set) window.PhantomIcons.set(icon, exists ? 'check' : 'plus', 16);
+            else icon.textContent = exists ? '✓' : '+';
+        }
         if (text) text.textContent = exists ? 'In Watchlist' : 'Watchlist';
     } catch (_) { }
 }

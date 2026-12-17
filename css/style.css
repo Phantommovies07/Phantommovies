@@ -2010,6 +2010,53 @@ body.light-theme .request-card {
     justify-content: space-between;
 }
 
+/* ===== ICON SYSTEM STYLES ===== */
+[data-icon],
+.pm-ico {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+[data-icon] > svg,
+.pm-ico > svg,
+.search-modal-icon > svg,
+.search-modal-back > svg,
+.search-modal-clear > svg,
+.trailer-close-btn > svg,
+.bnav-icon > svg,
+.nav-home-btn > svg,
+.slider-btn > svg {
+  width: 1em;
+  height: 1em;
+  flex-shrink: 0;
+  stroke: currentColor;
+  display: block;
+}
+
+.search-toggle > svg,
+.theme-toggle > svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  stroke: currentColor;
+  display: block;
+}
+
+.nav-home-btn > svg {
+  width: 14px;
+  height: 14px;
+}
+
+.slider-btn > svg {
+  width: 16px;
+  height: 16px;
+}
+
+
 .hero-slider-wrap {
     position: relative;
     z-index: 3;

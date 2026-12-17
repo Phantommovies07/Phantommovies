@@ -634,7 +634,13 @@ function updateHeroSpotlight(index) {
     // 5. Watchlist Button Status
     const isSaved = getWatchlist().some(x => String(x.id) === String(m.id));
     const wlIcon = document.getElementById('heroWatchlistIcon');
-    if (wlIcon) wlIcon.textContent = isSaved ? '♥' : '+';
+    if (wlIcon) {
+        if (window.PhantomIcons && window.PhantomIcons.set) {
+            window.PhantomIcons.set(wlIcon, isSaved ? 'heart-filled' : 'plus', 16);
+        } else {
+            wlIcon.textContent = isSaved ? '♥' : '+';
+        }
+    }
     const wlBtn = document.getElementById('heroWatchlistBtn');
     if (wlBtn) wlBtn.title = isSaved ? 'Remove from Watchlist' : 'Add to Watchlist';
 
@@ -941,7 +947,13 @@ function initThemeToggle() {
 function applyTheme(theme) {
     document.body.classList.toggle('light-theme', theme === 'light');
     const btn = document.getElementById('themeToggle');
-    if (btn) btn.textContent = theme === 'light' ? '☀' : '☾';
+    if (btn) {
+        if (window.PhantomIcons && window.PhantomIcons.set) {
+            window.PhantomIcons.set(btn, theme === 'light' ? 'sun' : 'moon', 18);
+        } else {
+            btn.textContent = theme === 'light' ? '☀' : '☾';
+        }
+    }
 }
 
 // ─── RENDER MOVIES (PROGRESSIVE CHUNKED RENDERING) ───
@@ -1685,6 +1697,12 @@ function initSearchModalListeners() {
             closeSearchModal();
         }
     });
+    // Auto-open search modal if navigated with ?search=1 (e.g. from 404 page)
+    try {
+        if (new URLSearchParams(window.location.search).get('search') === '1' && typeof openSearchModal === 'function') {
+            setTimeout(() => openSearchModal(), 80);
+        }
+    } catch (_) { }
 }
 
 document.addEventListener('DOMContentLoaded', initSearchModalListeners);

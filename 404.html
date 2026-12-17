@@ -7,8 +7,8 @@
   <meta name="description" content="The page you are looking for does not exist.">
   <meta name="robots" content="noindex, nofollow">
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=20261214_v7">
-  <script src="js/icons.js?v=20261214_v7"></script>
+  <link rel="stylesheet" href="css/style.css?v=20261214_v8">
+  <script src="js/icons.js?v=20261214_v8"></script>
 </head>
 <body>
   <nav id="mainNav">
@@ -48,7 +48,34 @@
     </div>
   </footer>
 
-  <script src="js/icons.js?v=20261214_v7"></script>
-  <script src="js/ads-loader.js?v=20261214_v7" defer></script>
+  <script src="js/ads-loader.js?v=20261214_v8" defer></script>
+  <script>
+    (function () {
+      function applyTheme404(theme) {
+        const isLight = theme === 'light';
+        document.body.classList.toggle('light-theme', isLight);
+        const btn = document.getElementById('themeToggle');
+        if (btn && window.PhantomIcons && window.PhantomIcons.set) {
+          window.PhantomIcons.set(btn, isLight ? 'sun' : 'moon', 18);
+        }
+      }
+
+      const savedTheme = localStorage.getItem('site_theme') || 'dark';
+      applyTheme404(savedTheme);
+
+      const themeToggle = document.getElementById('themeToggle');
+      if (themeToggle) {
+        themeToggle.addEventListener('click', function () {
+          const next = document.body.classList.contains('light-theme') ? 'dark' : 'light';
+          localStorage.setItem('site_theme', next);
+          applyTheme404(next);
+        });
+      }
+
+      window.openSearchModal = function () {
+        window.location.href = 'index.html?search=1';
+      };
+    })();
+  </script>
 </body>
 </html>
