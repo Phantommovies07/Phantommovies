@@ -691,7 +691,7 @@
       "description": "Dune: Part Three (2026) starring Timothée Chalamet, Zendaya.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 49473,
@@ -1199,7 +1199,7 @@
       "description": "ENE Repeat (2026) starring Vishwak Sen, Anil Ravipudi.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 87415,
@@ -1521,7 +1521,7 @@
       "description": "Mr & Mrs Grey (2026) starring Elena Roxana Maria Fernandes, Manj Gill.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 76469,
@@ -1601,7 +1601,7 @@
       "description": "Klara and the Sun (2026) starring Jenna Ortega, Amy Adams.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 68919,
@@ -2321,7 +2321,7 @@
       "description": "Bad Day (2026) starring Cameron Diaz, Ed O'Neill.",
       "featured": false,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 6655,
@@ -3030,7 +3030,7 @@
       "tmdb_id": "270596",
       "createdAt": "2026-12-10T19:06:23.679345+00:00",
       "updatedAt": "2026-12-13T07:40:37.356070+00:00",
-      "lastHarvestAttemptAt": "2026-12-14T03:00:53.164398+00:00"
+      "lastHarvestAttemptAt": "2026-12-17T04:05:23.619284+00:00"
     },
     {
       "id": "1796929591414",
@@ -3207,7 +3207,7 @@
       "tmdb_id": "87375",
       "createdAt": "2026-12-10T02:01:54.950075+00:00",
       "updatedAt": "2026-12-16T17:28:15.661413+00:00",
-      "lastHarvestAttemptAt": "2026-12-14T03:00:55.226522+00:00"
+      "lastHarvestAttemptAt": "2026-12-17T04:05:25.113316+00:00"
     },
     {
       "id": "1796806247127",
@@ -3352,7 +3352,7 @@
       "description": "How to Rob a Bank (2026) starring Nicholas Hoult, Zoë Kravitz.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 8667,
@@ -3513,7 +3513,7 @@
       "tmdb_id": "233717",
       "createdAt": "2026-12-07T05:31:02.148349+00:00",
       "updatedAt": "2026-12-07T21:01:30.896016+00:00",
-      "lastHarvestAttemptAt": "2026-12-14T03:00:55.884702+00:00"
+      "lastHarvestAttemptAt": "2026-12-17T04:05:25.638721+00:00"
     },
     {
       "id": "1796621463834",
@@ -4321,7 +4321,7 @@
       "tmdb_id": "233732",
       "createdAt": "2026-12-04T10:03:37.684576+00:00",
       "updatedAt": "2026-12-12T14:58:05.613709+00:00",
-      "lastHarvestAttemptAt": "2026-12-14T03:00:56.534341+00:00"
+      "lastHarvestAttemptAt": "2026-12-17T04:05:26.156678+00:00"
     },
     {
       "id": "1796489029250",
@@ -4461,7 +4461,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Orijinal+2026+trailer",
       "description": "Orijinal (2026) starring Sreenath Bhasi, Abhiram Radhakrishnan.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -4725,7 +4725,7 @@
       "tmdb_id": "47850",
       "createdAt": "2026-12-05T05:28:35.494342+00:00",
       "updatedAt": "2026-12-13T07:40:44.364738+00:00",
-      "lastHarvestAttemptAt": "2026-12-14T03:00:58.671980+00:00"
+      "lastHarvestAttemptAt": "2026-12-17T04:05:27.805553+00:00"
     },
     {
       "id": "1796378623572",
@@ -4840,7 +4840,7 @@
       "tmdb_id": "281722",
       "createdAt": "2026-12-04T10:03:37.854918+00:00",
       "updatedAt": "2026-12-17T00:26:40.668927+00:00",
-      "lastHarvestAttemptAt": "2026-12-14T03:00:59.328822+00:00"
+      "lastHarvestAttemptAt": "2026-12-17T04:05:28.304888+00:00"
     },
     {
       "id": "1796414975499",
@@ -6036,7 +6036,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "4K",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BMmQxYWI3YzAtODg0MS00YjlhLWE3NWEtMGVjNWViYmQwZDc2XkEyXkFqcGc@._V1_.jpg",
@@ -6096,7 +6096,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=My+Crazy+Feminist+Girlfriend+2026+trailer",
       "description": "My Crazy Feminist Girlfriend (2026) starring Mei Nagano, Taisei Kido.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -7127,7 +7127,7 @@
       "description": "Pride and Prejudice (2026) starring Emma Corrin, Olivia Colman.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 28515,
@@ -8371,7 +8371,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Sense+and+Sensibility+2026+trailer",
       "description": "Sense and Sensibility (2026) starring Daisy Edgar-Jones, Esmé Creed-Miles.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -8475,7 +8475,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BYWFkYzE3OWEtZjUyYy00YzI2LWE2OGQtMjE2MjIwZmRjYjMyXkEyXkFqcGc@._V1_.jpg",
@@ -8525,7 +8525,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=WWE+Survivor+Series+WarGames+2026+trailer",
       "description": "WWE Survivor Series WarGames (2026) starring Joe Anoa'i, Marcel Barthel.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -8627,7 +8627,7 @@
       "tmdb_id": "316702",
       "createdAt": "2026-12-02T13:25:35.871303+00:00",
       "updatedAt": "2026-12-17T00:26:40.152021+00:00",
-      "lastHarvestAttemptAt": "2026-12-14T03:00:59.974877+00:00"
+      "lastHarvestAttemptAt": "2026-12-17T04:05:28.819505+00:00"
     },
     {
       "id": "1796217941064",
@@ -8780,7 +8780,7 @@
       "tmdb_id": "294607",
       "createdAt": "2026-12-02T13:25:35.703733+00:00",
       "updatedAt": "2026-12-16T17:27:33.595860+00:00",
-      "lastHarvestAttemptAt": "2026-12-14T03:01:00.644316+00:00"
+      "lastHarvestAttemptAt": "2026-12-17T04:05:29.345218+00:00"
     },
     {
       "id": "1796217934979",
@@ -8940,7 +8940,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BZWMxMDVjMDctMmQ4My00YTZhLWJjODUtNzVhMDE4NmNhMGI3XkEyXkFqcGc@._V1_.jpg",
@@ -9010,8 +9010,8 @@
       "trailerLink": "https://www.youtube.com/results?search_query=In+a+Holidaze+2026+trailer",
       "description": "In a Holidaze (2026) starring Rob Lowe, Patton Oswalt.",
       "featured": false,
-      "trending": false,
-      "heroSlide": false,
+      "trending": true,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 16459,
@@ -9867,7 +9867,7 @@
       "tmdb_id": "80707",
       "createdAt": "2026-11-25T13:45:59.176654+00:00",
       "updatedAt": "2026-12-07T21:01:30.899516+00:00",
-      "lastHarvestAttemptAt": "2026-12-14T03:01:02.270837+00:00"
+      "lastHarvestAttemptAt": "2026-12-17T04:05:30.513331+00:00"
     },
     {
       "id": "1795576580099",
@@ -11741,7 +11741,7 @@
       "tmdb_id": "259909",
       "createdAt": "2026-10-31T22:57:11.444356+00:00",
       "updatedAt": "2026-12-07T21:01:30.900552+00:00",
-      "lastHarvestAttemptAt": "2026-12-14T03:01:03.385142+00:00"
+      "lastHarvestAttemptAt": "2026-12-17T04:05:31.345530+00:00"
     },
     {
       "id": "1791627574973",
@@ -11876,7 +11876,7 @@
       "tmdb_id": "247718",
       "createdAt": "2026-10-10T10:19:32.445970+00:00",
       "updatedAt": "2026-11-18T21:27:32.623583+00:00",
-      "lastHarvestAttemptAt": "2026-12-14T03:01:05.223379+00:00"
+      "lastHarvestAttemptAt": "2026-12-17T04:05:32.664209+00:00"
     },
     {
       "id": "1793720408191",
@@ -25865,7 +25865,7 @@
       "description": "Zombeid (2026) starring Fahad Mustafa, Mehwish Hayat.",
       "featured": false,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 12840,
@@ -26228,7 +26228,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=All+That+We+Never+Were+2026+trailer",
       "description": "All That We Never Were (2026) starring Maxi Iglesias, Margarida Corceiro.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -26613,7 +26613,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BZGQ2ZDJlMjgtYmMwNi00MjAxLWIzOWYtMzE0YTFjZWYyNmEzXkEyXkFqcGc@._V1_.jpg",
@@ -26652,7 +26652,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=The+Strangers:+Chapter+3+2026+trailer",
       "description": "The Strangers: Chapter 3 (2026) starring Hannah Galway, Ema Horvath.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -28804,7 +28804,7 @@
       "description": "Gajab Raat (2026) starring Meghna Agarwal, Manoj Bajpayee.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 21085,
@@ -54702,7 +54702,7 @@
       "description": "Below (2026) starring Josh Hartnett, Mackenzie Davis.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 29285,
@@ -62136,7 +62136,7 @@
       "tmdb_id": "136460",
       "createdAt": "2026-10-09T17:48:11.605255+00:00",
       "updatedAt": "2026-12-07T21:01:30.934628+00:00",
-      "lastHarvestAttemptAt": "2026-12-14T03:00:41.699463+00:00"
+      "lastHarvestAttemptAt": "2026-12-17T04:05:15.730809+00:00"
     },
     {
       "id": "1791568096181",
@@ -65063,7 +65063,7 @@
       "tmdb_id": "331750",
       "createdAt": "2026-10-09T11:03:28.207047+00:00",
       "updatedAt": "2026-12-07T21:01:30.936292+00:00",
-      "lastHarvestAttemptAt": "2026-12-14T03:00:43.190297+00:00"
+      "lastHarvestAttemptAt": "2026-12-17T04:05:16.239243+00:00"
     },
     {
       "id": "1791543811049",
@@ -74565,7 +74565,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BYjdjYjVkY2ItOGM4Yy00OGQ3LTg3ZDAtNmYzMWZkYzg3NGZhXkEyXkFqcGc@._V1_.jpg",
@@ -74600,7 +74600,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Mandaadi+2026+trailer",
       "description": "Mandaadi (2026) starring Soori, Mahima Nambiar.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -87110,7 +87110,30 @@
           "url": "https://autoembed.co/movie/imdb/tt22170036"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "3.1 GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/0hyha7xhepxhaee",
+          "multi_url": "https://hubcloud.mov/drive/0hyha7xhepxhaee",
+          "url": "https://hubcloud.mov/drive/0hyha7xhepxhaee",
+          "color": "#34d399",
+          "filename": "Captain.Miller.2024.1080p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "836 MB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/5vos11tojdjr4zx",
+          "multi_url": "https://hubcloud.mov/drive/5vos11tojdjr4zx",
+          "url": "https://hubcloud.mov/drive/5vos11tojdjr4zx",
+          "color": "#38bdf8",
+          "filename": "Captain.Miller.2024.720p.HEVC.Hindi.WEB-DL.ESub.x265.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Captain+Miller+2024+trailer",
       "description": "Captain Miller (2024) starring Dhanush, Aditi Balan.",
@@ -87125,7 +87148,8 @@
       "imdb_id": "tt22170036",
       "tmdb_id": "962074",
       "createdAt": "2026-10-07T19:03:33.322008+00:00",
-      "updatedAt": "2026-12-17T00:26:42.408380+00:00"
+      "updatedAt": "2026-12-17T04:05:12.656612+00:00",
+      "lastHarvestAttemptAt": "2026-12-17T04:05:12.656612+00:00"
     },
     {
       "id": "1791399816541",
@@ -87896,7 +87920,7 @@
       "tmdb_id": "100911",
       "createdAt": "2026-10-07T18:08:02.352776+00:00",
       "updatedAt": "2026-12-10T07:47:54.628923+00:00",
-      "lastHarvestAttemptAt": "2026-12-14T03:00:44.224499+00:00"
+      "lastHarvestAttemptAt": "2026-12-17T04:05:16.940235+00:00"
     },
     {
       "id": "1791396489483",
@@ -89417,7 +89441,7 @@
       "tmdb_id": "111188",
       "createdAt": "2026-10-07T18:07:56.474684+00:00",
       "updatedAt": "2026-11-30T00:40:15.622220+00:00",
-      "lastHarvestAttemptAt": "2026-12-14T03:00:45.403579+00:00"
+      "lastHarvestAttemptAt": "2026-12-17T04:05:17.970550+00:00"
     },
     {
       "id": "1791396479113",
@@ -91727,7 +91751,7 @@
       "tmdb_id": "66465",
       "createdAt": "2026-10-07T18:07:52.357170+00:00",
       "updatedAt": "2026-12-01T06:03:03.958996+00:00",
-      "lastHarvestAttemptAt": "2026-12-14T03:00:46.567159+00:00"
+      "lastHarvestAttemptAt": "2026-12-17T04:05:18.806448+00:00"
     },
     {
       "id": "1791396458589",
@@ -92956,7 +92980,7 @@
       "tmdb_id": "19666",
       "createdAt": "2026-10-07T18:06:34.308804+00:00",
       "updatedAt": "2026-10-07T18:06:34.308804+00:00",
-      "lastHarvestAttemptAt": "2026-12-14T03:00:47.703324+00:00"
+      "lastHarvestAttemptAt": "2026-12-17T04:05:19.673788+00:00"
     },
     {
       "id": "1791396395117",
@@ -94135,7 +94159,7 @@
       "tmdb_id": "300507",
       "createdAt": "2026-10-07T18:04:53.535039+00:00",
       "updatedAt": "2026-11-30T14:12:27.994954+00:00",
-      "lastHarvestAttemptAt": "2026-12-14T03:00:48.580628+00:00"
+      "lastHarvestAttemptAt": "2026-12-17T04:05:20.319578+00:00"
     },
     {
       "id": "1791396300360",
@@ -94729,7 +94753,7 @@
       "tmdb_id": "55808",
       "createdAt": "2026-10-07T18:03:48.779153+00:00",
       "updatedAt": "2026-10-07T18:03:48.779153+00:00",
-      "lastHarvestAttemptAt": "2026-12-14T03:00:49.715798+00:00"
+      "lastHarvestAttemptAt": "2026-12-17T04:05:21.126893+00:00"
     },
     {
       "id": "1791396222136",
@@ -94910,7 +94934,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BZDQ1MDhmZWQtNjdhOS00MGE0LTkxMTItN2Q4NjIyYzUzZmRlXkEyXkFqcGc@._V1_.jpg",
@@ -94946,7 +94970,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=The+End+of+Oak+Street+2026+trailer",
       "description": "The End of Oak Street (2026) starring Anne Hathaway, Ewan McGregor.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -95100,7 +95124,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BZDM3MGI5YjctZGIzMC00MWI4LWI1Y2ItYmFhN2FkZWZkMTJhXkEyXkFqcGc@._V1_.jpg",
@@ -95144,7 +95168,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Vadhala+2026+trailer",
       "description": "Vadhala (2026) starring Jagapathi Babu, Laya.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -95392,7 +95416,7 @@
       "createdAt": "2026-10-06T22:22:36.915549+00:00",
       "updatedAt": "2026-10-06T22:22:36.915549+00:00",
       "category": "series",
-      "lastHarvestAttemptAt": "2026-12-14T03:00:50.866762+00:00"
+      "lastHarvestAttemptAt": "2026-12-17T04:05:21.929533+00:00"
     },
     {
       "id": "1791324201294",
@@ -98421,7 +98445,7 @@
       "industry": "Bollywood",
       "tmdb_id": "1127384",
       "imdb_id": "tt29516222",
-      "lastHarvestAttemptAt": "2026-12-14T03:00:52.003474+00:00"
+      "lastHarvestAttemptAt": "2026-12-17T04:05:22.789900+00:00"
     },
     {
       "id": "1788719836145",
@@ -98474,7 +98498,7 @@
       "description": "Follows a Rayalaseema youth named Kanakaraju whose life upends when a vessel from Korea brings a spirit that possesses him, transforming him into Korean Kanakaraju.",
       "featured": false,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 0,
@@ -99204,7 +99228,7 @@
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
     "totalMovies": 583,
-    "lastUpdated": "2026-12-17T00:26:54.215259+00:00",
+    "lastUpdated": "2026-12-17T04:05:12.259722+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
