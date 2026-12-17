@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-17T06:19:20.817896+00:00",
-  "elapsed_seconds": 45.85,
+  "timestamp": "2026-12-17T13:36:32.433352+00:00",
+  "elapsed_seconds": 54.23,
   "catalog_modified": true,
   "total_titles": 747,
   "duplicates_merged": 0,
@@ -8,12 +8,12 @@
   "tmdb_backfilled_movies": 0,
   "streams_checked": 747,
   "streams_healed": 0,
-  "downloads_checked": 3144,
-  "downloads_purged": 3,
+  "downloads_checked": 3141,
+  "downloads_purged": 10,
   "downloads_spot_checked": 20,
   "downloads_spot_failed": 0,
-  "downloads_harvested": 0,
-  "titles_repaired": 0,
+  "downloads_harvested": 1,
+  "titles_repaired": 1,
   "catalog_health_score": "100.0%",
   "status": "HEALTHY",
   "infrastructure": {
@@ -32,11 +32,11 @@
         "ok": true,
         "status": "HTTP 200"
       },
-      "autoembed_movie": {
+      "vidlink_movie": {
         "ok": true,
         "status": "HTTP 200"
       },
-      "vidlink_movie": {
+      "autoembed_movie": {
         "ok": true,
         "status": "HTTP 200"
       },

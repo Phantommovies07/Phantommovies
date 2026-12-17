@@ -4120,8 +4120,9 @@
               "quality": "4K Ultra HD",
               "size": "34GB",
               "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/file/27825627027",
-              "color": "#8b5cf6"
+              "url": "https://hubcloud.mov/drive/12ulhlv3qla9jga",
+              "color": "#8b5cf6",
+              "direct_url": "https://hubcloud.mov/drive/12ulhlv3qla9jga"
             }
           ],
           "episodes": []
@@ -4140,7 +4141,7 @@
       "imdb_id": "tt14379784",
       "tmdb_id": "157061",
       "createdAt": "2026-12-06T12:46:40.464915+00:00",
-      "updatedAt": "2026-12-16T17:27:40.641417+00:00"
+      "updatedAt": "2026-12-17T13:36:13.892684+00:00"
     },
     {
       "id": "1796378622398",
@@ -4424,9 +4425,9 @@
           "quality": "720p HD",
           "size": "830MB",
           "server": "Fast Cloud",
-          "direct_url": "https://hubdrive.blog/file/2593707431",
+          "direct_url": "https://hubcloud.mov/drive/k6n6i95t1pmdp1i",
           "multi_url": "https://hubdrive.blog/file/2593707431",
-          "url": "https://hubdrive.blog/file/2593707431",
+          "url": "https://hubcloud.mov/drive/k6n6i95t1pmdp1i",
           "filename": "Orijinal.720p.HD.mkv",
           "color": "#06b6d4"
         },
@@ -4465,7 +4466,7 @@
       "imdb_id": "tt43986787",
       "tmdb_id": "1740967",
       "createdAt": "2026-12-05T16:43:38.019202+00:00",
-      "updatedAt": "2026-12-12T14:57:45.681866+00:00"
+      "updatedAt": "2026-12-17T13:35:58.606398+00:00"
     },
     {
       "id": "1796489020315",
@@ -8806,9 +8807,9 @@
           "quality": "1080p Full HD",
           "size": "2.46GB",
           "server": "Fast Cloud",
-          "direct_url": "https://hubdrive.blog/file/2542469358",
+          "direct_url": "https://hubcloud.mov/drive/3z24tdtgptzp2me",
           "multi_url": "https://hubdrive.blog/file/2542469358",
-          "url": "https://hubdrive.blog/file/2542469358",
+          "url": "https://hubcloud.mov/drive/3z24tdtgptzp2me",
           "filename": "7.Dogs.1080p.Full.HD.mkv",
           "color": "#10b981"
         },
@@ -8837,7 +8838,7 @@
       "imdb_id": "tt35512499",
       "tmdb_id": "1316427",
       "createdAt": "2026-12-02T13:25:34.641890+00:00",
-      "updatedAt": "2026-12-17T06:18:48.615428+00:00"
+      "updatedAt": "2026-12-17T13:36:07.331997+00:00"
     },
     {
       "id": "1796217937385",
@@ -17002,11 +17003,11 @@
         {
           "quality": "480p SD",
           "size": "480MB",
-          "server": "Fast Cloud",
-          "url": "https://hubcdn.club/file/dM40QX3YP6aKFIBra9rqyyrj0",
+          "server": "R2 Direct CDN",
+          "url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/4aa175d8b628b19c1f1ea2bf179191cb",
           "color": "#ffd70f",
           "filename": "The.Third.Murder.2026.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/dM40QX3YP6aKFIBra9rqyyrj0"
+          "direct_url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/4aa175d8b628b19c1f1ea2bf179191cb"
         },
         {
           "quality": "4K Ultra HD",
@@ -17032,7 +17033,7 @@
       "imdb_id": "tt27512908",
       "tmdb_id": "922673",
       "createdAt": "2026-11-13T15:49:49.946448+00:00",
-      "updatedAt": "2026-12-09T16:56:55.183131+00:00"
+      "updatedAt": "2026-12-17T13:35:46.540850+00:00"
     },
     {
       "id": "1794584989022",
@@ -26819,17 +26820,7 @@
           "url": "https://www.2embed.cc/embed/tt37522541"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "380MB",
-          "server": "Fast Cloud",
-          "url": "https://hubcdn.club/file/HkuUrxcV6R8qNWe9FOFkkANtW",
-          "color": "#ffd70f",
-          "filename": "Apocalypse.Z.New.World.2026.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/HkuUrxcV6R8qNWe9FOFkkANtW"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Apocalypse+Z:+New+World+2026+trailer",
       "description": "Apocalypse Z: New World (2026) starring Carlos Alcaide, Julia Martínez.",
@@ -26844,7 +26835,7 @@
       "imdb_id": "tt37522541",
       "tmdb_id": "1507696",
       "createdAt": "2026-10-30T15:03:27.146466+00:00",
-      "updatedAt": "2026-12-09T17:27:25.232520+00:00"
+      "updatedAt": "2026-12-17T13:35:47.641645+00:00"
     },
     {
       "id": "1793372603949",
@@ -27287,15 +27278,6 @@
       ],
       "downloads": [
         {
-          "quality": "480p SD",
-          "size": "190MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.club/file/m6sJBkfhFP953JMne0WfeVQsz",
-          "color": "#ffd70f",
-          "filename": "The.Punisher.2017.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/m6sJBkfhFP953JMne0WfeVQsz"
-        },
-        {
           "quality": "720p HD",
           "size": "360MB",
           "server": "Fast Cloud Mirror",
@@ -27392,7 +27374,7 @@
       "imdb_id": "tt5675620",
       "tmdb_id": "67178",
       "createdAt": "2026-10-25T08:51:08.577537+00:00",
-      "updatedAt": "2026-12-07T21:01:30.907743+00:00",
+      "updatedAt": "2026-12-17T13:35:48.660028+00:00",
       "torrent": {
         "name": "The Punisher One Last Kill (2026) [2160p] [WEBRip] [x265] [10bit] [5.1]",
         "seeders": 872,
@@ -38726,17 +38708,7 @@
           "url": "https://www.2embed.cc/embed/tt6452574"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "570MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/7y4bCjkTi09TIQAn6C2NIXLvZ",
-          "color": "#ffd70f",
-          "filename": "Sanju.2018.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/7y4bCjkTi09TIQAn6C2NIXLvZ"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Sanju+2018+trailer",
       "description": "Sanju (2018) starring Ranbir Kapoor, Paresh Rawal.",
@@ -38751,7 +38723,7 @@
       "imdb_id": "tt6452574",
       "tmdb_id": "496328",
       "createdAt": "2026-10-11T17:08:24.233032+00:00",
-      "updatedAt": "2026-12-09T17:27:25.268773+00:00",
+      "updatedAt": "2026-12-17T13:35:58.256006+00:00",
       "torrent": {
         "name": "Sanju.2018.Hindi.1080p.WEB-DL.x264.[2.3GB].[MP4]",
         "seeders": 2,
@@ -41436,17 +41408,6 @@
           "url": "https://hubcloud.mov/drive/ngidz61bj66qvnv",
           "color": "#38bdf8",
           "filename": "Kesari.2019.720p.BluRay.Hindi.5.1.ESub.x264.mkv"
-        },
-        {
-          "quality": "480p SD",
-          "size": "540MB",
-          "codec": "WEB-DL Clean",
-          "server": "R2 Direct CDN",
-          "direct_url": "https://hubcdn.wiki/file/EzUFM197RBOxa11mJP4PWhcSs",
-          "multi_url": "https://hubcdn.wiki/file/EzUFM197RBOxa11mJP4PWhcSs",
-          "url": "https://hubcdn.wiki/file/EzUFM197RBOxa11mJP4PWhcSs",
-          "color": "#fbbf24",
-          "filename": "Kesari.2019.480p.WEB.DL.mkv"
         }
       ],
       "seasons": [],
@@ -41463,7 +41424,7 @@
       "imdb_id": "tt6264938",
       "tmdb_id": "498448",
       "createdAt": "2026-10-11T03:12:15.911983+00:00",
-      "updatedAt": "2026-11-25T09:00:20.060359+00:00",
+      "updatedAt": "2026-12-17T13:36:21.797902+00:00",
       "torrent": {
         "name": "Kesari Chapter 2: The Untold Story of Jallianwala Bagh (2025) Hindi 1080p WEBRip",
         "seeders": 9,
@@ -41866,17 +41827,6 @@
           "url": "https://hubcloud.mov/drive/kbk993dogdw9di8",
           "color": "#34d399",
           "filename": "Bhool.Bhulaiyaa.3.2024.1080p.WEB.DL.mkv"
-        },
-        {
-          "quality": "480p SD",
-          "size": "540MB",
-          "codec": "WEB-DL Clean",
-          "server": "R2 Direct CDN",
-          "direct_url": "https://hubcdn.wiki/file/GW3a6HB0PsxbBkboJ50GgTXYL",
-          "multi_url": "https://hubcdn.wiki/file/GW3a6HB0PsxbBkboJ50GgTXYL",
-          "url": "https://hubcdn.wiki/file/GW3a6HB0PsxbBkboJ50GgTXYL",
-          "color": "#fbbf24",
-          "filename": "Bhool.Bhulaiyaa.3.2024.480p.WEB.DL.mkv"
         }
       ],
       "seasons": [],
@@ -41893,7 +41843,7 @@
       "imdb_id": "tt26932223",
       "tmdb_id": "980599",
       "createdAt": "2026-10-11T03:12:07.956035+00:00",
-      "updatedAt": "2026-11-09T08:28:51.792470+00:00",
+      "updatedAt": "2026-12-17T13:36:23.658080+00:00",
       "torrent": {
         "name": "Bhool Bhulaiyaa 3 2024 Hindi 1080p 10bit NF WEBRip DD+5.1 ESubs x265 - mkvAnime",
         "seeders": 10,
@@ -48594,17 +48544,7 @@
           "url": "https://autoembed.co/movie/imdb/tt11953248"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "510MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/coiTHYZhBe6rwUMgWgn0RRr7m",
-          "color": "#ffd70f",
-          "filename": "Garuda.Gamana.Vrishabha.Vahana.2021.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/coiTHYZhBe6rwUMgWgn0RRr7m"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Garuda+Gamana+Vrishabha+Vahana+2021+trailer",
       "description": "Garuda Gamana Vrishabha Vahana (2021) starring Raj B. Shetty, Rishab Shetty.",
@@ -48619,7 +48559,7 @@
       "imdb_id": "tt11953248",
       "tmdb_id": "678466",
       "createdAt": "2026-10-10T20:24:02.769680+00:00",
-      "updatedAt": "2026-11-09T08:28:51.794303+00:00"
+      "updatedAt": "2026-12-17T13:36:00.627014+00:00"
     },
     {
       "id": "1791663847172",
@@ -48821,17 +48761,7 @@
           "url": "https://autoembed.co/movie/imdb/tt27577888"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "560MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/ql9pO9VBKh1qvgf7S2wzw6hYC",
-          "color": "#ffd70f",
-          "filename": "Rathnam.2024.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/ql9pO9VBKh1qvgf7S2wzw6hYC"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Rathnam+2024+trailer",
       "description": "Rathnam (2024) starring Vishal, Priya Bhavani Shankar.",
@@ -48846,7 +48776,7 @@
       "imdb_id": "tt27577888",
       "tmdb_id": "1171532",
       "createdAt": "2026-10-10T20:23:52.168216+00:00",
-      "updatedAt": "2026-10-10T20:23:52.168216+00:00",
+      "updatedAt": "2026-12-17T13:35:50.499667+00:00",
       "torrent": {
         "name": "Rathnam 2024 1080p AMZN WEB-DL DD 5 1 H 264-playWEB",
         "seeders": 1,
@@ -51521,17 +51451,7 @@
           "url": "https://autoembed.co/movie/imdb/tt23790602"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "560MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/nAzYXHOD596kJEFlFiTIljREF",
-          "color": "#ffd70f",
-          "filename": "Naa.Saami.Ranga.2024.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/nAzYXHOD596kJEFlFiTIljREF"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Naa+Saami+Ranga+2024+trailer",
       "description": "Naa Saami Ranga (2024) starring Nagarjuna Akkineni, Allari Naresh.",
@@ -51546,7 +51466,7 @@
       "imdb_id": "tt23790602",
       "tmdb_id": "1171096",
       "createdAt": "2026-10-10T20:10:06.500507+00:00",
-      "updatedAt": "2026-10-10T20:10:06.500507+00:00"
+      "updatedAt": "2026-12-17T13:36:06.745376+00:00"
     },
     {
       "id": "1791663009069",
@@ -57740,7 +57660,30 @@
           "url": "https://autoembed.co/movie/imdb/tt23474462"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "6.2GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/xxvun1v751n5oe8",
+          "multi_url": "https://hubdrive.blog/file/1702408225",
+          "url": "https://hubcloud.mov/drive/xxvun1v751n5oe8",
+          "color": "#34d399",
+          "filename": "Japan.2023.1080p.WEB.DL.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "1.4 GB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/qodngqqobrsqz1b",
+          "multi_url": "https://hubcloud.mov/drive/qodngqqobrsqz1b",
+          "url": "https://hubcloud.mov/drive/qodngqqobrsqz1b",
+          "color": "#38bdf8",
+          "filename": "Japan.2023.720p.WEB-DL.5.1-Tamil.ESub.x264.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Japan+2023+trailer",
       "description": "Japan (2023) starring Karthi, Sunil.",
@@ -57755,7 +57698,8 @@
       "imdb_id": "tt23474462",
       "tmdb_id": "138436",
       "createdAt": "2026-10-10T10:19:47.336454+00:00",
-      "updatedAt": "2026-12-17T06:18:59.620335+00:00"
+      "updatedAt": "2026-12-17T13:35:40.624929+00:00",
+      "lastHarvestAttemptAt": "2026-12-17T13:35:40.624929+00:00"
     },
     {
       "id": "1791627595886",
@@ -94568,17 +94512,6 @@
       ],
       "downloads": [
         {
-          "quality": "4K Ultra HD",
-          "size": "590MB",
-          "codec": "10-Bit HEVC x265",
-          "server": "R2 Direct CDN",
-          "direct_url": "https://hubcdn.wiki/file/GUqmGQEBhoRyaSfbgDE8lK83F",
-          "multi_url": "https://hubcdn.wiki/file/GUqmGQEBhoRyaSfbgDE8lK83F",
-          "url": "https://hubcdn.wiki/file/GUqmGQEBhoRyaSfbgDE8lK83F",
-          "color": "#c084fc",
-          "filename": "Kalki.2898.AD.2024.2160p.WEB.DL.mkv"
-        },
-        {
           "quality": "1080p Full HD",
           "size": "4.4GB",
           "codec": "10-Bit HEVC x265",
@@ -94604,7 +94537,7 @@
       "imdb_id": "tt12735488",
       "tmdb_id": "801688",
       "createdAt": "2026-10-07T18:03:55.526566+00:00",
-      "updatedAt": "2026-12-10T19:07:15.304284+00:00",
+      "updatedAt": "2026-12-17T13:36:15.400150+00:00",
       "lastHarvestAttemptAt": "2026-12-10T19:07:15.304284+00:00"
     },
     {
@@ -95930,17 +95863,7 @@
           "url": "https://autoembed.co/movie/imdb/tt28153480"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "510MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/XLPQHeM5d47SDoIYTsEXAvTQD",
-          "color": "#ffd70f",
-          "filename": "Vedaa.2024.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/XLPQHeM5d47SDoIYTsEXAvTQD"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Vedaa+2024+trailer",
       "description": "Vedaa (2024) starring John Abraham, Sharvari.",
@@ -95954,7 +95877,7 @@
       "ratingSum": 0,
       "imdb_id": "tt28153480",
       "createdAt": "2026-10-06T15:12:32.781182+00:00",
-      "updatedAt": "2026-11-10T21:22:52.584535+00:00",
+      "updatedAt": "2026-12-17T13:36:08.974471+00:00",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "tmdb_id": "1148486"
@@ -99205,7 +99128,7 @@
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
     "totalMovies": 583,
-    "lastUpdated": "2026-12-17T06:19:20.468608+00:00",
+    "lastUpdated": "2026-12-17T13:36:32.112093+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -99245,7 +99168,7 @@
       "baseTorrents": 3200,
       "suffix": "+"
     },
-    "lastHealthAudit": "2026-12-17T06:19:20.468579+00:00",
+    "lastHealthAudit": "2026-12-17T13:36:32.112070+00:00",
     "catalogHealthScore": "100.0%"
   }
 }
