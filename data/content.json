@@ -1,6 +1,182 @@
 {
   "movies": [
     {
+      "id": "1797538336629",
+      "type": "series",
+      "title": "Udta Teer Yaar Ka",
+      "genre": "Tv Series",
+      "year": 2026,
+      "duration": "",
+      "rating": 7.5,
+      "badge": "TRENDING",
+      "category": "series",
+      "poster": "https://m.media-amazon.com/images/M/MV5BODU3NjEyMDktZThkMi00MzA5LWE4MjEtZTU3ZTZlMzQ0OTI1XkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BODU3NjEyMDktZThkMi00MzA5LWE4MjEtZTU3ZTZlMzQ0OTI1XkEyXkFqcGc@._V1_.jpg",
+      "combined": false,
+      "streamLink": "https://cinesrc.st/embed/tv/tt40478556?s=1&e=1",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://cinesrc.st/embed/tv/tt40478556?s=1&e=1"
+        },
+        {
+          "name": "Server 2 (VidSrc HD Mirror)",
+          "url": "https://vidsrc.sh/embed/tv?imdb=tt40478556&season=1&episode=1"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.me/tv/imdb/tt40478556-1-1"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embedtv/tt40478556&s=1&e=1"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "5.3GB",
+          "server": "Fast Cloud",
+          "url": "https://hubdrive.blog/file/5439664661",
+          "color": "#10b981"
+        },
+        {
+          "quality": "4K Ultra HD",
+          "size": "19.5GB",
+          "server": "Fast Cloud",
+          "url": "https://hubdrive.blog/file/10886260748",
+          "color": "#8b5cf6"
+        }
+      ],
+      "seasons": [
+        {
+          "seasonNumber": 4,
+          "title": "Season 4",
+          "combined": true,
+          "streams": [
+            {
+              "name": "Server 1 (VIP Ultra HD)",
+              "url": "https://cinesrc.st/embed/tv/tt40478556?s=4&e=1"
+            },
+            {
+              "name": "Server 2 (VidSrc HD Mirror)",
+              "url": "https://vidsrc.sh/embed/tv?imdb=tt40478556&season=4&episode=1"
+            },
+            {
+              "name": "Server 3 (Backup Server)",
+              "url": "https://autoembed.me/tv/imdb/tt40478556-4-1"
+            },
+            {
+              "name": "Server 4 (Global Mirror)",
+              "url": "https://www.2embed.cc/embedtv/tt40478556&s=4&e=1"
+            }
+          ],
+          "downloads": [
+            {
+              "quality": "1080p Full HD",
+              "size": "5.3GB",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/file/5439664661",
+              "color": "#10b981"
+            },
+            {
+              "quality": "4K Ultra HD",
+              "size": "19.5GB",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/file/10886260748",
+              "color": "#8b5cf6"
+            }
+          ],
+          "episodes": []
+        }
+      ],
+      "trailerLink": "https://www.youtube.com/results?search_query=Udta+Teer+Yaar+Ka+2026+trailer",
+      "description": "Udta Teer Yaar Ka (2026) starring Nidhi Uttam, Namami Vashishth.",
+      "featured": false,
+      "trending": true,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 74807,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt40478556",
+      "tmdb_id": "",
+      "createdAt": "2026-12-17T20:12:09.655316+00:00",
+      "updatedAt": "2026-12-17T20:12:09.655316+00:00",
+      "lastHarvestAttemptAt": "2026-12-17T20:12:37.756702+00:00"
+    },
+    {
+      "id": "1797538332725",
+      "type": "movie",
+      "title": "Melcow Pondicherry",
+      "genre": "Feature",
+      "year": 2026,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "TRENDING",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMjQwYTcwNGMtNGZlYS00NmUxLWE1NjItNjBkMmI3ZDcyZTNhXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BMjQwYTcwNGMtNGZlYS00NmUxLWE1NjItNjBkMmI3ZDcyZTNhXkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt41296534?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt41296534?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/1434462"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.me/movie/imdb/tt41296534"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt41296534"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "4GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcloud.mov/drive/hpvvcv1z5uu1oh5",
+          "multi_url": "https://hubdrive.blog/file/5083336159",
+          "url": "https://hubcloud.mov/drive/hpvvcv1z5uu1oh5",
+          "filename": "Melcow.Pondicherry.2026.1080p.mkv",
+          "color": "#10b981"
+        },
+        {
+          "quality": "4K Ultra HD",
+          "size": "12.1GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcloud.mov/drive/m7cgcmm7agfv5a7",
+          "multi_url": "https://hubdrive.blog/file/9379624308",
+          "url": "https://hubcloud.mov/drive/m7cgcmm7agfv5a7",
+          "filename": "Melcow.Pondicherry.2026.2160p.mkv",
+          "color": "#8b5cf6"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=Melcow+Pondicherry+2026+trailer",
+      "description": "Melcow Pondicherry (2026) starring Annamma, Arjun Ashokan.",
+      "featured": false,
+      "trending": true,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 82874,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt41296534",
+      "tmdb_id": "1434462",
+      "createdAt": "2026-12-17T20:12:04.451990+00:00",
+      "updatedAt": "2026-12-17T20:12:04.451990+00:00"
+    },
+    {
       "id": "1797356960321",
       "type": "series",
       "title": "The Good Doctor",
@@ -3575,7 +3751,7 @@
       "description": "How to Rob a Bank (2026) starring Nicholas Hoult, Zoë Kravitz.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 8667,
@@ -4380,7 +4556,7 @@
       "year": 2026,
       "duration": "",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "4K",
       "category": "series",
       "poster": "https://m.media-amazon.com/images/M/MV5BYWM0ZjRkYzItNWViYy00YjEzLWFjN2YtYWQ4Mjk0ZGRlYzFiXkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BYWM0ZjRkYzItNWViYy00YjEzLWFjN2YtYWQ4Mjk0ZGRlYzFiXkEyXkFqcGc@._V1_.jpg",
@@ -4534,7 +4710,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=All+the+Love+Our+Hearts+Carry+2026+trailer",
       "description": "All the Love Our Hearts Carry (2026) starring Fawad Khan, Mahira Khan.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -4686,7 +4862,7 @@
       "description": "Orijinal (2026) starring Sreenath Bhasi, Abhiram Radhakrishnan.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 14995,
@@ -8673,7 +8849,7 @@
       "description": "The Narmada Story (2026) starring Raghubir Yadav, Mukesh Tiwari.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 5541,
@@ -9157,7 +9333,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "4K",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BZWMxMDVjMDctMmQ4My00YTZhLWJjODUtNzVhMDE4NmNhMGI3XkEyXkFqcGc@._V1_.jpg",
@@ -9227,8 +9403,8 @@
       "trailerLink": "https://www.youtube.com/results?search_query=In+a+Holidaze+2026+trailer",
       "description": "In a Holidaze (2026) starring Rob Lowe, Patton Oswalt.",
       "featured": false,
-      "trending": true,
-      "heroSlide": false,
+      "trending": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 16459,
@@ -9318,7 +9494,7 @@
       "description": "The Man with the Bag (2026) starring Arnold Schwarzenegger, Alan Ritchson.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 22736,
@@ -18957,7 +19133,7 @@
       "description": "Marshals (2026) starring Luke Grimes, Ash Santos.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 29167,
@@ -25319,7 +25495,7 @@
       "description": "A Love Other Than Yours (2026) starring Seo Kang-joon, Ahn Eun-jin.",
       "featured": false,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 26558,
@@ -27025,7 +27201,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BNGI4ODQ1NGQtMTVmZS00NzcwLThmNWUtMTI4MDhkNDAyZDI0XkEyXkFqcGc@._V1_.jpg",
@@ -27088,8 +27264,8 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Apocalypse+Z:+New+World+2026+trailer",
       "description": "Apocalypse Z: New World (2026) starring Carlos Alcaide, Julia Martínez.",
       "featured": false,
-      "trending": false,
-      "heroSlide": false,
+      "trending": true,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 13917,
@@ -28992,7 +29168,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BM2JjYmI2YTMtMDZlZi00MmNjLWEyMmItZDlmMWM0MTJjY2E1XkEyXkFqcGc@._V1_.jpg",
@@ -29036,7 +29212,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Gajab+Raat+2026+trailer",
       "description": "Gajab Raat (2026) starring Meghna Agarwal, Manoj Bajpayee.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -54969,7 +55145,7 @@
       "description": "Below (2026) starring Josh Hartnett, Mackenzie Davis.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 29285,
@@ -65334,7 +65510,7 @@
       "description": "The Court (2026) starring Arjun Syam Gopan, VJ Kalyani.",
       "featured": false,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 13555,
@@ -74882,7 +75058,7 @@
       "description": "Mandaadi (2026) starring Soori, Mahima Nambiar.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 21944,
@@ -99049,7 +99225,7 @@
       "description": "Rebel Devadas joins forces with Chandra in a dangerous world where passion and peril collide. Their turbulent alliance demands bloodshed and tests loyalties as survival becomes the ultimate stake in their fight.",
       "featured": true,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 0,
@@ -99522,8 +99698,8 @@
   "settings": {
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
-    "totalMovies": 584,
-    "lastUpdated": "2026-12-17T14:47:06.058553+00:00",
+    "totalMovies": 585,
+    "lastUpdated": "2026-12-17T20:12:37.312177+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -99555,8 +99731,8 @@
       "telegramLink": "https://t.me/+RiHbn8NTbuZhMDE1",
       "buttonText": "📩 Request on Telegram"
     },
-    "totalSeries": 165,
-    "totalTitles": 749,
+    "totalSeries": 166,
+    "totalTitles": 751,
     "stats": {
       "baseTotal": 5000,
       "base4K": 1800,
