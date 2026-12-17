@@ -595,13 +595,6 @@
               "server": "Fast Cloud",
               "url": "https://hubdrive.blog/file/33706253996",
               "color": "#8b5cf6"
-            },
-            {
-              "quality": "480p SD",
-              "size": "",
-              "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/packs/rtmpdcqb",
-              "color": "#ffd70f"
             }
           ],
           "episodes": []
@@ -620,7 +613,7 @@
       "imdb_id": "tt6470478",
       "tmdb_id": "71712",
       "createdAt": "2026-12-15T17:49:18.265054+00:00",
-      "updatedAt": "2026-12-16T20:39:27.444069+00:00"
+      "updatedAt": "2026-12-17T06:18:38.038602+00:00"
     },
     {
       "id": "1797453563872",
@@ -2944,8 +2937,9 @@
               "quality": "1080p Full HD",
               "size": "14.4GB",
               "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/file/10557014099",
-              "color": "#10b981"
+              "url": "https://hubcloud.mov/drive/dnnu9smh11p51ns",
+              "color": "#10b981",
+              "direct_url": "https://hubcloud.mov/drive/dnnu9smh11p51ns"
             },
             {
               "quality": "4K Ultra HD",
@@ -3029,7 +3023,7 @@
       "imdb_id": "tt31614143",
       "tmdb_id": "270596",
       "createdAt": "2026-12-10T19:06:23.679345+00:00",
-      "updatedAt": "2026-12-13T07:40:37.356070+00:00",
+      "updatedAt": "2026-12-17T06:19:06.239761+00:00",
       "lastHarvestAttemptAt": "2026-12-17T04:05:23.619284+00:00"
     },
     {
@@ -4899,9 +4893,9 @@
           "quality": "1080p Full HD",
           "size": "1.6GB",
           "server": "Fast Cloud",
-          "direct_url": "https://hubdrive.blog/file/1877186281",
+          "direct_url": "https://hubcloud.mov/drive/cc677clycnqf61c",
           "multi_url": "https://hubdrive.blog/file/1877186281",
-          "url": "https://hubdrive.blog/file/1877186281",
+          "url": "https://hubcloud.mov/drive/cc677clycnqf61c",
           "filename": "Operation.Kabul.1080p.Full.HD.mkv",
           "color": "#10b981"
         }
@@ -4920,7 +4914,7 @@
       "imdb_id": "tt34375721",
       "tmdb_id": "1481600",
       "createdAt": "2026-12-04T20:09:35.338647+00:00",
-      "updatedAt": "2026-12-13T07:41:12.853933+00:00"
+      "updatedAt": "2026-12-17T06:18:42.565654+00:00"
     },
     {
       "id": "1796414980123",
@@ -5211,9 +5205,9 @@
           "quality": "480p SD",
           "size": "430MB",
           "server": "Fast Cloud",
-          "direct_url": "https://hubdrive.blog/file/1852049878",
+          "direct_url": "https://hubcloud.mov/drive/caydsdciay2kg2s",
           "multi_url": "https://hubdrive.blog/file/1852049878",
-          "url": "https://hubdrive.blog/file/1852049878",
+          "url": "https://hubcloud.mov/drive/caydsdciay2kg2s",
           "filename": "Summer.Holidays.480p.SD.mkv",
           "color": "#ffd70f"
         },
@@ -5262,7 +5256,7 @@
       "imdb_id": "tt43089752",
       "tmdb_id": "1803837",
       "createdAt": "2026-12-04T10:03:41.160781+00:00",
-      "updatedAt": "2026-12-15T02:22:27.150124+00:00"
+      "updatedAt": "2026-12-17T06:18:47.960558+00:00"
     },
     {
       "id": "1796378620875",
@@ -8237,13 +8231,6 @@
               "url": "https://hubcloud.mov/drive/ekeugogpdivgte1",
               "color": "#10b981",
               "direct_url": "https://hubcloud.mov/drive/ekeugogpdivgte1"
-            },
-            {
-              "quality": "4K Ultra HD",
-              "size": "32.2GB",
-              "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/packs/mvpeigel",
-              "color": "#8b5cf6"
             }
           ],
           "episodes": []
@@ -8291,7 +8278,7 @@
       "imdb_id": "tt12004706",
       "tmdb_id": "101352",
       "createdAt": "2026-10-07T18:07:55.282847+00:00",
-      "updatedAt": "2026-12-10T07:47:30.968306+00:00"
+      "updatedAt": "2026-12-17T06:19:05.595977+00:00"
     },
     {
       "id": "1796217945145",
@@ -8423,10 +8410,10 @@
         {
           "quality": "4K Ultra HD",
           "size": "430MB",
-          "server": "Fast Cloud",
-          "direct_url": "https://hubcdn.club/file/FAXqIfjNUGyvzlI2ZyWdwVdRE",
+          "server": "R2 Direct CDN",
+          "direct_url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/48226583e965ccd2a1606334a41dffad",
           "multi_url": "https://hubcdn.club/file/FAXqIfjNUGyvzlI2ZyWdwVdRE",
-          "url": "https://hubcdn.club/file/FAXqIfjNUGyvzlI2ZyWdwVdRE",
+          "url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/48226583e965ccd2a1606334a41dffad",
           "filename": "The.Narmada.Story.4K.Ultra.HD.mkv",
           "color": "#8b5cf6"
         },
@@ -8465,7 +8452,7 @@
       "imdb_id": "tt40628210",
       "tmdb_id": "1650873",
       "createdAt": "2026-12-02T13:25:38.691285+00:00",
-      "updatedAt": "2026-12-09T17:49:35.854730+00:00"
+      "updatedAt": "2026-12-17T06:18:44.006706+00:00"
     },
     {
       "id": "1796217942275",
@@ -8829,9 +8816,9 @@
           "quality": "4K Ultra HD",
           "size": "14.85GB",
           "server": "Fast Cloud",
-          "direct_url": "https://hubdrive.blog/file/3047247468",
+          "direct_url": "https://hubcloud.mov/drive/o9csb7sgous9ubo",
           "multi_url": "https://hubdrive.blog/file/3047247468",
-          "url": "https://hubdrive.blog/file/3047247468",
+          "url": "https://hubcloud.mov/drive/o9csb7sgous9ubo",
           "filename": "7.Dogs.4K.Ultra.HD.mkv",
           "color": "#8b5cf6"
         }
@@ -8850,7 +8837,7 @@
       "imdb_id": "tt35512499",
       "tmdb_id": "1316427",
       "createdAt": "2026-12-02T13:25:34.641890+00:00",
-      "updatedAt": "2026-12-09T16:56:55.169164+00:00"
+      "updatedAt": "2026-12-17T06:18:48.615428+00:00"
     },
     {
       "id": "1796217937385",
@@ -42278,11 +42265,11 @@
         {
           "quality": "480p SD",
           "size": "520MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.club/file/2nunw0JfwVRNCfBhkUCbvzTLc",
+          "server": "R2 Direct CDN",
+          "url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/b14ab8ad6ca7b4f10ef9a5157c4dafb4",
           "color": "#ffd70f",
           "filename": "Super.30.2019.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/2nunw0JfwVRNCfBhkUCbvzTLc"
+          "direct_url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/b14ab8ad6ca7b4f10ef9a5157c4dafb4"
         }
       ],
       "seasons": [],
@@ -42299,7 +42286,7 @@
       "imdb_id": "tt7485048",
       "tmdb_id": "534075",
       "createdAt": "2026-10-11T03:11:59.494032+00:00",
-      "updatedAt": "2026-11-09T08:28:51.792998+00:00",
+      "updatedAt": "2026-12-17T06:19:01.065040+00:00",
       "torrent": {
         "name": "Super.30.[2019].1080p.10bit.[60FPS].JPN.Bluray.x265.Hindi.DTS.5.1.Jsub.[-=B",
         "seeders": 6,
@@ -57753,17 +57740,7 @@
           "url": "https://autoembed.co/movie/imdb/tt23474462"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "530MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/2RfDDBwLj6rNBaklcVLzveO59",
-          "color": "#ffd70f",
-          "filename": "Japan.2023.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/2RfDDBwLj6rNBaklcVLzveO59"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Japan+2023+trailer",
       "description": "Japan (2023) starring Karthi, Sunil.",
@@ -57778,7 +57755,7 @@
       "imdb_id": "tt23474462",
       "tmdb_id": "138436",
       "createdAt": "2026-10-10T10:19:47.336454+00:00",
-      "updatedAt": "2026-10-10T10:19:47.336454+00:00"
+      "updatedAt": "2026-12-17T06:18:59.620335+00:00"
     },
     {
       "id": "1791627595886",
@@ -98605,11 +98582,11 @@
         {
           "quality": "480p SD",
           "size": "500MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/lTKC6UVSHvQkPZdR1eAIvVLnH",
+          "server": "R2 Direct CDN",
+          "url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/f39e7014966d84ddde2a22654f0f4ecb",
           "color": "#ffd70f",
           "filename": "Dhamaal.4.2026.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/lTKC6UVSHvQkPZdR1eAIvVLnH"
+          "direct_url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/f39e7014966d84ddde2a22654f0f4ecb"
         },
         {
           "quality": "720p HD",
@@ -98633,7 +98610,7 @@
       "ratingCount": 0,
       "ratingSum": 0,
       "createdAt": "2026-09-05T19:43:50.912Z",
-      "updatedAt": "2026-11-11T01:21:02.226946+00:00",
+      "updatedAt": "2026-12-17T06:18:37.619049+00:00",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "tmdb_id": "1303331",
@@ -99228,7 +99205,7 @@
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
     "totalMovies": 583,
-    "lastUpdated": "2026-12-17T04:05:12.259722+00:00",
+    "lastUpdated": "2026-12-17T06:19:20.468608+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -99268,7 +99245,7 @@
       "baseTorrents": 3200,
       "suffix": "+"
     },
-    "lastHealthAudit": "2026-12-17T00:26:54.215241+00:00",
+    "lastHealthAudit": "2026-12-17T06:19:20.468579+00:00",
     "catalogHealthScore": "100.0%"
   }
 }
