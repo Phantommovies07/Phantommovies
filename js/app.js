@@ -685,11 +685,11 @@ function renderHeroSlider() {
         const qBadge = m.has4K ? '4K UHD' : (m.badge && m.badge.toUpperCase() !== 'HD' ? m.badge : (m.type === 'series' ? 'SERIES' : 'HD'));
         const metaParts = [m.year || '', m.rating ? `★ ${m.rating}` : '', m.type === 'series' ? 'Series' : 'Movie'].filter(Boolean).join(' · ');
         return `<div class="hero-slide ${index === 0 ? 'active' : ''}" data-id="${m.id}" data-idx="${index}" onclick="handleHeroSlideClick(${index})">
-            ${posterImg ? `<img src="${escapeHTML(posterImg)}" alt="${escapeHTML(m.title)}" loading="lazy">` : '<div class="slide-fallback">HD</div>'}
-            <div class="slide-badge-top">${escapeHTML(qBadge)}</div>
+            ${posterImg ? `<img src="${safeEscapeHTML(posterImg)}" alt="${safeEscapeHTML(m.title)}" loading="lazy">` : '<div class="slide-fallback">HD</div>'}
+            <div class="slide-badge-top">${safeEscapeHTML(qBadge)}</div>
             <div class="slide-vega-info">
-                <div class="slide-vega-title">${escapeHTML(m.title)}</div>
-                <div class="slide-vega-meta">${escapeHTML(metaParts)}</div>
+                <div class="slide-vega-title">${safeEscapeHTML(m.title)}</div>
+                <div class="slide-vega-meta">${safeEscapeHTML(metaParts)}</div>
             </div>
         </div>`;
     }).join('');
