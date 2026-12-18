@@ -1700,6 +1700,100 @@ function qaLog(msg) {
     if (log) log.textContent += msg + '\n';
 }
 
+function openManualWorkflowFallback() {
+    if (!githubAPI.username || !githubAPI.repo) {
+        alert('Connect GitHub first in Admin Console.');
+        return;
+    }
+    const url = `https://github.com/${encodeURIComponent(githubAPI.username)}/${encodeURIComponent(githubAPI.repo)}/actions/workflows/manual_add_title.yml`;
+    window.open(url, '_blank', 'noopener,noreferrer');
+}
+
+async function triggerManualAutoScrape() {
+    const titleInput = document.getElementById('autoScrapeTitle');
+    const typeSelect = document.getElementById('autoScrapeType');
+    const yearInput = document.getElementById('autoScrapeYear');
+    const logEl = document.getElementById('autoScrapeLog');
+    const btn = document.getElementById('btnAutoScrapeDispatch');
+
+    const title = (titleInput?.value || '').trim();
+    const type = typeSelect?.value || 'auto';
+    const year = (yearInput?.value || '').trim();
+
+    if (!title) {
+        alert('Please enter a Movie or Web Series name first.');
+        titleInput?.focus();
+        return;
+    }
+    if (!githubAPI.username || !githubAPI.repo || !githubAPI.token) {
+        alert('GitHub credentials missing. Please connect first.');
+        return;
+    }
+
+    if (logEl) {
+        logEl.style.display = 'block';
+        logEl.textContent = `Triggering auto-scrape workflow for "${title}" (${type}${year ? ', ' + year : ''})...\n`;
+    }
+    if (btn) btn.disabled = true;
+
+    try {
+        const dispatchUrl = `${githubAPI.baseURL}/repos/${githubAPI.username}/${githubAPI.repo}/actions/workflows/manual_add_title.yml/dispatches`;
+        const resp = await fetch(dispatchUrl, {
+            method: 'POST',
+            headers: githubAPI.getHeaders(),
+            body: JSON.stringify({
+                ref: 'main',
+                inputs: {
+                    title,
+                    type,
+                    year
+                }
+            })
+        });
+
+        if (resp.status === 204 || resp.ok) {
+            if (logEl) {
+                logEl.textContent += `Workflow dispatched successfully!\nGitHub Actions is scraping metadata, embed servers, episode guides, and direct cloud downloads.\nWaiting ~40s to check live run status...\n`;
+            }
+            const runsUrl = `${githubAPI.baseURL}/repos/${githubAPI.username}/${githubAPI.repo}/actions/workflows/manual_add_title.yml/runs?per_page=3`;
+            let polls = 0;
+            const pollTimer = setInterval(async () => {
+                polls++;
+                try {
+                    const rr = await fetch(runsUrl, { headers: githubAPI.getHeaders() });
+                    if (rr.ok) {
+                        const rj = await rr.json();
+                        const latest = (rj.workflow_runs || [])[0];
+                        if (latest && logEl) {
+                            logEl.textContent = `Workflow Run #${latest.run_number || ''} — Status: ${latest.status}${latest.conclusion ? ` (${latest.conclusion})` : ''}\nURL: ${latest.html_url}\n`;
+                            if (latest.status === 'completed') {
+                                clearInterval(pollTimer);
+                                if (latest.conclusion === 'success') {
+                                    logEl.textContent += `\n"${title}" scraped and published! Reloading catalog...`;
+                                    loadMovies();
+                                } else {
+                                    logEl.textContent += `\nRun finished with status: ${latest.conclusion}. Check workflow log URL above.`;
+                                }
+                            }
+                        }
+                    }
+                } catch (_) { }
+                if (polls >= 18) clearInterval(pollTimer);
+            }, 6000);
+        } else {
+            const errJson = await resp.json().catch(() => ({}));
+            const msg = errJson.message || `HTTP ${resp.status}`;
+            if (logEl) {
+                logEl.textContent += `Dispatch error (${msg}).\nNote: If your PAT does not include "Actions: Read & Write / workflow" scope, click "Open GitHub Actions Runner" above to run it directly on GitHub in 1 click.\n`;
+            }
+        }
+    } catch (err) {
+        if (logEl) logEl.textContent += `Network error: ${err.message}\n`;
+    } finally {
+        if (btn) btn.disabled = false;
+    }
+}
+
 async function runQuickAdd() {
     const input = document.getElementById('quickAddInput')?.value.trim();
     if (!input) return;

@@ -1,0 +1,81 @@
+name: ⚡ Manual Add Movie/Series by Name
+
+on:
+  workflow_dispatch:
+    inputs:
+      title:
+        description: 'Movie or Web Series Name (e.g. Pushpa 2, Mirzapur)'
+        required: true
+        type: string
+      type:
+        description: 'Content Type'
+        required: false
+        default: 'auto'
+        type: choice
+        options:
+          - 'auto'
+          - 'movie'
+          - 'series'
+      year:
+        description: 'Release Year (optional, e.g. 2024)'
+        required: false
+        default: ''
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: phantom-catalog-write
+  cancel-in-progress: false
+
+jobs:
+  manual-add-title:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 📥 Check out repository
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: 🐍 Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: 📦 Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: ⚡ Scrape & Publish Requested Title
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+          TARGET_TITLE: ${{ github.event.inputs.title }}
+          TARGET_TYPE: ${{ github.event.inputs.type }}
+          TARGET_YEAR: ${{ github.event.inputs.year }}
+        run: |
+          ARGS=(--title "$TARGET_TITLE" --type "${TARGET_TYPE:-auto}")
+          if [ -n "$TARGET_YEAR" ]; then
+            ARGS+=(--year "$TARGET_YEAR")
+          fi
+          python -u scripts/auto_sync.py "${ARGS[@]}"
+
+      - name: ✅ Verify Catalog Integrity
+        run: |
+          python -u scripts/verify_catalog.py
+          python -u test_scrapers_unit.py
+
+      - name: 🚀 Commit and Push to Main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if [ -z "$(git status --porcelain data/content.json data/index.json data/items sitemap.xml)" ]; then
+            echo "No catalog updates detected."
+            exit 0
+          fi
+          git add data/content.json data/index.json data/items/ sitemap.xml
+          git commit -m "⚡ Manual add/enrich: ${{ github.event.inputs.title }} [skip ci]"
+          git pull --rebase origin main
+          git push origin main
+          echo "✅ Title scraped, verified, and published!"

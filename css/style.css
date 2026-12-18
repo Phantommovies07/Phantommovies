@@ -2057,10 +2057,11 @@ body.light-theme .request-card {
 }
 
 
+/* ─── VEGA-STYLE TOP TRENDING POSTER CAROUSEL ─── */
 .hero-slider-wrap {
     position: relative;
     z-index: 3;
-    width: min(42vw, 520px);
+    width: min(50vw, 660px);
     align-self: center;
     margin-top: 0;
 }
@@ -2070,7 +2071,7 @@ body.light-theme .request-card {
     align-items: center;
     justify-content: space-between;
     gap: 12px;
-    margin-bottom: 14px;
+    margin-bottom: 12px;
     color: var(--blue);
     font-size: 12px;
     text-transform: uppercase;
@@ -2092,26 +2093,51 @@ body.light-theme .request-card {
 
 .hero-slider {
     position: relative;
-    height: clamp(300px, 42vw, 480px);
-    border-radius: 16px;
-    overflow: hidden;
-    border: 1px solid rgba(91, 196, 245, 0.2);
-    background: var(--card-bg);
-    box-shadow: 0 22px 60px rgba(0, 0, 0, 0.45);
+    display: flex;
+    flex-direction: row;
+    gap: 14px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    padding: 6px 4px 14px;
+    height: auto;
+    border-radius: 0;
+    border: none;
+    background: transparent;
+    box-shadow: none;
+    scrollbar-width: none;
+}
+
+.hero-slider::-webkit-scrollbar {
+    display: none;
 }
 
 .hero-slide {
-    position: absolute;
-    inset: 0;
-    opacity: 0;
-    transform: scale(1.03);
-    transition: opacity 0.7s, transform 0.7s;
+    position: relative;
+    flex: 0 0 calc((100% - 28px) / 3);
+    aspect-ratio: 2 / 3;
+    border-radius: 14px;
+    overflow: hidden;
+    scroll-snap-align: start;
+    opacity: 0.78;
+    transform: scale(0.96);
+    border: 2px solid rgba(255, 255, 255, 0.14);
+    background: var(--card-bg);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.42);
+    transition: opacity 0.28s ease, transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
     cursor: pointer;
+}
+
+.hero-slide:hover {
+    opacity: 0.96;
+    transform: translateY(-3px) scale(0.985);
 }
 
 .hero-slide.active {
     opacity: 1;
     transform: scale(1);
+    border-color: var(--blue);
+    box-shadow: 0 14px 34px rgba(2, 132, 199, 0.38);
 }
 
 .hero-slide img,
@@ -2119,6 +2145,7 @@ body.light-theme .request-card {
     width: 100%;
     height: 100%;
     object-fit: cover;
+    object-position: center top;
     display: block;
 }
 
@@ -2126,23 +2153,55 @@ body.light-theme .request-card {
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 64px;
+    font-size: 36px;
+    font-weight: 800;
     background: linear-gradient(145deg, #071525, #0d2035);
 }
 
-.slide-overlay {
+.slide-badge-top {
     position: absolute;
-    inset: auto 16px 16px 16px;
-    display: flex;
-    justify-content: flex-end;
+    top: 10px;
+    left: 10px;
+    z-index: 2;
+    background: rgba(5, 8, 16, 0.84);
+    border: 1px solid rgba(91, 196, 245, 0.45);
+    color: var(--blue);
+    border-radius: 6px;
+    padding: 3px 8px;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
 }
 
-.slide-overlay span {
-    background: rgba(5, 8, 16, 0.78);
-    border: 1px solid var(--border);
+.slide-vega-info {
+    position: absolute;
+    inset: auto 0 0 0;
+    z-index: 2;
+    padding: 34px 10px 10px;
+    background: linear-gradient(to top, rgba(5, 8, 16, 0.96) 0%, rgba(5, 8, 16, 0.72) 55%, transparent 100%);
+}
+
+.slide-vega-title {
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.25;
+    color: #fff;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.slide-vega-meta {
+    margin-top: 3px;
+    font-size: 11px;
     color: var(--blue);
-    border-radius: 999px;
-    padding: 8px 12px;
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
     font-size: 11px;
     font-weight: 800;
     text-transform: uppercase;
@@ -2380,28 +2439,9 @@ body.light-theme .slide-overlay span {
     background: rgba(255, 255, 255, .78);
 }
 
-/* Landscape professional hero banner slider */
+/* Vega-style Top Trending carousel overrides */
 .hero-slider-wrap {
-    width: min(45vw, 620px);
-}
-
-.hero-slider {
-    height: clamp(230px, 28vw, 360px);
-    aspect-ratio: 16 / 9;
-    border-radius: 16px;
-}
-
-.hero-slide img {
-    object-fit: cover;
-    object-position: center;
-}
-
-.hero-slide::after {
-    content: '';
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(90deg, rgba(5, 8, 16, .22), transparent 45%, rgba(5, 8, 16, .25));
-    pointer-events: none;
+    width: min(50vw, 660px);
 }
 
 @media (max-width: 980px) {
@@ -2417,10 +2457,8 @@ body.light-theme .slide-overlay span {
         width: 100%;
     }
 
-    .hero-slider {
-        height: auto;
-        min-height: 210px;
-        aspect-ratio: 16/9;
+    .hero-slide {
+        flex: 0 0 calc((100% - 28px) / 3);
     }
 }
 
@@ -2488,9 +2526,8 @@ body.light-theme .slide-overlay span {
         margin-top: 8px;
     }
 
-    .hero-slider {
-        min-height: 190px;
-        border-radius: 12px;
+    .hero-slide {
+        flex: 0 0 42%;
     }
 
     section {
@@ -2623,11 +2660,12 @@ body.light-theme .slide-overlay span {
 
     .hero-slider-wrap {
         margin-top: 22px;
+        display: block !important;
     }
 
-    .hero-slider {
-        min-height: 178px;
-        aspect-ratio: 16 / 9;
+    .hero-slide {
+        flex: 0 0 43%;
+    }
         border-radius: 14px;
     }
 }
@@ -3422,9 +3460,9 @@ body.light-theme .slide-overlay span {
         flex: 0 0 48px;
     }
 
-    /* Hide desktop small slider when viewing full mobile hero */
+    /* Keep Vega-style horizontal trending strip visible on mobile */
     .hero-slider-wrap {
-        display: none !important;
+        display: block !important;
     }
 
     /* Nav bar search button triggers modal */
@@ -4075,19 +4113,95 @@ body.light-theme .meta-pill {
 }
 
 body.light-theme .hero-slider {
-    border: 1px solid rgba(42, 122, 170, 0.28) !important;
-    box-shadow: 0 16px 40px rgba(28, 64, 98, 0.12) !important;
-    background: #ffffff !important;
+    border: none !important;
+    box-shadow: none !important;
+    background: transparent !important;
 }
 
 body.light-theme .hero-slide {
-    border: 2px solid rgba(42, 122, 170, 0.22) !important;
+    border: 2px solid rgba(42, 122, 170, 0.24) !important;
     background: #edf2f7 !important;
 }
 
 body.light-theme .hero-slide.active {
     border-color: #0284c7 !important;
-    box-shadow: 0 0 18px rgba(2, 132, 199, 0.35) !important;
+    box-shadow: 0 10px 26px rgba(2, 132, 199, 0.35) !important;
+}
+
+/* Silent audio notice banner & inline Series Season/Episode controls */
+.player-audio-warning {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+    background: rgba(18, 22, 34, 0.92);
+    border: 1px solid rgba(251, 191, 36, 0.55);
+    color: #fef3c7;
+    padding: 8px 12px;
+    border-radius: 10px;
+    font-size: 12px;
+    line-height: 1.4;
+    pointer-events: auto;
+}
+
+.player-audio-switch-btn {
+    background: var(--blue);
+    color: #04101c;
+    border: none;
+    border-radius: 6px;
+    padding: 5px 10px;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.series-inline-nav {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.series-inline-select {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid var(--border);
+    color: var(--text);
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-size: 12px;
+    font-family: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    max-width: 170px;
+}
+
+.series-inline-select option {
+    background: #0d1322;
+    color: #fff;
+}
+
+.series-inline-ep-btn {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid var(--border);
+    color: var(--text);
+    border-radius: 8px;
+    padding: 6px 9px;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.series-inline-ep-btn:hover:not(:disabled) {
+    border-color: var(--blue);
+    color: var(--blue);
+}
+
+.series-inline-ep-btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
 }
 
 body.light-theme .hero-dot {

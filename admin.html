@@ -19,8 +19,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <script src="js/icons.js?v=20261214_v8"></script>
-    <script src="js/ads-loader.js?v=20261214_v8" defer></script>
+    <script src="js/icons.js?v=20261218_v9"></script>
+    <script src="js/ads-loader.js?v=20261218_v9" defer></script>
     <style>
         *, *::before, *::after {
             box-sizing: border-box;
@@ -1756,6 +1756,44 @@ S1E1 | Download | 720p | 900MB | https://..."></textarea>
                  TAB 3: BULK INGEST
                  ═══════════════════════════════════════════════════ -->
             <div class="admin-tab-panel" id="tabBulk">
+                <div class="admin-card" style="margin-bottom: 20px; border-color: rgba(91, 196, 245, 0.35);">
+                    <div class="card-header-bar">
+                        <div class="card-title-group">
+                            <h2>Auto-Scrape &amp; Publish by Title</h2>
+                            <p>Just enter a Movie or Web Series name. The GitHub Action scraper automatically fetches metadata, posters, streaming servers, all episode lists, direct cloud downloads, and publishes live to your site.</p>
+                        </div>
+                    </div>
+
+                    <div class="grid-3">
+                        <div class="form-group" style="margin-bottom: 0;">
+                            <label>Movie / Web Series Name <span class="req">*</span></label>
+                            <input type="text" id="autoScrapeTitle" placeholder="e.g. Pushpa 2, Mirzapur, Stree 2" onkeydown="if(event.key==='Enter'){event.preventDefault(); triggerManualAutoScrape();}">
+                        </div>
+                        <div class="form-group" style="margin-bottom: 0;">
+                            <label>Type</label>
+                            <select id="autoScrapeType">
+                                <option value="auto">Auto Detect (Recommended)</option>
+                                <option value="movie">Movie</option>
+                                <option value="series">TV / Web Series</option>
+                            </select>
+                        </div>
+                        <div class="form-group" style="margin-bottom: 0;">
+                            <label>Year (Optional)</label>
+                            <input type="number" id="autoScrapeYear" placeholder="e.g. 2026" min="1950" max="2030">
+                        </div>
+                    </div>
+
+                    <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap; margin-top: 14px;">
+                        <button type="button" class="btn-primary" id="btnAutoScrapeDispatch" onclick="triggerManualAutoScrape()" data-icon="search">
+                            Scrape All Links &amp; Publish
+                        </button>
+                        <button type="button" class="btn-secondary" onclick="openManualWorkflowFallback()" data-icon="external-link">
+                            Open GitHub Actions Runner
+                        </button>
+                    </div>
+                    <div id="autoScrapeLog" style="margin-top:14px; font-size:12px; font-family:var(--font-mono); color: var(--muted); white-space:pre-wrap; background: rgba(0,0,0,0.3); padding: 12px; border-radius: 8px; border: 1px solid var(--border); display:none;"></div>
+                </div>
+
                 <div class="admin-card">
                     <div class="card-header-bar">
                         <div class="card-title-group">
@@ -2099,8 +2137,8 @@ S1E1 | Download | 720p | 900MB | https://..."></textarea>
     </div>
 
     <!-- Scripts -->
-    <script src="js/icons.js?v=20261214_v8"></script>
-    <script src="js/github-api.js?v=20261214_v8"></script>
-    <script src="js/admin.js?v=20261214_v8"></script>
+    <script src="js/icons.js?v=20261218_v9"></script>
+    <script src="js/github-api.js?v=20261218_v9"></script>
+    <script src="js/admin.js?v=20261218_v9"></script>
 </body>
 </html>

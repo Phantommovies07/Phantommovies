@@ -1133,6 +1133,51 @@ def resolve_tv_tmdb_from_imdb(imdb_id: str) -> str:
     return resolve_tmdb_ids_batch([im], is_series=True).get(im, "")
 
 
+def fetch_tvmaze_seasons(imdb_id: str = "", title: str = "") -> Dict[int, Dict]:
+    """Zero-key fallback fetching full season & episode metadata from TVMaze."""
+    show_id = None
+    try:
+        if imdb_id and str(imdb_id).startswith("tt"):
+            r = requests.get("https://api.tvmaze.com/lookup/shows", params={"imdb": imdb_id.strip()}, headers=HEADERS, timeout=6)
+            if r.status_code == 200:
+                show_id = r.json().get("id")
+        if not show_id and title:
+            r = requests.get("https://api.tvmaze.com/singlesearch/shows", params={"q": title.strip()}, headers=HEADERS, timeout=6)
+            if r.status_code == 200:
+                show_id = r.json().get("id")
+        if not show_id:
+            return {}
+        re_ep = requests.get(f"https://api.tvmaze.com/shows/{show_id}/episodes", headers=HEADERS, timeout=8)
+        if re_ep.status_code != 200:
+            return {}
+        eps = re_ep.json()
+        if not isinstance(eps, list) or not eps:
+            return {}
+        seasons_out: Dict[int, Dict] = {}
+        for ep in eps:
+            s_num = int(ep.get("season") or 0)
+            ep_num = int(ep.get("number") or 0)
+            if s_num < 1 or ep_num < 1:
+                continue
+            bucket = seasons_out.setdefault(s_num, {
+                "seasonNumber": s_num,
+                "title": f"Season {s_num}",
+                "downloads": [],
+                "episodes": [],
+            })
+            rt = ep.get("runtime")
+            dur = f"{int(rt)}m" if isinstance(rt, (int, float)) and rt > 0 else "45m"
+            bucket["episodes"].append({
+                "episodeNumber": ep_num,
+                "title": (ep.get("name") or f"Episode {ep_num}").strip(),
+                "duration": dur,
+                "downloads": [],
+            })
+        return seasons_out
+    except Exception:
+        return {}
+
+
 def format_phantom_series(meta: Dict, seasons_dict: Dict[int, Dict] = None, category: str = "series") -> Dict:
     now_iso = datetime.now(timezone.utc).isoformat()
     unique_id = str(int(time.time() * 1000) + hash(meta.get("title", "")) % 10000)
@@ -1149,6 +1194,17 @@ def format_phantom_series(meta: Dict, seasons_dict: Dict[int, Dict] = None, cate
     trailer = meta.get("trailer") or f"https://www.youtube.com/results?search_query={meta.get('title','').replace(' ','+')}+trailer"
 
     seasons_dict = seasons_dict or {1: {"seasonNumber": 1, "title": "Season 1", "downloads": [], "episodes": []}}
+
+    # Fill missing episode guides from TVMaze (zero-key) when crawler returned only placeholder season(s)
+    if not any(s.get("episodes") for s in seasons_dict.values()):
+        tvm_seasons = fetch_tvmaze_seasons(imdb_id=imdb_id, title=meta.get("title", ""))
+        if tvm_seasons:
+            for s_num, t_s in tvm_seasons.items():
+                if s_num in seasons_dict:
+                    if not seasons_dict[s_num].get("episodes"):
+                        seasons_dict[s_num]["episodes"] = t_s.get("episodes", [])
+                else:
+                    seasons_dict[s_num] = t_s
 
     # Harvest real per-season packs & per-episode direct downloads
     series_dl_map = {}
@@ -1793,6 +1849,144 @@ def run_auto_sync(category: str = "all", target_new_count: int = 10, tmdb_key: s
         "added_titles": [m["title"] for m in newly_added]
     }
 
+def sync_single_title(
+    title: str,
+    media_type: str = "auto",
+    year: Optional[int] = None,
+    tmdb_key: Optional[str] = None,
+) -> Dict:
+    """
+    Manual single-title scraper & publisher: takes a movie/series name, resolves
+    IMDb/TMDB metadata, scrapes live direct links & embeds (plus full seasons/episodes
+    for TV series), and adds or enriches it cleanly in data/content.json + shards + sitemap.
+    """
+    clean_query = (title or "").strip()
+    if not clean_query:
+        return {"success": False, "error": "Title is required"}
+
+    print("=" * 68)
+    print(f"⚡ Manual Auto-Scrape: '{clean_query}' (type={media_type}, year={year or 'auto'})")
+    print("=" * 68)
+
+    content_data = load_content()
+    catalog = content_data.get("movies", [])
+    dedup = DeduplicationIndex(catalog)
+
+    imdb = IMDbSearchEngine()
+    prefer_series = (media_type == "series")
+    meta = imdb.search(clean_query, prefer_series=prefer_series)
+    if not meta:
+        meta = {
+            "title": clean_query,
+            "year": int(year) if year else datetime.now(timezone.utc).year,
+            "imdb_id": "",
+            "tmdb_id": "",
+            "is_series": prefer_series,
+            "poster": "",
+            "banner": "",
+            "overview": f"Watch {clean_query} online in HD & 4K with fast direct servers.",
+        }
+    elif year:
+        meta["year"] = int(year)
+
+    if media_type == "movie":
+        meta["is_series"] = False
+    elif media_type == "series":
+        meta["is_series"] = True
+
+    tmdb_key = tmdb_key or os.getenv("TMDB_API_KEY", "")
+    if tmdb_key:
+        try:
+            tmdb = TMDBEngine(tmdb_key)
+            tmdb_hit = tmdb.search_series(meta["title"], meta.get("year")) if meta.get("is_series") else tmdb.search_movie(meta["title"], meta.get("year"))
+            if tmdb_hit:
+                for k in ("tmdb_id", "imdb_id", "poster", "banner", "overview", "rating", "genre", "runtime", "trailer", "year"):
+                    if tmdb_hit.get(k) and not meta.get(k):
+                        meta[k] = tmdb_hit[k]
+                if tmdb_hit.get("banner"):
+                    meta["banner"] = tmdb_hit["banner"]
+                if tmdb_hit.get("poster"):
+                    meta["poster"] = tmdb_hit["poster"]
+        except Exception as te:
+            print(f"⚠️ TMDB enrich skipped: {te}")
+
+    existing = dedup.find_duplicate(
+        meta.get("title", clean_query),
+        year=meta.get("year"),
+        imdb_id=meta.get("imdb_id"),
+        tmdb_id=meta.get("tmdb_id"),
+    )
+
+    action = "added"
+    target_item = existing
+    if existing:
+        action = "enriched"
+        print(f"♻️ Found existing catalog item '{existing.get('title')}' (id={existing.get('id')}) — refreshing links & episodes...")
+        now_iso = datetime.now(timezone.utc).isoformat()
+        if existing.get("type") == "series":
+            try:
+                from scrapers.direct_resolver import fetch_series_downloads_verified, merge_series_downloads
+                seasons = existing.get("seasons") or [{"seasonNumber": 1}]
+                s_nums = [s.get("seasonNumber", i + 1) for i, s in enumerate(seasons)]
+                s_map = fetch_series_downloads_verified(existing.get("title", clean_query), imdb_id=existing.get("imdb_id", ""), seasons_needed=s_nums)
+                merge_series_downloads(existing, s_map, generate_tv_stream_servers)
+            except Exception as se:
+                print(f"⚠️ Series download enrich warning: {se}")
+            if not any(s.get("episodes") for s in (existing.get("seasons") or [])):
+                tvm_s = fetch_tvmaze_seasons(imdb_id=existing.get("imdb_id", ""), title=existing.get("title", clean_query))
+                if tvm_s:
+                    by_num = {s.get("seasonNumber", i + 1): s for i, s in enumerate(existing.get("seasons") or [])}
+                    imdb_s = existing.get("imdb_id", "")
+                    tmdb_s = str(existing.get("tmdb_id", "") or "")
+                    for s_num, t_s in tvm_s.items():
+                        for ep in t_s.get("episodes", []):
+                            ep["streams"] = generate_tv_stream_servers(imdb_s, tmdb_s, s_num, ep.get("episodeNumber", 1))
+                        if s_num in by_num and not by_num[s_num].get("episodes"):
+                            by_num[s_num]["episodes"] = t_s["episodes"]
+                            by_num[s_num]["combined"] = False
+                        elif s_num not in by_num:
+                            t_s["streams"] = generate_tv_stream_servers(imdb_s, tmdb_s, s_num, 1)
+                            t_s["combined"] = False
+                            by_num[s_num] = t_s
+                    existing["seasons"] = [by_num[n] for n in sorted(by_num.keys())]
+        else:
+            dls = fetch_best_real_downloads(existing.get("title", clean_query), year=existing.get("year"), imdb_id=existing.get("imdb_id", ""))
+            if dls:
+                existing["downloads"] = dls
+        existing["updatedAt"] = now_iso
+    else:
+        if meta.get("is_series"):
+            target_item = format_phantom_series(meta, category="series")
+        else:
+            target_item = format_phantom_movie(meta, category="bollywood_new")
+        catalog.insert(0, target_item)
+        dedup.register(target_item)
+        print(f"✨ Added new {target_item['type']}: '{target_item['title']}' ({target_item.get('year')}) [id={target_item['id']}]")
+
+    try:
+        from scripts.build_shards import refresh_catalog_highlights
+        refresh_catalog_highlights(content_data)
+    except Exception:
+        pass
+
+    content_data["movies"] = catalog
+    content_data["settings"]["totalMovies"] = sum(1 for m in catalog if m.get("type") != "series")
+    content_data["settings"]["totalSeries"] = sum(1 for m in catalog if m.get("type") == "series")
+    content_data["settings"]["totalTitles"] = len(catalog)
+    content_data["settings"]["lastUpdated"] = datetime.now(timezone.utc).isoformat()
+
+    saved = save_content(content_data)
+    print(f"{'✅ Saved' if saved else '❌ Failed saving'} '{target_item.get('title')}' (downloads={len(target_item.get('downloads') or [])}, streams={len(target_item.get('streams') or [])})")
+    return {
+        "success": saved,
+        "action": action,
+        "id": target_item.get("id"),
+        "title": target_item.get("title"),
+        "type": target_item.get("type"),
+        "downloads_count": len(target_item.get("downloads") or []),
+    }
+
+
 def main():
     parser = argparse.ArgumentParser(description="Phantom Movies Categorized Bulk Automation")
     parser.add_argument("--category", type=str, default="all",
@@ -1800,7 +1994,15 @@ def main():
                         help="Category to ingest: all, bollywood_new, south_new, bollywood_classic, south_classic, series (default: all)")
     parser.add_argument("--count", type=int, default=10, help="Number of new items to add (default: 10)")
     parser.add_argument("--tmdb-key", type=str, default=None, help="Optional TMDb API key")
+    parser.add_argument("--title", type=str, default=None, help="Manually scrape & add/enrich a single movie or series by title")
+    parser.add_argument("--type", type=str, default="auto", choices=["auto", "movie", "series"], help="Media type hint for --title")
+    parser.add_argument("--year", type=int, default=None, help="Optional release year hint for --title")
     args = parser.parse_args()
+
+    if args.title:
+        res = sync_single_title(args.title, media_type=args.type, year=args.year, tmdb_key=args.tmdb_key)
+        print("\nManual Scrape Summary:", json.dumps(res, ensure_ascii=False))
+        return
 
     res = run_auto_sync(category=args.category, target_new_count=args.count, tmdb_key=args.tmdb_key)
     print("\nExecution Summary:")

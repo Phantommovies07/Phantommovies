@@ -650,31 +650,49 @@ function updateHeroSpotlight(index) {
         dot.classList.toggle('active', idx === heroSlideIndex);
     });
 
-    // 7. Right-side slider thumbnails
+    // 7. Right-side Vega-style poster slider sync
+    const slider = document.getElementById('heroSlider');
     const slides = document.querySelectorAll('.hero-slide');
     slides.forEach((s, idx) => {
         s.classList.toggle('active', idx === heroSlideIndex);
     });
+    if (slider && slides[heroSlideIndex]) {
+        const activeSlide = slides[heroSlideIndex];
+        const targetLeft = Math.max(0, activeSlide.offsetLeft - Math.max(0, (slider.clientWidth - activeSlide.clientWidth) / 2));
+        slider.scrollTo({ left: targetLeft, behavior: 'smooth' });
+    }
+}
+
+function handleHeroSlideClick(index) {
+    if (index === heroSlideIndex && heroSlidesList[index]) {
+        openMoviePage(heroSlidesList[index]);
+        return;
+    }
+    goToHeroSlide(index);
 }
 
 function renderHeroSlider() {
     const slider = document.getElementById('heroSlider');
     if (!slider) return;
-    heroSlidesList = getFreshHeroSlides(7);
+    heroSlidesList = getFreshHeroSlides(10);
     if (!heroSlidesList.length) {
-        if (slider) slider.innerHTML = '<div class="empty-state">No trending titles yet</div>';
+        slider.innerHTML = '<div class="empty-state">No trending titles yet</div>';
         return;
     }
 
-    if (slider) {
-        slider.innerHTML = heroSlidesList.map((m, index) => {
-            const banner = m.banner || m.poster || '';
-            return `<div class="hero-slide ${index === 0 ? 'active' : ''}" data-id="${m.id}" data-idx="${index}" onclick="goToHeroSlide(${index})">
-                ${banner ? `<img src="${banner}" alt="${m.title}" loading="lazy">` : '<div class="slide-fallback">HD</div>'}
-                <div class="slide-overlay"><span>${m.type === 'series' ? 'Series' : 'Movie'}</span></div>
-            </div>`;
-        }).join('');
-    }
+    slider.innerHTML = heroSlidesList.map((m, index) => {
+        const posterImg = m.poster || m.banner || '';
+        const qBadge = m.has4K ? '4K UHD' : (m.badge && m.badge.toUpperCase() !== 'HD' ? m.badge : (m.type === 'series' ? 'SERIES' : 'HD'));
+        const metaParts = [m.year || '', m.rating ? `★ ${m.rating}` : '', m.type === 'series' ? 'Series' : 'Movie'].filter(Boolean).join(' · ');
+        return `<div class="hero-slide ${index === 0 ? 'active' : ''}" data-id="${m.id}" data-idx="${index}" onclick="handleHeroSlideClick(${index})">
+            ${posterImg ? `<img src="${escapeHTML(posterImg)}" alt="${escapeHTML(m.title)}" loading="lazy">` : '<div class="slide-fallback">HD</div>'}
+            <div class="slide-badge-top">${escapeHTML(qBadge)}</div>
+            <div class="slide-vega-info">
+                <div class="slide-vega-title">${escapeHTML(m.title)}</div>
+                <div class="slide-vega-meta">${escapeHTML(metaParts)}</div>
+            </div>
+        </div>`;
+    }).join('');
 
     // Indicators
     const indContainer = document.getElementById('heroIndicators');

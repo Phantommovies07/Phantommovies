@@ -163,13 +163,137 @@ function playerMarkup(url, poster = '', title = '') {
     return `<div class="stream-placeholder"><div>▶</div><p>Episode streaming link is not available.</p></div>`;
 }
 
+function ensureSeasonHasEpisodes(season) {
+    if (!season) return [];
+    if (!Array.isArray(season.episodes)) season.episodes = [];
+    if (!season.episodes.length) {
+        season._isAutoEpisodes = true;
+        const count = season._fallbackCount || 12;
+        for (let i = 1; i <= count; i++) {
+            season.episodes.push({
+                episodeNumber: i,
+                title: `Episode ${i}`,
+                duration: '',
+                streams: [],
+                downloads: []
+            });
+        }
+    }
+    return season.episodes;
+}
+
 function getSeasons() {
-    return Array.isArray(currentSeries?.seasons) ? currentSeries.seasons : [];
+    const list = Array.isArray(currentSeries?.seasons) ? currentSeries.seasons : [];
+    if (!list.length && currentSeries) {
+        currentSeries.seasons = [{ seasonNumber: 1, title: 'Season 1', combined: false, streams: currentSeries.streams || [], downloads: currentSeries.downloads || [], episodes: [] }];
+    }
+    return currentSeries?.seasons || [];
 }
 
 function getCurrentEpisode() {
     const season = getSeasons()[currentSeasonIndex];
-    return season?.episodes?.[currentEpisodeIndex] || null;
+    const eps = ensureSeasonHasEpisodes(season);
+    return eps[currentEpisodeIndex] || null;
+}
+
+function loadMoreFallbackEpisodes() {
+    const season = getSeasons()[currentSeasonIndex];
+    if (!season) return;
+    const currLen = (season.episodes || []).length;
+    const nextMax = Math.min(currLen + 12, 60);
+    for (let i = currLen + 1; i <= nextMax; i++) {
+        season.episodes.push({
+            episodeNumber: i,
+            title: `Episode ${i}`,
+            duration: '',
+            streams: [],
+            downloads: []
+        });
+    }
+    season._fallbackCount = nextMax;
+    renderEpisodes();
+    renderSeriesFailoverBar();
+}
+
+async function hydrateSeriesFromTVMaze(series) {
+    if (!series || series._tvmazeHydrated) return;
+    series._tvmazeHydrated = true;
+    const seasons = Array.isArray(series.seasons) ? series.seasons : [];
+    const needsGuide = !seasons.length || seasons.some(s => !s.episodes || !s.episodes.length || s._isAutoEpisodes);
+    if (!needsGuide) return;
+
+    try {
+        let showId = null;
+        if (series.imdb_id && /^tt\d+$/i.test(series.imdb_id)) {
+            const r = await fetch(`https://api.tvmaze.com/lookup/shows?imdb=${encodeURIComponent(series.imdb_id.trim())}`);
+            if (r.ok) {
+                const j = await r.json().catch(() => null);
+                if (j?.id) showId = j.id;
+            }
+        }
+        if (!showId && series.title) {
+            const cleanT = series.title.replace(/\s*\(\d{4}\)\s*$/g, '').trim();
+            const r = await fetch(`https://api.tvmaze.com/singlesearch/shows?q=${encodeURIComponent(cleanT)}`);
+            if (r.ok) {
+                const j = await r.json().catch(() => null);
+                if (j?.id) showId = j.id;
+            }
+        }
+        if (!showId) return;
+
+        const epResp = await fetch(`https://api.tvmaze.com/shows/${showId}/episodes`);
+        if (!epResp.ok) return;
+        const epList = await epResp.json().catch(() => null);
+        if (!Array.isArray(epList) || !epList.length) return;
+
+        if (!currentSeries || String(currentSeries.id) !== String(series.id)) return;
+
+        const bySeason = new Map();
+        (series.seasons || []).forEach((s, idx) => {
+            bySeason.set(Number(s.seasonNumber ?? (idx + 1)), s);
+        });
+
+        const grouped = new Map();
+        epList.forEach((ep) => {
+            const sNum = Number(ep.season || 0);
+            const eNum = Number(ep.number || 0);
+            if (sNum < 1 || eNum < 1) return;
+            if (!grouped.has(sNum)) grouped.set(sNum, []);
+            grouped.get(sNum).push({
+                episodeNumber: eNum,
+                title: (ep.name || `Episode ${eNum}`).trim(),
+                duration: ep.runtime ? `${ep.runtime}m` : '45m',
+                streams: [],
+                downloads: []
+            });
+        });
+
+        grouped.forEach((tvEps, sNum) => {
+            let sObj = bySeason.get(sNum);
+            if (!sObj) {
+                sObj = { seasonNumber: sNum, title: `Season ${sNum}`, combined: false, streams: [], downloads: [], episodes: [] };
+                series.seasons.push(sObj);
+                bySeason.set(sNum, sObj);
+            }
+            if (!sObj.episodes || !sObj.episodes.length || sObj._isAutoEpisodes) {
+                const prevDls = new Map();
+                (sObj.episodes || []).forEach(e => {
+                    if (e.downloads?.length) prevDls.set(Number(e.episodeNumber), e.downloads);
+                });
+                sObj.episodes = tvEps.map(ep => ({
+                    ...ep,
+                    downloads: prevDls.get(ep.episodeNumber) || []
+                }));
+                sObj._isAutoEpisodes = false;
+            }
+        });
+
+        series.seasons.sort((a, b) => Number(a.seasonNumber || 1) - Number(b.seasonNumber || 1));
+        renderSeasonTabs();
+        renderEpisodes();
+        renderSeriesFailoverBar();
+        renderSeriesBingeBar();
+    } catch (_) { }
 }
 
 const SERVER_LABELS = [
@@ -329,9 +453,14 @@ function normalizeStreams(episode) {
         });
     }
 
-    // 1. Add valid raw custom streams
+    // 1. Add valid raw custom streams (only rewrite/bypass hardcoded s=1&e=1 when selecting another episode)
     raw.forEach((s, i) => {
         let u = s.url.trim();
+        const isSeasonPlaceholderUrl = /([?&]s=1&e=1\b|\/tv\/\d+\/1\/1\b|-\s*1-1\b|season=1&episode=1\b)/i.test(u);
+        const cameFromFallback = !Array.isArray(episode?.streams) || !episode.streams.length;
+        if (cameFromFallback && isSeasonPlaceholderUrl && (sNum !== 1 || eNum !== 1)) {
+            return; // Let DEFAULT_TV_PROVIDERS build exact (sNum, eNum) below
+        }
         const label = cleanServerLabel(s.name, i, u);
         streamMap.set(label, { name: label, url: u });
     });
@@ -719,6 +848,7 @@ function renderSeries(series) {
     renderSeasonTabs();
     renderEpisodes();
     playEpisode(0, false);
+    hydrateSeriesFromTVMaze(series);
     updateWatchlistButtonState();
     loadAndRenderAds('series');
 
@@ -879,11 +1009,38 @@ function renderSeriesFailoverBar() {
         activeSubLang: activeSeriesSubLang,
         prefix: 'series'
     }) || '';
+    const seasons = getSeasons();
+    const activeSeason = seasons[currentSeasonIndex] || {};
+    const episodes = ensureSeasonHasEpisodes(activeSeason);
+    const hasPrevEp = currentEpisodeIndex > 0;
+    const hasNextEp = currentEpisodeIndex + 1 < episodes.length;
+
+    const seasonOptionsHtml = seasons.map((s, idx) => {
+        const sn = s.seasonNumber ?? (idx + 1);
+        return `<option value="${idx}" ${idx === currentSeasonIndex ? 'selected' : ''}>S${sn}: ${escapeHTML(s.title || `Season ${sn}`)}</option>`;
+    }).join('');
+
+    const epOptionsHtml = episodes.map((ep, idx) => {
+        const en = ep.episodeNumber ?? (idx + 1);
+        const epName = ep.title && !/^Episode\s+\d+$/i.test(ep.title) ? ` · ${ep.title}` : '';
+        return `<option value="${idx}" ${idx === currentEpisodeIndex ? 'selected' : ''}>E${en}${escapeHTML(epName)}</option>`;
+    }).join('');
+
     container.innerHTML = `
         <div class="stream-failover-bar" id="seriesFailoverBar">
             <div class="failover-status">
                 <span class="failover-dot online" id="seriesFailoverDot"></span>
                 <span id="seriesFailoverText">${getSeriesStreamStatusText(activeStream)}</span>
+            </div>
+            <div class="series-inline-nav" aria-label="Season and Episode Selector">
+                <select class="series-inline-select" id="inlineSeasonSelect" aria-label="Select Season" onchange="selectSeason(Number(this.value))">
+                    ${seasonOptionsHtml}
+                </select>
+                <select class="series-inline-select" id="inlineEpisodeSelect" aria-label="Select Episode" onchange="playEpisode(Number(this.value), isSeriesPlaying)">
+                    ${epOptionsHtml}
+                </select>
+                <button type="button" class="series-inline-ep-btn" onclick="playEpisode(${currentEpisodeIndex - 1}, true)" ${hasPrevEp ? '' : 'disabled'} title="Previous Episode">Prev</button>
+                <button type="button" class="series-inline-ep-btn" onclick="playEpisode(${currentEpisodeIndex + 1}, true)" ${hasNextEp ? '' : 'disabled'} title="Next Episode">Next</button>
             </div>
             <div class="failover-actions">
                 ${extrasHtml}
@@ -1215,31 +1372,31 @@ document.addEventListener('keydown', (e) => {
 function renderEpisodes() {
     const list = document.getElementById('episodeList');
     const season = getSeasons()[currentSeasonIndex];
-    const episodes = season?.episodes || [];
+    const episodes = ensureSeasonHasEpisodes(season);
 
     if (!list) return;
 
-    if (!episodes.length) {
-        list.innerHTML = `
-            <button class="episode-item active" onclick="playEpisode(0)">
-                <strong>Play ${escapeHTML(season?.title || 'Season')}</strong>
-                <span>Full season stream</span>
-            </button>`;
-        return;
-    }
-
     const sNum = season?.seasonNumber ?? (currentSeasonIndex + 1);
-    list.innerHTML = episodes.map((ep, index) => {
+    const itemsHtml = episodes.map((ep, index) => {
         const epNum = ep.episodeNumber ?? (index + 1);
         const watched = isEpisodeWatched(currentSeries.id, sNum, epNum);
         const watchedTag = watched ? '<span class="ep-watched-badge">✓ Watched</span>' : '';
         return `
             <button class="episode-item ${index === currentEpisodeIndex ? 'active' : ''}" onclick="playEpisode(${index}, true)">
                 <strong>E${escapeHTML(epNum)}. ${escapeHTML(ep.title || `Episode ${index + 1}`)} ${watchedTag}</strong>
-                <span>${escapeHTML(ep.duration || '')}</span>
+                <span>${escapeHTML(ep.duration || (season?._isAutoEpisodes ? 'Select episode' : ''))}</span>
             </button>
         `;
     }).join('');
+
+    const loadMoreBtn = (season?._isAutoEpisodes && episodes.length < 60)
+        ? `<button type="button" class="episode-item" onclick="loadMoreFallbackEpisodes()">
+                <strong>+ More Episodes</strong>
+                <span>Show E${episodes.length + 1}–${Math.min(episodes.length + 12, 60)}</span>
+           </button>`
+        : '';
+
+    list.innerHTML = itemsHtml + loadMoreBtn;
 }
 
 function playEpisode(index, autoStart = false) {

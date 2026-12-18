@@ -321,8 +321,8 @@
   <url>
     <loc>https://phantommovies.online/movie.html?id=1796378629596</loc>
     <lastmod>2026-12-17</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://phantommovies.online/movie.html?id=1796378620875</loc>
@@ -369,8 +369,8 @@
   <url>
     <loc>https://phantommovies.online/movie.html?id=1796217944104</loc>
     <lastmod>2026-12-17</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://phantommovies.online/movie.html?id=1796217942275</loc>
@@ -393,8 +393,8 @@
   <url>
     <loc>https://phantommovies.online/movie.html?id=1796217934979</loc>
     <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://phantommovies.online/movie.html?id=1796217937385</loc>
@@ -567,8 +567,8 @@
   <url>
     <loc>https://phantommovies.online/series.html?id=1794801851777</loc>
     <lastmod>2026-12-07</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://phantommovies.online/series.html?id=1794423873127</loc>
@@ -1659,8 +1659,8 @@
   <url>
     <loc>https://phantommovies.online/movie.html?id=1791738519895</loc>
     <lastmod>2026-12-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://phantommovies.online/movie.html?id=1791738515930</loc>
@@ -4480,7 +4480,7 @@
     <loc>https://phantommovies.online/series.html?id=1789321893351</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://phantommovies.online/series.html?id=1789112122817</loc>

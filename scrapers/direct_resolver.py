@@ -467,6 +467,15 @@ def is_strict_title_match(
         if _tokens_match(exp_tokens[1:], cand_tokens):
             return True
 
+    # Also allow stripping ": Subtitle" on exact year match (e.g., "Talaash: The Answer Lies Within" 2012 -> "Talaash 2012")
+    if expected_year and ':' in expected_title:
+        main_part = expected_title.split(':', 1)[0].strip()
+        main_tokens = normalize_title_tokens(main_part)
+        if main_tokens and len(main_tokens) >= 1 and _tokens_match(main_tokens, cand_tokens):
+            years = [int(y) for y in re.findall(r'\b(19\d\d|20\d\d)\b', cand_raw)]
+            if years and any(abs(y - int(expected_year)) <= 1 for y in years):
+                return True
+
     return False
 
 
@@ -723,10 +732,23 @@ def fetch_movie_downloads_verified(
 
     # 2. Fill missing qualities from HubCloud Search-Recover JSON API
     if len(candidates_by_q) < 2:
-        q_str = f"{title} {year}" if year else title
-        hc_hits = search_hubcloud_files(q_str, max_pages=1)
-        if not hc_hits and year:
-            hc_hits = search_hubcloud_files(title, max_pages=1)
+        search_titles = [title]
+        if ':' in title:
+            short_t = title.split(':', 1)[0].strip()
+            if short_t and short_t not in search_titles:
+                search_titles.append(short_t)
+        hc_hits = []
+        seen_hc_urls = set()
+        for st in search_titles:
+            q_str = f"{st} {year}" if year else st
+            batch = search_hubcloud_files(q_str, max_pages=2)
+            if not batch and year:
+                batch = search_hubcloud_files(st, max_pages=1)
+            for b in batch:
+                u = b.get('url', '')
+                if u and u not in seen_hc_urls:
+                    seen_hc_urls.add(u)
+                    hc_hits.append(b)
         for h in hc_hits:
             fname = h.get('file_name', '')
             furl = h.get('url', '')

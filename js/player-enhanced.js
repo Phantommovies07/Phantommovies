@@ -347,6 +347,65 @@
         let lastSavedAt = 0;
         let resumedDone = false;
         let metadataLoaded = false;
+        let activePlayMs = 0;
+        let lastTickAt = 0;
+        let audioChecked = false;
+        const silentUrls = window.__phantomSilentAudioUrls || (window.__phantomSilentAudioUrls = new Set());
+
+        const showSilentAudioBanner = () => {
+            const stack = container.querySelector('.player-hud-stack');
+            if (!stack || stack.querySelector('.player-audio-warning')) return;
+            const warn = document.createElement('div');
+            warn.className = 'player-audio-warning';
+            warn.innerHTML = `
+                <span>No browser audio (Dolby AC-3/DTS MKV). Use Server 2 for sound or Download for VLC/MX Player.</span>
+                ${onCodecFallback ? '<button type="button" class="player-audio-switch-btn">Switch Server</button>' : ''}
+            `;
+            const swBtn = warn.querySelector('.player-audio-switch-btn');
+            if (swBtn && onCodecFallback) {
+                swBtn.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    if (!fallbackFired) {
+                        fallbackFired = true;
+                        onCodecFallback('audio');
+                    }
+                });
+            }
+            stack.appendChild(warn);
+        };
+
+        const checkAudioTrackSupport = () => {
+            if (audioChecked || fallbackFired || !video.isConnected) return;
+            if (video.paused || video.ended || video.readyState < 3 || video.currentTime < 1.5) return;
+            if (video.muted || video.volume === 0) return;
+
+            const hasMozNoAudio = ('mozHasAudio' in video) && video.mozHasAudio === false;
+            const hasWebkitNoAudio = ('webkitAudioDecodedByteCount' in video)
+                && typeof video.webkitAudioDecodedByteCount === 'number'
+                && video.webkitAudioDecodedByteCount === 0;
+            const hasEmptyTracks = Boolean(video.audioTracks && video.audioTracks.length === 0);
+
+            if (hasMozNoAudio || hasWebkitNoAudio || hasEmptyTracks) {
+                audioChecked = true;
+                const alreadyAutoSwitched = silentUrls.has(sourceUrl);
+                silentUrls.add(sourceUrl);
+                if (!alreadyAutoSwitched && onCodecFallback) {
+                    fallbackFired = true;
+                    showPlayerOverlayPill(container, 'Dolby/AC-3 MKV audio unsupported in browser — switching to Server 2...', 3000);
+                    setTimeout(() => {
+                        if (video.isConnected) onCodecFallback('audio');
+                    }, 900);
+                } else {
+                    showSilentAudioBanner();
+                }
+            } else if (
+                (typeof video.webkitAudioDecodedByteCount === 'number' && video.webkitAudioDecodedByteCount > 0) ||
+                (('mozHasAudio' in video) && video.mozHasAudio === true) ||
+                (video.audioTracks && video.audioTracks.length > 0)
+            ) {
+                audioChecked = true;
+            }
+        };
 
         const saved = getSavedTime(progressKey);
         let stallTimer = setTimeout(() => {
@@ -389,8 +448,25 @@
             }
         };
 
-        video.addEventListener('timeupdate', () => triggerSave(false));
-        video.addEventListener('pause', () => triggerSave(true));
+        video.addEventListener('timeupdate', () => {
+            triggerSave(false);
+            const now = Date.now();
+            if (!video.paused && !video.ended && video.readyState >= 3) {
+                if (lastTickAt && (now - lastTickAt) < 1500) {
+                    activePlayMs += (now - lastTickAt);
+                }
+                lastTickAt = now;
+                if (activePlayMs >= 2200) {
+                    checkAudioTrackSupport();
+                }
+            } else {
+                lastTickAt = 0;
+            }
+        });
+        video.addEventListener('pause', () => {
+            lastTickAt = 0;
+            triggerSave(true);
+        });
         video.addEventListener('seeked', () => triggerSave(true));
 
         const handleMediaError = () => {
