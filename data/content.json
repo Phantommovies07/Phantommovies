@@ -1707,8 +1707,9 @@
           "quality": "720p HD",
           "size": "1.1GB",
           "server": "Fast Cloud",
-          "url": "https://hubdrive.blog/file/3009408760",
-          "color": "#06b6d4"
+          "url": "https://hubcloud.mov/drive/s7dsdffsdurzyjd",
+          "color": "#06b6d4",
+          "direct_url": "https://hubcloud.mov/drive/s7dsdffsdurzyjd"
         },
         {
           "quality": "1080p Full HD",
@@ -1798,7 +1799,7 @@
       "imdb_id": "tt0268093",
       "tmdb_id": "1990",
       "createdAt": "2026-12-17T14:46:39.584094+00:00",
-      "updatedAt": "2026-12-18T05:42:16.624193+00:00",
+      "updatedAt": "2026-12-18T13:08:34.570418+00:00",
       "lastHarvestAttemptAt": "2026-12-17T14:47:29.630677+00:00"
     },
     {
@@ -5622,10 +5623,10 @@
         {
           "quality": "480p SD",
           "size": "360MB",
-          "server": "Fast Cloud",
-          "direct_url": "https://hubcdn.club/file/c6fFNXnHjsxXKl81nQBkCiZ86",
+          "server": "R2 Direct CDN",
+          "direct_url": "https://pub-157aa9e83fc845aea480bba2bcdf55e2.r2.dev/edc8915658b45c0859aa5cfce93a2ed9",
           "multi_url": "https://hubcdn.club/file/c6fFNXnHjsxXKl81nQBkCiZ86",
-          "url": "https://hubcdn.club/file/c6fFNXnHjsxXKl81nQBkCiZ86",
+          "url": "https://pub-157aa9e83fc845aea480bba2bcdf55e2.r2.dev/edc8915658b45c0859aa5cfce93a2ed9",
           "filename": "Before.I.Go.to.Sleep.480p.SD.mkv",
           "color": "#ffd70f"
         }
@@ -5644,7 +5645,7 @@
       "imdb_id": "tt1726592",
       "tmdb_id": "204922",
       "createdAt": "2026-12-05T16:43:39.927593+00:00",
-      "updatedAt": "2026-12-09T16:56:55.163912+00:00"
+      "updatedAt": "2026-12-18T13:08:15.964371+00:00"
     },
     {
       "id": "1796489023581",
@@ -9484,8 +9485,9 @@
               "quality": "720p HD",
               "size": "2.2GB",
               "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/file/3621377094",
-              "color": "#06b6d4"
+              "url": "https://hubcloud.mov/drive/u1f3mhi8yeg7fhh",
+              "color": "#06b6d4",
+              "direct_url": "https://hubcloud.mov/drive/u1f3mhi8yeg7fhh"
             },
             {
               "quality": "1080p Full HD",
@@ -9541,7 +9543,7 @@
       "imdb_id": "tt12004706",
       "tmdb_id": "101352",
       "createdAt": "2026-10-07T18:07:55.282847+00:00",
-      "updatedAt": "2026-12-17T06:19:05.595977+00:00"
+      "updatedAt": "2026-12-18T13:08:32.008311+00:00"
     },
     {
       "id": "1796217945145",
@@ -25200,17 +25202,6 @@
           "url": "https://hubcloud.mov/drive/cdscbjfffvnpb23",
           "color": "#38bdf8",
           "filename": "15.Aala.Kamra.2026.720p.WEB.DL.mkv"
-        },
-        {
-          "quality": "480p SD",
-          "size": "480MB",
-          "codec": "WEB-DL Clean",
-          "server": "R2 Direct CDN",
-          "direct_url": "https://hubcdn.club/file/9ASKfcgulI2Qx4Mejh7ieeFfN",
-          "multi_url": "https://hubcdn.club/file/9ASKfcgulI2Qx4Mejh7ieeFfN",
-          "url": "https://hubcdn.club/file/9ASKfcgulI2Qx4Mejh7ieeFfN",
-          "color": "#fbbf24",
-          "filename": "15.Aala.Kamra.2026.480p.WEB.DL.mkv"
         }
       ],
       "seasons": [],
@@ -25227,7 +25218,7 @@
       "imdb_id": "tt46626621",
       "tmdb_id": "1814896",
       "createdAt": "2026-11-02T11:53:55.911105+00:00",
-      "updatedAt": "2026-12-09T17:27:25.223569+00:00"
+      "updatedAt": "2026-12-18T13:08:20.056298+00:00"
     },
     {
       "id": "1793590964885",
@@ -26689,15 +26680,6 @@
       ],
       "downloads": [
         {
-          "quality": "480p SD",
-          "size": "750MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.club/file/JZ1g9Nmax0tgKnubILv9co6ZC",
-          "color": "#ffd70f",
-          "filename": "Mirzapur.The.Movie.2026.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/JZ1g9Nmax0tgKnubILv9co6ZC"
-        },
-        {
           "quality": "720p HD",
           "size": "1.2GB",
           "server": "Fast Cloud Mirror",
@@ -26729,7 +26711,7 @@
       "imdb_id": "tt34339725",
       "tmdb_id": "1378537",
       "createdAt": "2026-11-01T10:55:54.444657+00:00",
-      "updatedAt": "2026-12-09T17:00:20.718936+00:00"
+      "updatedAt": "2026-12-18T13:08:36.665064+00:00"
     },
     {
       "id": "1793372602795",
@@ -32554,11 +32536,11 @@
         {
           "quality": "480p SD",
           "size": "470MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.club/file/xW1dagCgeVSJFyq4mGSA4o8c9",
+          "server": "R2 Direct CDN",
+          "url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/e5b498e2579b08a848e604d974e5fda6",
           "color": "#ffd70f",
           "filename": "Bombay.1995.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/xW1dagCgeVSJFyq4mGSA4o8c9"
+          "direct_url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/e5b498e2579b08a848e604d974e5fda6"
         }
       ],
       "seasons": [],
@@ -32575,7 +32557,7 @@
       "imdb_id": "tt0112553",
       "tmdb_id": "45129",
       "createdAt": "2026-10-19T02:38:21.410460+00:00",
-      "updatedAt": "2026-10-19T02:38:21.410460+00:00",
+      "updatedAt": "2026-12-18T13:08:57.507264+00:00",
       "torrent": {
         "name": "Salaam Bombay (1988) 1080p BluRay x265 HEVC SUJAIDR",
         "seeders": 9,
@@ -38314,11 +38296,11 @@
         {
           "quality": "480p SD",
           "size": "500MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/vr3nr0MBGaib1ME1FSrN68x97",
+          "server": "R2 Direct CDN",
+          "url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/2a473a1e0c5522c7955c2f35e4902b2a",
           "color": "#ffd70f",
           "filename": "Alpha.2026.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/vr3nr0MBGaib1ME1FSrN68x97"
+          "direct_url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/2a473a1e0c5522c7955c2f35e4902b2a"
         }
       ],
       "seasons": [],
@@ -38335,7 +38317,7 @@
       "imdb_id": "tt28363783",
       "tmdb_id": "1122030",
       "createdAt": "2026-10-11T23:20:50.106173+00:00",
-      "updatedAt": "2026-11-09T08:28:51.790105+00:00",
+      "updatedAt": "2026-12-18T13:08:47.948356+00:00",
       "torrent": {
         "name": "Alpha (2026) (UHD WEBRip 1080p AV1 SDR EAC3 Atmos) HINDI [OEP][1504B386]",
         "seeders": 10,
@@ -40500,17 +40482,7 @@
           "url": "https://www.2embed.cc/embed/tt7098658"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "500MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/d4GpNdE0BDSTH1Ka7urpBCTeJ",
-          "color": "#ffd70f",
-          "filename": "Raazi.2018.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/d4GpNdE0BDSTH1Ka7urpBCTeJ"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Raazi+2018+trailer",
       "description": "Raazi (2018) starring Alia Bhatt, Vicky Kaushal.",
@@ -40525,7 +40497,7 @@
       "imdb_id": "tt7098658",
       "tmdb_id": "491629",
       "createdAt": "2026-10-11T17:08:16.150076+00:00",
-      "updatedAt": "2026-12-09T17:27:25.270669+00:00",
+      "updatedAt": "2026-12-18T13:08:17.759285+00:00",
       "torrent": {
         "name": "Raazi.2018.Hindi.1080p.WEB-DL.x264.[2GB].[MP4]",
         "seeders": 5,
@@ -51291,17 +51263,7 @@
           "url": "https://autoembed.co/movie/imdb/tt26745657"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "470MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/hwHw9idDgXZwp7tR4ZzhjFwKk",
-          "color": "#ffd70f",
-          "filename": "Madgaon.Express.2024.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/hwHw9idDgXZwp7tR4ZzhjFwKk"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Madgaon+Express+2024+trailer",
       "description": "Madgaon Express (2024) starring Divyendu Sharma, Pratik Gandhi.",
@@ -51316,7 +51278,7 @@
       "imdb_id": "tt26745657",
       "tmdb_id": "1201015",
       "createdAt": "2026-10-10T20:20:32.449405+00:00",
-      "updatedAt": "2026-10-10T20:20:32.449405+00:00"
+      "updatedAt": "2026-12-18T13:08:49.900015+00:00"
     },
     {
       "id": "1791663633523",
@@ -76781,17 +76743,7 @@
           "url": "https://autoembed.co/movie/imdb/tt14099334"
         }
       ],
-      "downloads": [
-        {
-          "quality": "720p HD",
-          "size": "750MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/uE3ImC6JzNa3MkkABIsUst2ax",
-          "color": "#06b6d4",
-          "filename": "Bhediya.2022.720p.HD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/uE3ImC6JzNa3MkkABIsUst2ax"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Bhediya+2022+trailer",
       "description": "Bhediya (2022) starring Varun Dhawan, Kriti Sanon.",
@@ -76806,7 +76758,7 @@
       "imdb_id": "tt14099334",
       "tmdb_id": "799177",
       "createdAt": "2026-10-07T19:40:00.741185+00:00",
-      "updatedAt": "2026-10-07T19:40:00.741185+00:00"
+      "updatedAt": "2026-12-18T13:08:33.812591+00:00"
     },
     {
       "id": "1791402005823",
@@ -86986,17 +86938,7 @@
           "url": "https://autoembed.co/movie/imdb/tt0109117"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "500MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/qCFRb4hvMns7O2uwaw04AyD0G",
-          "color": "#ffd70f",
-          "filename": "Andaz.Apna.Apna.1994.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/qCFRb4hvMns7O2uwaw04AyD0G"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Andaz+Apna+Apna+1994+trailer",
       "description": "Andaz Apna Apna (1994) starring Aamir Khan, Salman Khan.",
@@ -87011,7 +86953,7 @@
       "imdb_id": "tt0109117",
       "tmdb_id": "58128",
       "createdAt": "2026-10-07T19:24:15.465760+00:00",
-      "updatedAt": "2026-10-07T19:24:15.465760+00:00"
+      "updatedAt": "2026-12-18T13:08:31.722285+00:00"
     },
     {
       "id": "1791401061442",
@@ -87980,17 +87922,6 @@
           "url": "https://hubcloud.mov/drive/muh3a85n533h3_t",
           "color": "#34d399",
           "filename": "Raayan.2024.1080p.WEB.DL.mkv"
-        },
-        {
-          "quality": "480p SD",
-          "size": "500MB",
-          "codec": "WEB-DL Clean",
-          "server": "R2 Direct CDN",
-          "direct_url": "https://hubcdn.wiki/file/LziS1fMoyRl9be7G7OhOU8eiY",
-          "multi_url": "https://hubcdn.wiki/file/LziS1fMoyRl9be7G7OhOU8eiY",
-          "url": "https://hubcdn.wiki/file/LziS1fMoyRl9be7G7OhOU8eiY",
-          "color": "#fbbf24",
-          "filename": "Raayan.2024.480p.WEB.DL.mkv"
         }
       ],
       "seasons": [],
@@ -88007,7 +87938,7 @@
       "imdb_id": "tt26233598",
       "tmdb_id": "1136418",
       "createdAt": "2026-10-07T19:04:17.158109+00:00",
-      "updatedAt": "2026-10-07T19:04:17.158109+00:00"
+      "updatedAt": "2026-12-18T13:08:56.490683+00:00"
     },
     {
       "id": "1791399860237",
@@ -94180,17 +94111,7 @@
           "url": "https://autoembed.co/movie/imdb/tt3863552"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "650MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/jB8LFZMdeCrB9gUQOTEhpJSeg",
-          "color": "#ffd70f",
-          "filename": "Bajrangi.Bhaijaan.2015.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/jB8LFZMdeCrB9gUQOTEhpJSeg"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Bajrangi+Bhaijaan+2015+trailer",
       "description": "Bajrangi Bhaijaan (2015) starring Salman Khan, Harshaali Malhotra.",
@@ -94205,7 +94126,7 @@
       "imdb_id": "tt3863552",
       "tmdb_id": "348892",
       "createdAt": "2026-10-07T18:06:36.559950+00:00",
-      "updatedAt": "2026-11-10T03:40:51.742332+00:00"
+      "updatedAt": "2026-12-18T13:08:54.569145+00:00"
     },
     {
       "id": "1791396396709",
@@ -100637,7 +100558,7 @@
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
     "totalMovies": 585,
-    "lastUpdated": "2026-12-18T10:13:27.101950+00:00",
+    "lastUpdated": "2026-12-18T13:09:03.042399+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -100677,7 +100598,7 @@
       "baseTorrents": 3200,
       "suffix": "+"
     },
-    "lastHealthAudit": "2026-12-18T05:42:55.085215+00:00",
+    "lastHealthAudit": "2026-12-18T13:09:03.042382+00:00",
     "catalogHealthScore": "100.0%"
   }
 }
