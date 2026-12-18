@@ -1,6 +1,972 @@
 {
   "movies": [
     {
+      "id": "1797613907362",
+      "type": "movie",
+      "title": "Ishqnama",
+      "genre": "Feature",
+      "year": 2026,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "TRENDING",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNDlhODU4ZTUtZjVhMi00M2M1LTljMmYtY2YzM2RhMWQ5NWRkXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BNDlhODU4ZTUtZjVhMi00M2M1LTljMmYtY2YzM2RhMWQ5NWRkXkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt39949888?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt39949888?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/1649791"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.me/movie/imdb/tt39949888"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt39949888"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "480p SD",
+          "size": "610MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcloud.mov/drive/9sixhc74sal8ixd",
+          "multi_url": "https://hubdrive.blog/file/1812012927",
+          "url": "https://hubcloud.mov/drive/9sixhc74sal8ixd",
+          "filename": "Ishqnama.2026.480p.mkv",
+          "color": "#ffd70f"
+        },
+        {
+          "quality": "720p HD",
+          "size": "1GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcloud.mov/drive/7uim3laew6ngt1a",
+          "multi_url": "https://hubdrive.blog/file/1901720444",
+          "url": "https://hubcloud.mov/drive/7uim3laew6ngt1a",
+          "filename": "Ishqnama.2026.720p.mkv",
+          "color": "#06b6d4"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "2.4GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcloud.mov/drive/6kd2iuh0u2sbxt2",
+          "multi_url": "https://hubdrive.blog/file/4129253456",
+          "url": "https://hubcloud.mov/drive/6kd2iuh0u2sbxt2",
+          "filename": "Ishqnama.2026.1080p.mkv",
+          "color": "#10b981"
+        },
+        {
+          "quality": "4K Ultra HD",
+          "size": "19GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcloud.mov/drive/vxn1gj1xhjjlv1q",
+          "multi_url": "https://hubdrive.blog/file/22175062938",
+          "url": "https://hubcloud.mov/drive/vxn1gj1xhjjlv1q",
+          "filename": "Ishqnama.2026.2160p.mkv",
+          "color": "#8b5cf6"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=Ishqnama+2026+trailer",
+      "description": "Ishqnama (2026) starring Jayy Randhawa, Shehnaaz Gill.",
+      "featured": false,
+      "trending": true,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 71526,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt39949888",
+      "tmdb_id": "1649791",
+      "createdAt": "2026-12-18T17:11:46.513745+00:00",
+      "updatedAt": "2026-12-18T17:11:46.513745+00:00"
+    },
+    {
+      "id": "1797613901448",
+      "type": "series",
+      "title": "Call Me Bae",
+      "genre": "Tv Series",
+      "year": 2024,
+      "duration": "",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "series",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNzQ4YjEwODktZjYxMC00NmFkLThlOTgtOWIzZGIyOGMwNWJlXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BNzQ4YjEwODktZjYxMC00NmFkLThlOTgtOWIzZGIyOGMwNWJlXkEyXkFqcGc@._V1_.jpg",
+      "combined": false,
+      "streamLink": "https://cinesrc.st/embed/tv/238108?s=1&e=1",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://cinesrc.st/embed/tv/238108?s=1&e=1"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://vidlink.pro/tv/238108/1/1?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 3 (VidSrc HD Mirror)",
+          "url": "https://vidsrc.sh/embed/tv?tmdb=238108&season=1&episode=1"
+        },
+        {
+          "name": "Server 4 (Backup Server)",
+          "url": "https://autoembed.me/tv/imdb/tt21908964-1-1"
+        },
+        {
+          "name": "Server 5 (Global Mirror)",
+          "url": "https://www.2embed.cc/embedtv/tt21908964&s=1&e=1"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD Pack",
+          "size": "4.7 GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "Season Pack Cloud",
+          "direct_url": "https://hubcloud.mov/drive/zca3zzgzkcuiccz",
+          "multi_url": "https://hubcloud.mov/drive/zca3zzgzkcuiccz",
+          "url": "https://hubcloud.mov/drive/zca3zzgzkcuiccz",
+          "color": "#c084fc",
+          "filename": "Call.Me.Bae.S01.(2024).Hindi(DD5.1-224Kbps).Completed.Web.Series.HEVC.1080p.ESub.mkv"
+        },
+        {
+          "quality": "1080p Full HD Pack",
+          "size": "26 GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "Season Pack Cloud",
+          "direct_url": "https://hubcloud.mov/drive/zlbbb6bhjhbheej",
+          "multi_url": "https://hubcloud.mov/drive/zlbbb6bhjhbheej",
+          "url": "https://hubcloud.mov/drive/zlbbb6bhjhbheej",
+          "color": "#34d399",
+          "filename": "Call.Me.Bae.S01.HQ.1080p.AMZN.WEB-DL.MULTi.DDP5.1.H.264-ExtraFlix.Pw.zip"
+        },
+        {
+          "quality": "720p HD Pack",
+          "size": "1.7 GB",
+          "codec": "WEB-DL Clean",
+          "server": "Season Pack Cloud",
+          "direct_url": "https://hubcloud.mov/drive/fcpxvj93j2r9ti4",
+          "multi_url": "https://hubcloud.mov/drive/fcpxvj93j2r9ti4",
+          "url": "https://hubcloud.mov/drive/fcpxvj93j2r9ti4",
+          "color": "#38bdf8",
+          "filename": "Call.Me.Bae.S01.(2024).Hindi.Completed.Web.Series.HEVC.720p.ESub.mkv"
+        },
+        {
+          "quality": "480p SD Pack",
+          "size": "870 MB",
+          "codec": "WEB-DL Clean",
+          "server": "Season Pack Cloud",
+          "direct_url": "https://hubcloud.mov/drive/znmm1cbvqbh1vhd",
+          "multi_url": "https://hubcloud.mov/drive/znmm1cbvqbh1vhd",
+          "url": "https://hubcloud.mov/drive/znmm1cbvqbh1vhd",
+          "color": "#fbbf24",
+          "filename": "Call.Me.Bae.S01.(2024).Hindi.Completed.Web.Series.HEVC.480p.ESub.mkv"
+        }
+      ],
+      "seasons": [
+        {
+          "seasonNumber": 1,
+          "title": "Season 1",
+          "combined": false,
+          "streams": [
+            {
+              "name": "Server 1 (VIP Ultra HD)",
+              "url": "https://cinesrc.st/embed/tv/238108?s=1&e=1"
+            },
+            {
+              "name": "Server 2 (High Speed HD)",
+              "url": "https://vidlink.pro/tv/238108/1/1?primaryColor=0284c7&autoplay=false"
+            },
+            {
+              "name": "Server 3 (VidSrc HD Mirror)",
+              "url": "https://vidsrc.sh/embed/tv?tmdb=238108&season=1&episode=1"
+            },
+            {
+              "name": "Server 4 (Backup Server)",
+              "url": "https://autoembed.me/tv/imdb/tt21908964-1-1"
+            },
+            {
+              "name": "Server 5 (Global Mirror)",
+              "url": "https://www.2embed.cc/embedtv/tt21908964&s=1&e=1"
+            }
+          ],
+          "downloads": [
+            {
+              "quality": "4K Ultra HD Pack",
+              "size": "4.7 GB",
+              "codec": "10-Bit HEVC x265",
+              "server": "Season Pack Cloud",
+              "direct_url": "https://hubcloud.mov/drive/zca3zzgzkcuiccz",
+              "multi_url": "https://hubcloud.mov/drive/zca3zzgzkcuiccz",
+              "url": "https://hubcloud.mov/drive/zca3zzgzkcuiccz",
+              "color": "#c084fc",
+              "filename": "Call.Me.Bae.S01.(2024).Hindi(DD5.1-224Kbps).Completed.Web.Series.HEVC.1080p.ESub.mkv"
+            },
+            {
+              "quality": "1080p Full HD Pack",
+              "size": "26 GB",
+              "codec": "10-Bit HEVC x265",
+              "server": "Season Pack Cloud",
+              "direct_url": "https://hubcloud.mov/drive/zlbbb6bhjhbheej",
+              "multi_url": "https://hubcloud.mov/drive/zlbbb6bhjhbheej",
+              "url": "https://hubcloud.mov/drive/zlbbb6bhjhbheej",
+              "color": "#34d399",
+              "filename": "Call.Me.Bae.S01.HQ.1080p.AMZN.WEB-DL.MULTi.DDP5.1.H.264-ExtraFlix.Pw.zip"
+            },
+            {
+              "quality": "720p HD Pack",
+              "size": "1.7 GB",
+              "codec": "WEB-DL Clean",
+              "server": "Season Pack Cloud",
+              "direct_url": "https://hubcloud.mov/drive/fcpxvj93j2r9ti4",
+              "multi_url": "https://hubcloud.mov/drive/fcpxvj93j2r9ti4",
+              "url": "https://hubcloud.mov/drive/fcpxvj93j2r9ti4",
+              "color": "#38bdf8",
+              "filename": "Call.Me.Bae.S01.(2024).Hindi.Completed.Web.Series.HEVC.720p.ESub.mkv"
+            },
+            {
+              "quality": "480p SD Pack",
+              "size": "870 MB",
+              "codec": "WEB-DL Clean",
+              "server": "Season Pack Cloud",
+              "direct_url": "https://hubcloud.mov/drive/znmm1cbvqbh1vhd",
+              "multi_url": "https://hubcloud.mov/drive/znmm1cbvqbh1vhd",
+              "url": "https://hubcloud.mov/drive/znmm1cbvqbh1vhd",
+              "color": "#fbbf24",
+              "filename": "Call.Me.Bae.S01.(2024).Hindi.Completed.Web.Series.HEVC.480p.ESub.mkv"
+            }
+          ],
+          "episodes": [
+            {
+              "episodeNumber": 1,
+              "title": "The Golden Girl Messes Up",
+              "duration": "40m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/238108?s=1&e=1"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/238108/1/1?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=238108&season=1&episode=1"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt21908964-1-1"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt21908964&s=1&e=1"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "1080p Full HD",
+                  "size": "8 GB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/irmydic1or9j9ez",
+                  "multi_url": "https://hubcloud.mov/drive/irmydic1or9j9ez",
+                  "url": "https://hubcloud.mov/drive/irmydic1or9j9ez",
+                  "color": "#34d399",
+                  "filename": "Call.Me.Bae.S01.E01-08.1080p.AMZN.WEB-DL.DDP5.1.H.265-CinemaLuxe.rar"
+                },
+                {
+                  "quality": "720p HD",
+                  "size": "368 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/autulpkjt6p9prl",
+                  "multi_url": "https://hubcloud.mov/drive/autulpkjt6p9prl",
+                  "url": "https://hubcloud.mov/drive/autulpkjt6p9prl",
+                  "color": "#38bdf8",
+                  "filename": "Call.Me.Bae.S01.E01.WebRip.720p.Hindi.AAC.5.1.x264.MSubs.CinemaLuxe.mkv"
+                },
+                {
+                  "quality": "480p SD",
+                  "size": "132 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/1hthshgsgdfsfgn",
+                  "multi_url": "https://hubcloud.mov/drive/1hthshgsgdfsfgn",
+                  "url": "https://hubcloud.mov/drive/1hthshgsgdfsfgn",
+                  "color": "#fbbf24",
+                  "filename": "Call.Me.Bae.S01E01.480p.WEB-DL.Hindi.x264.ESub-MB.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 2,
+              "title": "Bae in Bombay",
+              "duration": "36m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/238108?s=1&e=2"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/238108/1/2?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=238108&season=1&episode=2"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt21908964-1-2"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt21908964&s=1&e=2"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "720p HD",
+                  "size": "336 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/pbsftespmsvlhev",
+                  "multi_url": "https://hubcloud.mov/drive/pbsftespmsvlhev",
+                  "url": "https://hubcloud.mov/drive/pbsftespmsvlhev",
+                  "color": "#38bdf8",
+                  "filename": "Call.Me.Bae.S01.E02.WebRip.720p.Hindi.AAC.5.1.x264.MSubs.CinemaLuxe.mkv"
+                },
+                {
+                  "quality": "480p SD",
+                  "size": "121 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/ixam3w7lawrxmim",
+                  "multi_url": "https://hubcloud.mov/drive/ixam3w7lawrxmim",
+                  "url": "https://hubcloud.mov/drive/ixam3w7lawrxmim",
+                  "color": "#fbbf24",
+                  "filename": "Call.Me.Bae.S01E02.480p.WEB-DL.Hindi.x264.ESub-MB.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 3,
+              "title": "Bae Gets to Work",
+              "duration": "37m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/238108?s=1&e=3"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/238108/1/3?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=238108&season=1&episode=3"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt21908964-1-3"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt21908964&s=1&e=3"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "720p HD",
+                  "size": "339 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/fm3bfzf9e355bcq",
+                  "multi_url": "https://hubcloud.mov/drive/fm3bfzf9e355bcq",
+                  "url": "https://hubcloud.mov/drive/fm3bfzf9e355bcq",
+                  "color": "#38bdf8",
+                  "filename": "Call.Me.Bae.S01.E03.WebRip.720p.Hindi.AAC.5.1.x264.MSubs.CinemaLuxe.mkv"
+                },
+                {
+                  "quality": "480p SD",
+                  "size": "122 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/eulh7epih1ve7uh",
+                  "multi_url": "https://hubcloud.mov/drive/eulh7epih1ve7uh",
+                  "url": "https://hubcloud.mov/drive/eulh7epih1ve7uh",
+                  "color": "#fbbf24",
+                  "filename": "Call.Me.Bae.S01E03.480p.WEB-DL.Hindi.x264.ESub-MB.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 4,
+              "title": "Bae Tries to Fit In",
+              "duration": "39m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/238108?s=1&e=4"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/238108/1/4?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=238108&season=1&episode=4"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt21908964-1-4"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt21908964&s=1&e=4"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "720p HD",
+                  "size": "365 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/17ol0ru7beruslb",
+                  "multi_url": "https://hubcloud.mov/drive/17ol0ru7beruslb",
+                  "url": "https://hubcloud.mov/drive/17ol0ru7beruslb",
+                  "color": "#38bdf8",
+                  "filename": "Call.Me.Bae.S01.E04.WebRip.720p.Hindi.AAC.5.1.x264.MSubs.CinemaLuxe.mkv"
+                },
+                {
+                  "quality": "480p SD",
+                  "size": "131 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/503sp05bcb1bwxl",
+                  "multi_url": "https://hubcloud.mov/drive/503sp05bcb1bwxl",
+                  "url": "https://hubcloud.mov/drive/503sp05bcb1bwxl",
+                  "color": "#fbbf24",
+                  "filename": "Call.Me.Bae.S01E04.480p.WEB-DL.Hindi.x264.ESub-MB.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 5,
+              "title": "Triple Trouble For Bae",
+              "duration": "43m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/238108?s=1&e=5"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/238108/1/5?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=238108&season=1&episode=5"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt21908964-1-5"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt21908964&s=1&e=5"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "720p HD",
+                  "size": "402 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/1a3e73asa8ozo_3",
+                  "multi_url": "https://hubcloud.mov/drive/1a3e73asa8ozo_3",
+                  "url": "https://hubcloud.mov/drive/1a3e73asa8ozo_3",
+                  "color": "#38bdf8",
+                  "filename": "Call.Me.Bae.S01.E05.WebRip.720p.Hindi.AAC.5.1.x264.MSubs.CinemaLuxe.mkv"
+                },
+                {
+                  "quality": "480p SD",
+                  "size": "145 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/dd3dtht3ptz4m4z",
+                  "multi_url": "https://hubcloud.mov/drive/dd3dtht3ptz4m4z",
+                  "url": "https://hubcloud.mov/drive/dd3dtht3ptz4m4z",
+                  "color": "#fbbf24",
+                  "filename": "Call.Me.Bae.S01E05.480p.WEB-DL.Hindi.x264.ESub-MB.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 6,
+              "title": "Bae Tries to be a Journalist",
+              "duration": "40m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/238108?s=1&e=6"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/238108/1/6?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=238108&season=1&episode=6"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt21908964-1-6"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt21908964&s=1&e=6"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "720p HD",
+                  "size": "374 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/6d2bgmha1fjfsl_",
+                  "multi_url": "https://hubcloud.mov/drive/6d2bgmha1fjfsl_",
+                  "url": "https://hubcloud.mov/drive/6d2bgmha1fjfsl_",
+                  "color": "#38bdf8",
+                  "filename": "Call.Me.Bae.S01.E06.WebRip.720p.Hindi.AAC.5.1.x264.MSubs.CinemaLuxe.mkv"
+                },
+                {
+                  "quality": "480p SD",
+                  "size": "134 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/t5dlzdnjf1mzjzb",
+                  "multi_url": "https://hubcloud.mov/drive/t5dlzdnjf1mzjzb",
+                  "url": "https://hubcloud.mov/drive/t5dlzdnjf1mzjzb",
+                  "color": "#fbbf24",
+                  "filename": "Call.Me.Bae.S01E06.480p.WEB-DL.Hindi.x264.ESub-MB.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 7,
+              "title": "Bae Cracks the Code",
+              "duration": "37m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/238108?s=1&e=7"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/238108/1/7?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=238108&season=1&episode=7"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt21908964-1-7"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt21908964&s=1&e=7"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "720p HD",
+                  "size": "347 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/alrmlcckww1lwqc",
+                  "multi_url": "https://hubcloud.mov/drive/alrmlcckww1lwqc",
+                  "url": "https://hubcloud.mov/drive/alrmlcckww1lwqc",
+                  "color": "#38bdf8",
+                  "filename": "Call.Me.Bae.S01.E07.WebRip.720p.Hindi.AAC.5.1.x264.MSubs.CinemaLuxe.mkv"
+                },
+                {
+                  "quality": "480p SD",
+                  "size": "125 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/jriiarrformbixx",
+                  "multi_url": "https://hubcloud.mov/drive/jriiarrformbixx",
+                  "url": "https://hubcloud.mov/drive/jriiarrformbixx",
+                  "color": "#fbbf24",
+                  "filename": "Call.Me.Bae.S01E07.480p.WEB-DL.Hindi.x264.ESub-MB.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 8,
+              "title": "Bae’s Revelations",
+              "duration": "44m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/238108?s=1&e=8"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/238108/1/8?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=238108&season=1&episode=8"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt21908964-1-8"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt21908964&s=1&e=8"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "720p HD",
+                  "size": "412 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/cz1cuoj8cgmo8gl",
+                  "multi_url": "https://hubcloud.mov/drive/cz1cuoj8cgmo8gl",
+                  "url": "https://hubcloud.mov/drive/cz1cuoj8cgmo8gl",
+                  "color": "#38bdf8",
+                  "filename": "Call.Me.Bae.S01.E08.WebRip.720p.Hindi.AAC.5.1.x264.MSubs.CinemaLuxe.mkv"
+                },
+                {
+                  "quality": "480p SD",
+                  "size": "148 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/44xdox4h4eq6e1f",
+                  "multi_url": "https://hubcloud.mov/drive/44xdox4h4eq6e1f",
+                  "url": "https://hubcloud.mov/drive/44xdox4h4eq6e1f",
+                  "color": "#fbbf24",
+                  "filename": "Call.Me.Bae.S01E08.480p.WEB-DL.Hindi.x264.ESub-MB.mkv"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "seasonNumber": 2,
+          "title": "Season 2",
+          "combined": false,
+          "streams": [
+            {
+              "name": "Server 1 (VIP Ultra HD)",
+              "url": "https://cinesrc.st/embed/tv/238108?s=2&e=1"
+            },
+            {
+              "name": "Server 2 (High Speed HD)",
+              "url": "https://vidlink.pro/tv/238108/2/1?primaryColor=0284c7&autoplay=false"
+            },
+            {
+              "name": "Server 3 (VidSrc HD Mirror)",
+              "url": "https://vidsrc.sh/embed/tv?tmdb=238108&season=2&episode=1"
+            },
+            {
+              "name": "Server 4 (Backup Server)",
+              "url": "https://autoembed.me/tv/imdb/tt21908964-2-1"
+            },
+            {
+              "name": "Server 5 (Global Mirror)",
+              "url": "https://www.2embed.cc/embedtv/tt21908964&s=2&e=1"
+            }
+          ],
+          "downloads": [
+            {
+              "quality": "480p SD",
+              "size": "",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/packs/tigavmsu",
+              "color": "#ffd70f"
+            },
+            {
+              "quality": "720p HD",
+              "size": "",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/packs/kidmhglc",
+              "color": "#06b6d4"
+            },
+            {
+              "quality": "1080p Full HD",
+              "size": "",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/packs/wyyfotjn",
+              "color": "#10b981"
+            },
+            {
+              "quality": "4K Ultra HD",
+              "size": "38.4GB",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/file/13353846025",
+              "color": "#8b5cf6"
+            }
+          ],
+          "episodes": [
+            {
+              "episodeNumber": 1,
+              "title": "Bae Picks A Beau",
+              "duration": "43m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/238108?s=2&e=1"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/238108/2/1?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=238108&season=2&episode=1"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt21908964-2-1"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt21908964&s=2&e=1"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 2,
+              "title": "The Behens Are Not Alright",
+              "duration": "46m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/238108?s=2&e=2"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/238108/2/2?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=238108&season=2&episode=2"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt21908964-2-2"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt21908964&s=2&e=2"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 3,
+              "title": "Massy Vs Classy",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/238108?s=2&e=3"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/238108/2/3?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=238108&season=2&episode=3"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt21908964-2-3"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt21908964&s=2&e=3"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 4,
+              "title": "Love, Lies and Pickleball",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/238108?s=2&e=4"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/238108/2/4?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=238108&season=2&episode=4"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt21908964-2-4"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt21908964&s=2&e=4"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 5,
+              "title": "Village Bella",
+              "duration": "46m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/238108?s=2&e=5"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/238108/2/5?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=238108&season=2&episode=5"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt21908964-2-5"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt21908964&s=2&e=5"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 6,
+              "title": "Band, Baaja, Betrayal",
+              "duration": "47m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/238108?s=2&e=6"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/238108/2/6?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=238108&season=2&episode=6"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt21908964-2-6"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt21908964&s=2&e=6"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 7,
+              "title": "Who is the Bae-trayor?",
+              "duration": "50m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/238108?s=2&e=7"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/238108/2/7?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=238108&season=2&episode=7"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt21908964-2-7"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt21908964&s=2&e=7"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 8,
+              "title": "Bae's Deal With The Devil",
+              "duration": "53m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/238108?s=2&e=8"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/238108/2/8?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=238108&season=2&episode=8"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt21908964-2-8"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt21908964&s=2&e=8"
+                }
+              ],
+              "downloads": []
+            }
+          ]
+        }
+      ],
+      "trailerLink": "https://www.youtube.com/results?search_query=Call+Me+Bae+2024+trailer",
+      "description": "Call Me Bae (2024) starring Ananya Panday, Gurfateh Pirzada.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 27809,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt21908964",
+      "tmdb_id": "238108",
+      "createdAt": "2026-12-18T17:11:38.914005+00:00",
+      "updatedAt": "2026-12-18T17:11:38.914005+00:00"
+    },
+    {
       "id": "1797588792510",
       "type": "series",
       "title": "Ishqnaama",
@@ -954,7 +1920,7 @@
       "description": "Udta Teer Yaar Ka (2026) starring Nidhi Uttam, Namami Vashishth.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 74807,
@@ -4282,7 +5248,7 @@
       "description": "The Murder of JonBenét Ramsey (2026) starring Melissa McCarthy, Clive Owen.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 25082,
@@ -4564,7 +5530,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BYzMzZGQ1MDQtOWI1Ny00YTE3LTg0ZmQtZTM0MTcxOTZlZjY2XkEyXkFqcGc@._V1_.jpg",
@@ -4614,7 +5580,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=How+to+Rob+a+Bank+2026+trailer",
       "description": "How to Rob a Bank (2026) starring Nicholas Hoult, Zoë Kravitz.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -5574,7 +6540,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=All+the+Love+Our+Hearts+Carry+2026+trailer",
       "description": "All the Love Our Hearts Carry (2026) starring Fawad Khan, Mahira Khan.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -5726,7 +6692,7 @@
       "description": "Orijinal (2026) starring Sreenath Bhasi, Abhiram Radhakrishnan.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 14995,
@@ -6516,7 +7482,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Summer+Holidays+2026+trailer",
       "description": "Summer Holidays (2026) starring Vasuki Anand, Ramana Bhargav.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -9707,7 +10673,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=The+Narmada+Story+2026+trailer",
       "description": "The Narmada Story (2026) starring Raghubir Yadav, Mukesh Tiwari.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -9869,7 +10835,7 @@
       "description": "Final Table (2026) starring Ahn Hyo-seop, Lee Jun-young.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 18250,
@@ -10093,7 +11059,7 @@
       "description": "7 Dogs (2026) starring Karim Abdel Aziz, Ahmed Ezz.",
       "featured": false,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 13565,
@@ -10282,7 +11248,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "4K",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BMmEwZTE2MGMtZmFhZi00ZmJjLWI5YzYtYjg5ODk3M2RjYzhkXkEyXkFqcGc@._V1_.jpg",
@@ -10352,8 +11318,8 @@
       "trailerLink": "https://www.youtube.com/results?search_query=The+Man+with+the+Bag+2026+trailer",
       "description": "The Man with the Bag (2026) starring Arnold Schwarzenegger, Alan Ritchson.",
       "featured": false,
-      "trending": true,
-      "heroSlide": true,
+      "trending": false,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 22736,
@@ -22771,7 +23737,7 @@
       "year": 2026,
       "duration": "",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "movie",
       "poster": "https://m.media-amazon.com/images/M/MV5BMDVlMTRhMjgtMjdmZi00NjJhLWExMmYtODExNWJkZGZjNjdhXkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BMDVlMTRhMjgtMjdmZi00NjJhLWExMmYtODExNWJkZGZjNjdhXkEyXkFqcGc@._V1_.jpg",
@@ -22809,7 +23775,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Heart+of+the+Beast+2026+trailer",
       "description": "Heart of the Beast (2026) starring Brad Pitt, J.K. Simmons.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -23410,7 +24376,7 @@
       "year": 2026,
       "duration": "",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "series",
       "poster": "https://m.media-amazon.com/images/M/MV5BZGJlZWJhYmYtNjcwOS00OGMxLWJhODMtMGQ5ODQ5MDE0OTFmXkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BZGJlZWJhYmYtNjcwOS00OGMxLWJhODMtMGQ5ODQ5MDE0OTFmXkEyXkFqcGc@._V1_.jpg",
@@ -23571,7 +24537,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=The+Punisher:+One+Last+Kill+2026+trailer",
       "description": "The Punisher: One Last Kill (2026) starring Jon Bernthal, Judith Light.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -26966,7 +27932,7 @@
       "year": 2026,
       "duration": "0h 45m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BM2Q3NDljNDQtYjU1OC00Nzc2LThiYzItMDBiYmY1NzNmNzk5XkEyXkFqcGc@._V1_.jpg",
@@ -27001,7 +27967,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Prayagraj+Ki+Love+Story+2026+trailer",
       "description": "Prayagraj Ki Love Story (2026) starring Manish Wadhwa, Pavitra Punia.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": true,
       "status": "published",
       "active": true,
@@ -28068,7 +29034,7 @@
       "description": "Apocalypse Z: New World (2026) starring Carlos Alcaide, Julia Martínez.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 13917,
@@ -33816,7 +34782,7 @@
       "description": "Masterplan (2026) starring Stanley Tucci, Victor Belmondo.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 19860,
@@ -38272,7 +39238,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BOGQ1NzJlYzQtOTA0Yy00N2RiLTlkY2UtZWJlNzlmMzFmZjk0XkEyXkFqcGc@._V1_.jpg",
@@ -38307,7 +39273,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Alpha+2026+trailer",
       "description": "Alpha (2026) starring Alia Bhatt, Hrithik Roshan.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -39643,7 +40609,7 @@
       "description": "Michael (2026) starring Jaafar Jackson, Nia Long.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 6755,
@@ -40482,7 +41448,30 @@
           "url": "https://www.2embed.cc/embed/tt7098658"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "3GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/4iln_1cb4dpp0bc",
+          "multi_url": "https://hubdrive.blog/file/2044280510",
+          "url": "https://hubcloud.mov/drive/4iln_1cb4dpp0bc",
+          "color": "#34d399",
+          "filename": "Raazi.2018.1080p.WEB.DL.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "804 MB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/c4kmimx9pprjrnr",
+          "multi_url": "https://hubcloud.mov/drive/c4kmimx9pprjrnr",
+          "url": "https://hubcloud.mov/drive/c4kmimx9pprjrnr",
+          "color": "#38bdf8",
+          "filename": "Raazi.2018.BluRay.720p.HEVC.BluRay.Hindi.AAC2.0.x265.ESub.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Raazi+2018+trailer",
       "description": "Raazi (2018) starring Alia Bhatt, Vicky Kaushal.",
@@ -40497,14 +41486,15 @@
       "imdb_id": "tt7098658",
       "tmdb_id": "491629",
       "createdAt": "2026-10-11T17:08:16.150076+00:00",
-      "updatedAt": "2026-12-18T13:08:17.759285+00:00",
+      "updatedAt": "2026-12-18T17:12:13.862480+00:00",
       "torrent": {
         "name": "Raazi.2018.Hindi.1080p.WEB-DL.x264.[2GB].[MP4]",
         "seeders": 5,
         "size": "2.2 GB",
         "magnet": "magnet:?xt=urn:btih:F0BD816482616711A7E8199A5A6B080EA4CB50A1&dn=Raazi.2018.Hindi.1080p.WEB-DL.x264.%5B2GB%5D.%5BMP4%5D&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "F0BD816482616711A7E8199A5A6B080EA4CB50A1"
-      }
+      },
+      "lastHarvestAttemptAt": "2026-12-18T17:12:13.862480+00:00"
     },
     {
       "id": "1791738498645",
@@ -51263,7 +52253,30 @@
           "url": "https://autoembed.co/movie/imdb/tt26745657"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "8.8GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/4841b148d4zzedd",
+          "multi_url": "https://hubdrive.blog/file/8921396783",
+          "url": "https://hubcloud.mov/drive/4841b148d4zzedd",
+          "color": "#34d399",
+          "filename": "Madgaon.Express.2024.1080p.WEB.DL.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "905 MB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/yatjirv3twxrtuc",
+          "multi_url": "https://hubcloud.mov/drive/yatjirv3twxrtuc",
+          "url": "https://hubcloud.mov/drive/yatjirv3twxrtuc",
+          "color": "#38bdf8",
+          "filename": "Madgaon.Express.2024.720p.HEVC.Hindi.WEB-DL.5.1.ESub.x265.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Madgaon+Express+2024+trailer",
       "description": "Madgaon Express (2024) starring Divyendu Sharma, Pratik Gandhi.",
@@ -51278,7 +52291,8 @@
       "imdb_id": "tt26745657",
       "tmdb_id": "1201015",
       "createdAt": "2026-10-10T20:20:32.449405+00:00",
-      "updatedAt": "2026-12-18T13:08:49.900015+00:00"
+      "updatedAt": "2026-12-18T17:12:19.351545+00:00",
+      "lastHarvestAttemptAt": "2026-12-18T17:12:19.351545+00:00"
     },
     {
       "id": "1791663633523",
@@ -75913,7 +76927,7 @@
       "description": "Mandaadi (2026) starring Soori, Mahima Nambiar.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 21944,
@@ -76743,7 +77757,41 @@
           "url": "https://autoembed.co/movie/imdb/tt14099334"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "2.8 GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/3z1ab3qzfxwwbtl",
+          "multi_url": "https://hubcloud.mov/drive/3z1ab3qzfxwwbtl",
+          "url": "https://hubcloud.mov/drive/3z1ab3qzfxwwbtl",
+          "color": "#34d399",
+          "filename": "Bhediya.2022.1080p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "1.2 GB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/flwlvvs5jlwjllc",
+          "multi_url": "https://hubcloud.mov/drive/flwlvvs5jlwjllc",
+          "url": "https://hubcloud.mov/drive/flwlvvs5jlwjllc",
+          "color": "#38bdf8",
+          "filename": "Bhediya.2022.Hindi.720p.HQ.CAMRip.x264.mkv"
+        },
+        {
+          "quality": "480p SD",
+          "size": "443 MB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/4sbnfbt94mnxp9z",
+          "multi_url": "https://hubcloud.mov/drive/4sbnfbt94mnxp9z",
+          "url": "https://hubcloud.mov/drive/4sbnfbt94mnxp9z",
+          "color": "#fbbf24",
+          "filename": "Bhediya.2022.Hindi.480p.HQ.CAMRip.x264.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Bhediya+2022+trailer",
       "description": "Bhediya (2022) starring Varun Dhawan, Kriti Sanon.",
@@ -76758,7 +77806,8 @@
       "imdb_id": "tt14099334",
       "tmdb_id": "799177",
       "createdAt": "2026-10-07T19:40:00.741185+00:00",
-      "updatedAt": "2026-12-18T13:08:33.812591+00:00"
+      "updatedAt": "2026-12-18T17:12:24.071759+00:00",
+      "lastHarvestAttemptAt": "2026-12-18T17:12:24.071759+00:00"
     },
     {
       "id": "1791402005823",
@@ -86938,7 +87987,41 @@
           "url": "https://autoembed.co/movie/imdb/tt0109117"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "14 GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/0cdruwybdygivj0",
+          "multi_url": "https://hubcloud.mov/drive/0cdruwybdygivj0",
+          "url": "https://hubcloud.mov/drive/0cdruwybdygivj0",
+          "color": "#34d399",
+          "filename": "Andaz.Apna.Apna.1994.1080p.Hybrid.JC.WEB-DL.DD5.1.H.264.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "1.5 GB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/mdx2mgixxfg1jdx",
+          "multi_url": "https://hubcloud.mov/drive/mdx2mgixxfg1jdx",
+          "url": "https://hubcloud.mov/drive/mdx2mgixxfg1jdx",
+          "color": "#38bdf8",
+          "filename": "Andaz.Apna.Apna.1994.720p.MY.mkv"
+        },
+        {
+          "quality": "480p SD",
+          "size": "506 MB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/u2xxe1cun1tu1ah",
+          "multi_url": "https://hubcloud.mov/drive/u2xxe1cun1tu1ah",
+          "url": "https://hubcloud.mov/drive/u2xxe1cun1tu1ah",
+          "color": "#fbbf24",
+          "filename": "Andaz.Apna.Apna.1994.480p.MY.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Andaz+Apna+Apna+1994+trailer",
       "description": "Andaz Apna Apna (1994) starring Aamir Khan, Salman Khan.",
@@ -86953,7 +88036,8 @@
       "imdb_id": "tt0109117",
       "tmdb_id": "58128",
       "createdAt": "2026-10-07T19:24:15.465760+00:00",
-      "updatedAt": "2026-12-18T13:08:31.722285+00:00"
+      "updatedAt": "2026-12-18T17:12:35.130764+00:00",
+      "lastHarvestAttemptAt": "2026-12-18T17:12:35.130764+00:00"
     },
     {
       "id": "1791401061442",
@@ -94111,7 +95195,30 @@
           "url": "https://autoembed.co/movie/imdb/tt3863552"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "3.2 GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/px0cuwe6b1ltphh",
+          "multi_url": "https://hubcloud.mov/drive/px0cuwe6b1ltphh",
+          "url": "https://hubcloud.mov/drive/px0cuwe6b1ltphh",
+          "color": "#34d399",
+          "filename": "Bajrangi.Bhaijaan.2015.1080p.BluRay.Hindi.5.1.ESub.x264.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "1.5 GB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/lg82as3sah1n3wn",
+          "multi_url": "https://hubcloud.mov/drive/lg82as3sah1n3wn",
+          "url": "https://hubcloud.mov/drive/lg82as3sah1n3wn",
+          "color": "#38bdf8",
+          "filename": "Bajrangi.Bhaijaan.2015.720p.BluRay.Hindi.5.1.ESub.x264.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Bajrangi+Bhaijaan+2015+trailer",
       "description": "Bajrangi Bhaijaan (2015) starring Salman Khan, Harshaali Malhotra.",
@@ -94126,7 +95233,8 @@
       "imdb_id": "tt3863552",
       "tmdb_id": "348892",
       "createdAt": "2026-10-07T18:06:36.559950+00:00",
-      "updatedAt": "2026-12-18T13:08:54.569145+00:00"
+      "updatedAt": "2026-12-18T17:12:36.622886+00:00",
+      "lastHarvestAttemptAt": "2026-12-18T17:12:36.622886+00:00"
     },
     {
       "id": "1791396396709",
@@ -99611,7 +100719,7 @@
       "description": "A goofy group of townies stumbles into superpowers and fights rising evil as doomsday panic grows in this wild, turn-of-the-century action comedy.",
       "featured": true,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 0,
@@ -99828,7 +100936,7 @@
       "description": "Follows a Rayalaseema youth named Kanakaraju whose life upends when a vessel from Korea brings a spirit that possesses him, transforming him into Korean Kanakaraju.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 0,
@@ -100557,8 +101665,8 @@
   "settings": {
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
-    "totalMovies": 585,
-    "lastUpdated": "2026-12-18T13:09:03.042399+00:00",
+    "totalMovies": 586,
+    "lastUpdated": "2026-12-18T17:12:13.224486+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -100590,8 +101698,8 @@
       "telegramLink": "https://t.me/+RiHbn8NTbuZhMDE1",
       "buttonText": "📩 Request on Telegram"
     },
-    "totalSeries": 168,
-    "totalTitles": 753,
+    "totalSeries": 169,
+    "totalTitles": 755,
     "stats": {
       "baseTotal": 5000,
       "base4K": 1800,
