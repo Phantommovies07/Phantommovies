@@ -1293,13 +1293,6 @@
               "server": "Fast Cloud",
               "url": "https://hubdrive.blog/file/8030975420",
               "color": "#10b981"
-            },
-            {
-              "quality": "4K Ultra HD",
-              "size": "18.99GB",
-              "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/file/18631399648",
-              "color": "#8b5cf6"
             }
           ],
           "episodes": []
@@ -1318,7 +1311,7 @@
       "imdb_id": "tt14577992",
       "tmdb_id": "",
       "createdAt": "2026-12-18T10:13:03.872138+00:00",
-      "updatedAt": "2026-12-18T10:13:03.872138+00:00",
+      "updatedAt": "2026-12-18T22:15:48.722123+00:00",
       "lastHarvestAttemptAt": "2026-12-18T10:13:27.741261+00:00"
     },
     {
@@ -2112,8 +2105,9 @@
           "quality": "1080p Full HD",
           "size": "5.3GB",
           "server": "Fast Cloud",
-          "url": "https://hubdrive.blog/file/5439664661",
-          "color": "#10b981"
+          "url": "https://hubcloud.mov/drive/nooziajx6ponxon",
+          "color": "#10b981",
+          "direct_url": "https://hubcloud.mov/drive/nooziajx6ponxon"
         },
         {
           "quality": "4K Ultra HD",
@@ -2178,7 +2172,7 @@
       "imdb_id": "tt40478556",
       "tmdb_id": "",
       "createdAt": "2026-12-17T20:12:09.655316+00:00",
-      "updatedAt": "2026-12-17T20:12:09.655316+00:00",
+      "updatedAt": "2026-12-18T22:15:53.358067+00:00",
       "lastHarvestAttemptAt": "2026-12-17T20:12:37.756702+00:00"
     },
     {
@@ -7616,9 +7610,9 @@
           "quality": "4K Ultra HD",
           "size": "550MB",
           "server": "Fast Cloud",
-          "direct_url": "https://hubdrive.blog/file/2023460464",
+          "direct_url": "https://hubcloud.mov/drive/nari8jrx0uhanjx",
           "multi_url": "https://hubdrive.blog/file/2023460464",
-          "url": "https://hubdrive.blog/file/2023460464",
+          "url": "https://hubcloud.mov/drive/nari8jrx0uhanjx",
           "filename": "Mookuthi.Amman.2.4K.Ultra.HD.mkv",
           "color": "#8b5cf6"
         },
@@ -7647,7 +7641,7 @@
       "imdb_id": "tt32909364",
       "tmdb_id": "1327835",
       "createdAt": "2026-12-04T10:03:43.022199+00:00",
-      "updatedAt": "2026-12-18T05:42:50.600600+00:00"
+      "updatedAt": "2026-12-18T22:16:22.482544+00:00"
     },
     {
       "id": "1796378629596",
@@ -7880,8 +7874,9 @@
           "quality": "4K Ultra HD",
           "size": "10.5GB",
           "server": "Fast Cloud",
-          "url": "https://hubdrive.blog/file/11927850460",
-          "color": "#8b5cf6"
+          "url": "https://hubcloud.mov/drive/dkxp7tywm6ygi6p",
+          "color": "#8b5cf6",
+          "direct_url": "https://hubcloud.mov/drive/dkxp7tywm6ygi6p"
         }
       ],
       "seasons": [
@@ -8375,8 +8370,9 @@
               "quality": "720p HD",
               "size": "760MB",
               "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/file/2421997271",
-              "color": "#06b6d4"
+              "url": "https://hubcloud.mov/drive/7dggq0bylymdplr",
+              "color": "#06b6d4",
+              "direct_url": "https://hubcloud.mov/drive/7dggq0bylymdplr"
             },
             {
               "quality": "1080p Full HD",
@@ -8409,7 +8405,7 @@
       "imdb_id": "tt36912546",
       "tmdb_id": "233221",
       "createdAt": "2026-12-03T17:42:00.283672+00:00",
-      "updatedAt": "2026-12-18T05:42:52.897719+00:00"
+      "updatedAt": "2026-12-18T22:15:53.978655+00:00"
     },
     {
       "id": "1796319725170",
@@ -8687,8 +8683,9 @@
               "quality": "4K Ultra HD",
               "size": "40.8GB",
               "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/file/45608968518",
-              "color": "#8b5cf6"
+              "url": "https://hubcloud.mov/drive/mwd5w5tldjdbrrd",
+              "color": "#8b5cf6",
+              "direct_url": "https://hubcloud.mov/drive/mwd5w5tldjdbrrd"
             }
           ],
           "episodes": [
@@ -9609,7 +9606,7 @@
       "imdb_id": "tt36475261",
       "tmdb_id": "288672",
       "createdAt": "2026-12-03T17:41:54.871319+00:00",
-      "updatedAt": "2026-12-12T14:58:00.446650+00:00"
+      "updatedAt": "2026-12-18T22:15:49.332914+00:00"
     },
     {
       "id": "1791396476642",
@@ -28716,17 +28713,6 @@
           "url": "https://hubcloud.mov/drive/mm1v11myzclw2gr",
           "color": "#38bdf8",
           "filename": "Sigma.2026.720p.WEB.DL.mkv"
-        },
-        {
-          "quality": "480p SD",
-          "size": "560MB",
-          "codec": "WEB-DL Clean",
-          "server": "R2 Direct CDN",
-          "direct_url": "https://hubcdn.club/file/TIC5zvxbjgofxnYSxThwVN6Fj",
-          "multi_url": "https://hubcdn.club/file/TIC5zvxbjgofxnYSxThwVN6Fj",
-          "url": "https://hubcdn.club/file/TIC5zvxbjgofxnYSxThwVN6Fj",
-          "color": "#fbbf24",
-          "filename": "Sigma.2026.480p.WEB.DL.mkv"
         }
       ],
       "seasons": [],
@@ -28743,7 +28729,7 @@
       "imdb_id": "tt39239754",
       "tmdb_id": "1395215",
       "createdAt": "2026-10-30T17:32:16.281527+00:00",
-      "updatedAt": "2026-12-09T17:00:20.719798+00:00"
+      "updatedAt": "2026-12-18T22:16:03.317477+00:00"
     },
     {
       "id": "1793381538426",
@@ -33524,17 +33510,7 @@
           "url": "https://autoembed.co/movie/imdb/tt37263154"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "460MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/64HwmZUrRBskZjZ4NsCd2Zphf",
-          "color": "#ffd70f",
-          "filename": "Merry.Christmas.Ted.Cooper.2025.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/64HwmZUrRBskZjZ4NsCd2Zphf"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Merry+Christmas,+Ted+Cooper!+2025+trailer",
       "description": "Merry Christmas, Ted Cooper! (2025) starring Robert Buckley, Kimberley Sustad.",
@@ -33549,7 +33525,7 @@
       "imdb_id": "tt37263154",
       "tmdb_id": "1547882",
       "createdAt": "2026-10-19T02:38:31.833923+00:00",
-      "updatedAt": "2026-10-19T02:38:31.833923+00:00",
+      "updatedAt": "2026-12-18T22:16:16.580451+00:00",
       "torrent": {
         "name": "Merry Christmas Ted Cooper 2025 1080p WEB-DL HEVC x265 BONE",
         "seeders": 23,
@@ -41781,11 +41757,11 @@
         {
           "quality": "480p SD",
           "size": "590MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/aqZkekz9Hub7Q4741fSBi9o1T",
+          "server": "R2 Direct CDN",
+          "url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/740f44571f98adfd6b79259bf7527fee",
           "color": "#ffd70f",
           "filename": "Gatta.Kusthi.2.2026.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/aqZkekz9Hub7Q4741fSBi9o1T"
+          "direct_url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/740f44571f98adfd6b79259bf7527fee"
         }
       ],
       "seasons": [],
@@ -41802,7 +41778,7 @@
       "imdb_id": "tt37458495",
       "tmdb_id": "1509599",
       "createdAt": "2026-10-11T17:08:14.702426+00:00",
-      "updatedAt": "2026-12-09T17:27:25.270810+00:00",
+      "updatedAt": "2026-12-18T22:15:44.804587+00:00",
       "torrent": {
         "name": "Gatta Kusthi 2 2026 1080p NF WEB-DL DUAL DDP5 1 H 264-DUDU",
         "seeders": 9,
@@ -44760,17 +44736,7 @@
           "url": "https://autoembed.co/movie/imdb/tt26733317"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "430MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/SLQZlpR1G6vwCrXlmXbbzc1Wu",
-          "color": "#ffd70f",
-          "filename": "Jigra.2024.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/SLQZlpR1G6vwCrXlmXbbzc1Wu"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Jigra+2024+trailer",
       "description": "Jigra (2024) starring Alia Bhatt, Vedang Raina.",
@@ -44785,7 +44751,7 @@
       "imdb_id": "tt26733317",
       "tmdb_id": "1184889",
       "createdAt": "2026-10-11T03:11:58.052152+00:00",
-      "updatedAt": "2026-11-09T08:28:51.792998+00:00",
+      "updatedAt": "2026-12-18T22:16:24.234708+00:00",
       "torrent": {
         "name": "Jigra (2024) [1080p] [WEBRip] [x265] [10bit] [5.1]",
         "seeders": 13,
@@ -57202,11 +57168,11 @@
         {
           "quality": "480p SD",
           "size": "380MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.club/file/gqd0vAYZt1DxEaNRdMSPKuKQx",
+          "server": "R2 Direct CDN",
+          "url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/44b5d3358c7b2cdf3503fe545dd974b6",
           "color": "#ffd70f",
           "filename": "Below.2026.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/gqd0vAYZt1DxEaNRdMSPKuKQx"
+          "direct_url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/44b5d3358c7b2cdf3503fe545dd974b6"
         }
       ],
       "seasons": [
@@ -57288,7 +57254,7 @@
       "imdb_id": "tt35934755",
       "tmdb_id": "285322",
       "createdAt": "2026-10-08T15:05:59.909862+00:00",
-      "updatedAt": "2026-12-07T21:01:30.930791+00:00",
+      "updatedAt": "2026-12-18T22:16:17.589655+00:00",
       "lastHarvestAttemptAt": "2026-12-15T17:50:12.396036+00:00"
     },
     {
@@ -63600,17 +63566,7 @@
           "url": "https://www.2embed.cc/embed/tt0449869"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "500MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/6xpIf96QiF6pqR7bUZfnBV5jJ",
-          "color": "#ffd70f",
-          "filename": "Chandramukhi.2005.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/6xpIf96QiF6pqR7bUZfnBV5jJ"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Chandramukhi+2005+trailer",
       "description": "Chandramukhi (2005) starring Rajinikanth, Jyotika.",
@@ -63625,7 +63581,7 @@
       "imdb_id": "tt0449869",
       "tmdb_id": "53122",
       "createdAt": "2026-10-09T23:44:46.208092+00:00",
-      "updatedAt": "2026-12-09T17:27:25.343535+00:00"
+      "updatedAt": "2026-12-18T22:15:48.428139+00:00"
     },
     {
       "id": "1791589493743",
@@ -78409,17 +78365,7 @@
           "url": "https://autoembed.co/movie/imdb/tt15441054"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "520MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/U39H1m7ZYBO5qmNzDPiDPPflE",
-          "color": "#ffd70f",
-          "filename": "Gadar.2.2023.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/U39H1m7ZYBO5qmNzDPiDPPflE"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Gadar+2+2023+trailer",
       "description": "Gadar 2 (2023) starring Sunny Deol, Ameesha Patel.",
@@ -78434,7 +78380,7 @@
       "imdb_id": "tt15441054",
       "tmdb_id": "885331",
       "createdAt": "2026-10-07T19:39:52.935817+00:00",
-      "updatedAt": "2026-10-07T19:39:52.935817+00:00"
+      "updatedAt": "2026-12-18T22:16:02.110611+00:00"
     },
     {
       "id": "1791401998307",
@@ -97342,17 +97288,6 @@
           "url": "https://hubcloud.mov/drive/nnmolwzojm141rn",
           "color": "#34d399",
           "filename": "Fall.2.Deadpoint.2026.1080p.WEB.DL.mkv"
-        },
-        {
-          "quality": "480p SD",
-          "size": "400MB",
-          "codec": "WEB-DL Clean",
-          "server": "R2 Direct CDN",
-          "direct_url": "https://hubcdn.club/file/k7kRv82jLf5xnrxHirSeRNBrW",
-          "multi_url": "https://hubcdn.club/file/k7kRv82jLf5xnrxHirSeRNBrW",
-          "url": "https://hubcdn.club/file/k7kRv82jLf5xnrxHirSeRNBrW",
-          "color": "#fbbf24",
-          "filename": "Fall.2.Deadpoint.2026.480p.WEB.DL.mkv"
         }
       ],
       "seasons": [],
@@ -97369,7 +97304,7 @@
       "imdb_id": "tt31192372",
       "tmdb_id": "1101412",
       "createdAt": "2026-10-07T18:03:52.380019+00:00",
-      "updatedAt": "2026-11-10T15:05:45.515373+00:00"
+      "updatedAt": "2026-12-18T22:16:05.351032+00:00"
     },
     {
       "id": "1791396228906",
@@ -101482,17 +101417,6 @@
       ],
       "downloads": [
         {
-          "quality": "4K Ultra HD",
-          "size": "400MB",
-          "codec": "10-Bit HEVC x265",
-          "server": "R2 Direct CDN",
-          "direct_url": "https://hubcdn.wiki/file/idsIqs5o8ai2Tmf7ZvJk3xN3f",
-          "multi_url": "https://hubcdn.wiki/file/idsIqs5o8ai2Tmf7ZvJk3xN3f",
-          "url": "https://hubcdn.wiki/file/idsIqs5o8ai2Tmf7ZvJk3xN3f",
-          "color": "#c084fc",
-          "filename": "The.Great.Grand.Superhero.Aliens.Ka.Aagman.2026.2160p.WEB.DL.mkv"
-        },
-        {
           "quality": "1080p Full HD",
           "size": "2.2 GB",
           "codec": "10-Bit HEVC x265",
@@ -101527,7 +101451,7 @@
       "ratingCount": 0,
       "ratingSum": 0,
       "createdAt": "2026-09-05T12:38:37.865Z",
-      "updatedAt": "2026-11-11T01:21:04.241246+00:00",
+      "updatedAt": "2026-12-18T22:15:46.768107+00:00",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "tmdb_id": "1653208",
@@ -101915,7 +101839,7 @@
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
     "totalMovies": 589,
-    "lastUpdated": "2026-12-18T18:19:23.346904+00:00",
+    "lastUpdated": "2026-12-18T22:16:25.897399+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -101955,7 +101879,7 @@
       "baseTorrents": 3200,
       "suffix": "+"
     },
-    "lastHealthAudit": "2026-12-18T13:09:03.042382+00:00",
+    "lastHealthAudit": "2026-12-18T22:16:25.897377+00:00",
     "catalogHealthScore": "100.0%"
   }
 }
