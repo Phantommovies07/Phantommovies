@@ -21,6 +21,10 @@ on:
         required: false
         default: ''
         type: string
+  push:
+    branches: [main]
+    paths:
+      - 'data/manual_requests.json'
 
 permissions:
   contents: write
@@ -48,18 +52,22 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: ⚡ Scrape & Publish Requested Title
+      - name: ⚡ Scrape & Publish Requested Title(s)
         env:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
           TARGET_TITLE: ${{ github.event.inputs.title }}
           TARGET_TYPE: ${{ github.event.inputs.type }}
           TARGET_YEAR: ${{ github.event.inputs.year }}
         run: |
-          ARGS=(--title "$TARGET_TITLE" --type "${TARGET_TYPE:-auto}")
-          if [ -n "$TARGET_YEAR" ]; then
-            ARGS+=(--year "$TARGET_YEAR")
+          if [ -n "$TARGET_TITLE" ]; then
+            ARGS=(--title "$TARGET_TITLE" --type "${TARGET_TYPE:-auto}")
+            if [ -n "$TARGET_YEAR" ]; then
+              ARGS+=(--year "$TARGET_YEAR")
+            fi
+            python -u scripts/auto_sync.py "${ARGS[@]}"
+          else
+            python -u scripts/auto_sync.py --process-queue
           fi
-          python -u scripts/auto_sync.py "${ARGS[@]}"
 
       - name: ✅ Verify Catalog Integrity
         run: |
@@ -70,12 +78,16 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          if [ -z "$(git status --porcelain data/content.json data/index.json data/items sitemap.xml)" ]; then
+          if [ -z "$(git status --porcelain data/content.json data/index.json data/items data/manual_requests.json sitemap.xml)" ]; then
             echo "No catalog updates detected."
             exit 0
           fi
-          git add data/content.json data/index.json data/items/ sitemap.xml
-          git commit -m "⚡ Manual add/enrich: ${{ github.event.inputs.title }} [skip ci]"
+          git add data/content.json data/index.json data/items/ data/manual_requests.json sitemap.xml
+          MSG_TITLE="${{ github.event.inputs.title }}"
+          if [ -z "$MSG_TITLE" ]; then
+            MSG_TITLE="Queued request(s)"
+          fi
+          git commit -m "⚡ Manual add/enrich: $MSG_TITLE [skip ci]"
           git pull --rebase origin main
           git push origin main
           echo "✅ Title scraped, verified, and published!"

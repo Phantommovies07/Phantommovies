@@ -1383,6 +1383,25 @@ TMDB Fill
                         </button>
                     </div>
 
+                    <div style="background: rgba(91, 196, 245, 0.08); border: 1px solid rgba(91, 196, 245, 0.28); border-radius: 10px; padding: 14px; margin-bottom: 18px;">
+                        <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:8px;">
+                            <strong style="font-size:13px; color:#5bc4f5;">Quick Auto-Add Movie / Web Series by Name</strong>
+                            <span style="font-size:11px; color:var(--muted);">Just type name &mdash; links, poster &amp; episodes auto-scrape in ~45s</span>
+                        </div>
+                        <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
+                            <input type="text" id="catalogAutoTitle" placeholder="Type Movie or Series name (e.g. Pushpa 2, Chor Nikal Ke Bhaga 2)..." style="flex:1; min-width:220px;" onkeydown="if(event.key==='Enter'){event.preventDefault(); triggerManualAutoScrape('catalog');}">
+                            <select id="catalogAutoType" style="width:140px;">
+                                <option value="auto">Auto Detect</option>
+                                <option value="movie">Movie</option>
+                                <option value="series">Series</option>
+                            </select>
+                            <button type="button" class="btn-small btn-primary" id="btnCatalogAutoScrape" onclick="triggerManualAutoScrape('catalog')" data-icon="search">
+                                Auto-Add Title
+                            </button>
+                        </div>
+                        <div id="catalogAutoLog" style="margin-top:10px; font-size:12px; font-family:var(--font-mono); color: var(--muted); white-space:pre-wrap; background: rgba(0,0,0,0.3); padding: 10px; border-radius: 6px; border: 1px solid var(--border); display:none;"></div>
+                    </div>
+
                     <!-- Search & Filter Controls -->
                     <div class="catalog-toolbar">
                         <div class="catalog-search-row">
@@ -2137,8 +2156,8 @@ S1E1 | Download | 720p | 900MB | https://..."></textarea>
     </div>
 
     <!-- Scripts -->
-    <script src="js/icons.js?v=20261218_v9"></script>
-    <script src="js/github-api.js?v=20261218_v9"></script>
-    <script src="js/admin.js?v=20261218_v9"></script>
+    <script src="js/icons.js?v=20261218_v11"></script>
+    <script src="js/github-api.js?v=20261218_v11"></script>
+    <script src="js/admin.js?v=20261218_v11"></script>
 </body>
 </html>

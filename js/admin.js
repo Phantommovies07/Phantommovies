@@ -1709,12 +1709,13 @@ function openManualWorkflowFallback() {
     window.open(url, '_blank', 'noopener,noreferrer');
 }
 
-async function triggerManualAutoScrape() {
-    const titleInput = document.getElementById('autoScrapeTitle');
-    const typeSelect = document.getElementById('autoScrapeType');
-    const yearInput = document.getElementById('autoScrapeYear');
-    const logEl = document.getElementById('autoScrapeLog');
-    const btn = document.getElementById('btnAutoScrapeDispatch');
+async function triggerManualAutoScrape(source = 'bulk') {
+    const isCatalog = source === 'catalog';
+    const titleInput = document.getElementById(isCatalog ? 'catalogAutoTitle' : 'autoScrapeTitle');
+    const typeSelect = document.getElementById(isCatalog ? 'catalogAutoType' : 'autoScrapeType');
+    const yearInput = isCatalog ? null : document.getElementById('autoScrapeYear');
+    const logEl = document.getElementById(isCatalog ? 'catalogAutoLog' : 'autoScrapeLog');
+    const btn = document.getElementById(isCatalog ? 'btnCatalogAutoScrape' : 'btnAutoScrapeDispatch');
 
     const title = (titleInput?.value || '').trim();
     const type = typeSelect?.value || 'auto';
@@ -1732,63 +1733,94 @@ async function triggerManualAutoScrape() {
 
     if (logEl) {
         logEl.style.display = 'block';
-        logEl.textContent = `Triggering auto-scrape workflow for "${title}" (${type}${year ? ', ' + year : ''})...\n`;
+        logEl.textContent = `Starting auto-scrape for "${title}" (${type}${year ? ', ' + year : ''})...\n`;
     }
     if (btn) btn.disabled = true;
 
+    const startPollingRuns = () => {
+        const runsUrl = `${githubAPI.baseURL}/repos/${githubAPI.username}/${githubAPI.repo}/actions/workflows/manual_add_title.yml/runs?per_page=3`;
+        let polls = 0;
+        const pollTimer = setInterval(async () => {
+            polls++;
+            try {
+                const rr = await fetch(runsUrl, { headers: githubAPI.getHeaders() });
+                if (rr.ok) {
+                    const rj = await rr.json();
+                    const latest = (rj.workflow_runs || [])[0];
+                    if (latest && logEl) {
+                        logEl.textContent = `Workflow Run #${latest.run_number || ''} — Status: ${latest.status}${latest.conclusion ? ` (${latest.conclusion})` : ''}\nURL: ${latest.html_url}\n`;
+                        if (latest.status === 'completed') {
+                            clearInterval(pollTimer);
+                            if (latest.conclusion === 'success') {
+                                logEl.textContent += `\n"${title}" scraped and published! Reloading catalog...`;
+                                if (titleInput) titleInput.value = '';
+                                loadMovies();
+                            } else {
+                                logEl.textContent += `\nRun finished with status: ${latest.conclusion}. Check workflow log URL above.`;
+                            }
+                        }
+                    }
+                }
+            } catch (_) { }
+            if (polls >= 20) clearInterval(pollTimer);
+        }, 6000);
+    };
+
     try {
+        // 1. Try direct workflow_dispatch first
         const dispatchUrl = `${githubAPI.baseURL}/repos/${githubAPI.username}/${githubAPI.repo}/actions/workflows/manual_add_title.yml/dispatches`;
         const resp = await fetch(dispatchUrl, {
             method: 'POST',
             headers: githubAPI.getHeaders(),
             body: JSON.stringify({
                 ref: 'main',
-                inputs: {
-                    title,
-                    type,
-                    year
-                }
+                inputs: { title, type, year }
             })
         });
 
         if (resp.status === 204 || resp.ok) {
             if (logEl) {
-                logEl.textContent += `Workflow dispatched successfully!\nGitHub Actions is scraping metadata, embed servers, episode guides, and direct cloud downloads.\nWaiting ~40s to check live run status...\n`;
+                logEl.textContent += `Workflow dispatched! Scraping metadata, embed servers, episode guides, and direct downloads...\n`;
             }
-            const runsUrl = `${githubAPI.baseURL}/repos/${githubAPI.username}/${githubAPI.repo}/actions/workflows/manual_add_title.yml/runs?per_page=3`;
-            let polls = 0;
-            const pollTimer = setInterval(async () => {
-                polls++;
-                try {
-                    const rr = await fetch(runsUrl, { headers: githubAPI.getHeaders() });
-                    if (rr.ok) {
-                        const rj = await rr.json();
-                        const latest = (rj.workflow_runs || [])[0];
-                        if (latest && logEl) {
-                            logEl.textContent = `Workflow Run #${latest.run_number || ''} — Status: ${latest.status}${latest.conclusion ? ` (${latest.conclusion})` : ''}\nURL: ${latest.html_url}\n`;
-                            if (latest.status === 'completed') {
-                                clearInterval(pollTimer);
-                                if (latest.conclusion === 'success') {
-                                    logEl.textContent += `\n"${title}" scraped and published! Reloading catalog...`;
-                                    loadMovies();
-                                } else {
-                                    logEl.textContent += `\nRun finished with status: ${latest.conclusion}. Check workflow log URL above.`;
-                                }
-                            }
-                        }
-                    }
-                } catch (_) { }
-                if (polls >= 18) clearInterval(pollTimer);
-            }, 6000);
-        } else {
-            const errJson = await resp.json().catch(() => ({}));
-            const msg = errJson.message || `HTTP ${resp.status}`;
-            if (logEl) {
-                logEl.textContent += `Dispatch error (${msg}).\nNote: If your PAT does not include "Actions: Read & Write / workflow" scope, click "Open GitHub Actions Runner" above to run it directly on GitHub in 1 click.\n`;
-            }
+            startPollingRuns();
+            return;
         }
+
+        // 2. Fallback for PATs with Contents:Write (without Actions/workflow scope): commit to data/manual_requests.json to auto-trigger workflow!
+        if (logEl) {
+            logEl.textContent += `Direct workflow dispatch unavailable (HTTP ${resp.status}). Queuing via repo commit (works with standard Contents PAT)...\n`;
+        }
+        let existingQueue = [];
+        let fileSha = null;
+        const fileData = await githubAPI.getFile('data/manual_requests.json').catch(() => null);
+        if (fileData) {
+            fileSha = fileData.sha || null;
+            try {
+                const raw = fileData.rawContent || (fileData.content ? githubAPI.base64ToUtf8(fileData.content) : '[]');
+                const parsed = JSON.parse(raw);
+                if (Array.isArray(parsed)) existingQueue = parsed;
+            } catch (_) { existingQueue = []; }
+        }
+        existingQueue.push({
+            title,
+            type,
+            year: year || '',
+            requestedAt: new Date().toISOString()
+        });
+        await githubAPI.updateFile(
+            'data/manual_requests.json',
+            JSON.stringify(existingQueue, null, 2) + '\n',
+            `Queue manual add: ${title}`,
+            fileSha
+        );
+        if (logEl) {
+            logEl.textContent += `Queued "${title}" in data/manual_requests.json! GitHub Action is now scraping and publishing automatically (~45s)...\n`;
+        }
+        startPollingRuns();
     } catch (err) {
-        if (logEl) logEl.textContent += `Network error: ${err.message}\n`;
+        if (logEl) {
+            logEl.textContent += `Error: ${err.message}\nCheck that GitHub Username is "Phantommovies07" and Repo is "Phantommovies", or click "Open GitHub Actions Runner".\n`;
+        }
     } finally {
         if (btn) btn.disabled = false;
     }

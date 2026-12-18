@@ -1987,6 +1987,46 @@ def sync_single_title(
     }
 
 
+def process_manual_queue(tmdb_key: Optional[str] = None) -> Dict:
+    """Reads data/manual_requests.json, scrapes each queued title, and clears the queue."""
+    queue_path = os.path.join(REPO_ROOT, "data", "manual_requests.json")
+    if not os.path.exists(queue_path):
+        print("ℹ️ No data/manual_requests.json found.")
+        return {"processed": 0, "results": []}
+    try:
+        with open(queue_path, "r", encoding="utf-8") as f:
+            queue = json.load(f)
+    except Exception as e:
+        print(f"⚠️ Failed reading manual_requests.json: {e}")
+        return {"processed": 0, "results": []}
+
+    if not isinstance(queue, list) or not queue:
+        print("ℹ️ Manual request queue is empty.")
+        return {"processed": 0, "results": []}
+
+    results = []
+    for entry in queue:
+        if not isinstance(entry, dict):
+            continue
+        t = (entry.get("title") or "").strip()
+        if not t:
+            continue
+        mtype = (entry.get("type") or "auto").strip()
+        yr_raw = entry.get("year")
+        yr = int(yr_raw) if str(yr_raw or "").strip().isdigit() else None
+        res = sync_single_title(t, media_type=mtype, year=yr, tmdb_key=tmdb_key)
+        results.append(res)
+
+    try:
+        with open(queue_path, "w", encoding="utf-8") as f:
+            json.dump([], f, indent=2)
+        print("🧹 Cleared data/manual_requests.json queue.")
+    except Exception as e:
+        print(f"⚠️ Failed clearing manual_requests.json: {e}")
+
+    return {"processed": len(results), "results": results}
+
+
 def main():
     parser = argparse.ArgumentParser(description="Phantom Movies Categorized Bulk Automation")
     parser.add_argument("--category", type=str, default="all",
@@ -1997,7 +2037,13 @@ def main():
     parser.add_argument("--title", type=str, default=None, help="Manually scrape & add/enrich a single movie or series by title")
     parser.add_argument("--type", type=str, default="auto", choices=["auto", "movie", "series"], help="Media type hint for --title")
     parser.add_argument("--year", type=int, default=None, help="Optional release year hint for --title")
+    parser.add_argument("--process-queue", action="store_true", help="Process queued titles from data/manual_requests.json")
     args = parser.parse_args()
+
+    if args.process_queue:
+        qres = process_manual_queue(tmdb_key=args.tmdb_key)
+        print("\nQueue Summary:", json.dumps(qres, ensure_ascii=False))
+        return
 
     if args.title:
         res = sync_single_title(args.title, media_type=args.type, year=args.year, tmdb_key=args.tmdb_key)
