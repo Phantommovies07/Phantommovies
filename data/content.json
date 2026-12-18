@@ -838,9 +838,10 @@
         {
           "quality": "480p SD",
           "size": "710MB",
-          "server": "Fast Cloud",
-          "url": "https://hubcdn.club/file/Gl6Vyi0uJSR7M5r5tUObJvKBp",
-          "color": "#ffd70f"
+          "server": "R2 Direct CDN",
+          "url": "https://pub-157aa9e83fc845aea480bba2bcdf55e2.r2.dev/9ae77ab27fbc247864c0bdbcbb684854",
+          "color": "#ffd70f",
+          "direct_url": "https://pub-157aa9e83fc845aea480bba2bcdf55e2.r2.dev/9ae77ab27fbc247864c0bdbcbb684854"
         },
         {
           "quality": "720p HD",
@@ -937,7 +938,7 @@
       "imdb_id": "tt0268093",
       "tmdb_id": "1990",
       "createdAt": "2026-12-17T14:46:39.584094+00:00",
-      "updatedAt": "2026-12-17T14:46:39.584094+00:00",
+      "updatedAt": "2026-12-18T05:42:16.624193+00:00",
       "lastHarvestAttemptAt": "2026-12-17T14:47:29.630677+00:00"
     },
     {
@@ -1472,8 +1473,9 @@
           "quality": "4K Ultra HD",
           "size": "23.9GB",
           "server": "Fast Cloud",
-          "url": "https://hubdrive.blog/file/17522459564",
-          "color": "#8b5cf6"
+          "url": "https://hubcloud.mov/drive/zz6jdzdzdiazwao",
+          "color": "#8b5cf6",
+          "direct_url": "https://hubcloud.mov/drive/zz6jdzdzdiazwao"
         }
       ],
       "seasons": [
@@ -1535,7 +1537,7 @@
       "imdb_id": "tt27972462",
       "tmdb_id": "237890",
       "createdAt": "2026-12-16T20:39:10.511893+00:00",
-      "updatedAt": "2026-12-16T20:39:10.511893+00:00",
+      "updatedAt": "2026-12-18T05:42:16.118003+00:00",
       "lastHarvestAttemptAt": "2026-12-16T20:40:03.947498+00:00"
     },
     {
@@ -3585,8 +3587,9 @@
               "quality": "4K Ultra HD",
               "size": "11.6GB",
               "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/file/5222851328",
-              "color": "#8b5cf6"
+              "url": "https://hubcloud.mov/drive/fplikqlkk332lji",
+              "color": "#8b5cf6",
+              "direct_url": "https://hubcloud.mov/drive/fplikqlkk332lji"
             }
           ],
           "episodes": []
@@ -3605,7 +3608,7 @@
       "imdb_id": "tt8811306",
       "tmdb_id": "87375",
       "createdAt": "2026-12-10T02:01:54.950075+00:00",
-      "updatedAt": "2026-12-16T17:28:15.661413+00:00",
+      "updatedAt": "2026-12-18T05:42:18.100425+00:00",
       "lastHarvestAttemptAt": "2026-12-17T04:05:25.113316+00:00"
     },
     {
@@ -5547,9 +5550,9 @@
           "quality": "1080p Full HD",
           "size": "4.4GB",
           "server": "Fast Cloud",
-          "direct_url": "https://hubdrive.blog/file/4813927552",
+          "direct_url": "https://hubcloud.mov/drive/0hvg4gvs1g1s4vc",
           "multi_url": "https://hubdrive.blog/file/4813927552",
-          "url": "https://hubdrive.blog/file/4813927552",
+          "url": "https://hubcloud.mov/drive/0hvg4gvs1g1s4vc",
           "filename": "Mookuthi.Amman.2.1080p.Full.HD.mkv",
           "color": "#10b981"
         }
@@ -5568,7 +5571,7 @@
       "imdb_id": "tt32909364",
       "tmdb_id": "1327835",
       "createdAt": "2026-12-04T10:03:43.022199+00:00",
-      "updatedAt": "2026-12-09T16:56:55.164682+00:00"
+      "updatedAt": "2026-12-18T05:42:50.600600+00:00"
     },
     {
       "id": "1796378629596",
@@ -5785,8 +5788,9 @@
           "quality": "720p HD",
           "size": "760MB",
           "server": "Fast Cloud",
-          "url": "https://hubdrive.blog/file/2421997271",
-          "color": "#06b6d4"
+          "url": "https://hubcloud.mov/drive/7dggq0bylymdplr",
+          "color": "#06b6d4",
+          "direct_url": "https://hubcloud.mov/drive/7dggq0bylymdplr"
         },
         {
           "quality": "1080p Full HD",
@@ -6329,7 +6333,7 @@
       "imdb_id": "tt36912546",
       "tmdb_id": "233221",
       "createdAt": "2026-12-03T17:42:00.283672+00:00",
-      "updatedAt": "2026-12-17T22:20:50.850383+00:00"
+      "updatedAt": "2026-12-18T05:42:52.897719+00:00"
     },
     {
       "id": "1796319725170",
@@ -11891,15 +11895,6 @@
       ],
       "downloads": [
         {
-          "quality": "480p SD",
-          "size": "590MB",
-          "server": "Fast Cloud",
-          "url": "https://hubcdn.club/file/tA80DQgcbY38lNr0MiDZJutKV",
-          "color": "#ffd70f",
-          "filename": "Premada.Oorali.2026.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/tA80DQgcbY38lNr0MiDZJutKV"
-        },
-        {
           "quality": "720p HD",
           "size": "1GB",
           "server": "Fast Cloud",
@@ -11941,7 +11936,7 @@
       "imdb_id": "tt33381528",
       "tmdb_id": "1735270",
       "createdAt": "2026-11-18T05:22:48.183204+00:00",
-      "updatedAt": "2026-12-09T16:56:55.174292+00:00"
+      "updatedAt": "2026-12-18T05:42:32.330478+00:00"
     },
     {
       "id": "1793487436624",
@@ -21940,15 +21935,6 @@
       ],
       "downloads": [
         {
-          "quality": "480p SD",
-          "size": "400MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.club/file/QJYGPbYiVpcn9vgCHfG8vceVs",
-          "color": "#ffd70f",
-          "filename": "Heart.of.the.Beast.2026.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/QJYGPbYiVpcn9vgCHfG8vceVs"
-        },
-        {
           "quality": "720p HD",
           "size": "800MB",
           "server": "Fast Cloud Mirror",
@@ -21971,7 +21957,7 @@
       "imdb_id": "tt7526136",
       "tmdb_id": "1263337",
       "createdAt": "2026-11-06T04:30:06.347614+00:00",
-      "updatedAt": "2026-12-09T17:00:20.710285+00:00"
+      "updatedAt": "2026-12-18T05:42:15.785524+00:00"
     },
     {
       "id": "1793915306509",
@@ -36864,17 +36850,7 @@
           "url": "https://autoembed.co/movie/imdb/tt27922706"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "540MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/JqB4OZvHmz1wmBTUVn9G31YKm",
-          "color": "#ffd70f",
-          "filename": "Chhaava.2025.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/JqB4OZvHmz1wmBTUVn9G31YKm"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Chhaava+2025+trailer",
       "description": "Chhaava (2025) starring Vicky Kaushal, Akshaye Khanna.",
@@ -36889,7 +36865,7 @@
       "imdb_id": "tt27922706",
       "tmdb_id": "1196943",
       "createdAt": "2026-10-11T23:21:03.105883+00:00",
-      "updatedAt": "2026-11-09T08:28:51.790105+00:00",
+      "updatedAt": "2026-12-18T05:42:30.651326+00:00",
       "torrent": {
         "name": "Chhaava 2025 1080p HEVC Hindi WEB-DL 5 1 HC-ESub X265-HDHub4u",
         "seeders": 27,
@@ -38788,17 +38764,7 @@
           "url": "https://www.2embed.cc/embed/tt11378946"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "500MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/CILmSviduZR4UDLWO5YkfLW6v",
-          "color": "#ffd70f",
-          "filename": "Michael.2026.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/CILmSviduZR4UDLWO5YkfLW6v"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Michael+2026+trailer",
       "description": "Michael (2026) starring Jaafar Jackson, Nia Long.",
@@ -38813,7 +38779,7 @@
       "imdb_id": "tt11378946",
       "tmdb_id": "936075",
       "createdAt": "2026-10-11T17:08:30.361018+00:00",
-      "updatedAt": "2026-12-09T17:27:25.268029+00:00",
+      "updatedAt": "2026-12-18T05:42:17.534285+00:00",
       "torrent": {
         "name": "Michael (2026) [1080p] [WEBRip] [5.1] ",
         "seeders": 1575,
@@ -40971,17 +40937,6 @@
       ],
       "downloads": [
         {
-          "quality": "4K Ultra HD",
-          "size": "550MB",
-          "codec": "10-Bit HEVC x265",
-          "server": "R2 Direct CDN",
-          "direct_url": "https://hubcdn.wiki/file/uynyc9anoyKHaY6zRVuXLEgsn",
-          "multi_url": "https://hubcdn.wiki/file/uynyc9anoyKHaY6zRVuXLEgsn",
-          "url": "https://hubcdn.wiki/file/uynyc9anoyKHaY6zRVuXLEgsn",
-          "color": "#c084fc",
-          "filename": "Baby.John.2024.2160p.WEB.DL.mkv"
-        },
-        {
           "quality": "1080p Full HD",
           "size": "2GB",
           "codec": "10-Bit HEVC x265",
@@ -41018,7 +40973,7 @@
       "imdb_id": "tt27757805",
       "tmdb_id": "1083241",
       "createdAt": "2026-10-11T10:28:49.706260+00:00",
-      "updatedAt": "2026-11-09T08:28:51.792113+00:00",
+      "updatedAt": "2026-12-18T05:42:44.911640+00:00",
       "torrent": {
         "name": "[1TamilMV] Baby John (2024) Hindi [with ADs] HDRip 1080p x264 (AAC 2.0)",
         "seeders": 3,
@@ -58260,17 +58215,6 @@
           "url": "https://hubcloud.mov/drive/6h4hdtnshzt5hdh",
           "color": "#34d399",
           "filename": "Khufiya.2023.1080p.WEB.DL.mkv"
-        },
-        {
-          "quality": "480p SD",
-          "size": "500MB",
-          "codec": "WEB-DL Clean",
-          "server": "R2 Direct CDN",
-          "direct_url": "https://hubcdn.wiki/file/xJxybfwXha3ogvueqZOs4k6vW",
-          "multi_url": "https://hubcdn.wiki/file/xJxybfwXha3ogvueqZOs4k6vW",
-          "url": "https://hubcdn.wiki/file/xJxybfwXha3ogvueqZOs4k6vW",
-          "color": "#fbbf24",
-          "filename": "Khufiya.2023.480p.WEB.DL.mkv"
         }
       ],
       "seasons": [],
@@ -58287,7 +58231,7 @@
       "imdb_id": "tt15433600",
       "tmdb_id": "878926",
       "createdAt": "2026-10-10T10:19:46.887668+00:00",
-      "updatedAt": "2026-12-10T07:47:03.707320+00:00",
+      "updatedAt": "2026-12-18T05:42:52.309318+00:00",
       "lastHarvestAttemptAt": "2026-12-10T07:47:03.707320+00:00"
     },
     {
@@ -86707,17 +86651,7 @@
           "url": "https://autoembed.co/movie/imdb/tt11011104"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "590MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/TZco1qh4htGtHXoKyta9JWDf1",
-          "color": "#ffd70f",
-          "filename": "Game.Changer.2019.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/TZco1qh4htGtHXoKyta9JWDf1"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Game+Changer+2019+trailer",
       "description": "Game Changer (2019) starring Sam Reich, Ashley Kron.",
@@ -86732,7 +86666,7 @@
       "imdb_id": "tt11011104",
       "tmdb_id": "129412",
       "createdAt": "2026-10-07T19:04:24.702148+00:00",
-      "updatedAt": "2026-10-07T19:04:24.702148+00:00"
+      "updatedAt": "2026-12-18T05:42:34.083982+00:00"
     },
     {
       "id": "1791399867947",
@@ -87343,17 +87277,7 @@
           "url": "https://autoembed.co/movie/imdb/tt5525650"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "620MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/3jZeZzym5NODtT6Ej1AGKyfxf",
-          "color": "#ffd70f",
-          "filename": "The.Goat.Life.2024.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/3jZeZzym5NODtT6Ej1AGKyfxf"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=The+Goat+Life+2024+trailer",
       "description": "The Goat Life (2024) starring Prithviraj Sukumaran, Jimmy Jean-Louis.",
@@ -87368,7 +87292,7 @@
       "imdb_id": "tt5525650",
       "tmdb_id": "472221",
       "createdAt": "2026-10-07T19:03:37.476632+00:00",
-      "updatedAt": "2026-10-07T19:03:37.476632+00:00"
+      "updatedAt": "2026-12-18T05:42:29.151902+00:00"
     },
     {
       "id": "1791399819438",
@@ -96564,12 +96488,12 @@
         {
           "quality": "480p SD",
           "size": "430MB",
-          "server": "Fast Direct Cloud",
-          "url": "https://hubcdn.club/file/yLAkWLmjcCtMqhbjl0upYikIW",
+          "server": "R2 Direct CDN",
+          "url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/d4989d3f9aadf31db1b96000c4e118f7",
           "color": "#ffd70f",
           "label": "Download (480p SD)",
           "filename": "Stree.2.2024.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/yLAkWLmjcCtMqhbjl0upYikIW"
+          "direct_url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/d4989d3f9aadf31db1b96000c4e118f7"
         }
       ],
       "seasons": [],
@@ -96585,7 +96509,7 @@
       "ratingSum": 0,
       "imdb_id": "tt27510174",
       "createdAt": "2026-10-06T13:58:38.579905Z",
-      "updatedAt": "2026-11-09T08:28:51.806317+00:00",
+      "updatedAt": "2026-12-18T05:42:53.832037+00:00",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "tmdb_id": "1112426"
@@ -96829,18 +96753,7 @@
           "url": "https://autoembed.co/movie/imdb/tt0816692"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "490MB",
-          "server": "Fast Direct Cloud",
-          "url": "https://hubcdn.club/file/BYjHkDodTjwFpcFVwpDhoRWi7",
-          "color": "#ffd70f",
-          "label": "Download (480p SD)",
-          "filename": "Interstellar.2014.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/BYjHkDodTjwFpcFVwpDhoRWi7"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Interstellar+2014+trailer",
       "description": "Interstellar (2014) starring Matthew McConaughey, Anne Hathaway.",
@@ -96854,7 +96767,7 @@
       "ratingSum": 0,
       "imdb_id": "tt0816692",
       "createdAt": "2026-09-27T18:26:06.574916Z",
-      "updatedAt": "2026-11-09T08:28:51.806317+00:00",
+      "updatedAt": "2026-12-18T05:42:50.048147+00:00",
       "category": "bollywood_classic",
       "industry": "Bollywood",
       "tmdb_id": "157336"
@@ -99689,7 +99602,7 @@
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
     "totalMovies": 585,
-    "lastUpdated": "2026-12-18T03:27:09.166266+00:00",
+    "lastUpdated": "2026-12-18T05:42:55.085239+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -99729,7 +99642,7 @@
       "baseTorrents": 3200,
       "suffix": "+"
     },
-    "lastHealthAudit": "2026-12-17T22:21:38.665593+00:00",
+    "lastHealthAudit": "2026-12-18T05:42:55.085215+00:00",
     "catalogHealthScore": "100.0%"
   }
 }
