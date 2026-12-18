@@ -1919,7 +1919,7 @@
       "description": "Mr & Mrs Grey (2026) starring Elena Roxana Maria Fernandes, Manj Gill.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 76469,
@@ -3024,7 +3024,7 @@
       "tmdb_id": "",
       "createdAt": "2026-12-11T09:56:27.877363+00:00",
       "updatedAt": "2026-12-13T07:40:53.225361+00:00",
-      "lastHarvestAttemptAt": "2026-12-14T20:16:37.006633+00:00"
+      "lastHarvestAttemptAt": "2026-12-18T03:27:21.946218+00:00"
     },
     {
       "id": "1796982992665",
@@ -3751,7 +3751,7 @@
       "description": "How to Rob a Bank (2026) starring Nicholas Hoult, Zoë Kravitz.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 8667,
@@ -4710,7 +4710,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=All+the+Love+Our+Hearts+Carry+2026+trailer",
       "description": "All the Love Our Hearts Carry (2026) starring Fawad Khan, Mahira Khan.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -9176,7 +9176,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "4K",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BMzJkN2QzZTQtZTllMS00YWRhLTg2OWEtN2RlYWE4YmY1NWNiXkEyXkFqcGc@._V1_.jpg",
@@ -9226,8 +9226,8 @@
       "trailerLink": "https://www.youtube.com/results?search_query=7+Dogs+2026+trailer",
       "description": "7 Dogs (2026) starring Karim Abdel Aziz, Ahmed Ezz.",
       "featured": false,
-      "trending": true,
-      "heroSlide": false,
+      "trending": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 13565,
@@ -9307,7 +9307,7 @@
       "description": "Hope (2026) starring Hwang Jung-min, Zo In-sung.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 9514,
@@ -9396,8 +9396,8 @@
       "trailerLink": "https://www.youtube.com/results?search_query=In+a+Holidaze+2026+trailer",
       "description": "In a Holidaze (2026) starring Rob Lowe, Patton Oswalt.",
       "featured": false,
-      "trending": false,
-      "heroSlide": true,
+      "trending": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 16459,
@@ -9487,7 +9487,7 @@
       "description": "The Man with the Bag (2026) starring Arnold Schwarzenegger, Alan Ritchson.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 22736,
@@ -16259,7 +16259,7 @@
       "tmdb_id": "11436",
       "createdAt": "2026-10-30T17:32:09.993463+00:00",
       "updatedAt": "2026-12-07T21:01:30.903128+00:00",
-      "lastHarvestAttemptAt": "2026-12-14T20:16:39.214793+00:00"
+      "lastHarvestAttemptAt": "2026-12-18T03:27:22.663074+00:00"
     },
     {
       "id": "1794883406018",
@@ -16936,7 +16936,7 @@
       "tmdb_id": "334412",
       "createdAt": "2026-11-16T04:04:05.847525+00:00",
       "updatedAt": "2026-12-07T21:01:30.903421+00:00",
-      "lastHarvestAttemptAt": "2026-12-14T20:16:43.065044+00:00"
+      "lastHarvestAttemptAt": "2026-12-18T03:27:24.776953+00:00"
     },
     {
       "id": "1794423873127",
@@ -17040,7 +17040,7 @@
       "tmdb_id": "115690",
       "createdAt": "2026-11-11T19:04:32.523507+00:00",
       "updatedAt": "2026-12-07T21:01:30.903448+00:00",
-      "lastHarvestAttemptAt": "2026-12-14T20:16:45.785860+00:00"
+      "lastHarvestAttemptAt": "2026-12-18T03:27:26.412096+00:00"
     },
     {
       "id": "1794543886631",
@@ -17273,7 +17273,7 @@
       "tmdb_id": "",
       "createdAt": "2026-11-14T04:20:22.079950+00:00",
       "updatedAt": "2026-12-07T21:01:30.903604+00:00",
-      "lastHarvestAttemptAt": "2026-12-14T20:16:46.471290+00:00"
+      "lastHarvestAttemptAt": "2026-12-18T03:27:26.975904+00:00"
     },
     {
       "id": "1794606287824",
@@ -17369,7 +17369,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BYjM0ZDdmNTAtNzAyYi00MzU0LTljMmUtNTgzODJiOTQ4YjA5XkEyXkFqcGc@._V1_.jpg",
@@ -17421,7 +17421,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=The+Third+Murder+2026+trailer",
       "description": "The Third Murder (2026) starring Vijayakrishnan A.B., Ananya.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -17843,7 +17843,7 @@
       "tmdb_id": "233347",
       "createdAt": "2026-11-12T12:00:33.749426+00:00",
       "updatedAt": "2026-12-07T21:01:30.903864+00:00",
-      "lastHarvestAttemptAt": "2026-12-14T20:16:47.524238+00:00"
+      "lastHarvestAttemptAt": "2026-12-18T03:27:27.660155+00:00"
     },
     {
       "id": "1794520745831",
@@ -18131,7 +18131,7 @@
       "tmdb_id": "291507",
       "createdAt": "2026-11-11T19:04:33.538695+00:00",
       "updatedAt": "2026-12-07T21:01:30.903950+00:00",
-      "lastHarvestAttemptAt": "2026-12-14T20:16:49.766549+00:00"
+      "lastHarvestAttemptAt": "2026-12-18T03:27:29.038619+00:00"
     },
     {
       "id": "1794423881489",
@@ -18647,7 +18647,7 @@
       "tmdb_id": "213562",
       "createdAt": "2026-11-09T12:23:31.819210+00:00",
       "updatedAt": "2026-12-07T21:01:30.904152+00:00",
-      "lastHarvestAttemptAt": "2026-12-14T20:16:52.914736+00:00"
+      "lastHarvestAttemptAt": "2026-12-18T03:27:30.931751+00:00"
     },
     {
       "id": "1794196484382",
@@ -19117,7 +19117,7 @@
       "description": "Marshals (2026) starring Luke Grimes, Ash Santos.",
       "featured": false,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 29167,
@@ -19127,7 +19127,7 @@
       "tmdb_id": "290856",
       "createdAt": "2026-11-08T23:20:28.039096+00:00",
       "updatedAt": "2026-12-07T21:01:30.904414+00:00",
-      "lastHarvestAttemptAt": "2026-12-14T20:16:54.300267+00:00"
+      "lastHarvestAttemptAt": "2026-12-18T03:27:31.964454+00:00"
     },
     {
       "id": "1794158843122",
@@ -19816,7 +19816,7 @@
       "tmdb_id": "303044",
       "createdAt": "2026-11-08T10:56:48.791223+00:00",
       "updatedAt": "2026-12-07T21:01:30.904597+00:00",
-      "lastHarvestAttemptAt": "2026-12-14T20:16:57.718085+00:00"
+      "lastHarvestAttemptAt": "2026-12-18T03:27:33.855187+00:00"
     },
     {
       "id": "1794135417976",
@@ -20069,7 +20069,7 @@
       "tmdb_id": "222759",
       "createdAt": "2026-11-08T03:41:01.232842+00:00",
       "updatedAt": "2026-12-16T02:30:22.753071+00:00",
-      "lastHarvestAttemptAt": "2026-12-14T20:17:00.207121+00:00"
+      "lastHarvestAttemptAt": "2026-12-18T03:27:35.586579+00:00"
     },
     {
       "id": "1794093433782",
@@ -20368,7 +20368,7 @@
       "tmdb_id": "225385",
       "createdAt": "2026-11-07T17:13:49.063714+00:00",
       "updatedAt": "2026-12-07T21:01:30.904773+00:00",
-      "lastHarvestAttemptAt": "2026-12-14T20:17:02.072245+00:00"
+      "lastHarvestAttemptAt": "2026-12-18T03:27:36.996331+00:00"
     },
     {
       "id": "1794048656749",
@@ -20479,7 +20479,7 @@
       "tmdb_id": "",
       "createdAt": "2026-11-07T10:50:47.750349+00:00",
       "updatedAt": "2026-12-07T21:01:30.904858+00:00",
-      "lastHarvestAttemptAt": "2026-12-14T20:17:04.344212+00:00"
+      "lastHarvestAttemptAt": "2026-12-18T03:27:38.813714+00:00"
     },
     {
       "id": "1793979023321",
@@ -20803,7 +20803,7 @@
       "tmdb_id": "48866",
       "createdAt": "2026-11-06T15:30:16.876729+00:00",
       "updatedAt": "2026-12-07T21:01:30.904988+00:00",
-      "lastHarvestAttemptAt": "2026-12-14T20:17:06.187649+00:00"
+      "lastHarvestAttemptAt": "2026-12-18T03:27:40.184349+00:00"
     },
     {
       "id": "1793979023124",
@@ -22117,7 +22117,7 @@
       "tmdb_id": "",
       "createdAt": "2026-11-05T21:48:17.145496+00:00",
       "updatedAt": "2026-12-07T21:01:30.905524+00:00",
-      "lastHarvestAttemptAt": "2026-12-14T20:17:07.764763+00:00"
+      "lastHarvestAttemptAt": "2026-12-18T03:27:41.325368+00:00"
     },
     {
       "id": "1793915301706",
@@ -22127,7 +22127,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BZGQ3YWZlMjUtNDI1Zi00YjRjLTg2YzctMGU1MTkxMWU5M2U5XkEyXkFqcGc@._V1_.jpg",
@@ -22175,7 +22175,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=The+Vvaan:+Force+of+the+Forrest+2026+trailer",
       "description": "The Vvaan: Force of the Forrest (2026) starring Sidharth Malhotra, Tamannaah Bhatia.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -22562,7 +22562,7 @@
       "year": 2026,
       "duration": "",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "series",
       "poster": "https://m.media-amazon.com/images/M/MV5BZGJlZWJhYmYtNjcwOS00OGMxLWJhODMtMGQ5ODQ5MDE0OTFmXkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BZGJlZWJhYmYtNjcwOS00OGMxLWJhODMtMGQ5ODQ5MDE0OTFmXkEyXkFqcGc@._V1_.jpg",
@@ -22723,7 +22723,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=The+Punisher:+One+Last+Kill+2026+trailer",
       "description": "The Punisher: One Last Kill (2026) starring Jon Bernthal, Judith Light.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -24277,7 +24277,7 @@
       "description": "How to Ruin Diwali (2026) starring Rosemary Zimu, Jailoshini Naidoo.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 14789,
@@ -24287,7 +24287,7 @@
       "tmdb_id": "336241",
       "createdAt": "2026-11-02T11:53:58.718317+00:00",
       "updatedAt": "2026-12-07T21:01:30.906288+00:00",
-      "lastHarvestAttemptAt": "2026-12-14T20:17:08.693023+00:00"
+      "lastHarvestAttemptAt": "2026-12-18T03:27:42.050092+00:00"
     },
     {
       "id": "1793620437024",
@@ -25724,7 +25724,7 @@
       "tmdb_id": "337054",
       "createdAt": "2026-11-01T17:27:32.302535+00:00",
       "updatedAt": "2026-12-07T21:01:30.906764+00:00",
-      "lastHarvestAttemptAt": "2026-12-14T20:17:10.844343+00:00"
+      "lastHarvestAttemptAt": "2026-12-18T03:27:43.248113+00:00"
     },
     {
       "id": "1793554052387",
@@ -26128,7 +26128,7 @@
       "tmdb_id": "289517",
       "createdAt": "2026-10-30T15:03:19.458340+00:00",
       "updatedAt": "2026-12-07T21:01:30.906905+00:00",
-      "lastHarvestAttemptAt": "2026-12-14T20:17:14.232589+00:00"
+      "lastHarvestAttemptAt": "2026-12-18T03:27:45.125798+00:00"
     },
     {
       "id": "1793464618735",
@@ -26138,7 +26138,7 @@
       "year": 2026,
       "duration": "0h 45m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BM2Q3NDljNDQtYjU1OC00Nzc2LThiYzItMDBiYmY1NzNmNzk5XkEyXkFqcGc@._V1_.jpg",
@@ -26173,8 +26173,8 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Prayagraj+Ki+Love+Story+2026+trailer",
       "description": "Prayagraj Ki Love Story (2026) starring Manish Wadhwa, Pavitra Punia.",
       "featured": false,
-      "trending": false,
-      "heroSlide": false,
+      "trending": true,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 13079,
@@ -26502,7 +26502,7 @@
       "description": "Akka (2026) starring Keerthy Suresh, Radhika Apte.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 22544,
@@ -26512,7 +26512,7 @@
       "tmdb_id": "243555",
       "createdAt": "2026-10-30T17:32:08.515985+00:00",
       "updatedAt": "2026-12-07T21:01:30.907017+00:00",
-      "lastHarvestAttemptAt": "2026-12-14T20:17:17.007822+00:00"
+      "lastHarvestAttemptAt": "2026-12-18T03:27:47.988123+00:00"
     },
     {
       "id": "1793381537755",
@@ -26981,7 +26981,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BZGQ2ZDJlMjgtYmMwNi00MjAxLWIzOWYtMzE0YTFjZWYyNmEzXkEyXkFqcGc@._V1_.jpg",
@@ -27020,7 +27020,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=The+Strangers:+Chapter+3+2026+trailer",
       "description": "The Strangers: Chapter 3 (2026) starring Hannah Galway, Ema Horvath.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -27240,7 +27240,7 @@
       "description": "Apocalypse Z: New World (2026) starring Carlos Alcaide, Julia Martínez.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 13917,
@@ -27797,7 +27797,7 @@
         "magnet": "magnet:?xt=urn:btih:7CEF4FBC4FA1430E514D1EFCC5E32DB9D0741A85&dn=The%20Punisher%20One%20Last%20Kill%20%282026%29%20%5B2160p%5D%20%5BWEBRip%5D%20%5Bx265%5D%20%5B10bit%5D%20%5B5.1%5D&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "7CEF4FBC4FA1430E514D1EFCC5E32DB9D0741A85"
       },
-      "lastHarvestAttemptAt": "2026-12-14T20:17:18.350742+00:00"
+      "lastHarvestAttemptAt": "2026-12-18T03:27:48.848058+00:00"
     },
     {
       "id": "1792771948987",
@@ -32988,7 +32988,7 @@
       "description": "Masterplan (2026) starring Stanley Tucci, Victor Belmondo.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 19860,
@@ -35890,7 +35890,8 @@
         "size": "3.7 GB",
         "magnet": "magnet:?xt=urn:btih:8419372EC6A48BC91E04CD8CD3AF869C74141AEB&dn=NBA.2016.FINALS.G2.%2805%20jun%29.CLE.Cavaliers.v.GS.Warriors.720p.60f&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "8419372EC6A48BC91E04CD8CD3AF869C74141AEB"
-      }
+      },
+      "lastHarvestAttemptAt": "2026-12-18T03:27:09.814522+00:00"
     },
     {
       "id": "1791776136437",
@@ -42764,7 +42765,41 @@
           "url": "https://autoembed.co/movie/imdb/tt9537292"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "17.6GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/xky7fal72nxytna",
+          "multi_url": "https://hubcloud.mov/drive/xky7fal72nxytna",
+          "url": "https://hubcloud.mov/drive/xky7fal72nxytna",
+          "color": "#c084fc",
+          "filename": "Ala.Vaikunthapurramuloo.2020.2160p.WEB.DL.mkv"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "2.2GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/1ru3dozf2wtx9rr",
+          "multi_url": "https://hubcloud.mov/drive/1ru3dozf2wtx9rr",
+          "url": "https://hubcloud.mov/drive/1ru3dozf2wtx9rr",
+          "color": "#34d399",
+          "filename": "Ala.Vaikunthapurramuloo.2020.1080p.WEB.DL.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "1GB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/emc0ylxcewmsmue",
+          "multi_url": "https://hubcloud.mov/drive/emc0ylxcewmsmue",
+          "url": "https://hubcloud.mov/drive/emc0ylxcewmsmue",
+          "color": "#38bdf8",
+          "filename": "Ala.Vaikunthapurramuloo.2020.720p.WEB.DL.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Ala+Vaikunthapurramuloo+2020+trailer",
       "description": "Ala Vaikunthapurramuloo (2020) starring Allu Arjun, Pooja Hegde.",
@@ -42779,14 +42814,15 @@
       "imdb_id": "tt9537292",
       "tmdb_id": "628241",
       "createdAt": "2026-10-11T03:11:55.862083+00:00",
-      "updatedAt": "2026-12-17T22:21:06.007343+00:00",
+      "updatedAt": "2026-12-18T03:27:11.450461+00:00",
       "torrent": {
         "name": "Ala Vaikunthapurramuloo.2020.1080p.NF.WEB-Rip.DDP5.1.HEVC-DDR...",
         "seeders": 5,
         "size": "2.9 GB",
         "magnet": "magnet:?xt=urn:btih:863577742CD803FF42117F7ED4015DC27890F6B2&dn=Ala%20Vaikunthapurramuloo.2020.1080p.NF.WEB-Rip.DDP5.1.HEVC-DDR...&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "863577742CD803FF42117F7ED4015DC27890F6B2"
-      }
+      },
+      "lastHarvestAttemptAt": "2026-12-18T03:27:11.450461+00:00"
     },
     {
       "id": "1791673682464",
@@ -51977,7 +52013,30 @@
           "url": "https://autoembed.co/movie/imdb/tt28684462"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "6.7GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/tlvn9p_nf497vvz",
+          "multi_url": "https://hubdrive.blog/file/1714224307",
+          "url": "https://hubcloud.mov/drive/tlvn9p_nf497vvz",
+          "color": "#34d399",
+          "filename": "Kaagaz.2.2024.1080p.WEB.DL.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "707 MB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/zweweevtpemkta1",
+          "multi_url": "https://hubcloud.mov/drive/zweweevtpemkta1",
+          "url": "https://hubcloud.mov/drive/zweweevtpemkta1",
+          "color": "#38bdf8",
+          "filename": "Kaagaz.2.2024.720p.HEVC.Hindi.WEB-DL.5.1.ESub.x265.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Kaagaz+2+2024+trailer",
       "description": "Kaagaz 2 (2024) starring Anupam Kher, Darshan Kumaar.",
@@ -51992,7 +52051,8 @@
       "imdb_id": "tt28684462",
       "tmdb_id": "1243118",
       "createdAt": "2026-10-10T20:09:59.266962+00:00",
-      "updatedAt": "2026-12-17T22:20:54.451946+00:00"
+      "updatedAt": "2026-12-18T03:27:14.701844+00:00",
+      "lastHarvestAttemptAt": "2026-12-18T03:27:14.701844+00:00"
     },
     {
       "id": "1791662998986",
@@ -55080,7 +55140,7 @@
       "description": "Below (2026) starring Josh Hartnett, Mackenzie Davis.",
       "featured": false,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 29285,
@@ -62547,7 +62607,19 @@
           "url": "https://autoembed.co/movie/imdb/tt0220656"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "3.1 GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/hm5ehkpjnbvsrmm",
+          "multi_url": "https://hubcloud.mov/drive/hm5ehkpjnbvsrmm",
+          "url": "https://hubcloud.mov/drive/hm5ehkpjnbvsrmm",
+          "color": "#34d399",
+          "filename": "Mudhalvan.1999.1080p.10bit.WEBRip.Tam.AAC.2CH.x265.HEVC-ATH.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Mudhalvan+1999+trailer",
       "description": "Mudhalvan (1999) starring Arjun Sarja, Manisha Koirala.",
@@ -62562,7 +62634,8 @@
       "imdb_id": "tt0220656",
       "tmdb_id": "66526",
       "createdAt": "2026-10-09T17:48:11.037109+00:00",
-      "updatedAt": "2026-12-17T22:21:36.691854+00:00"
+      "updatedAt": "2026-12-18T03:27:18.419668+00:00",
+      "lastHarvestAttemptAt": "2026-12-18T03:27:18.419668+00:00"
     },
     {
       "id": "1791568099119",
@@ -74653,7 +74726,30 @@
           "url": "https://autoembed.co/movie/imdb/tt11396310"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "12.3GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/xtwv86mg8tmgstf",
+          "multi_url": "https://hubcloud.mov/drive/xtwv86mg8tmgstf",
+          "url": "https://hubcloud.mov/drive/xtwv86mg8tmgstf",
+          "color": "#c084fc",
+          "filename": "Viduthalai.Part.1.2023.2160p.WEB.DL.mkv"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "7GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/w3222fy3ws1aqu2",
+          "multi_url": "https://hubcloud.mov/drive/w3222fy3ws1aqu2",
+          "url": "https://hubcloud.mov/drive/w3222fy3ws1aqu2",
+          "color": "#34d399",
+          "filename": "Viduthalai.Part.1.2023.1080p.WEB.DL.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Viduthalai:+Part+1+2023+trailer",
       "description": "Viduthalai: Part 1 (2023) starring Soori, Vijay Sethupathi.",
@@ -74668,7 +74764,8 @@
       "imdb_id": "tt11396310",
       "tmdb_id": "786345",
       "createdAt": "2026-10-07T23:57:24.876876+00:00",
-      "updatedAt": "2026-12-17T22:21:24.777729+00:00"
+      "updatedAt": "2026-12-18T03:27:19.252999+00:00",
+      "lastHarvestAttemptAt": "2026-12-18T03:27:19.252999+00:00"
     },
     {
       "id": "1791417452867",
@@ -99118,7 +99215,7 @@
       "description": "Rebel Devadas joins forces with Chandra in a dangerous world where passion and peril collide. Their turbulent alliance demands bloodshed and tests loyalties as survival becomes the ultimate stake in their fight.",
       "featured": true,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 0,
@@ -99592,7 +99689,7 @@
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
     "totalMovies": 585,
-    "lastUpdated": "2026-12-17T22:21:38.665608+00:00",
+    "lastUpdated": "2026-12-18T03:27:09.166266+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
