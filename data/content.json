@@ -624,6 +624,13 @@
               "server": "Fast Cloud",
               "url": "https://hubdrive.blog/file/13353846025",
               "color": "#8b5cf6"
+            },
+            {
+              "quality": "720p HD",
+              "size": "",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/packs/kidmhglc",
+              "color": "#06b6d4"
             }
           ],
           "episodes": [
@@ -867,7 +874,7 @@
       "imdb_id": "tt21908964",
       "tmdb_id": "238108",
       "createdAt": "2026-12-18T17:11:38.914005+00:00",
-      "updatedAt": "2026-12-19T21:33:32.685051+00:00"
+      "updatedAt": "2026-12-19T22:40:47.227965+00:00"
     },
     {
       "id": "1797697210473",
@@ -1915,7 +1922,7 @@
       "description": "Your Mother Your Mother Your Mother (2026) starring Mahershala Ali, John Cho.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 90681,
@@ -3270,7 +3277,7 @@
       "description": "Melcow Pondicherry (2026) starring Annamma, Arjun Ashokan.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 82874,
@@ -4128,7 +4135,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BNDhiOTAwMjktZDc0ZS00MzVmLWFkNzktOGEzZTdlNzcyNDAxXkEyXkFqcGc@._V1_.jpg",
@@ -4188,7 +4195,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Dune:+Part+Three+2026+trailer",
       "description": "Dune: Part Three (2026) starring Timothée Chalamet, Zendaya.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -4637,7 +4644,7 @@
       "tmdb_id": "237890",
       "createdAt": "2026-12-16T20:39:10.511893+00:00",
       "updatedAt": "2026-12-18T05:42:16.118003+00:00",
-      "lastHarvestAttemptAt": "2026-12-16T20:40:03.947498+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T22:41:34.506911+00:00"
     },
     {
       "id": "1797453549359",
@@ -4647,7 +4654,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "4K",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BNGNiNGM0OTYtYmRjZC00MDhmLTg3Y2QtZmIxOGUxNjIzY2I5XkEyXkFqcGc@._V1_.jpg",
@@ -4697,8 +4704,8 @@
       "trailerLink": "https://www.youtube.com/results?search_query=ENE+Repeat+2026+trailer",
       "description": "ENE Repeat (2026) starring Vishwak Sen, Anil Ravipudi.",
       "featured": false,
-      "trending": true,
-      "heroSlide": true,
+      "trending": false,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 87415,
@@ -7953,7 +7960,7 @@
       "description": "Orijinal (2026) starring Sreenath Bhasi, Abhiram Radhakrishnan.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 14995,
@@ -9590,7 +9597,7 @@
       "year": 2026,
       "duration": "",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "series",
       "poster": "https://m.media-amazon.com/images/M/MV5BNjE5NmZhZGUtOTIxMC00NzE0LTg1NDYtMTMxM2ZjMzdiODk5XkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BNjE5NmZhZGUtOTIxMC00NzE0LTg1NDYtMTMxM2ZjMzdiODk5XkEyXkFqcGc@._V1_.jpg",
@@ -10601,7 +10608,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Pride+and+Prejudice+2026+trailer",
       "description": "Pride and Prejudice (2026) starring Emma Corrin, Olivia Colman.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -11925,7 +11932,7 @@
       "description": "The Narmada Story (2026) starring Raghubir Yadav, Mukesh Tiwari.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 5541,
@@ -12086,7 +12093,7 @@
       "description": "Final Table (2026) starring Ahn Hyo-seop, Lee Jun-young.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 18250,
@@ -12106,7 +12113,7 @@
       "year": 2026,
       "duration": "",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "4K",
       "category": "series",
       "poster": "https://m.media-amazon.com/images/M/MV5BODNhMGM3NWMtYWIwYi00ZTA2LWEyYTgtZGJhYmJkMGZkOGQ5XkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BODNhMGM3NWMtYWIwYi00ZTA2LWEyYTgtZGJhYmJkMGZkOGQ5XkEyXkFqcGc@._V1_.jpg",
@@ -12238,7 +12245,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Trinity+2026+trailer",
       "description": "Trinity (2026) starring Gugu Mbatha-Raw, Richard Madden.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -13146,7 +13153,7 @@
       "tmdb_id": "295261",
       "createdAt": "2026-11-30T05:28:16.116271+00:00",
       "updatedAt": "2026-12-07T21:01:30.899430+00:00",
-      "lastHarvestAttemptAt": "2026-12-16T20:39:52.010134+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T22:41:31.318429+00:00"
     },
     {
       "id": "1796016491853",
@@ -20495,7 +20502,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=The+Third+Murder+2026+trailer",
       "description": "The Third Murder (2026) starring Vijayakrishnan A.B., Ananya.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -25789,7 +25796,7 @@
       "description": "The Punisher: One Last Kill (2026) starring Jon Bernthal, Judith Light.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 24747,
@@ -26990,7 +26997,30 @@
           "url": "https://www.2embed.cc/embed/tt41221277"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "2.1GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/pr9jblli0lmjmhm",
+          "multi_url": "https://hubdrive.blog/file/3884962585",
+          "url": "https://hubcloud.mov/drive/pr9jblli0lmjmhm",
+          "color": "#34d399",
+          "filename": "Anakapalli.2026.1080p.WEB.DL.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "960MB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/qidnmwdkndjtsjv",
+          "multi_url": "https://hubdrive.blog/file/2769657140",
+          "url": "https://hubcloud.mov/drive/qidnmwdkndjtsjv",
+          "color": "#38bdf8",
+          "filename": "Anakapalli.2026.720p.WEB.DL.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Anakapalli+2026+trailer",
       "description": "Anakapalli (2026) starring Vikram Sahidev, Sandhya Vashishta.",
@@ -27005,7 +27035,8 @@
       "imdb_id": "tt41221277",
       "tmdb_id": "1690876",
       "createdAt": "2026-11-03T15:39:55.131796+00:00",
-      "updatedAt": "2026-12-19T21:33:41.544702+00:00"
+      "updatedAt": "2026-12-19T22:41:10.935406+00:00",
+      "lastHarvestAttemptAt": "2026-12-19T22:41:10.935406+00:00"
     },
     {
       "id": "1793653950246",
@@ -28533,7 +28564,7 @@
       "tmdb_id": "314939",
       "createdAt": "2026-10-31T22:57:13.247246+00:00",
       "updatedAt": "2026-12-07T21:01:30.906704+00:00",
-      "lastHarvestAttemptAt": "2026-12-16T20:40:00.887980+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T22:41:32.535899+00:00"
     },
     {
       "id": "1793554058829",
@@ -29715,7 +29746,7 @@
       "description": "Sigma (2026) starring Sundeep Kishan, Faria Abdullah.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 11707,
@@ -35967,7 +35998,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BNjIyYjlmOTAtYTMzZC00OTM1LWE5YWUtZWMzZTQ1OWEyYWIzXkEyXkFqcGc@._V1_.jpg",
@@ -36002,8 +36033,8 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Masterplan+2026+trailer",
       "description": "Masterplan (2026) starring Stanley Tucci, Victor Belmondo.",
       "featured": false,
-      "trending": true,
-      "heroSlide": true,
+      "trending": false,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 19860,
@@ -41636,7 +41667,41 @@
           "url": "https://www.2embed.cc/embed/tt13130760"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "2.6 GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/xonox0abv4r1koa",
+          "multi_url": "https://hubcloud.mov/drive/xonox0abv4r1koa",
+          "url": "https://hubcloud.mov/drive/xonox0abv4r1koa",
+          "color": "#34d399",
+          "filename": "HiT-The.First.Case.2022.1080p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "702 MB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/ygfi01axo0iemz0",
+          "multi_url": "https://hubcloud.mov/drive/ygfi01axo0iemz0",
+          "url": "https://hubcloud.mov/drive/ygfi01axo0iemz0",
+          "color": "#38bdf8",
+          "filename": "HiT-The.First.Case.2022.720p.HEVC.Hindi.WEB-DL.ESub.x265.mkv"
+        },
+        {
+          "quality": "480p SD",
+          "size": "416 MB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/rbvkn5spdkrved3",
+          "multi_url": "https://hubcloud.mov/drive/rbvkn5spdkrved3",
+          "url": "https://hubcloud.mov/drive/rbvkn5spdkrved3",
+          "color": "#fbbf24",
+          "filename": "HiT-The.First.Case.2022.480p.Hindi.WEB-DL.ESub.x264.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Hit:+The+First+Case+2022+trailer",
       "description": "Hit: The First Case (2022) starring Rajkummar Rao, Sanya Malhotra.",
@@ -41651,14 +41716,15 @@
       "imdb_id": "tt13130760",
       "tmdb_id": "887109",
       "createdAt": "2026-10-11T17:08:34.303579+00:00",
-      "updatedAt": "2026-12-19T21:33:59.651390+00:00",
+      "updatedAt": "2026-12-19T22:41:16.089739+00:00",
       "torrent": {
         "name": "Hit Man (2023) [1080p] [WEBRip] [5.1]",
         "seeders": 140,
         "size": "2.1 GB",
         "magnet": "magnet:?xt=urn:btih:E8B27DB2EC6A5107E85473E179CD3B39D61DFDB3&dn=Hit%20Man%20%282023%29%20%5B1080p%5D%20%5BWEBRip%5D%20%5B5.1%5D&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "E8B27DB2EC6A5107E85473E179CD3B39D61DFDB3"
-      }
+      },
+      "lastHarvestAttemptAt": "2026-12-19T22:41:16.089739+00:00"
     },
     {
       "id": "1791738520380",
@@ -41769,7 +41835,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "south_new",
       "industry": "South",
       "poster": "https://m.media-amazon.com/images/M/MV5BNzllNmRlN2EtMDQyOC00ODJjLTg4OWQtZDNmNGU3YzlkNjc1XkEyXkFqcGc@._V1_.jpg",
@@ -41808,8 +41874,8 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Michael+2026+trailer",
       "description": "Michael (2026) starring Jaafar Jackson, Nia Long.",
       "featured": false,
-      "trending": false,
-      "heroSlide": true,
+      "trending": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 6755,
@@ -42704,7 +42770,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "south_new",
       "industry": "South",
       "poster": "https://m.media-amazon.com/images/M/MV5BMGFhZDkxYjYtZGViYy00MTgyLTliNWQtOWFlZmNmZmI4MWZkXkEyXkFqcGc@._V1_.jpg",
@@ -42743,7 +42809,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Gatta+Kusthi+2+2026+trailer",
       "description": "Gatta Kusthi 2 (2026) starring Vishnu Vishal, Aishwarya Lekshmi.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -45971,7 +46037,30 @@
           "url": "https://autoembed.co/movie/imdb/tt8333978"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "2.4GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/aqhvhvohouz5o1n",
+          "multi_url": "https://hubcloud.mov/drive/aqhvhvohouz5o1n",
+          "url": "https://hubcloud.mov/drive/aqhvhvohouz5o1n",
+          "color": "#34d399",
+          "filename": "Maharshi.2019.1080p.WEB.DL.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "1GB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/j111dvxxk1xnknn",
+          "multi_url": "https://hubcloud.mov/drive/j111dvxxk1xnknn",
+          "url": "https://hubcloud.mov/drive/j111dvxxk1xnknn",
+          "color": "#38bdf8",
+          "filename": "Maharshi.2019.720p.WEB.DL.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Maharshi+2019+trailer",
       "description": "Maharshi (2019) starring Mahesh Babu, Allari Naresh.",
@@ -45986,14 +46075,15 @@
       "imdb_id": "tt8333978",
       "tmdb_id": "541487",
       "createdAt": "2026-10-10T23:07:53.088769+00:00",
-      "updatedAt": "2026-12-19T21:33:35.696351+00:00",
+      "updatedAt": "2026-12-19T22:41:17.991454+00:00",
       "torrent": {
         "name": "Maharshi 2019 Telugu  1080p HD AVC  x264 DD 5.1  2.4GB  ESubs",
         "seeders": 1,
         "size": "2.6 GB",
         "magnet": "magnet:?xt=urn:btih:936C56FFA6C58465490142F43BC8A46967E1A5B2&dn=Maharshi%202019%20Telugu%20%201080p%20HD%20AVC%20%20x264%20DD%205.1%20%202.4GB%20%20ESubs&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "936C56FFA6C58465490142F43BC8A46967E1A5B2"
-      }
+      },
+      "lastHarvestAttemptAt": "2026-12-19T22:41:17.991454+00:00"
     },
     {
       "id": "1791673677404",
@@ -58245,7 +58335,7 @@
       "description": "Below (2026) starring Josh Hartnett, Mackenzie Davis.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 29285,
@@ -79106,7 +79196,41 @@
           "url": "https://autoembed.co/movie/imdb/tt12844910"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "16.2GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/lutlqrssciifvvu",
+          "multi_url": "https://hubdrive.blog/file/8798714104",
+          "url": "https://hubcloud.mov/drive/lutlqrssciifvvu",
+          "color": "#c084fc",
+          "filename": "Pathaan.2023.2160p.WEB.DL.mkv"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "1.9GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/s5zlgcj1xchl8lx",
+          "multi_url": "https://hubdrive.blog/file/3577788530",
+          "url": "https://hubcloud.mov/drive/s5zlgcj1xchl8lx",
+          "color": "#34d399",
+          "filename": "Pathaan.2023.1080p.WEB.DL.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "870MB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/bdcmoci1jbhhc1q",
+          "multi_url": "https://hubdrive.blog/file/2224015854",
+          "url": "https://hubcloud.mov/drive/bdcmoci1jbhhc1q",
+          "color": "#38bdf8",
+          "filename": "Pathaan.2023.720p.WEB.DL.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Pathaan+2023+trailer",
       "description": "Pathaan (2023) starring Shah Rukh Khan, Deepika Padukone.",
@@ -79121,7 +79245,8 @@
       "imdb_id": "tt12844910",
       "tmdb_id": "864692",
       "createdAt": "2026-10-07T19:39:59.472425+00:00",
-      "updatedAt": "2026-12-19T21:33:15.840435+00:00"
+      "updatedAt": "2026-12-19T22:41:20.269480+00:00",
+      "lastHarvestAttemptAt": "2026-12-19T22:41:20.269480+00:00"
     },
     {
       "id": "1791401998598",
@@ -79206,7 +79331,41 @@
           "url": "https://autoembed.co/movie/imdb/tt15576460"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "11.8GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/bvvgh6hnev1rsjp",
+          "multi_url": "https://hubdrive.blog/file/12694398189",
+          "url": "https://hubcloud.mov/drive/bvvgh6hnev1rsjp",
+          "color": "#c084fc",
+          "filename": "Zara.Hatke.Zara.Bachke.2023.2160p.WEB.DL.mkv"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "7.9 GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/a9yvpa1sbjhgm8g",
+          "multi_url": "https://hubcloud.mov/drive/a9yvpa1sbjhgm8g",
+          "url": "https://hubcloud.mov/drive/a9yvpa1sbjhgm8g",
+          "color": "#34d399",
+          "filename": "Zara.Hatke.Zara.Bachke.2023.1080p.HQ.JC.WEB-DL.Hindi.DD5.1.ESub.H.264.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "794 MB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/21nd1pej1fcxfcc",
+          "multi_url": "https://hubcloud.mov/drive/21nd1pej1fcxfcc",
+          "url": "https://hubcloud.mov/drive/21nd1pej1fcxfcc",
+          "color": "#38bdf8",
+          "filename": "Zara.Hatke.Zara.Bachke.2023.720p.HEVC.Hindi.WEB-DL.5.1.ESub.x265.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Zara+Hatke+Zara+Bachke+2023+trailer",
       "description": "Zara Hatke Zara Bachke (2023) starring Vicky Kaushal, Sara Ali Khan.",
@@ -79221,7 +79380,8 @@
       "imdb_id": "tt15576460",
       "tmdb_id": "920679",
       "createdAt": "2026-10-07T19:39:56.734534+00:00",
-      "updatedAt": "2026-12-19T21:33:43.631028+00:00"
+      "updatedAt": "2026-12-19T22:41:25.342127+00:00",
+      "lastHarvestAttemptAt": "2026-12-19T22:41:25.342127+00:00"
     },
     {
       "id": "1791401996082",
@@ -81704,7 +81864,7 @@
       "tmdb_id": "235356",
       "createdAt": "2026-10-07T19:38:51.276019+00:00",
       "updatedAt": "2026-11-28T23:54:52.391373+00:00",
-      "lastHarvestAttemptAt": "2026-12-16T20:40:07.635404+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T22:41:35.236021+00:00"
     },
     {
       "id": "1791401932320",
@@ -82792,7 +82952,7 @@
       "tmdb_id": "88177",
       "createdAt": "2026-10-07T19:38:47.687927+00:00",
       "updatedAt": "2026-11-28T23:54:54.309052+00:00",
-      "lastHarvestAttemptAt": "2026-12-16T20:40:08.401315+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T22:41:35.892201+00:00"
     },
     {
       "id": "1791401930765",
@@ -85262,7 +85422,7 @@
       "tmdb_id": "124411",
       "createdAt": "2026-10-07T19:38:39.808065+00:00",
       "updatedAt": "2026-12-07T21:01:30.946176+00:00",
-      "lastHarvestAttemptAt": "2026-12-16T20:40:10.319271+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T22:41:36.973334+00:00"
     },
     {
       "id": "1791401919836",
@@ -85462,7 +85622,7 @@
       "tmdb_id": "203832",
       "createdAt": "2026-10-07T19:38:38.528915+00:00",
       "updatedAt": "2026-12-07T21:01:30.946289+00:00",
-      "lastHarvestAttemptAt": "2026-12-16T20:40:15.238482+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T22:41:38.242833+00:00"
     },
     {
       "id": "1791401926661",
@@ -86620,7 +86780,7 @@
       "tmdb_id": "100612",
       "createdAt": "2026-10-07T19:38:34.580824+00:00",
       "updatedAt": "2026-12-07T21:01:30.947003+00:00",
-      "lastHarvestAttemptAt": "2026-12-16T20:40:18.410621+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T22:41:39.353272+00:00"
     },
     {
       "id": "1791401919425",
@@ -86786,7 +86946,7 @@
       "tmdb_id": "138211",
       "createdAt": "2026-10-07T19:38:32.844891+00:00",
       "updatedAt": "2026-12-07T21:01:30.947104+00:00",
-      "lastHarvestAttemptAt": "2026-12-16T20:40:20.346226+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T22:41:40.414299+00:00"
     },
     {
       "id": "1791401916141",
@@ -86923,7 +87083,7 @@
       "tmdb_id": "90966",
       "createdAt": "2026-10-07T19:38:31.616284+00:00",
       "updatedAt": "2026-11-28T23:55:26.378754+00:00",
-      "lastHarvestAttemptAt": "2026-12-16T20:40:26.253228+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T22:41:41.574594+00:00"
     },
     {
       "id": "1791401744082",
@@ -94215,7 +94375,7 @@
       "tmdb_id": "79352",
       "createdAt": "2026-10-07T18:07:53.789764+00:00",
       "updatedAt": "2026-12-07T21:01:30.950749+00:00",
-      "lastHarvestAttemptAt": "2026-12-16T20:40:29.078851+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T22:41:42.487300+00:00"
     },
     {
       "id": "1791396473427",
@@ -99036,7 +99196,7 @@
       "createdAt": "2026-10-06T22:22:36.311212+00:00",
       "updatedAt": "2026-10-06T22:22:36.311212+00:00",
       "category": "series",
-      "lastHarvestAttemptAt": "2026-12-16T20:40:30.726497+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T22:41:43.532302+00:00"
     },
     {
       "id": "1791325358277",
@@ -99218,7 +99378,7 @@
       "createdAt": "2026-10-06T22:03:19.588457+00:00",
       "updatedAt": "2026-11-10T21:22:47.597557+00:00",
       "category": "series",
-      "lastHarvestAttemptAt": "2026-12-16T20:40:34.632828+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T22:41:44.602684+00:00"
     },
     {
       "id": "1791324201826",
@@ -100082,7 +100242,41 @@
           "url": "https://autoembed.co/movie/imdb/tt0816692"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "8.3 GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/rujv3rr7w4yhhub",
+          "multi_url": "https://hubcloud.mov/drive/rujv3rr7w4yhhub",
+          "url": "https://hubcloud.mov/drive/rujv3rr7w4yhhub",
+          "color": "#c084fc",
+          "filename": "Interstellar.2014.2160p.10Bit.iMAX.BluRay.Hindi.DDP5.1-English.5.1.HEVC.x265.mkv"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "3.7 GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/tlcwldz4lonbl1f",
+          "multi_url": "https://hubcloud.mov/drive/tlcwldz4lonbl1f",
+          "url": "https://hubcloud.mov/drive/tlcwldz4lonbl1f",
+          "color": "#34d399",
+          "filename": "Interstellar.2014.1080p.iMAX.BluRay.5.1-English.5.1.ESub.x264.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "1.6 GB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/jbuhmbluujgpxiv",
+          "multi_url": "https://hubcloud.mov/drive/jbuhmbluujgpxiv",
+          "url": "https://hubcloud.mov/drive/jbuhmbluujgpxiv",
+          "color": "#38bdf8",
+          "filename": "Interstellar.2014.720p.iMAX.BluRay.5.1-English.5.1.ESub.x264.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Interstellar+2014+trailer",
       "description": "Interstellar (2014) starring Matthew McConaughey, Anne Hathaway.",
@@ -100096,10 +100290,11 @@
       "ratingSum": 0,
       "imdb_id": "tt0816692",
       "createdAt": "2026-09-27T18:26:06.574916Z",
-      "updatedAt": "2026-12-19T21:33:45.155609+00:00",
+      "updatedAt": "2026-12-19T22:41:28.715931+00:00",
       "category": "bollywood_classic",
       "industry": "Bollywood",
-      "tmdb_id": "157336"
+      "tmdb_id": "157336",
+      "lastHarvestAttemptAt": "2026-12-19T22:41:28.715931+00:00"
     },
     {
       "id": "1790028429858",
@@ -101416,7 +101611,7 @@
       "category": "series",
       "imdb_id": "tt40617568",
       "tmdb_id": "335332",
-      "lastHarvestAttemptAt": "2026-12-16T20:40:35.574655+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T22:41:45.440047+00:00"
     },
     {
       "id": "1789668060577",
@@ -101571,7 +101766,7 @@
       "description": "In a small-town boxing hub, two brothers investigate a shocking murder while navigating a troubled reunion with their father, a renowned coach.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 0,
@@ -101582,7 +101777,7 @@
       "category": "series",
       "tmdb_id": "283657",
       "imdb_id": "tt0097441",
-      "lastHarvestAttemptAt": "2026-12-16T20:40:37.466004+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T22:41:46.303062+00:00"
     },
     {
       "id": "1789665325987",
@@ -101995,7 +102190,7 @@
       "category": "series",
       "tmdb_id": "259837",
       "imdb_id": "tt34440854",
-      "lastHarvestAttemptAt": "2026-12-16T20:40:39.471173+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T22:41:47.163509+00:00"
     },
     {
       "id": "1789112122817",
@@ -102102,7 +102297,7 @@
       "category": "series",
       "tmdb_id": "156714",
       "imdb_id": "tt17524566",
-      "lastHarvestAttemptAt": "2026-12-16T20:40:42.503594+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T22:41:47.797323+00:00"
     },
     {
       "id": "1788979669867",
@@ -102920,7 +103115,7 @@
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
     "totalMovies": 590,
-    "lastUpdated": "2026-12-19T21:34:01.564211+00:00",
+    "lastUpdated": "2026-12-19T22:41:10.263672+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
