@@ -624,13 +624,6 @@
               "server": "Fast Cloud",
               "url": "https://hubdrive.blog/file/13353846025",
               "color": "#8b5cf6"
-            },
-            {
-              "quality": "720p HD",
-              "size": "",
-              "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/packs/kidmhglc",
-              "color": "#06b6d4"
             }
           ],
           "episodes": [
@@ -874,7 +867,7 @@
       "imdb_id": "tt21908964",
       "tmdb_id": "238108",
       "createdAt": "2026-12-18T17:11:38.914005+00:00",
-      "updatedAt": "2026-12-19T16:20:07.153162+00:00"
+      "updatedAt": "2026-12-19T21:33:32.685051+00:00"
     },
     {
       "id": "1797697210473",
@@ -928,18 +921,12 @@
           "color": "#06b6d4"
         },
         {
-          "quality": "1080p Full HD",
-          "size": "",
-          "server": "Fast Cloud",
-          "url": "https://hubdrive.blog/packs/mkuvbjqt",
-          "color": "#10b981"
-        },
-        {
           "quality": "4K Ultra HD",
           "size": "67.2GB",
           "server": "Fast Cloud",
-          "url": "https://hubdrive.blog/file/73166282663",
-          "color": "#8b5cf6"
+          "url": "https://hubcloud.mov/drive/cexct0itqli0g0e",
+          "color": "#8b5cf6",
+          "direct_url": "https://hubcloud.mov/drive/cexct0itqli0g0e"
         }
       ],
       "seasons": [
@@ -1240,7 +1227,7 @@
       "imdb_id": "tt36634761",
       "tmdb_id": "289729",
       "createdAt": "2026-12-19T16:20:05.403996+00:00",
-      "updatedAt": "2026-12-19T16:20:05.403996+00:00",
+      "updatedAt": "2026-12-19T21:33:53.169815+00:00",
       "lastHarvestAttemptAt": "2026-12-19T16:20:40.108217+00:00"
     },
     {
@@ -6452,8 +6439,9 @@
               "quality": "4K Ultra HD",
               "size": "53.3GB",
               "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/file/15649560857",
-              "color": "#8b5cf6"
+              "url": "https://hubcloud.mov/drive/9cqnd97xhq2ucok",
+              "color": "#8b5cf6",
+              "direct_url": "https://hubcloud.mov/drive/9cqnd97xhq2ucok"
             }
           ],
           "episodes": []
@@ -6530,7 +6518,7 @@
       "imdb_id": "tt31614143",
       "tmdb_id": "270596",
       "createdAt": "2026-12-10T19:06:23.679345+00:00",
-      "updatedAt": "2026-12-17T06:19:06.239761+00:00",
+      "updatedAt": "2026-12-19T21:33:49.299431+00:00",
       "lastHarvestAttemptAt": "2026-12-17T04:05:23.619284+00:00"
     },
     {
@@ -7186,10 +7174,10 @@
         {
           "quality": "4K Ultra HD",
           "size": "570MB",
-          "server": "Fast Cloud",
-          "direct_url": "https://hubcdn.club/file/95RNpYWAUO0OiPamFrqRjGCSG",
+          "server": "R2 Direct CDN",
+          "direct_url": "https://pub-157aa9e83fc845aea480bba2bcdf55e2.r2.dev/6519925fee9e24a8d5b42866eae1cf77",
           "multi_url": "https://hubcdn.club/file/95RNpYWAUO0OiPamFrqRjGCSG",
-          "url": "https://hubcdn.club/file/95RNpYWAUO0OiPamFrqRjGCSG",
+          "url": "https://pub-157aa9e83fc845aea480bba2bcdf55e2.r2.dev/6519925fee9e24a8d5b42866eae1cf77",
           "filename": "Changing.Room.4K.Ultra.HD.mkv",
           "color": "#8b5cf6"
         },
@@ -7228,7 +7216,7 @@
       "imdb_id": "tt2369277",
       "tmdb_id": "880986",
       "createdAt": "2026-12-07T05:30:42.862846+00:00",
-      "updatedAt": "2026-12-16T17:27:32.768110+00:00"
+      "updatedAt": "2026-12-19T21:33:57.553802+00:00"
     },
     {
       "id": "1796561208969",
@@ -8043,9 +8031,9 @@
           "quality": "4K Ultra HD",
           "size": "12.1GB",
           "server": "Fast Cloud",
-          "direct_url": "https://hubdrive.blog/file/7118670138",
+          "direct_url": "https://hubcloud.mov/drive/r5agonajltaarit",
           "multi_url": "https://hubdrive.blog/file/7118670138",
-          "url": "https://hubdrive.blog/file/7118670138",
+          "url": "https://hubcloud.mov/drive/r5agonajltaarit",
           "filename": "Clayface.4K.Ultra.HD.mkv",
           "color": "#8b5cf6"
         }
@@ -8064,7 +8052,7 @@
       "imdb_id": "tt34890576",
       "tmdb_id": "1400940",
       "createdAt": "2026-12-05T16:43:36.082322+00:00",
-      "updatedAt": "2026-12-19T12:37:24.546148+00:00"
+      "updatedAt": "2026-12-19T21:33:53.295933+00:00"
     },
     {
       "id": "1796448516241",
@@ -27002,17 +26990,7 @@
           "url": "https://www.2embed.cc/embed/tt41221277"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "590MB",
-          "server": "Fast Cloud",
-          "url": "https://hubcdn.club/file/WsyOn6kGLGNb9znQHMnF4lZOO",
-          "color": "#ffd70f",
-          "filename": "Anakapalli.2026.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/WsyOn6kGLGNb9znQHMnF4lZOO"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Anakapalli+2026+trailer",
       "description": "Anakapalli (2026) starring Vikram Sahidev, Sandhya Vashishta.",
@@ -27027,7 +27005,7 @@
       "imdb_id": "tt41221277",
       "tmdb_id": "1690876",
       "createdAt": "2026-11-03T15:39:55.131796+00:00",
-      "updatedAt": "2026-12-09T17:00:20.713905+00:00"
+      "updatedAt": "2026-12-19T21:33:41.544702+00:00"
     },
     {
       "id": "1793653950246",
@@ -41658,17 +41636,7 @@
           "url": "https://www.2embed.cc/embed/tt13130760"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "500MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/RaL0smowgWFflCpskcMDhuIby",
-          "color": "#ffd70f",
-          "filename": "Hit.The.First.Case.2022.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/RaL0smowgWFflCpskcMDhuIby"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Hit:+The+First+Case+2022+trailer",
       "description": "Hit: The First Case (2022) starring Rajkummar Rao, Sanya Malhotra.",
@@ -41683,7 +41651,7 @@
       "imdb_id": "tt13130760",
       "tmdb_id": "887109",
       "createdAt": "2026-10-11T17:08:34.303579+00:00",
-      "updatedAt": "2026-12-09T17:27:25.267264+00:00",
+      "updatedAt": "2026-12-19T21:33:59.651390+00:00",
       "torrent": {
         "name": "Hit Man (2023) [1080p] [WEBRip] [5.1]",
         "seeders": 140,
@@ -46003,17 +45971,7 @@
           "url": "https://autoembed.co/movie/imdb/tt8333978"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "660MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/Y8mD3AvDzHsCuh1MwTecxP1ww",
-          "color": "#ffd70f",
-          "filename": "Maharshi.2019.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/Y8mD3AvDzHsCuh1MwTecxP1ww"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Maharshi+2019+trailer",
       "description": "Maharshi (2019) starring Mahesh Babu, Allari Naresh.",
@@ -46028,7 +45986,7 @@
       "imdb_id": "tt8333978",
       "tmdb_id": "541487",
       "createdAt": "2026-10-10T23:07:53.088769+00:00",
-      "updatedAt": "2026-11-09T08:28:51.792998+00:00",
+      "updatedAt": "2026-12-19T21:33:35.696351+00:00",
       "torrent": {
         "name": "Maharshi 2019 Telugu  1080p HD AVC  x264 DD 5.1  2.4GB  ESubs",
         "seeders": 1,
@@ -52695,7 +52653,7 @@
       "tmdb_id": "71886",
       "createdAt": "2026-10-10T20:23:35.802744+00:00",
       "updatedAt": "2026-10-10T20:23:35.802744+00:00",
-      "lastHarvestAttemptAt": "2026-12-16T17:27:15.242864+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T21:32:55.535735+00:00"
     },
     {
       "id": "1791663816190",
@@ -54156,7 +54114,7 @@
       "tmdb_id": "1196306",
       "createdAt": "2026-10-10T20:10:40.791794+00:00",
       "updatedAt": "2026-11-26T17:11:03.480880+00:00",
-      "lastHarvestAttemptAt": "2026-12-16T17:27:17.285514+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T21:32:57.537856+00:00"
     },
     {
       "id": "1791663039491",
@@ -60819,7 +60777,7 @@
       "tmdb_id": "200875",
       "createdAt": "2026-10-10T10:19:50.027916+00:00",
       "updatedAt": "2026-11-27T01:54:19.707859+00:00",
-      "lastHarvestAttemptAt": "2026-12-16T17:27:18.197036+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T21:32:58.609662+00:00"
     },
     {
       "id": "1791627593267",
@@ -61311,7 +61269,7 @@
       "tmdb_id": "15772",
       "createdAt": "2026-10-10T10:19:47.761167+00:00",
       "updatedAt": "2026-11-27T12:53:10.085069+00:00",
-      "lastHarvestAttemptAt": "2026-12-16T17:27:18.918781+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T21:33:00.230826+00:00"
     },
     {
       "id": "1791627591957",
@@ -63445,7 +63403,7 @@
       "tmdb_id": "14394",
       "createdAt": "2026-10-10T03:38:56.655098+00:00",
       "updatedAt": "2026-11-09T08:28:51.798360+00:00",
-      "lastHarvestAttemptAt": "2026-12-16T17:27:19.830610+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T21:33:01.318738+00:00"
     },
     {
       "id": "1791603540708",
@@ -63672,7 +63630,7 @@
       "tmdb_id": "1423",
       "createdAt": "2026-10-10T03:38:55.496512+00:00",
       "updatedAt": "2026-11-27T12:53:44.075479+00:00",
-      "lastHarvestAttemptAt": "2026-12-16T17:27:20.651706+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T21:33:02.278007+00:00"
     },
     {
       "id": "1791603544037",
@@ -64263,7 +64221,7 @@
       "tmdb_id": "73223",
       "createdAt": "2026-10-09T23:44:47.882006+00:00",
       "updatedAt": "2026-11-27T12:53:53.583526+00:00",
-      "lastHarvestAttemptAt": "2026-12-16T17:27:21.196218+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T21:33:02.737211+00:00"
     },
     {
       "id": "1791589494034",
@@ -66064,17 +66022,7 @@
           "url": "https://www.2embed.cc/embedtv/tt12714854&s=1&e=1"
         }
       ],
-      "downloads": [
-        {
-          "quality": "720p HD",
-          "size": "3.17GB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/eymaUpEHRHVAVofHR1pDk12th",
-          "color": "#06b6d4",
-          "filename": "Mumbai.Diaries.2021.720p.HD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/eymaUpEHRHVAVofHR1pDk12th"
-        }
-      ],
+      "downloads": [],
       "seasons": [
         {
           "seasonNumber": 1,
@@ -66844,7 +66792,7 @@
       "imdb_id": "tt12714854",
       "tmdb_id": "115466",
       "createdAt": "2026-10-09T17:48:09.397822+00:00",
-      "updatedAt": "2026-12-07T21:01:30.935277+00:00"
+      "updatedAt": "2026-12-19T21:33:38.244213+00:00"
     },
     {
       "id": "1791568093411",
@@ -66969,7 +66917,7 @@
       "tmdb_id": "270856",
       "createdAt": "2026-10-09T17:48:08.152945+00:00",
       "updatedAt": "2026-11-27T13:01:08.498729+00:00",
-      "lastHarvestAttemptAt": "2026-12-16T17:27:22.011683+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T21:33:03.903352+00:00"
     },
     {
       "id": "1791568079524",
@@ -70843,7 +70791,7 @@
       "tmdb_id": "61956",
       "createdAt": "2026-10-09T03:54:40.142897+00:00",
       "updatedAt": "2026-11-27T23:41:41.603850+00:00",
-      "lastHarvestAttemptAt": "2026-12-16T17:27:22.969928+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T21:33:04.857100+00:00"
     },
     {
       "id": "1791493043820",
@@ -76257,7 +76205,7 @@
       "tmdb_id": "31626",
       "createdAt": "2026-10-08T04:30:59.231703+00:00",
       "updatedAt": "2026-12-09T17:49:52.990665+00:00",
-      "lastHarvestAttemptAt": "2026-12-16T17:27:24.001049+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T21:33:05.795135+00:00"
     },
     {
       "id": "1791433861452",
@@ -76303,7 +76251,7 @@
       "tmdb_id": "27964",
       "createdAt": "2026-10-08T04:30:58.654119+00:00",
       "updatedAt": "2026-10-08T04:30:58.654119+00:00",
-      "lastHarvestAttemptAt": "2026-12-16T17:27:24.977360+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T21:33:06.749878+00:00"
     },
     {
       "id": "1791433860205",
@@ -77997,7 +77945,7 @@
       "tmdb_id": "459713",
       "createdAt": "2026-10-07T23:57:24.265752+00:00",
       "updatedAt": "2026-11-28T17:48:34.892260+00:00",
-      "lastHarvestAttemptAt": "2026-12-16T17:27:25.738600+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T21:33:07.535152+00:00"
     },
     {
       "id": "1791417453381",
@@ -79158,17 +79106,7 @@
           "url": "https://autoembed.co/movie/imdb/tt12844910"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "530MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.club/file/RnfJNEz7hLwaHZQTaV1N0NFoa",
-          "color": "#ffd70f",
-          "filename": "Pathaan.2023.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/RnfJNEz7hLwaHZQTaV1N0NFoa"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Pathaan+2023+trailer",
       "description": "Pathaan (2023) starring Shah Rukh Khan, Deepika Padukone.",
@@ -79183,7 +79121,7 @@
       "imdb_id": "tt12844910",
       "tmdb_id": "864692",
       "createdAt": "2026-10-07T19:39:59.472425+00:00",
-      "updatedAt": "2026-11-09T08:28:51.802677+00:00"
+      "updatedAt": "2026-12-19T21:33:15.840435+00:00"
     },
     {
       "id": "1791401998598",
@@ -79268,17 +79206,7 @@
           "url": "https://autoembed.co/movie/imdb/tt15576460"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "450MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/xMs9fAMoNLP4wp6BZIdve5JaN",
-          "color": "#ffd70f",
-          "filename": "Zara.Hatke.Zara.Bachke.2023.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/xMs9fAMoNLP4wp6BZIdve5JaN"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Zara+Hatke+Zara+Bachke+2023+trailer",
       "description": "Zara Hatke Zara Bachke (2023) starring Vicky Kaushal, Sara Ali Khan.",
@@ -79293,7 +79221,7 @@
       "imdb_id": "tt15576460",
       "tmdb_id": "920679",
       "createdAt": "2026-10-07T19:39:56.734534+00:00",
-      "updatedAt": "2026-10-07T19:39:56.734534+00:00"
+      "updatedAt": "2026-12-19T21:33:43.631028+00:00"
     },
     {
       "id": "1791401996082",
@@ -83447,7 +83375,7 @@
       "tmdb_id": "76659",
       "createdAt": "2026-10-07T19:38:44.666698+00:00",
       "updatedAt": "2026-11-28T23:55:01.501764+00:00",
-      "lastHarvestAttemptAt": "2026-12-16T17:27:26.732870+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T21:33:08.238888+00:00"
     },
     {
       "id": "1791401932943",
@@ -87566,7 +87494,7 @@
       "tmdb_id": "268660",
       "createdAt": "2026-10-07T19:35:28.423430+00:00",
       "updatedAt": "2026-10-07T19:35:28.423430+00:00",
-      "lastHarvestAttemptAt": "2026-12-16T17:27:27.901651+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T21:33:09.199100+00:00"
     },
     {
       "id": "1791401730458",
@@ -90216,15 +90144,6 @@
       ],
       "downloads": [
         {
-          "quality": "480p SD",
-          "size": "570MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/S1INYyYsYu5JAvaAQW5dLMW5N",
-          "color": "#ffd70f",
-          "filename": "Meiyazhagan.2024.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/S1INYyYsYu5JAvaAQW5dLMW5N"
-        },
-        {
           "quality": "720p HD",
           "size": "940MB",
           "server": "Fast Cloud Mirror",
@@ -90248,7 +90167,7 @@
       "imdb_id": "tt26758372",
       "tmdb_id": "1136423",
       "createdAt": "2026-10-07T19:04:19.659739+00:00",
-      "updatedAt": "2026-10-07T19:04:19.659739+00:00"
+      "updatedAt": "2026-12-19T21:33:17.288570+00:00"
     },
     {
       "id": "1791399865032",
@@ -97667,15 +97586,6 @@
       ],
       "downloads": [
         {
-          "quality": "480p SD",
-          "size": "630MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/R0TNbBAJlFnW5tV0cCvPQVEP5",
-          "color": "#ffd70f",
-          "filename": "Devara.Part.1.2024.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/R0TNbBAJlFnW5tV0cCvPQVEP5"
-        },
-        {
           "quality": "720p HD",
           "size": "1GB",
           "server": "Fast Cloud Mirror",
@@ -97699,7 +97609,7 @@
       "imdb_id": "tt11821912",
       "tmdb_id": "811941",
       "createdAt": "2026-10-07T18:06:01.363583+00:00",
-      "updatedAt": "2026-11-10T15:05:36.331954+00:00"
+      "updatedAt": "2026-12-19T21:33:13.059323+00:00"
     },
     {
       "id": "1791396300876",
@@ -100172,18 +100082,7 @@
           "url": "https://autoembed.co/movie/imdb/tt0816692"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "490MB",
-          "server": "Fast Direct Cloud",
-          "url": "https://hubcdn.club/file/BYjHkDodTjwFpcFVwpDhoRWi7",
-          "color": "#ffd70f",
-          "label": "Download (480p SD)",
-          "filename": "Interstellar.2014.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/BYjHkDodTjwFpcFVwpDhoRWi7"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Interstellar+2014+trailer",
       "description": "Interstellar (2014) starring Matthew McConaughey, Anne Hathaway.",
@@ -100197,7 +100096,7 @@
       "ratingSum": 0,
       "imdb_id": "tt0816692",
       "createdAt": "2026-09-27T18:26:06.574916Z",
-      "updatedAt": "2026-12-18T05:42:50.048147+00:00",
+      "updatedAt": "2026-12-19T21:33:45.155609+00:00",
       "category": "bollywood_classic",
       "industry": "Bollywood",
       "tmdb_id": "157336"
@@ -103021,7 +102920,7 @@
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
     "totalMovies": 590,
-    "lastUpdated": "2026-12-19T16:20:27.439377+00:00",
+    "lastUpdated": "2026-12-19T21:34:01.564211+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -103061,7 +102960,7 @@
       "baseTorrents": 3200,
       "suffix": "+"
     },
-    "lastHealthAudit": "2026-12-19T12:37:45.442814+00:00",
+    "lastHealthAudit": "2026-12-19T21:34:01.564190+00:00",
     "catalogHealthScore": "100.0%"
   }
 }
