@@ -624,13 +624,6 @@
               "server": "Fast Cloud",
               "url": "https://hubdrive.blog/file/13353846025",
               "color": "#8b5cf6"
-            },
-            {
-              "quality": "720p HD",
-              "size": "",
-              "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/packs/kidmhglc",
-              "color": "#06b6d4"
             }
           ],
           "episodes": [
@@ -874,7 +867,7 @@
       "imdb_id": "tt21908964",
       "tmdb_id": "238108",
       "createdAt": "2026-12-18T17:11:38.914005+00:00",
-      "updatedAt": "2026-12-19T09:46:40.044200+00:00"
+      "updatedAt": "2026-12-19T12:37:24.757066+00:00"
     },
     {
       "id": "1797673603118",
@@ -1634,22 +1627,7 @@
           "url": "https://www.2embed.cc/embedtv/tt14577992&s=1&e=1"
         }
       ],
-      "downloads": [
-        {
-          "quality": "1080p Full HD",
-          "size": "7GB",
-          "server": "Fast Cloud",
-          "url": "https://hubdrive.blog/file/8030975420",
-          "color": "#10b981"
-        },
-        {
-          "quality": "4K Ultra HD",
-          "size": "18.99GB",
-          "server": "Fast Cloud",
-          "url": "https://hubdrive.blog/file/18631399648",
-          "color": "#8b5cf6"
-        }
-      ],
+      "downloads": [],
       "seasons": [
         {
           "seasonNumber": 4,
@@ -1698,7 +1676,7 @@
       "imdb_id": "tt14577992",
       "tmdb_id": "",
       "createdAt": "2026-12-18T10:13:03.872138+00:00",
-      "updatedAt": "2026-12-18T22:15:48.722123+00:00",
+      "updatedAt": "2026-12-19T12:37:37.243177+00:00",
       "lastHarvestAttemptAt": "2026-12-18T10:13:27.741261+00:00"
     },
     {
@@ -2432,8 +2410,9 @@
               "quality": "4K Ultra HD",
               "size": "17.2GB",
               "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/file/13803784211",
-              "color": "#8b5cf6"
+              "url": "https://hubcloud.mov/drive/ddkwjbijaca1uct",
+              "color": "#8b5cf6",
+              "direct_url": "https://hubcloud.mov/drive/ddkwjbijaca1uct"
             }
           ],
           "episodes": []
@@ -2452,7 +2431,7 @@
       "imdb_id": "tt9420618",
       "tmdb_id": "85201",
       "createdAt": "2026-12-18T10:13:00.297578+00:00",
-      "updatedAt": "2026-12-18T10:13:00.297578+00:00",
+      "updatedAt": "2026-12-19T12:37:16.896456+00:00",
       "lastHarvestAttemptAt": "2026-12-18T10:13:28.536707+00:00"
     },
     {
@@ -4243,20 +4222,6 @@
               "filename": "Signal.S01.1080p.NF.WEB-DL.AAC2.0.x264-ZinkMovies.zip"
             },
             {
-              "quality": "720p HD",
-              "size": "",
-              "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/packs/dbehdqks",
-              "color": "#06b6d4"
-            },
-            {
-              "quality": "1080p Full HD",
-              "size": "",
-              "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/packs/ghabaqgu",
-              "color": "#10b981"
-            },
-            {
               "quality": "480p SD",
               "size": "",
               "server": "Fast Cloud",
@@ -4309,7 +4274,7 @@
       "imdb_id": "tt5332206",
       "tmdb_id": "64840",
       "createdAt": "2026-12-12T23:34:04.590299+00:00",
-      "updatedAt": "2026-12-17T00:26:04.573106+00:00",
+      "updatedAt": "2026-12-19T12:37:29.753468+00:00",
       "lastHarvestAttemptAt": "2026-12-19T09:47:19.341591+00:00"
     },
     {
@@ -5433,9 +5398,10 @@
             {
               "quality": "480p SD",
               "size": "490MB",
-              "server": "Fast Cloud",
-              "url": "https://hubcdn.club/file/wvyZpI7cAM36RmvWkSinrAM3o",
-              "color": "#ffd70f"
+              "server": "R2 Direct CDN",
+              "url": "https://pub-157aa9e83fc845aea480bba2bcdf55e2.r2.dev/47fbca21b1743e4c5701585b76525ddd",
+              "color": "#ffd70f",
+              "direct_url": "https://pub-157aa9e83fc845aea480bba2bcdf55e2.r2.dev/47fbca21b1743e4c5701585b76525ddd"
             },
             {
               "quality": "720p HD",
@@ -5476,7 +5442,7 @@
       "imdb_id": "tt9502308",
       "tmdb_id": "",
       "createdAt": "2026-12-11T09:56:27.877363+00:00",
-      "updatedAt": "2026-12-19T05:32:14.155352+00:00",
+      "updatedAt": "2026-12-19T12:37:29.198676+00:00",
       "lastHarvestAttemptAt": "2026-12-18T03:27:21.946218+00:00"
     },
     {
@@ -6193,9 +6159,9 @@
           "quality": "1080p Full HD",
           "size": "8.8GB",
           "server": "Fast Cloud",
-          "direct_url": "https://hubdrive.blog/file/6677086342",
+          "direct_url": "https://hubcloud.mov/drive/fklxkih1sikqpsq",
           "multi_url": "https://hubdrive.blog/file/6677086342",
-          "url": "https://hubdrive.blog/file/6677086342",
+          "url": "https://hubcloud.mov/drive/fklxkih1sikqpsq",
           "filename": "How.to.Rob.a.Bank.1080p.Full.HD.mkv",
           "color": "#10b981"
         }
@@ -6214,7 +6180,7 @@
       "imdb_id": "tt35866986",
       "tmdb_id": "1437511",
       "createdAt": "2026-12-08T09:13:44.384723+00:00",
-      "updatedAt": "2026-12-16T02:31:22.199066+00:00"
+      "updatedAt": "2026-12-19T12:37:24.164032+00:00"
     },
     {
       "id": "1796621470275",
@@ -7384,9 +7350,9 @@
           "quality": "1080p Full HD",
           "size": "1.8GB",
           "server": "Fast Cloud",
-          "direct_url": "https://hubdrive.blog/file/3393374459",
+          "direct_url": "https://hubcloud.mov/drive/b0j1sc25v7s71uq",
           "multi_url": "https://hubdrive.blog/file/3393374459",
-          "url": "https://hubdrive.blog/file/3393374459",
+          "url": "https://hubcloud.mov/drive/b0j1sc25v7s71uq",
           "filename": "Clayface.1080p.Full.HD.mkv",
           "color": "#10b981"
         },
@@ -7415,7 +7381,7 @@
       "imdb_id": "tt34890576",
       "tmdb_id": "1400940",
       "createdAt": "2026-12-05T16:43:36.082322+00:00",
-      "updatedAt": "2026-12-19T05:31:53.581161+00:00"
+      "updatedAt": "2026-12-19T12:37:24.546148+00:00"
     },
     {
       "id": "1796448516241",
@@ -7625,13 +7591,6 @@
           "url": "https://hubcloud.mov/drive/ikyi81mk8mrl1xj",
           "color": "#10b981",
           "direct_url": "https://hubcloud.mov/drive/ikyi81mk8mrl1xj"
-        },
-        {
-          "quality": "4K Ultra HD",
-          "size": "39GB",
-          "server": "Fast Cloud",
-          "url": "https://hubdrive.blog/packs/anhgypkt",
-          "color": "#8b5cf6"
         }
       ],
       "seasons": [
@@ -7694,7 +7653,7 @@
       "imdb_id": "tt35933285",
       "tmdb_id": "281722",
       "createdAt": "2026-12-04T10:03:37.854918+00:00",
-      "updatedAt": "2026-12-19T05:32:25.762627+00:00",
+      "updatedAt": "2026-12-19T12:37:14.892699+00:00",
       "lastHarvestAttemptAt": "2026-12-17T04:05:28.304888+00:00"
     },
     {
@@ -8742,13 +8701,6 @@
           ],
           "downloads": [
             {
-              "quality": "480p SD",
-              "size": "470MB",
-              "server": "Fast Cloud",
-              "url": "https://hubcdn.club/file/YN0F8Hubcp9fUyVku0gbfzDTv",
-              "color": "#ffd70f"
-            },
-            {
               "quality": "720p HD",
               "size": "760MB",
               "server": "Fast Cloud",
@@ -8787,7 +8739,7 @@
       "imdb_id": "tt36912546",
       "tmdb_id": "233221",
       "createdAt": "2026-12-03T17:42:00.283672+00:00",
-      "updatedAt": "2026-12-18T22:15:53.978655+00:00"
+      "updatedAt": "2026-12-19T12:37:36.912581+00:00"
     },
     {
       "id": "1796319725170",
@@ -32534,11 +32486,11 @@
         {
           "quality": "480p SD",
           "size": "520MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.club/file/2nunw0JfwVRNCfBhkUCbvzTLc",
+          "server": "R2 Direct CDN",
+          "url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/b14ab8ad6ca7b4f10ef9a5157c4dafb4",
           "color": "#ffd70f",
           "filename": "Super.Hit.2026.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/2nunw0JfwVRNCfBhkUCbvzTLc"
+          "direct_url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/b14ab8ad6ca7b4f10ef9a5157c4dafb4"
         }
       ],
       "seasons": [],
@@ -32555,7 +32507,7 @@
       "imdb_id": "tt39100759",
       "tmdb_id": "1686719",
       "createdAt": "2026-10-22T09:03:44.892353+00:00",
-      "updatedAt": "2026-11-09T08:28:51.790105+00:00",
+      "updatedAt": "2026-12-19T12:37:12.964242+00:00",
       "torrent": {
         "name": "Super Team Canada S01E15 One Hit Blunder 1080p CRAV WEB-DL DD5 1 H 264-Kits",
         "seeders": 4,
@@ -58649,17 +58601,6 @@
           "url": "https://hubcloud.mov/drive/1nnn98000qh1g14",
           "color": "#34d399",
           "filename": "Rock.On.2008.1080p.WEB.DL.mkv"
-        },
-        {
-          "quality": "480p SD",
-          "size": "500MB",
-          "codec": "WEB-DL Clean",
-          "server": "R2 Direct CDN",
-          "direct_url": "https://hubcdn.club/file/kx1KuqZyJderxsak8BYjtci1e",
-          "multi_url": "https://hubcdn.club/file/kx1KuqZyJderxsak8BYjtci1e",
-          "url": "https://hubcdn.club/file/kx1KuqZyJderxsak8BYjtci1e",
-          "color": "#fbbf24",
-          "filename": "Rock.On.2008.480p.WEB.DL.mkv"
         }
       ],
       "seasons": [],
@@ -58676,7 +58617,7 @@
       "imdb_id": "tt1230165",
       "tmdb_id": "19672",
       "createdAt": "2026-10-10T16:42:21.119784+00:00",
-      "updatedAt": "2026-12-15T17:49:44.143964+00:00",
+      "updatedAt": "2026-12-19T12:37:35.709971+00:00",
       "lastHarvestAttemptAt": "2026-12-15T17:49:44.143964+00:00"
     },
     {
@@ -77539,17 +77480,7 @@
           "url": "https://autoembed.co/movie/imdb/tt25400540"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "490MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/P2EtstxA6cGAm7cmSzINJP0r0",
-          "color": "#ffd70f",
-          "filename": "Guruvayoor.Ambalanadayil.2024.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/P2EtstxA6cGAm7cmSzINJP0r0"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Guruvayoor+Ambalanadayil+2024+trailer",
       "description": "Guruvayoor Ambalanadayil (2024) starring Prithviraj Sukumaran, Basil Joseph.",
@@ -77564,7 +77495,7 @@
       "imdb_id": "tt25400540",
       "tmdb_id": "1068394",
       "createdAt": "2026-10-07T23:57:21.445807+00:00",
-      "updatedAt": "2026-10-07T23:57:21.445807+00:00"
+      "updatedAt": "2026-12-19T12:37:16.626046+00:00"
     },
     {
       "id": "1791417436021",
@@ -89067,17 +88998,7 @@
           "url": "https://autoembed.co/movie/imdb/tt1093370"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "550MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/XKPqYCOzMQlHUnQuh6z1cmToJ",
-          "color": "#ffd70f",
-          "filename": "Jab.We.Met.2007.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/XKPqYCOzMQlHUnQuh6z1cmToJ"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Jab+We+Met+2007+trailer",
       "description": "Jab We Met (2007) starring Shahid Kapoor, Kareena Kapoor.",
@@ -89092,7 +89013,7 @@
       "imdb_id": "tt1093370",
       "tmdb_id": "11807",
       "createdAt": "2026-10-07T19:24:09.021308+00:00",
-      "updatedAt": "2026-10-07T19:24:09.021308+00:00"
+      "updatedAt": "2026-12-19T12:37:33.715034+00:00"
     },
     {
       "id": "1791401056779",
@@ -90296,17 +90217,7 @@
           "url": "https://autoembed.co/movie/imdb/tt26458038"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "490MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/ZFgcLLA2XowICeYk5uhUGIV0i",
-          "color": "#ffd70f",
-          "filename": "Manjummel.Boys.2024.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/ZFgcLLA2XowICeYk5uhUGIV0i"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Manjummel+Boys+2024+trailer",
       "description": "Manjummel Boys (2024) starring Soubin Shahir, Sreenath Bhasi.",
@@ -90321,7 +90232,7 @@
       "imdb_id": "tt26458038",
       "tmdb_id": "1069945",
       "createdAt": "2026-10-07T19:03:30.511433+00:00",
-      "updatedAt": "2026-11-09T19:57:01.256548+00:00"
+      "updatedAt": "2026-12-19T12:37:14.562065+00:00"
     },
     {
       "id": "1791399818627",
@@ -102355,7 +102266,7 @@
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
     "totalMovies": 590,
-    "lastUpdated": "2026-12-19T09:46:59.822590+00:00",
+    "lastUpdated": "2026-12-19T12:37:45.442832+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -102395,7 +102306,7 @@
       "baseTorrents": 3200,
       "suffix": "+"
     },
-    "lastHealthAudit": "2026-12-19T05:32:31.740606+00:00",
+    "lastHealthAudit": "2026-12-19T12:37:45.442814+00:00",
     "catalogHealthScore": "100.0%"
   }
 }
