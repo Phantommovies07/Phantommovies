@@ -1,345 +1,6 @@
 {
   "movies": [
     {
-      "id": "1797617961496",
-      "type": "movie",
-      "title": "Avengers: Doomsday",
-      "genre": "Feature",
-      "year": 2026,
-      "duration": "2h 00m",
-      "rating": 7.5,
-      "badge": "TRENDING",
-      "category": "bollywood_new",
-      "industry": "Bollywood",
-      "poster": "https://m.media-amazon.com/images/M/MV5BZmE1ODE1ZTUtNzc4OS00NmFhLTlkMTYtOGE5OThhNTczOGIyXkEyXkFqcGc@._V1_.jpg",
-      "banner": "https://m.media-amazon.com/images/M/MV5BZmE1ODE1ZTUtNzc4OS00NmFhLTlkMTYtOGE5OThhNTczOGIyXkEyXkFqcGc@._V1_.jpg",
-      "streamLink": "https://vidlink.pro/movie/tt21357150?primaryColor=0284c7&autoplay=false",
-      "streams": [
-        {
-          "name": "Server 1 (VIP Ultra HD)",
-          "url": "https://vidlink.pro/movie/tt21357150?primaryColor=0284c7&autoplay=false"
-        },
-        {
-          "name": "Server 2 (High Speed HD)",
-          "url": "https://cinesrc.st/embed/movie/1003596"
-        },
-        {
-          "name": "Server 3 (Backup Server)",
-          "url": "https://autoembed.me/movie/imdb/tt21357150"
-        },
-        {
-          "name": "Server 4 (Global Mirror)",
-          "url": "https://www.2embed.cc/embed/tt21357150"
-        }
-      ],
-      "downloads": [
-        {
-          "quality": "1080p Full HD",
-          "size": "6GB",
-          "codec": "10-Bit HEVC x265",
-          "server": "VIP Cloud Direct",
-          "direct_url": "https://hubcloud.mov/drive/cbdnknznnsaoscv",
-          "multi_url": "https://hubdrive.blog/file/4057200347",
-          "url": "https://hubcloud.mov/drive/cbdnknznnsaoscv",
-          "color": "#34d399",
-          "filename": "Avengers.Doomsday.2026.1080p.WEB.DL.mkv"
-        },
-        {
-          "quality": "480p SD",
-          "size": "500MB",
-          "codec": "WEB-DL Clean",
-          "server": "VIP Cloud Direct",
-          "direct_url": "https://hubcloud.mov/drive/5mu8rquuitycdud",
-          "multi_url": "https://hubdrive.blog/file/2319687908",
-          "url": "https://hubcloud.mov/drive/5mu8rquuitycdud",
-          "color": "#fbbf24",
-          "filename": "Avengers.Doomsday.2026.480p.WEB.DL.mkv"
-        }
-      ],
-      "seasons": [],
-      "trailerLink": "https://www.youtube.com/results?search_query=Avengers:+Doomsday+2026+trailer",
-      "description": "Avengers: Doomsday (2026) starring Robert Downey Jr., Pedro Pascal.",
-      "featured": false,
-      "trending": true,
-      "heroSlide": false,
-      "status": "published",
-      "active": true,
-      "views": 72275,
-      "ratingCount": 0,
-      "ratingSum": 0,
-      "imdb_id": "tt21357150",
-      "tmdb_id": "1003596",
-      "createdAt": "2026-12-18T18:19:20.276502+00:00",
-      "updatedAt": "2026-12-18T18:19:20.276502+00:00"
-    },
-    {
-      "id": "1797617874860",
-      "type": "movie",
-      "title": "Doomsday",
-      "genre": "Feature",
-      "year": 2008,
-      "duration": "2h 00m",
-      "rating": 7.5,
-      "badge": "HD",
-      "category": "bollywood_new",
-      "industry": "Bollywood",
-      "poster": "https://m.media-amazon.com/images/M/MV5BMTUwODU2NzE2OF5BMl5BanBnXkFtZTcwMTAwMDA2MQ@@._V1_.jpg",
-      "banner": "https://m.media-amazon.com/images/M/MV5BMTUwODU2NzE2OF5BMl5BanBnXkFtZTcwMTAwMDA2MQ@@._V1_.jpg",
-      "streamLink": "https://vidlink.pro/movie/tt0483607?primaryColor=0284c7&autoplay=false",
-      "streams": [
-        {
-          "name": "Server 1 (VIP Ultra HD)",
-          "url": "https://vidlink.pro/movie/tt0483607?primaryColor=0284c7&autoplay=false"
-        },
-        {
-          "name": "Server 2 (High Speed HD)",
-          "url": "https://cinesrc.st/embed/movie/13460"
-        },
-        {
-          "name": "Server 3 (Backup Server)",
-          "url": "https://autoembed.me/movie/imdb/tt0483607"
-        },
-        {
-          "name": "Server 4 (Global Mirror)",
-          "url": "https://www.2embed.cc/embed/tt0483607"
-        }
-      ],
-      "downloads": [
-        {
-          "quality": "4K Ultra HD",
-          "size": "68 GB",
-          "codec": "10-Bit HEVC x265",
-          "server": "VIP Cloud Direct",
-          "direct_url": "https://hubcloud.mov/drive/72yxenxyxxbsyou",
-          "multi_url": "https://hubcloud.mov/drive/72yxenxyxxbsyou",
-          "url": "https://hubcloud.mov/drive/72yxenxyxxbsyou",
-          "color": "#c084fc",
-          "filename": "Doomsday.(2008).Theatrical.Cut.2160p.UHD.BluRay.REMUX.DV.HDR.10bit.HEVC.[Hindi.NF.DDP.5.1.+.English.DTS-HD.MA.5.1].x265.mkv"
-        },
-        {
-          "quality": "1080p Full HD",
-          "size": "2 GB",
-          "codec": "10-Bit HEVC x265",
-          "server": "VIP Cloud Direct",
-          "direct_url": "https://hubcloud.mov/drive/qggippl8gzqrpp4",
-          "multi_url": "https://hubcloud.mov/drive/qggippl8gzqrpp4",
-          "url": "https://hubcloud.mov/drive/qggippl8gzqrpp4",
-          "color": "#34d399",
-          "filename": "Doomsday.2008.1080p.BluRay.Hindi.English.DD5.1.x264.MoviesDrives.cfd.mkv"
-        },
-        {
-          "quality": "720p HD",
-          "size": "1.1 GB",
-          "codec": "WEB-DL Clean",
-          "server": "VIP Cloud Direct",
-          "direct_url": "https://hubcloud.mov/drive/qz7lu6pe1d8u2ud",
-          "multi_url": "https://hubcloud.mov/drive/qz7lu6pe1d8u2ud",
-          "url": "https://hubcloud.mov/drive/qz7lu6pe1d8u2ud",
-          "color": "#38bdf8",
-          "filename": "Doomsday.2008.720p.BluRay.Hindi.English.DD5.1.x264.MoviesDrives.cfd.mkv"
-        },
-        {
-          "quality": "480p SD",
-          "size": "407 MB",
-          "codec": "WEB-DL Clean",
-          "server": "VIP Cloud Direct",
-          "direct_url": "https://hubcloud.mov/drive/vr1ivxa03xxx3ic",
-          "multi_url": "https://hubcloud.mov/drive/vr1ivxa03xxx3ic",
-          "url": "https://hubcloud.mov/drive/vr1ivxa03xxx3ic",
-          "color": "#fbbf24",
-          "filename": "Doomsday.2008.480p.BluRay.Hindi.English.DD2.0.x264.MoviesDrives.cfd.mkv"
-        }
-      ],
-      "seasons": [],
-      "trailerLink": "https://www.youtube.com/results?search_query=Doomsday+2008+trailer",
-      "description": "Doomsday (2008) starring Rhona Mitra, Bob Hoskins.",
-      "featured": false,
-      "trending": false,
-      "heroSlide": false,
-      "status": "published",
-      "active": true,
-      "views": 20153,
-      "ratingCount": 0,
-      "ratingSum": 0,
-      "imdb_id": "tt0483607",
-      "tmdb_id": "13460",
-      "createdAt": "2026-12-18T18:17:46.108118+00:00",
-      "updatedAt": "2026-12-18T18:17:46.108118+00:00"
-    },
-    {
-      "id": "1797614487945",
-      "type": "movie",
-      "title": "Chor Nikal Ke Bhaga 2",
-      "genre": "Feature",
-      "year": 2026,
-      "duration": "2h 00m",
-      "rating": 7.5,
-      "badge": "TRENDING",
-      "category": "bollywood_new",
-      "industry": "Bollywood",
-      "poster": "https://m.media-amazon.com/images/M/MV5BYThhM2VmNmItMDI3YS00YzU2LWEyOTEtYjUwNTFlNmQ0MDdhXkEyXkFqcGc@._V1_.jpg",
-      "banner": "https://m.media-amazon.com/images/M/MV5BYThhM2VmNmItMDI3YS00YzU2LWEyOTEtYjUwNTFlNmQ0MDdhXkEyXkFqcGc@._V1_.jpg",
-      "streamLink": "https://vidlink.pro/movie/tt38354266?primaryColor=0284c7&autoplay=false",
-      "streams": [
-        {
-          "name": "Server 1 (VIP Ultra HD)",
-          "url": "https://vidlink.pro/movie/tt38354266?primaryColor=0284c7&autoplay=false"
-        },
-        {
-          "name": "Server 2 (High Speed HD)",
-          "url": "https://cinesrc.st/embed/movie/1417487"
-        },
-        {
-          "name": "Server 3 (Backup Server)",
-          "url": "https://autoembed.me/movie/imdb/tt38354266"
-        },
-        {
-          "name": "Server 4 (Global Mirror)",
-          "url": "https://www.2embed.cc/embed/tt38354266"
-        }
-      ],
-      "downloads": [
-        {
-          "quality": "4K Ultra HD",
-          "size": "400MB",
-          "codec": "10-Bit HEVC x265",
-          "server": "VIP Cloud Direct",
-          "direct_url": "https://hubcloud.mov/drive/ryhaqrhlp9mwf1q",
-          "multi_url": "https://hubdrive.blog/file/1951473843",
-          "url": "https://hubcloud.mov/drive/ryhaqrhlp9mwf1q",
-          "color": "#c084fc",
-          "filename": "Chor.Nikal.Ke.Bhaga.2.2026.2160p.WEB.DL.mkv"
-        },
-        {
-          "quality": "1080p Full HD",
-          "size": "1.7GB",
-          "codec": "10-Bit HEVC x265",
-          "server": "VIP Cloud Direct",
-          "direct_url": "https://hubcloud.mov/drive/y95tzxnujjjbxyc",
-          "multi_url": "https://hubdrive.blog/file/2394110546",
-          "url": "https://hubcloud.mov/drive/y95tzxnujjjbxyc",
-          "color": "#34d399",
-          "filename": "Chor.Nikal.Ke.Bhaga.2.2026.1080p.WEB.DL.mkv"
-        },
-        {
-          "quality": "720p HD",
-          "size": "800MB",
-          "codec": "WEB-DL Clean",
-          "server": "VIP Cloud Direct",
-          "direct_url": "https://hubcloud.mov/drive/ejkfcwifa1ymwoy",
-          "multi_url": "https://hubdrive.blog/file/2313149006",
-          "url": "https://hubcloud.mov/drive/ejkfcwifa1ymwoy",
-          "color": "#38bdf8",
-          "filename": "Chor.Nikal.Ke.Bhaga.2.2026.720p.WEB.DL.mkv"
-        }
-      ],
-      "seasons": [],
-      "trailerLink": "https://www.youtube.com/results?search_query=Chor+Nikal+Ke+Bhaga+2+2026+trailer",
-      "description": "Chor Nikal Ke Bhaga 2 (2026) starring Yami Gautam, Sunny Kaushal.",
-      "featured": false,
-      "trending": true,
-      "heroSlide": true,
-      "status": "published",
-      "active": true,
-      "views": 92875,
-      "ratingCount": 0,
-      "ratingSum": 0,
-      "imdb_id": "tt38354266",
-      "tmdb_id": "1417487",
-      "createdAt": "2026-12-18T17:21:22.881878+00:00",
-      "updatedAt": "2026-12-18T17:21:22.881878+00:00"
-    },
-    {
-      "id": "1797613907362",
-      "type": "movie",
-      "title": "Ishqnama",
-      "genre": "Feature",
-      "year": 2026,
-      "duration": "2h 00m",
-      "rating": 7.5,
-      "badge": "TRENDING",
-      "category": "bollywood_new",
-      "industry": "Bollywood",
-      "poster": "https://m.media-amazon.com/images/M/MV5BNDlhODU4ZTUtZjVhMi00M2M1LTljMmYtY2YzM2RhMWQ5NWRkXkEyXkFqcGc@._V1_.jpg",
-      "banner": "https://m.media-amazon.com/images/M/MV5BNDlhODU4ZTUtZjVhMi00M2M1LTljMmYtY2YzM2RhMWQ5NWRkXkEyXkFqcGc@._V1_.jpg",
-      "streamLink": "https://vidlink.pro/movie/tt39949888?primaryColor=0284c7&autoplay=false",
-      "streams": [
-        {
-          "name": "Server 1 (VIP Ultra HD)",
-          "url": "https://vidlink.pro/movie/tt39949888?primaryColor=0284c7&autoplay=false"
-        },
-        {
-          "name": "Server 2 (High Speed HD)",
-          "url": "https://cinesrc.st/embed/movie/1649791"
-        },
-        {
-          "name": "Server 3 (Backup Server)",
-          "url": "https://autoembed.me/movie/imdb/tt39949888"
-        },
-        {
-          "name": "Server 4 (Global Mirror)",
-          "url": "https://www.2embed.cc/embed/tt39949888"
-        }
-      ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "610MB",
-          "server": "Fast Cloud",
-          "direct_url": "https://hubcloud.mov/drive/9sixhc74sal8ixd",
-          "multi_url": "https://hubdrive.blog/file/1812012927",
-          "url": "https://hubcloud.mov/drive/9sixhc74sal8ixd",
-          "filename": "Ishqnama.2026.480p.mkv",
-          "color": "#ffd70f"
-        },
-        {
-          "quality": "720p HD",
-          "size": "1GB",
-          "server": "Fast Cloud",
-          "direct_url": "https://hubcloud.mov/drive/7uim3laew6ngt1a",
-          "multi_url": "https://hubdrive.blog/file/1901720444",
-          "url": "https://hubcloud.mov/drive/7uim3laew6ngt1a",
-          "filename": "Ishqnama.2026.720p.mkv",
-          "color": "#06b6d4"
-        },
-        {
-          "quality": "1080p Full HD",
-          "size": "2.4GB",
-          "server": "Fast Cloud",
-          "direct_url": "https://hubcloud.mov/drive/6kd2iuh0u2sbxt2",
-          "multi_url": "https://hubdrive.blog/file/4129253456",
-          "url": "https://hubcloud.mov/drive/6kd2iuh0u2sbxt2",
-          "filename": "Ishqnama.2026.1080p.mkv",
-          "color": "#10b981"
-        },
-        {
-          "quality": "4K Ultra HD",
-          "size": "19GB",
-          "server": "Fast Cloud",
-          "direct_url": "https://hubcloud.mov/drive/vxn1gj1xhjjlv1q",
-          "multi_url": "https://hubdrive.blog/file/22175062938",
-          "url": "https://hubcloud.mov/drive/vxn1gj1xhjjlv1q",
-          "filename": "Ishqnama.2026.2160p.mkv",
-          "color": "#8b5cf6"
-        }
-      ],
-      "seasons": [],
-      "trailerLink": "https://www.youtube.com/results?search_query=Ishqnama+2026+trailer",
-      "description": "Ishqnama (2026) starring Jayy Randhawa, Shehnaaz Gill.",
-      "featured": false,
-      "trending": true,
-      "heroSlide": false,
-      "status": "published",
-      "active": true,
-      "views": 71526,
-      "ratingCount": 0,
-      "ratingSum": 0,
-      "imdb_id": "tt39949888",
-      "tmdb_id": "1649791",
-      "createdAt": "2026-12-18T17:11:46.513745+00:00",
-      "updatedAt": "2026-12-18T17:11:46.513745+00:00"
-    },
-    {
       "id": "1797613901448",
       "type": "series",
       "title": "Call Me Bae",
@@ -963,6 +624,13 @@
               "server": "Fast Cloud",
               "url": "https://hubdrive.blog/file/13353846025",
               "color": "#8b5cf6"
+            },
+            {
+              "quality": "720p HD",
+              "size": "",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/packs/kidmhglc",
+              "color": "#06b6d4"
             }
           ],
           "episodes": [
@@ -1206,7 +874,733 @@
       "imdb_id": "tt21908964",
       "tmdb_id": "238108",
       "createdAt": "2026-12-18T17:11:38.914005+00:00",
-      "updatedAt": "2026-12-19T05:32:29.689478+00:00"
+      "updatedAt": "2026-12-19T09:46:40.044200+00:00"
+    },
+    {
+      "id": "1797673603118",
+      "type": "series",
+      "title": "The Twelve Dates 'Til Christmas",
+      "genre": "Tv Mini-Series",
+      "year": 2025,
+      "duration": "",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "series",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNjEyNTJkNzMtZmM5Zi00MmMxLTgyYWMtOTRmNTcyMmNjM2YyXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BNjEyNTJkNzMtZmM5Zi00MmMxLTgyYWMtOTRmNTcyMmNjM2YyXkEyXkFqcGc@._V1_.jpg",
+      "combined": false,
+      "streamLink": "https://cinesrc.st/embed/tv/288586?s=1&e=1",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://cinesrc.st/embed/tv/288586?s=1&e=1"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://vidlink.pro/tv/288586/1/1?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 3 (VidSrc HD Mirror)",
+          "url": "https://vidsrc.sh/embed/tv?tmdb=288586&season=1&episode=1"
+        },
+        {
+          "name": "Server 4 (Backup Server)",
+          "url": "https://autoembed.me/tv/imdb/tt36260876-1-1"
+        },
+        {
+          "name": "Server 5 (Global Mirror)",
+          "url": "https://www.2embed.cc/embedtv/tt36260876&s=1&e=1"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "480p SD",
+          "size": "380MB",
+          "server": "Fast Cloud",
+          "url": "https://hubdrive.blog/file/1877890184",
+          "color": "#ffd70f"
+        },
+        {
+          "quality": "720p HD",
+          "size": "730MB",
+          "server": "Fast Cloud",
+          "url": "https://hubdrive.blog/file/2021949099",
+          "color": "#06b6d4"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "5.6GB",
+          "server": "Fast Cloud",
+          "url": "https://hubdrive.blog/file/7430590501",
+          "color": "#10b981"
+        }
+      ],
+      "seasons": [
+        {
+          "seasonNumber": 1,
+          "title": "Season 1",
+          "combined": false,
+          "streams": [
+            {
+              "name": "Server 1 (VIP Ultra HD)",
+              "url": "https://cinesrc.st/embed/tv/288586?s=1&e=1"
+            },
+            {
+              "name": "Server 2 (High Speed HD)",
+              "url": "https://vidlink.pro/tv/288586/1/1?primaryColor=0284c7&autoplay=false"
+            },
+            {
+              "name": "Server 3 (VidSrc HD Mirror)",
+              "url": "https://vidsrc.sh/embed/tv?tmdb=288586&season=1&episode=1"
+            },
+            {
+              "name": "Server 4 (Backup Server)",
+              "url": "https://autoembed.me/tv/imdb/tt36260876-1-1"
+            },
+            {
+              "name": "Server 5 (Global Mirror)",
+              "url": "https://www.2embed.cc/embedtv/tt36260876&s=1&e=1"
+            }
+          ],
+          "downloads": [
+            {
+              "quality": "480p SD",
+              "size": "380MB",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/file/1877890184",
+              "color": "#ffd70f"
+            },
+            {
+              "quality": "720p HD",
+              "size": "730MB",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/file/2021949099",
+              "color": "#06b6d4"
+            },
+            {
+              "quality": "1080p Full HD",
+              "size": "5.6GB",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/file/7430590501",
+              "color": "#10b981"
+            }
+          ],
+          "episodes": [
+            {
+              "episodeNumber": 1,
+              "title": "'Tis the Season",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/288586?s=1&e=1"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/288586/1/1?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=288586&season=1&episode=1"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt36260876-1-1"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt36260876&s=1&e=1"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 2,
+              "title": "'Tis the Season for Red Flags",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/288586?s=1&e=2"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/288586/1/2?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=288586&season=1&episode=2"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt36260876-1-2"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt36260876&s=1&e=2"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 3,
+              "title": "'Tis the Season for Karma",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/288586?s=1&e=3"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/288586/1/3?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=288586&season=1&episode=3"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt36260876-1-3"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt36260876&s=1&e=3"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 4,
+              "title": "'Tis the Season for Mama Drama",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/288586?s=1&e=4"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/288586/1/4?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=288586&season=1&episode=4"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt36260876-1-4"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt36260876&s=1&e=4"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 5,
+              "title": "'Tis the Season for Do-Overs",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/288586?s=1&e=5"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/288586/1/5?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=288586&season=1&episode=5"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt36260876-1-5"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt36260876&s=1&e=5"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 6,
+              "title": "'Tis the Season for Taking Chances",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/288586?s=1&e=6"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/288586/1/6?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=288586&season=1&episode=6"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt36260876-1-6"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt36260876&s=1&e=6"
+                }
+              ],
+              "downloads": []
+            }
+          ]
+        }
+      ],
+      "trailerLink": "https://www.youtube.com/results?search_query=The+Twelve+Dates+'Til+Christmas+2025+trailer",
+      "description": "The Twelve Dates 'Til Christmas (2025) starring Mae Whitman, Julian Morris.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 71073,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt36260876",
+      "tmdb_id": "288586",
+      "createdAt": "2026-12-19T09:46:36.256375+00:00",
+      "updatedAt": "2026-12-19T09:46:36.256375+00:00",
+      "lastHarvestAttemptAt": "2026-12-19T09:47:18.342967+00:00"
+    },
+    {
+      "id": "1797673600205",
+      "type": "movie",
+      "title": "Your Mother Your Mother Your Mother",
+      "genre": "Feature",
+      "year": 2026,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "TRENDING",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZDEwMjk2MjMtMTI3ZS00ODg5LWI2ZDYtOTVkOGZlNzIyYzRjXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BZDEwMjk2MjMtMTI3ZS00ODg5LWI2ZDYtOTVkOGZlNzIyYzRjXkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt35856037?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt35856037?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/1437396"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.me/movie/imdb/tt35856037"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt35856037"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "480p SD",
+          "size": "440MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcloud.mov/drive/1nm1nf2ftnoei9t",
+          "multi_url": "https://hubdrive.blog/file/2001556932",
+          "url": "https://hubcloud.mov/drive/1nm1nf2ftnoei9t",
+          "filename": "Your.Mother.Your.Mother.Your.Mother.2026.480p.mkv",
+          "color": "#ffd70f"
+        },
+        {
+          "quality": "720p HD",
+          "size": "860MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcloud.mov/drive/q9mjugf45kepijs",
+          "multi_url": "https://hubdrive.blog/file/2548334413",
+          "url": "https://hubcloud.mov/drive/q9mjugf45kepijs",
+          "filename": "Your.Mother.Your.Mother.Your.Mother.2026.720p.mkv",
+          "color": "#06b6d4"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "8.5GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcloud.mov/drive/fsfa9p7rl1f1tf0",
+          "multi_url": "https://hubdrive.blog/file/1916300513",
+          "url": "https://hubcloud.mov/drive/fsfa9p7rl1f1tf0",
+          "filename": "Your.Mother.Your.Mother.Your.Mother.2026.1080p.mkv",
+          "color": "#10b981"
+        },
+        {
+          "quality": "4K Ultra HD",
+          "size": "17.3GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcloud.mov/drive/x4uuin4lhictpo1",
+          "multi_url": "https://hubdrive.blog/file/17597674691",
+          "url": "https://hubcloud.mov/drive/x4uuin4lhictpo1",
+          "filename": "Your.Mother.Your.Mother.Your.Mother.2026.2160p.mkv",
+          "color": "#8b5cf6"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=Your+Mother+Your+Mother+Your+Mother+2026+trailer",
+      "description": "Your Mother Your Mother Your Mother (2026) starring Mahershala Ali, John Cho.",
+      "featured": false,
+      "trending": true,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 90681,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt35856037",
+      "tmdb_id": "1437396",
+      "createdAt": "2026-12-19T09:46:35.776479+00:00",
+      "updatedAt": "2026-12-19T09:46:35.776479+00:00"
+    },
+    {
+      "id": "1797617961496",
+      "type": "movie",
+      "title": "Avengers: Doomsday",
+      "genre": "Feature",
+      "year": 2026,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "TRENDING",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZmE1ODE1ZTUtNzc4OS00NmFhLTlkMTYtOGE5OThhNTczOGIyXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BZmE1ODE1ZTUtNzc4OS00NmFhLTlkMTYtOGE5OThhNTczOGIyXkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt21357150?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt21357150?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/1003596"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.me/movie/imdb/tt21357150"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt21357150"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "6GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/cbdnknznnsaoscv",
+          "multi_url": "https://hubdrive.blog/file/4057200347",
+          "url": "https://hubcloud.mov/drive/cbdnknznnsaoscv",
+          "color": "#34d399",
+          "filename": "Avengers.Doomsday.2026.1080p.WEB.DL.mkv"
+        },
+        {
+          "quality": "480p SD",
+          "size": "500MB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/5mu8rquuitycdud",
+          "multi_url": "https://hubdrive.blog/file/2319687908",
+          "url": "https://hubcloud.mov/drive/5mu8rquuitycdud",
+          "color": "#fbbf24",
+          "filename": "Avengers.Doomsday.2026.480p.WEB.DL.mkv"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=Avengers:+Doomsday+2026+trailer",
+      "description": "Avengers: Doomsday (2026) starring Robert Downey Jr., Pedro Pascal.",
+      "featured": false,
+      "trending": true,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 72275,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt21357150",
+      "tmdb_id": "1003596",
+      "createdAt": "2026-12-18T18:19:20.276502+00:00",
+      "updatedAt": "2026-12-18T18:19:20.276502+00:00"
+    },
+    {
+      "id": "1797617874860",
+      "type": "movie",
+      "title": "Doomsday",
+      "genre": "Feature",
+      "year": 2008,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTUwODU2NzE2OF5BMl5BanBnXkFtZTcwMTAwMDA2MQ@@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BMTUwODU2NzE2OF5BMl5BanBnXkFtZTcwMTAwMDA2MQ@@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt0483607?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt0483607?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/13460"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.me/movie/imdb/tt0483607"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt0483607"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "68 GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/72yxenxyxxbsyou",
+          "multi_url": "https://hubcloud.mov/drive/72yxenxyxxbsyou",
+          "url": "https://hubcloud.mov/drive/72yxenxyxxbsyou",
+          "color": "#c084fc",
+          "filename": "Doomsday.(2008).Theatrical.Cut.2160p.UHD.BluRay.REMUX.DV.HDR.10bit.HEVC.[Hindi.NF.DDP.5.1.+.English.DTS-HD.MA.5.1].x265.mkv"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "2 GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/qggippl8gzqrpp4",
+          "multi_url": "https://hubcloud.mov/drive/qggippl8gzqrpp4",
+          "url": "https://hubcloud.mov/drive/qggippl8gzqrpp4",
+          "color": "#34d399",
+          "filename": "Doomsday.2008.1080p.BluRay.Hindi.English.DD5.1.x264.MoviesDrives.cfd.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "1.1 GB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/qz7lu6pe1d8u2ud",
+          "multi_url": "https://hubcloud.mov/drive/qz7lu6pe1d8u2ud",
+          "url": "https://hubcloud.mov/drive/qz7lu6pe1d8u2ud",
+          "color": "#38bdf8",
+          "filename": "Doomsday.2008.720p.BluRay.Hindi.English.DD5.1.x264.MoviesDrives.cfd.mkv"
+        },
+        {
+          "quality": "480p SD",
+          "size": "407 MB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/vr1ivxa03xxx3ic",
+          "multi_url": "https://hubcloud.mov/drive/vr1ivxa03xxx3ic",
+          "url": "https://hubcloud.mov/drive/vr1ivxa03xxx3ic",
+          "color": "#fbbf24",
+          "filename": "Doomsday.2008.480p.BluRay.Hindi.English.DD2.0.x264.MoviesDrives.cfd.mkv"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=Doomsday+2008+trailer",
+      "description": "Doomsday (2008) starring Rhona Mitra, Bob Hoskins.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 20153,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt0483607",
+      "tmdb_id": "13460",
+      "createdAt": "2026-12-18T18:17:46.108118+00:00",
+      "updatedAt": "2026-12-18T18:17:46.108118+00:00"
+    },
+    {
+      "id": "1797614487945",
+      "type": "movie",
+      "title": "Chor Nikal Ke Bhaga 2",
+      "genre": "Feature",
+      "year": 2026,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "TRENDING",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYThhM2VmNmItMDI3YS00YzU2LWEyOTEtYjUwNTFlNmQ0MDdhXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BYThhM2VmNmItMDI3YS00YzU2LWEyOTEtYjUwNTFlNmQ0MDdhXkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt38354266?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt38354266?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/1417487"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.me/movie/imdb/tt38354266"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt38354266"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "400MB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/ryhaqrhlp9mwf1q",
+          "multi_url": "https://hubdrive.blog/file/1951473843",
+          "url": "https://hubcloud.mov/drive/ryhaqrhlp9mwf1q",
+          "color": "#c084fc",
+          "filename": "Chor.Nikal.Ke.Bhaga.2.2026.2160p.WEB.DL.mkv"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "1.7GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/y95tzxnujjjbxyc",
+          "multi_url": "https://hubdrive.blog/file/2394110546",
+          "url": "https://hubcloud.mov/drive/y95tzxnujjjbxyc",
+          "color": "#34d399",
+          "filename": "Chor.Nikal.Ke.Bhaga.2.2026.1080p.WEB.DL.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "800MB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/ejkfcwifa1ymwoy",
+          "multi_url": "https://hubdrive.blog/file/2313149006",
+          "url": "https://hubcloud.mov/drive/ejkfcwifa1ymwoy",
+          "color": "#38bdf8",
+          "filename": "Chor.Nikal.Ke.Bhaga.2.2026.720p.WEB.DL.mkv"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=Chor+Nikal+Ke+Bhaga+2+2026+trailer",
+      "description": "Chor Nikal Ke Bhaga 2 (2026) starring Yami Gautam, Sunny Kaushal.",
+      "featured": false,
+      "trending": true,
+      "heroSlide": true,
+      "status": "published",
+      "active": true,
+      "views": 92875,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt38354266",
+      "tmdb_id": "1417487",
+      "createdAt": "2026-12-18T17:21:22.881878+00:00",
+      "updatedAt": "2026-12-18T17:21:22.881878+00:00"
+    },
+    {
+      "id": "1797613907362",
+      "type": "movie",
+      "title": "Ishqnama",
+      "genre": "Feature",
+      "year": 2026,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "TRENDING",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNDlhODU4ZTUtZjVhMi00M2M1LTljMmYtY2YzM2RhMWQ5NWRkXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BNDlhODU4ZTUtZjVhMi00M2M1LTljMmYtY2YzM2RhMWQ5NWRkXkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt39949888?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt39949888?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/1649791"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.me/movie/imdb/tt39949888"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt39949888"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "480p SD",
+          "size": "610MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcloud.mov/drive/9sixhc74sal8ixd",
+          "multi_url": "https://hubdrive.blog/file/1812012927",
+          "url": "https://hubcloud.mov/drive/9sixhc74sal8ixd",
+          "filename": "Ishqnama.2026.480p.mkv",
+          "color": "#ffd70f"
+        },
+        {
+          "quality": "720p HD",
+          "size": "1GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcloud.mov/drive/7uim3laew6ngt1a",
+          "multi_url": "https://hubdrive.blog/file/1901720444",
+          "url": "https://hubcloud.mov/drive/7uim3laew6ngt1a",
+          "filename": "Ishqnama.2026.720p.mkv",
+          "color": "#06b6d4"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "2.4GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcloud.mov/drive/6kd2iuh0u2sbxt2",
+          "multi_url": "https://hubdrive.blog/file/4129253456",
+          "url": "https://hubcloud.mov/drive/6kd2iuh0u2sbxt2",
+          "filename": "Ishqnama.2026.1080p.mkv",
+          "color": "#10b981"
+        },
+        {
+          "quality": "4K Ultra HD",
+          "size": "19GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcloud.mov/drive/vxn1gj1xhjjlv1q",
+          "multi_url": "https://hubdrive.blog/file/22175062938",
+          "url": "https://hubcloud.mov/drive/vxn1gj1xhjjlv1q",
+          "filename": "Ishqnama.2026.2160p.mkv",
+          "color": "#8b5cf6"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=Ishqnama+2026+trailer",
+      "description": "Ishqnama (2026) starring Jayy Randhawa, Shehnaaz Gill.",
+      "featured": false,
+      "trending": true,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 71526,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt39949888",
+      "tmdb_id": "1649791",
+      "createdAt": "2026-12-18T17:11:46.513745+00:00",
+      "updatedAt": "2026-12-18T17:11:46.513745+00:00"
     },
     {
       "id": "1797588792510",
@@ -2227,7 +2621,7 @@
       "description": "Melcow Pondicherry (2026) starring Annamma, Arjun Ashokan.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 82874,
@@ -3655,7 +4049,7 @@
       "description": "ENE Repeat (2026) starring Vishwak Sen, Anil Ravipudi.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 87415,
@@ -3916,7 +4310,7 @@
       "tmdb_id": "64840",
       "createdAt": "2026-12-12T23:34:04.590299+00:00",
       "updatedAt": "2026-12-17T00:26:04.573106+00:00",
-      "lastHarvestAttemptAt": "2026-12-16T09:03:53.280988+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T09:47:19.341591+00:00"
     },
     {
       "id": "1797279373975",
@@ -5478,7 +5872,7 @@
       "description": "The Murder of JonBenét Ramsey (2026) starring Melissa McCarthy, Clive Owen.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 25082,
@@ -5750,7 +6144,7 @@
       "tmdb_id": "258862",
       "createdAt": "2026-12-09T08:50:46.371972+00:00",
       "updatedAt": "2026-12-09T08:51:53.722250+00:00",
-      "lastHarvestAttemptAt": "2026-12-16T09:03:39.137170+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T09:47:05.517114+00:00"
     },
     {
       "id": "1796721224800",
@@ -7291,7 +7685,7 @@
       "description": "O Saathi Re (2026) starring Aditi Rao Hydari, Arjun Rampal.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 9475,
@@ -7555,7 +7949,7 @@
       "tmdb_id": "310209",
       "createdAt": "2026-12-04T10:03:44.512800+00:00",
       "updatedAt": "2026-12-08T04:33:35.186186+00:00",
-      "lastHarvestAttemptAt": "2026-12-16T09:03:40.112150+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T09:47:06.478753+00:00"
     },
     {
       "id": "1796378623726",
@@ -7714,7 +8108,7 @@
       "description": "Summer Holidays (2026) starring Vasuki Anand, Ramana Bhargav.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 19182,
@@ -11222,7 +11616,7 @@
       "description": "Trinity (2026) starring Gugu Mbatha-Raw, Richard Madden.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 18004,
@@ -11292,7 +11686,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=7+Dogs+2026+trailer",
       "description": "7 Dogs (2026) starring Karim Abdel Aziz, Ahmed Ezz.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -18679,7 +19073,7 @@
       "tmdb_id": "1720086",
       "createdAt": "2026-11-16T04:04:22.367058+00:00",
       "updatedAt": "2026-12-09T16:56:55.182282+00:00",
-      "lastHarvestAttemptAt": "2026-12-16T09:03:40.692301+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T09:47:07.060192+00:00"
     },
     {
       "id": "1794801866209",
@@ -18763,7 +19157,7 @@
       "tmdb_id": "7087",
       "createdAt": "2026-11-16T04:04:19.729667+00:00",
       "updatedAt": "2026-12-07T21:01:30.903348+00:00",
-      "lastHarvestAttemptAt": "2026-12-16T09:03:41.615351+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T09:47:08.193773+00:00"
     },
     {
       "id": "1794801861377",
@@ -19478,7 +19872,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=The+Third+Murder+2026+trailer",
       "description": "The Third Murder (2026) starring Vijayakrishnan A.B., Ananya.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -26409,7 +26803,7 @@
       "description": "15 Aala Kamra (2026) starring Kaller Navdeep, Samridhi Puri.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 9921,
@@ -28708,7 +29102,7 @@
       "description": "Sigma (2026) starring Sundeep Kishan, Faria Abdullah.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 11707,
@@ -31036,7 +31430,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BMjhmYzY1ZDktMzFmMi00MzdlLWE0MTgtYjdkODIwNDA1MzJmXkEyXkFqcGc@._V1_.jpg",
@@ -31071,7 +31465,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Pehla+Pyaar+Doosri+Baar+2026+trailer",
       "description": "Pehla Pyaar Doosri Baar (2026) starring Alisha Chopra, Sparsh Walia.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -31732,7 +32126,7 @@
         "magnet": "magnet:?xt=urn:btih:B8A1C0A30535121F9C6EA641E9D7A6A7C1EDFB03&dn=The%20Sun%20Never%20Sets%202026%201080p%20WEB-DL%20HEVC%20x265-RMTeam&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "B8A1C0A30535121F9C6EA641E9D7A6A7C1EDFB03"
       },
-      "lastHarvestAttemptAt": "2026-12-16T09:03:42.252364+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T09:47:08.779737+00:00"
     },
     {
       "id": "1792659835688",
@@ -31785,7 +32179,7 @@
         "magnet": "magnet:?xt=urn:btih:C82A7B459420F61C6593C172BC70E747BABFA633&dn=The.Weight.2026.1080p.SCREENER.WEB-DL.H264.AAC-II&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "C82A7B459420F61C6593C172BC70E747BABFA633"
       },
-      "lastHarvestAttemptAt": "2026-12-16T09:03:43.243105+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T09:47:10.021477+00:00"
     },
     {
       "id": "1792659842665",
@@ -36107,7 +36501,7 @@
       "tmdb_id": "259688",
       "createdAt": "2026-10-13T15:28:04.318818+00:00",
       "updatedAt": "2026-11-09T08:28:51.790105+00:00",
-      "lastHarvestAttemptAt": "2026-12-16T09:03:44.206049+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T09:47:10.959919+00:00"
     },
     {
       "id": "1791905289112",
@@ -37941,7 +38335,7 @@
         "magnet": "magnet:?xt=urn:btih:38916AA94F8F247473B98788F00C4FBB2513A508&dn=Shubh%20Mangal%20Savdhan%20%282017%29%20Hindi%20720p%20WEBHD%20x264%20-%20RDLinks&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "38916AA94F8F247473B98788F00C4FBB2513A508"
       },
-      "lastHarvestAttemptAt": "2026-12-16T09:03:45.125360+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T09:47:12.085666+00:00"
     },
     {
       "id": "1791776139668",
@@ -39283,7 +39677,7 @@
         "magnet": "magnet:?xt=urn:btih:84425F6B0469D4BF5E267240E711D134CD23B639&dn=High%20Potential%20S02E16%20Turn%20Up%20the%20Heat%201080p%20DSNP%20WEB-DL%20DDP5%201%20H%20264-FLUX&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "84425F6B0469D4BF5E267240E711D134CD23B639"
       },
-      "lastHarvestAttemptAt": "2026-12-16T09:03:47.037167+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T09:47:12.995008+00:00"
     },
     {
       "id": "1791760863008",
@@ -41617,7 +42011,7 @@
         "magnet": "magnet:?xt=urn:btih:125E11667F3BD987E90AF31A8BEF34098FAE1577&dn=Brochevarevarura%202019%20Telugu%26nbsp%3BHDRip%20720p%20x264DD%2B5.1%20224Kbps%20&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "125E11667F3BD987E90AF31A8BEF34098FAE1577"
       },
-      "lastHarvestAttemptAt": "2026-12-16T09:03:47.973214+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T09:47:14.097687+00:00"
     },
     {
       "id": "1791738503146",
@@ -41747,7 +42141,7 @@
       "description": "Gatta Kusthi 2 (2026) starring Vishnu Vishal, Aishwarya Lekshmi.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 17106,
@@ -42527,7 +42921,7 @@
         "magnet": "magnet:?xt=urn:btih:EB45D51AD69ED7DB477EB400290D9F65A279D419&dn=Shoorveer%202%20%28Okka%20Kshanam%29%20%282019%29%20720p%20HDRip%20Hindi%20Dubbed%20x264&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "EB45D51AD69ED7DB477EB400290D9F65A279D419"
       },
-      "lastHarvestAttemptAt": "2026-12-16T09:03:49.263224+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T09:47:15.492357+00:00"
     },
     {
       "id": "1791714540456",
@@ -42743,7 +43137,7 @@
         "magnet": "magnet:?xt=urn:btih:E5F8EE7FBA55EB0A0B7124B8AABC35643BFBCC9B&dn=Widows%20Bay%20S01E09%20Emergency%20Shelter%201080p%20ATVP%20WEB-DL%20DDP5%201%20Atmos%20H%20264-RAWR&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "E5F8EE7FBA55EB0A0B7124B8AABC35643BFBCC9B"
       },
-      "lastHarvestAttemptAt": "2026-12-16T09:03:50.176529+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T09:47:16.325126+00:00"
     },
     {
       "id": "1791714540158",
@@ -42875,7 +43269,7 @@
         "magnet": "magnet:?xt=urn:btih:DE8717AC1D4DF8A90A1C2FB0724F9FB0AA7563EB&dn=Badla.2019.Hindi.1080p.HDRip.x264.%5B1.7GB%5D.%5BMP4%5D&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "DE8717AC1D4DF8A90A1C2FB0724F9FB0AA7563EB"
       },
-      "lastHarvestAttemptAt": "2026-12-16T09:03:51.165659+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T09:47:17.445341+00:00"
     },
     {
       "id": "1791714540069",
@@ -57258,7 +57652,7 @@
       "description": "Below (2026) starring Josh Hartnett, Mackenzie Davis.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 29285,
@@ -59705,7 +60099,41 @@
           "url": "https://autoembed.co/movie/imdb/tt2180477"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "15 GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/it3adyytnzqrn3y",
+          "multi_url": "https://hubcloud.mov/drive/it3adyytnzqrn3y",
+          "url": "https://hubcloud.mov/drive/it3adyytnzqrn3y",
+          "color": "#c084fc",
+          "filename": "Nanban.2012.2160p.10bit.AMZN.Ai.Hybrid.DTS-HD.MA.5.1.HEVC-Bunny.mkv"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "3.6 GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/4ul1fyres7zluis",
+          "multi_url": "https://hubcloud.mov/drive/4ul1fyres7zluis",
+          "url": "https://hubcloud.mov/drive/4ul1fyres7zluis",
+          "color": "#34d399",
+          "filename": "Nanban.2012.1080p.JHS.WEB-DL.AAC2.0.H.265-PMi-XDMovies.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "1.1 GB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/g98w4jjtwyxluya",
+          "multi_url": "https://hubcloud.mov/drive/g98w4jjtwyxluya",
+          "url": "https://hubcloud.mov/drive/g98w4jjtwyxluya",
+          "color": "#38bdf8",
+          "filename": "Nanban.2012.720p.JHS.WEB-DL.AAC2.0.H.265-PMi-XDMovies.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Nanban+2012+trailer",
       "description": "Nanban (2012) starring Joseph Vijay, Jiiva.",
@@ -59720,7 +60148,8 @@
       "imdb_id": "tt2180477",
       "tmdb_id": "69537",
       "createdAt": "2026-10-10T10:19:50.442215+00:00",
-      "updatedAt": "2026-12-19T05:32:25.068499+00:00"
+      "updatedAt": "2026-12-19T09:47:00.378859+00:00",
+      "lastHarvestAttemptAt": "2026-12-19T09:47:00.378859+00:00"
     },
     {
       "id": "1791627593409",
@@ -69009,7 +69438,7 @@
       "tmdb_id": "230020",
       "createdAt": "2026-10-09T03:54:44.723261+00:00",
       "updatedAt": "2026-12-07T21:01:30.937092+00:00",
-      "lastHarvestAttemptAt": "2026-12-16T09:03:54.249400+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T09:47:20.342289+00:00"
     },
     {
       "id": "1791518089222",
@@ -69599,7 +70028,7 @@
       "tmdb_id": "96312",
       "createdAt": "2026-10-09T03:54:41.984294+00:00",
       "updatedAt": "2026-12-07T21:01:30.937399+00:00",
-      "lastHarvestAttemptAt": "2026-12-16T09:03:55.283694+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T09:47:21.323698+00:00"
     },
     {
       "id": "1791518083057",
@@ -69969,7 +70398,7 @@
       "tmdb_id": "220842",
       "createdAt": "2026-10-08T20:57:17.279556+00:00",
       "updatedAt": "2026-10-08T20:57:17.279556+00:00",
-      "lastHarvestAttemptAt": "2026-12-16T09:03:56.857531+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T09:47:22.817720+00:00"
     },
     {
       "id": "1791493045111",
@@ -71095,7 +71524,7 @@
       "tmdb_id": "275204",
       "createdAt": "2026-10-08T20:57:11.870423+00:00",
       "updatedAt": "2026-11-27T23:41:58.887577+00:00",
-      "lastHarvestAttemptAt": "2026-12-16T09:03:57.438751+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T09:47:23.401761+00:00"
     },
     {
       "id": "1791493022145",
@@ -71141,7 +71570,7 @@
       "description": "Epic - First Semester (2026) starring Anand Deverakonda, Vaishnavi Chaitanya.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 16968,
@@ -74715,7 +75144,7 @@
       "tmdb_id": "69710",
       "createdAt": "2026-10-08T04:31:02.053422+00:00",
       "updatedAt": "2026-11-28T08:15:40.403787+00:00",
-      "lastHarvestAttemptAt": "2026-12-16T09:03:58.051073+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T09:47:23.980338+00:00"
     },
     {
       "id": "1791433863845",
@@ -79356,7 +79785,7 @@
       "tmdb_id": "248259",
       "createdAt": "2026-10-07T19:38:58.848973+00:00",
       "updatedAt": "2026-11-28T17:49:11.404924+00:00",
-      "lastHarvestAttemptAt": "2026-12-16T09:03:59.019027+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T09:47:24.939431+00:00"
     },
     {
       "id": "1791401937680",
@@ -79994,7 +80423,7 @@
       "tmdb_id": "216636",
       "createdAt": "2026-10-07T19:38:56.171258+00:00",
       "updatedAt": "2026-10-07T19:38:56.171258+00:00",
-      "lastHarvestAttemptAt": "2026-12-16T09:03:59.827624+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T09:47:25.680665+00:00"
     },
     {
       "id": "1791401940486",
@@ -80572,7 +81001,7 @@
       "tmdb_id": "226531",
       "createdAt": "2026-10-07T19:38:52.377715+00:00",
       "updatedAt": "2026-10-07T19:38:52.377715+00:00",
-      "lastHarvestAttemptAt": "2026-12-16T09:04:00.418729+00:00"
+      "lastHarvestAttemptAt": "2026-12-19T09:47:26.244167+00:00"
     },
     {
       "id": "1791401932152",
@@ -89922,7 +90351,30 @@
           "url": "https://autoembed.co/movie/imdb/tt26660021"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "11GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/fruddkttaabnpcf",
+          "multi_url": "https://hubdrive.blog/file/6363056422",
+          "url": "https://hubcloud.mov/drive/fruddkttaabnpcf",
+          "color": "#c084fc",
+          "filename": "Aavesham.2024.2160p.WEB.DL.mkv"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "4.9GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/0mpfyjazk9qg0lu",
+          "multi_url": "https://hubdrive.blog/file/3238413745",
+          "url": "https://hubcloud.mov/drive/0mpfyjazk9qg0lu",
+          "color": "#34d399",
+          "filename": "Aavesham.2024.1080p.WEB.DL.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Aavesham+2024+trailer",
       "description": "Aavesham (2024) starring Fahadh Faasil, Hipzster.",
@@ -89937,7 +90389,8 @@
       "imdb_id": "tt26660021",
       "tmdb_id": "1084812",
       "createdAt": "2026-10-07T19:03:29.247605+00:00",
-      "updatedAt": "2026-12-19T05:31:52.520232+00:00"
+      "updatedAt": "2026-12-19T09:47:01.768446+00:00",
+      "lastHarvestAttemptAt": "2026-12-19T09:47:01.768446+00:00"
     },
     {
       "id": "1791399816743",
@@ -101507,7 +101960,7 @@
       "description": "Follows a grandfather and grandson whose relationship transforms through the child's imagination when they encounter aliens.",
       "featured": true,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 0,
@@ -101901,8 +102354,8 @@
   "settings": {
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
-    "totalMovies": 589,
-    "lastUpdated": "2026-12-19T05:32:31.740625+00:00",
+    "totalMovies": 590,
+    "lastUpdated": "2026-12-19T09:46:59.822590+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -101934,8 +102387,8 @@
       "telegramLink": "https://t.me/+RiHbn8NTbuZhMDE1",
       "buttonText": "📩 Request on Telegram"
     },
-    "totalSeries": 169,
-    "totalTitles": 758,
+    "totalSeries": 170,
+    "totalTitles": 760,
     "stats": {
       "baseTotal": 5000,
       "base4K": 1800,
