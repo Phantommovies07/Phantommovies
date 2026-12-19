@@ -951,13 +951,6 @@
               "color": "#ffd70f"
             },
             {
-              "quality": "720p HD",
-              "size": "",
-              "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/packs/kidmhglc",
-              "color": "#06b6d4"
-            },
-            {
               "quality": "1080p Full HD",
               "size": "",
               "server": "Fast Cloud",
@@ -1213,7 +1206,7 @@
       "imdb_id": "tt21908964",
       "tmdb_id": "238108",
       "createdAt": "2026-12-18T17:11:38.914005+00:00",
-      "updatedAt": "2026-12-18T17:11:38.914005+00:00"
+      "updatedAt": "2026-12-19T05:32:29.689478+00:00"
     },
     {
       "id": "1797588792510",
@@ -2840,13 +2833,6 @@
               "server": "Fast Cloud",
               "url": "https://hubdrive.blog/file/33706253996",
               "color": "#8b5cf6"
-            },
-            {
-              "quality": "480p SD",
-              "size": "",
-              "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/packs/rtmpdcqb",
-              "color": "#ffd70f"
             }
           ],
           "episodes": []
@@ -2865,7 +2851,7 @@
       "imdb_id": "tt6470478",
       "tmdb_id": "71712",
       "createdAt": "2026-12-15T17:49:18.265054+00:00",
-      "updatedAt": "2026-12-17T14:46:43.033999+00:00"
+      "updatedAt": "2026-12-19T05:32:29.364559+00:00"
     },
     {
       "id": "1797518806840",
@@ -5014,8 +5000,9 @@
           "quality": "1080p Full HD",
           "size": "2.1GB",
           "server": "Fast Cloud",
-          "url": "https://hubdrive.blog/file/3578619597",
-          "color": "#10b981"
+          "url": "https://hubcloud.mov/drive/2t5zlp3235otyyo",
+          "color": "#10b981",
+          "direct_url": "https://hubcloud.mov/drive/2t5zlp3235otyyo"
         },
         {
           "quality": "4K Ultra HD",
@@ -5095,7 +5082,7 @@
       "imdb_id": "tt9502308",
       "tmdb_id": "",
       "createdAt": "2026-12-11T09:56:27.877363+00:00",
-      "updatedAt": "2026-12-13T07:40:53.225361+00:00",
+      "updatedAt": "2026-12-19T05:32:14.155352+00:00",
       "lastHarvestAttemptAt": "2026-12-18T03:27:21.946218+00:00"
     },
     {
@@ -6982,10 +6969,10 @@
         {
           "quality": "480p SD",
           "size": "430MB",
-          "server": "Fast Cloud",
-          "direct_url": "https://hubcdn.club/file/EpZes08qdjnlL9DqgT3QC7zhe",
+          "server": "R2 Direct CDN",
+          "direct_url": "https://pub-157aa9e83fc845aea480bba2bcdf55e2.r2.dev/961c35d5f0afda117e6c431c76abfb58",
           "multi_url": "https://hubcdn.club/file/EpZes08qdjnlL9DqgT3QC7zhe",
-          "url": "https://hubcdn.club/file/EpZes08qdjnlL9DqgT3QC7zhe",
+          "url": "https://pub-157aa9e83fc845aea480bba2bcdf55e2.r2.dev/961c35d5f0afda117e6c431c76abfb58",
           "filename": "Clayface.480p.SD.mkv",
           "color": "#ffd70f"
         },
@@ -7034,7 +7021,7 @@
       "imdb_id": "tt34890576",
       "tmdb_id": "1400940",
       "createdAt": "2026-12-05T16:43:36.082322+00:00",
-      "updatedAt": "2026-12-09T16:56:55.164165+00:00"
+      "updatedAt": "2026-12-19T05:31:53.581161+00:00"
     },
     {
       "id": "1796448516241",
@@ -7285,8 +7272,9 @@
               "quality": "1080p Full HD",
               "size": "9.8GB",
               "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/file/5161954050",
-              "color": "#10b981"
+              "url": "https://hubcloud.mov/drive/ikyi81mk8mrl1xj",
+              "color": "#10b981",
+              "direct_url": "https://hubcloud.mov/drive/ikyi81mk8mrl1xj"
             },
             {
               "quality": "720p HD",
@@ -7312,7 +7300,7 @@
       "imdb_id": "tt35933285",
       "tmdb_id": "281722",
       "createdAt": "2026-12-04T10:03:37.854918+00:00",
-      "updatedAt": "2026-12-17T00:26:40.668927+00:00",
+      "updatedAt": "2026-12-19T05:32:25.762627+00:00",
       "lastHarvestAttemptAt": "2026-12-17T04:05:28.304888+00:00"
     },
     {
@@ -7784,9 +7772,9 @@
           "quality": "720p HD",
           "size": "950MB",
           "server": "Fast Cloud",
-          "direct_url": "https://hubdrive.blog/file/2181911435",
+          "direct_url": "https://hubcloud.mov/drive/kzckr0cyb3ri1vx",
           "multi_url": "https://hubdrive.blog/file/2181911435",
-          "url": "https://hubdrive.blog/file/2181911435",
+          "url": "https://hubcloud.mov/drive/kzckr0cyb3ri1vx",
           "filename": "Best.in.Show.720p.HD.mkv",
           "color": "#06b6d4"
         },
@@ -7815,7 +7803,7 @@
       "imdb_id": "tt0218839",
       "tmdb_id": "13785",
       "createdAt": "2026-12-04T10:03:38.691905+00:00",
-      "updatedAt": "2026-12-16T02:30:23.394772+00:00"
+      "updatedAt": "2026-12-19T05:32:17.797538+00:00"
     },
     {
       "id": "1796319728574",
@@ -31072,11 +31060,11 @@
         {
           "quality": "480p SD",
           "size": "470MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.club/file/oxVcLSZiFu31T9jqsRoeTFmVF",
+          "server": "R2 Direct CDN",
+          "url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/e5ed952ae0b3217f7dff6227af895ebe",
           "color": "#ffd70f",
           "filename": "Pehla.Pyaar.Doosri.Baar.2026.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/oxVcLSZiFu31T9jqsRoeTFmVF"
+          "direct_url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/e5ed952ae0b3217f7dff6227af895ebe"
         }
       ],
       "seasons": [],
@@ -31093,7 +31081,7 @@
       "imdb_id": "tt46065968",
       "tmdb_id": "1772549",
       "createdAt": "2026-10-23T16:12:21.129128+00:00",
-      "updatedAt": "2026-10-23T16:12:21.129128+00:00",
+      "updatedAt": "2026-12-19T05:31:55.069333+00:00",
       "torrent": {
         "name": "Mera Pehla Pehla Pyaar Hindi [2007] download link",
         "seeders": 0,
@@ -37068,17 +37056,6 @@
           "url": "https://hubcloud.mov/drive/mfbpz6zmbifcbih",
           "color": "#34d399",
           "filename": "Wild.Wild.Punjab.2024.1080p.WEB.DL.mkv"
-        },
-        {
-          "quality": "480p SD",
-          "size": "400MB",
-          "codec": "WEB-DL Clean",
-          "server": "R2 Direct CDN",
-          "direct_url": "https://hubcdn.wiki/file/5GkbTLPoF8EC1xpY0ystWY8Su",
-          "multi_url": "https://hubcdn.wiki/file/5GkbTLPoF8EC1xpY0ystWY8Su",
-          "url": "https://hubcdn.wiki/file/5GkbTLPoF8EC1xpY0ystWY8Su",
-          "color": "#fbbf24",
-          "filename": "Wild.Wild.Punjab.2024.480p.WEB.DL.mkv"
         }
       ],
       "seasons": [],
@@ -37095,7 +37072,7 @@
       "imdb_id": "tt31514262",
       "tmdb_id": "1252455",
       "createdAt": "2026-10-12T11:31:13.245236+00:00",
-      "updatedAt": "2026-10-12T11:31:13.245236+00:00",
+      "updatedAt": "2026-12-19T05:32:07.594791+00:00",
       "torrent": {
         "name": "Wild.Wild.Punjab.2024.1080p.WEBRip.x264.Dual.YG⭐",
         "seeders": 2,
@@ -56829,11 +56806,11 @@
         {
           "quality": "480p SD",
           "size": "400MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.club/file/7ctOUPc2kuMCwwsGuXp8XrDcF",
+          "server": "R2 Direct CDN",
+          "url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/6528aacb95ddf118e3aa8136e9bd17a5",
           "color": "#ffd70f",
           "filename": "Devil.2010.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/7ctOUPc2kuMCwwsGuXp8XrDcF"
+          "direct_url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/6528aacb95ddf118e3aa8136e9bd17a5"
         }
       ],
       "seasons": [],
@@ -56850,7 +56827,7 @@
       "imdb_id": "tt1314655",
       "tmdb_id": "44040",
       "createdAt": "2026-10-10T20:08:48.851514+00:00",
-      "updatedAt": "2026-11-09T08:28:51.796565+00:00"
+      "updatedAt": "2026-12-19T05:32:23.240478+00:00"
     },
     {
       "id": "1791396202621",
@@ -59728,17 +59705,7 @@
           "url": "https://autoembed.co/movie/imdb/tt2180477"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "400MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/AiJME4pHqTqUM71pY24xj1gyd",
-          "color": "#ffd70f",
-          "filename": "Nanban.2012.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/AiJME4pHqTqUM71pY24xj1gyd"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Nanban+2012+trailer",
       "description": "Nanban (2012) starring Joseph Vijay, Jiiva.",
@@ -59753,7 +59720,7 @@
       "imdb_id": "tt2180477",
       "tmdb_id": "69537",
       "createdAt": "2026-10-10T10:19:50.442215+00:00",
-      "updatedAt": "2026-10-10T10:19:50.442215+00:00"
+      "updatedAt": "2026-12-19T05:32:25.068499+00:00"
     },
     {
       "id": "1791627593409",
@@ -70036,11 +70003,11 @@
         {
           "quality": "480p SD",
           "size": "460MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.club/file/nsdTm8R1STTjdTU2unlgGi07I",
+          "server": "R2 Direct CDN",
+          "url": "https://pub-0be00833ff0b4efbae63822bdf570da8.r2.dev/7ecd776069ba0e5186e73e9e1eec74b3",
           "color": "#ffd70f",
           "filename": "Baasha.1995.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/nsdTm8R1STTjdTU2unlgGi07I"
+          "direct_url": "https://pub-0be00833ff0b4efbae63822bdf570da8.r2.dev/7ecd776069ba0e5186e73e9e1eec74b3"
         }
       ],
       "seasons": [],
@@ -70057,7 +70024,7 @@
       "imdb_id": "tt0139876",
       "tmdb_id": "49074",
       "createdAt": "2026-10-08T20:57:16.771521+00:00",
-      "updatedAt": "2026-11-09T08:28:51.800466+00:00"
+      "updatedAt": "2026-12-19T05:32:05.892053+00:00"
     },
     {
       "id": "1791493043153",
@@ -71162,11 +71129,11 @@
         {
           "quality": "480p SD",
           "size": "560MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.club/file/3eyA7J7n071NypMQjxglYbdEv",
+          "server": "R2 Direct CDN",
+          "url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/046f45da00eb9aad71b926e965292132",
           "color": "#ffd70f",
           "filename": "Epic.First.Semester.2026.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/3eyA7J7n071NypMQjxglYbdEv"
+          "direct_url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/046f45da00eb9aad71b926e965292132"
         }
       ],
       "seasons": [],
@@ -71183,7 +71150,7 @@
       "imdb_id": "tt35448218",
       "tmdb_id": "1408158",
       "createdAt": "2026-10-08T20:56:57.657317+00:00",
-      "updatedAt": "2026-11-09T08:28:51.800466+00:00"
+      "updatedAt": "2026-12-19T05:31:50.459045+00:00"
     },
     {
       "id": "1791493018268",
@@ -89955,17 +89922,7 @@
           "url": "https://autoembed.co/movie/imdb/tt26660021"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "540MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/1JkzVqjq5v1S9EttbrZRvgPeW",
-          "color": "#ffd70f",
-          "filename": "Aavesham.2024.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/1JkzVqjq5v1S9EttbrZRvgPeW"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Aavesham+2024+trailer",
       "description": "Aavesham (2024) starring Fahadh Faasil, Hipzster.",
@@ -89980,7 +89937,7 @@
       "imdb_id": "tt26660021",
       "tmdb_id": "1084812",
       "createdAt": "2026-10-07T19:03:29.247605+00:00",
-      "updatedAt": "2026-11-09T19:57:01.942531+00:00"
+      "updatedAt": "2026-12-19T05:31:52.520232+00:00"
     },
     {
       "id": "1791399816743",
@@ -97796,11 +97753,11 @@
         {
           "quality": "480p SD",
           "size": "580MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.club/file/qManAnYuKahRHBR8hdtHePG7u",
+          "server": "R2 Direct CDN",
+          "url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/6cc0c4a8b42caf92f0dabf73649dde26",
           "color": "#ffd70f",
           "filename": "Ronny.The.ruler.2024.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/qManAnYuKahRHBR8hdtHePG7u"
+          "direct_url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/6cc0c4a8b42caf92f0dabf73649dde26"
         }
       ],
       "seasons": [],
@@ -97817,7 +97774,7 @@
       "imdb_id": "tt27960755",
       "tmdb_id": "955384",
       "createdAt": "2026-10-07T18:03:23.687475+00:00",
-      "updatedAt": "2026-10-07T18:03:23.687475+00:00"
+      "updatedAt": "2026-12-19T05:32:21.689312+00:00"
     },
     {
       "id": "1791396204487",
@@ -101945,7 +101902,7 @@
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
     "totalMovies": 589,
-    "lastUpdated": "2026-12-19T03:21:59.455948+00:00",
+    "lastUpdated": "2026-12-19T05:32:31.740625+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -101985,7 +101942,7 @@
       "baseTorrents": 3200,
       "suffix": "+"
     },
-    "lastHealthAudit": "2026-12-18T22:16:25.897377+00:00",
+    "lastHealthAudit": "2026-12-19T05:32:31.740606+00:00",
     "catalogHealthScore": "100.0%"
   }
 }
