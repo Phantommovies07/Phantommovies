@@ -989,8 +989,9 @@
               "quality": "4K Ultra HD",
               "size": "67.2GB",
               "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/file/73166282663",
-              "color": "#8b5cf6"
+              "url": "https://hubcloud.mov/drive/cexct0itqli0g0e",
+              "color": "#8b5cf6",
+              "direct_url": "https://hubcloud.mov/drive/cexct0itqli0g0e"
             }
           ],
           "episodes": [
@@ -1234,7 +1235,7 @@
       "imdb_id": "tt36634761",
       "tmdb_id": "289729",
       "createdAt": "2026-12-19T16:20:05.403996+00:00",
-      "updatedAt": "2026-12-19T21:33:53.169815+00:00",
+      "updatedAt": "2026-12-20T21:50:21.681955+00:00",
       "lastHarvestAttemptAt": "2026-12-19T16:20:40.108217+00:00"
     },
     {
@@ -1587,8 +1588,9 @@
           "quality": "480p SD",
           "size": "380MB",
           "server": "Fast Cloud",
-          "url": "https://hubdrive.blog/file/1877890184",
-          "color": "#ffd70f"
+          "url": "https://hubcloud.mov/drive/nd037s1f0dy7r7m",
+          "color": "#ffd70f",
+          "direct_url": "https://hubcloud.mov/drive/nd037s1f0dy7r7m"
         },
         {
           "quality": "720p HD",
@@ -1637,8 +1639,9 @@
               "quality": "480p SD",
               "size": "380MB",
               "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/file/1877890184",
-              "color": "#ffd70f"
+              "url": "https://hubcloud.mov/drive/nd037s1f0dy7r7m",
+              "color": "#ffd70f",
+              "direct_url": "https://hubcloud.mov/drive/nd037s1f0dy7r7m"
             },
             {
               "quality": "720p HD",
@@ -1840,7 +1843,7 @@
       "imdb_id": "tt36260876",
       "tmdb_id": "288586",
       "createdAt": "2026-12-19T09:46:36.256375+00:00",
-      "updatedAt": "2026-12-19T09:46:36.256375+00:00",
+      "updatedAt": "2026-12-20T21:50:48.533325+00:00",
       "lastHarvestAttemptAt": "2026-12-19T09:47:18.342967+00:00"
     },
     {
@@ -3864,13 +3867,6 @@
           ],
           "downloads": [
             {
-              "quality": "720p HD",
-              "size": "",
-              "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/packs/noykrglq",
-              "color": "#06b6d4"
-            },
-            {
               "quality": "1080p Full HD",
               "size": "",
               "server": "Fast Cloud",
@@ -3901,7 +3897,7 @@
       "imdb_id": "tt6470478",
       "tmdb_id": "71712",
       "createdAt": "2026-12-15T17:49:18.265054+00:00",
-      "updatedAt": "2026-12-19T05:32:29.364559+00:00"
+      "updatedAt": "2026-12-20T21:50:09.634977+00:00"
     },
     {
       "id": "1797518806840",
@@ -5314,8 +5310,9 @@
               "quality": "720p HD",
               "size": "3.1GB",
               "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/file/5000568322",
-              "color": "#06b6d4"
+              "url": "https://hubcloud.mov/drive/e7evf37vm5euwhe",
+              "color": "#06b6d4",
+              "direct_url": "https://hubcloud.mov/drive/e7evf37vm5euwhe"
             },
             {
               "quality": "1080p Full HD",
@@ -5569,7 +5566,7 @@
       "imdb_id": "tt5753856",
       "tmdb_id": "70523",
       "createdAt": "2026-11-09T12:23:31.029107+00:00",
-      "updatedAt": "2026-12-20T05:27:28.298251+00:00"
+      "updatedAt": "2026-12-20T21:50:22.293769+00:00"
     },
     {
       "id": "1797118446017",
@@ -8469,9 +8466,9 @@
           "quality": "4K Ultra HD",
           "size": "16GB",
           "server": "Fast Cloud",
-          "direct_url": "https://hubdrive.blog/file/4527621587",
+          "direct_url": "https://hubcloud.mov/drive/a1id7eytkv7lqmd",
           "multi_url": "https://hubdrive.blog/file/4527621587",
-          "url": "https://hubdrive.blog/file/4527621587",
+          "url": "https://hubcloud.mov/drive/a1id7eytkv7lqmd",
           "filename": "The.Gallerist.4K.Ultra.HD.mkv",
           "color": "#8b5cf6"
         }
@@ -8490,7 +8487,7 @@
       "imdb_id": "tt34382912",
       "tmdb_id": "1379537",
       "createdAt": "2026-12-04T20:09:33.104858+00:00",
-      "updatedAt": "2026-12-12T14:57:42.114678+00:00"
+      "updatedAt": "2026-12-20T21:50:30.833429+00:00"
     },
     {
       "id": "1796378633289",
@@ -9533,10 +9530,10 @@
         {
           "quality": "480p SD",
           "size": "390MB",
-          "server": "Fast Cloud",
-          "direct_url": "https://hubcdn.club/file/WPZR9qL54uziNAtlhdRvvVGiM",
+          "server": "R2 Direct CDN",
+          "direct_url": "https://pub-157aa9e83fc845aea480bba2bcdf55e2.r2.dev/e664c7a3055c2b2e361b9d0e2f76a09e",
           "multi_url": "https://hubcdn.club/file/WPZR9qL54uziNAtlhdRvvVGiM",
-          "url": "https://hubcdn.club/file/WPZR9qL54uziNAtlhdRvvVGiM",
+          "url": "https://pub-157aa9e83fc845aea480bba2bcdf55e2.r2.dev/e664c7a3055c2b2e361b9d0e2f76a09e",
           "filename": "My.Crazy.Feminist.Girlfriend.480p.SD.mkv",
           "color": "#ffd70f"
         },
@@ -9575,7 +9572,7 @@
       "imdb_id": "tt39107065",
       "tmdb_id": "1591961",
       "createdAt": "2026-12-03T17:41:55.539494+00:00",
-      "updatedAt": "2026-12-14T03:55:06.798065+00:00"
+      "updatedAt": "2026-12-20T21:50:36.921746+00:00"
     },
     {
       "id": "1796319716949",
@@ -23878,17 +23875,7 @@
           "url": "https://www.2embed.cc/embed/tt18933846"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "460MB",
-          "server": "Fast Cloud",
-          "url": "https://hubcdn.club/file/yggLZj0suLssiUNUCSCpid1Hh",
-          "color": "#ffd70f",
-          "filename": "Nooru.Kodi.Vaanavil.2026.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/yggLZj0suLssiUNUCSCpid1Hh"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Nooru+Kodi+Vaanavil+2026+trailer",
       "description": "Nooru Kodi Vaanavil (2026) starring Harish Kalyan, Siddhi Idnani.",
@@ -23903,7 +23890,7 @@
       "imdb_id": "tt18933846",
       "tmdb_id": "926867",
       "createdAt": "2026-11-06T15:30:16.418712+00:00",
-      "updatedAt": "2026-12-09T17:00:20.706997+00:00"
+      "updatedAt": "2026-12-20T21:50:35.427091+00:00"
     },
     {
       "id": "1793441088828",
@@ -25727,17 +25714,7 @@
                   "url": "https://www.2embed.cc/embedtv/tt36042156&s=4&e=1"
                 }
               ],
-              "downloads": [
-                {
-                  "quality": "480p SD",
-                  "size": "190MB",
-                  "server": "Fast Cloud",
-                  "url": "https://hubcdn.club/file/m6sJBkfhFP953JMne0WfeVQsz",
-                  "color": "#ffd70f",
-                  "direct_url": "https://hubcdn.club/file/m6sJBkfhFP953JMne0WfeVQsz",
-                  "filename": "The.Punisher.One.Last.Kill.S04E00.480p.WEB.DL.mkv"
-                }
-              ],
+              "downloads": [],
               "streamLink": "https://cinesrc.st/embed/tv/tt36042156?s=4&e=1"
             }
           ]
@@ -25756,7 +25733,7 @@
       "imdb_id": "tt36042156",
       "tmdb_id": "",
       "createdAt": "2026-11-05T04:30:38.920576+00:00",
-      "updatedAt": "2026-12-13T07:41:06.440903+00:00"
+      "updatedAt": "2026-12-20T21:50:48.457382+00:00"
     },
     {
       "id": "1793828337309",
@@ -32304,12 +32281,12 @@
         {
           "quality": "480p SD",
           "size": "460MB",
-          "server": "Fast Direct Cloud",
-          "url": "https://hubcdn.club/file/NR3nhInfdYtcXqnXQhwh2AsRN",
+          "server": "R2 Direct CDN",
+          "url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/336825f4c1bf92bec27ebb0e2a07efb7",
           "color": "#ffd70f",
           "label": "Download (480p SD)",
           "filename": "Dhoomakethu.2026.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/NR3nhInfdYtcXqnXQhwh2AsRN"
+          "direct_url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/336825f4c1bf92bec27ebb0e2a07efb7"
         }
       ],
       "seasons": [],
@@ -32326,7 +32303,7 @@
       "imdb_id": "tt38990864",
       "tmdb_id": "1590718",
       "createdAt": "2026-10-22T22:53:40.812637+00:00",
-      "updatedAt": "2026-11-09T08:28:51.788593+00:00"
+      "updatedAt": "2026-12-20T21:50:11.282529+00:00"
     },
     {
       "id": "1792709620580",
@@ -32584,17 +32561,7 @@
           "url": "https://autoembed.co/movie/imdb/tt28650488"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "390MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/pHFRMuDjWCloVNpJLJRALLBAB",
-          "color": "#ffd70f",
-          "filename": "The.Super.Mario.Galaxy.Movie.2026.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/pHFRMuDjWCloVNpJLJRALLBAB"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=The+Super+Mario+Galaxy+Movie+2026+trailer",
       "description": "The Super Mario Galaxy Movie (2026) starring Brie Larson, Virginia Dare Jelenic.",
@@ -32609,7 +32576,7 @@
       "imdb_id": "tt28650488",
       "tmdb_id": "1226863",
       "createdAt": "2026-10-22T16:22:54.324780+00:00",
-      "updatedAt": "2026-11-09T08:28:51.788593+00:00",
+      "updatedAt": "2026-12-20T21:50:51.421806+00:00",
       "torrent": {
         "name": "The Super Mario Galaxy Movie 2026 1080p Webrip HEVC x265-RMTeam ",
         "seeders": 1098,
@@ -41045,17 +41012,7 @@
           "url": "https://autoembed.co/movie/imdb/tt27425164"
         }
       ],
-      "downloads": [
-        {
-          "quality": "1080p Full HD",
-          "size": "370MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/0dP0UQMDrFNiF5A9TDbUIrwwn",
-          "color": "#10b981",
-          "filename": "War.2.2025.1080p.Full.HD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/0dP0UQMDrFNiF5A9TDbUIrwwn"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=War+2+2025+trailer",
       "description": "War 2 (2025) starring Hrithik Roshan, Kiara Advani.",
@@ -41070,7 +41027,7 @@
       "imdb_id": "tt27425164",
       "tmdb_id": "1109086",
       "createdAt": "2026-10-11T23:20:43.830826+00:00",
-      "updatedAt": "2026-11-09T08:28:51.790105+00:00",
+      "updatedAt": "2026-12-20T21:50:13.121187+00:00",
       "torrent": {
         "name": "Avengers.Infinity.War.2018.1080p.BRRip.x264-MP4",
         "seeders": 867,
@@ -71264,19 +71221,7 @@
           "url": "https://autoembed.co/movie/imdb/tt13918776"
         }
       ],
-      "downloads": [
-        {
-          "quality": "1080p Full HD",
-          "size": "Cloud Fast",
-          "codec": "10-Bit HEVC x265",
-          "server": "R2 Direct CDN",
-          "direct_url": "https://hubcdn.wiki/file/TyO6OQKwevGPcSUfXQJAeaDok",
-          "multi_url": "https://hubcdn.wiki/file/TyO6OQKwevGPcSUfXQJAeaDok",
-          "url": "https://hubcdn.wiki/file/TyO6OQKwevGPcSUfXQJAeaDok",
-          "color": "#34d399",
-          "filename": "The.Night.Agent.2023.1080p.WEB.DL.mkv"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=The+Night+Agent+2023+trailer",
       "description": "The Night Agent (2023) starring Gabriel Basso, Fola Evans-Akingbola.",
@@ -71291,7 +71236,7 @@
       "imdb_id": "tt13918776",
       "tmdb_id": "129552",
       "createdAt": "2026-10-08T20:57:15.726522+00:00",
-      "updatedAt": "2026-12-20T12:44:07.472832+00:00"
+      "updatedAt": "2026-12-20T21:50:30.265369+00:00"
     },
     {
       "id": "1791493037967",
@@ -90238,15 +90183,6 @@
       ],
       "downloads": [
         {
-          "quality": "480p SD",
-          "size": "530MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/zMIL8xev9Yh6WOaggOriNIvuD",
-          "color": "#ffd70f",
-          "filename": "Lucky.Baskhar.2024.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/zMIL8xev9Yh6WOaggOriNIvuD"
-        },
-        {
           "quality": "720p HD",
           "size": "830MB",
           "server": "Fast Cloud Mirror",
@@ -90270,7 +90206,7 @@
       "imdb_id": "tt27540542",
       "tmdb_id": "1239511",
       "createdAt": "2026-10-07T19:04:22.171800+00:00",
-      "updatedAt": "2026-10-07T19:04:22.171800+00:00"
+      "updatedAt": "2026-12-20T21:50:17.600760+00:00"
     },
     {
       "id": "1791399868873",
@@ -96856,17 +96792,6 @@
           "url": "https://hubcloud.mov/drive/odxozd6mrym2goy",
           "color": "#38bdf8",
           "filename": "Dangal.2016.720p.WEB.DL.mkv"
-        },
-        {
-          "quality": "480p SD",
-          "size": "580MB",
-          "codec": "WEB-DL Clean",
-          "server": "R2 Direct CDN",
-          "direct_url": "https://hubcdn.wiki/file/uLEjikHV24eBzdoV8aEeb1Nhv",
-          "multi_url": "https://hubcdn.wiki/file/uLEjikHV24eBzdoV8aEeb1Nhv",
-          "url": "https://hubcdn.wiki/file/uLEjikHV24eBzdoV8aEeb1Nhv",
-          "color": "#fbbf24",
-          "filename": "Dangal.2016.480p.WEB.DL.mkv"
         }
       ],
       "seasons": [],
@@ -96883,7 +96808,7 @@
       "imdb_id": "tt5074352",
       "tmdb_id": "360814",
       "createdAt": "2026-10-07T18:06:35.642939+00:00",
-      "updatedAt": "2026-11-10T03:40:52.393095+00:00"
+      "updatedAt": "2026-12-20T21:50:33.171008+00:00"
     },
     {
       "id": "1791396404222",
@@ -98750,11 +98675,11 @@
         {
           "quality": "480p SD",
           "size": "470MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.club/file/xW1dagCgeVSJFyq4mGSA4o8c9",
+          "server": "R2 Direct CDN",
+          "url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/e5b498e2579b08a848e604d974e5fda6",
           "color": "#ffd70f",
           "filename": "Bombay.Stories.2026.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/xW1dagCgeVSJFyq4mGSA4o8c9"
+          "direct_url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/e5b498e2579b08a848e604d974e5fda6"
         }
       ],
       "seasons": [],
@@ -98771,7 +98696,7 @@
       "imdb_id": "tt42481138",
       "tmdb_id": "1727033",
       "createdAt": "2026-10-07T18:03:41.815424+00:00",
-      "updatedAt": "2026-10-07T18:03:41.815424+00:00"
+      "updatedAt": "2026-12-20T21:50:49.572775+00:00"
     },
     {
       "id": "1791396223417",
@@ -103243,7 +103168,7 @@
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
     "totalMovies": 590,
-    "lastUpdated": "2026-12-20T16:35:51.014390+00:00",
+    "lastUpdated": "2026-12-20T21:50:53.094876+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -103283,7 +103208,7 @@
       "baseTorrents": 3200,
       "suffix": "+"
     },
-    "lastHealthAudit": "2026-12-20T12:44:20.758688+00:00",
+    "lastHealthAudit": "2026-12-20T21:50:53.094857+00:00",
     "catalogHealthScore": "100.0%"
   }
 }
