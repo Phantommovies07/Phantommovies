@@ -605,13 +605,6 @@
           ],
           "downloads": [
             {
-              "quality": "480p SD",
-              "size": "",
-              "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/packs/tigavmsu",
-              "color": "#ffd70f"
-            },
-            {
               "quality": "1080p Full HD",
               "size": "",
               "server": "Fast Cloud",
@@ -874,7 +867,7 @@
       "imdb_id": "tt21908964",
       "tmdb_id": "238108",
       "createdAt": "2026-12-18T17:11:38.914005+00:00",
-      "updatedAt": "2026-12-19T22:40:47.227965+00:00"
+      "updatedAt": "2026-12-20T05:27:13.730393+00:00"
     },
     {
       "id": "1797697210473",
@@ -3967,8 +3960,9 @@
           "quality": "4K Ultra HD",
           "size": "23.9GB",
           "server": "Fast Cloud",
-          "url": "https://hubdrive.blog/file/17522459564",
-          "color": "#8b5cf6"
+          "url": "https://hubcloud.mov/drive/zz6jdzdzdiazwao",
+          "color": "#8b5cf6",
+          "direct_url": "https://hubcloud.mov/drive/zz6jdzdzdiazwao"
         }
       ],
       "seasons": [
@@ -4044,7 +4038,7 @@
       "imdb_id": "tt0268093",
       "tmdb_id": "1990",
       "createdAt": "2026-12-17T14:46:39.584094+00:00",
-      "updatedAt": "2026-12-18T13:08:34.570418+00:00",
+      "updatedAt": "2026-12-20T05:27:51.889754+00:00",
       "lastHarvestAttemptAt": "2026-12-17T14:47:29.630677+00:00"
     },
     {
@@ -4569,13 +4563,6 @@
       ],
       "downloads": [
         {
-          "quality": "1080p Full HD",
-          "size": "6.4GB",
-          "server": "Fast Cloud",
-          "url": "https://hubdrive.blog/file/6487912632",
-          "color": "#10b981"
-        },
-        {
           "quality": "4K Ultra HD",
           "size": "23.9GB",
           "server": "Fast Cloud",
@@ -4643,7 +4630,7 @@
       "imdb_id": "tt27972462",
       "tmdb_id": "237890",
       "createdAt": "2026-12-16T20:39:10.511893+00:00",
-      "updatedAt": "2026-12-18T05:42:16.118003+00:00",
+      "updatedAt": "2026-12-20T05:27:13.265051+00:00",
       "lastHarvestAttemptAt": "2026-12-19T22:41:34.506911+00:00"
     },
     {
@@ -5330,13 +5317,6 @@
               "url": "https://hubcloud.mov/drive/jfgvsfvd3ajjhh3",
               "color": "#10b981",
               "direct_url": "https://hubcloud.mov/drive/jfgvsfvd3ajjhh3"
-            },
-            {
-              "quality": "4K Ultra HD",
-              "size": "76.1GB",
-              "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/packs/bsxcvegk",
-              "color": "#8b5cf6"
             }
           ],
           "episodes": [
@@ -5582,7 +5562,7 @@
       "imdb_id": "tt5753856",
       "tmdb_id": "70523",
       "createdAt": "2026-11-09T12:23:31.029107+00:00",
-      "updatedAt": "2026-12-16T17:27:30.305622+00:00"
+      "updatedAt": "2026-12-20T05:27:28.298251+00:00"
     },
     {
       "id": "1797118446017",
@@ -8169,9 +8149,10 @@
             {
               "quality": "480p SD",
               "size": "430MB",
-              "server": "Fast Cloud",
-              "url": "https://hubcdn.club/file/AceoArpYpU4IBP4mYtXC85WXH",
-              "color": "#ffd70f"
+              "server": "R2 Direct CDN",
+              "url": "https://pub-157aa9e83fc845aea480bba2bcdf55e2.r2.dev/2445f9f5397c51cba9e529f90c52abce",
+              "color": "#ffd70f",
+              "direct_url": "https://pub-157aa9e83fc845aea480bba2bcdf55e2.r2.dev/2445f9f5397c51cba9e529f90c52abce"
             },
             {
               "quality": "720p HD",
@@ -8222,7 +8203,7 @@
       "imdb_id": "tt0093688",
       "tmdb_id": "47850",
       "createdAt": "2026-12-05T05:28:35.494342+00:00",
-      "updatedAt": "2026-12-13T07:40:44.364738+00:00",
+      "updatedAt": "2026-12-20T05:27:17.891009+00:00",
       "lastHarvestAttemptAt": "2026-12-17T04:05:27.805553+00:00"
     },
     {
@@ -11990,9 +11971,9 @@
           "quality": "1080p Full HD",
           "size": "16.7GB",
           "server": "Fast Cloud",
-          "direct_url": "https://hubdrive.blog/file/10994347391",
+          "direct_url": "https://hubcloud.mov/drive/wsarlfaexfpcjp8",
           "multi_url": "https://hubdrive.blog/file/10994347391",
-          "url": "https://hubdrive.blog/file/10994347391",
+          "url": "https://hubcloud.mov/drive/wsarlfaexfpcjp8",
           "filename": "WWE.Survivor.Series.WarGames.1080p.Full.HD.mkv",
           "color": "#10b981"
         }
@@ -12011,7 +11992,7 @@
       "imdb_id": "tt43675661",
       "tmdb_id": "1741419",
       "createdAt": "2026-12-02T13:25:36.453041+00:00",
-      "updatedAt": "2026-12-14T03:55:15.023262+00:00"
+      "updatedAt": "2026-12-20T05:27:37.482559+00:00"
     },
     {
       "id": "1796217944287",
@@ -12362,16 +12343,6 @@
       ],
       "downloads": [
         {
-          "quality": "480p SD",
-          "size": "600MB",
-          "server": "Fast Cloud",
-          "direct_url": "https://hubcdn.club/file/21fIfvI2bJ2PIosFO4ICRAXNA",
-          "multi_url": "https://hubcdn.club/file/21fIfvI2bJ2PIosFO4ICRAXNA",
-          "url": "https://hubcdn.club/file/21fIfvI2bJ2PIosFO4ICRAXNA",
-          "filename": "Hope.480p.SD.mkv",
-          "color": "#ffd70f"
-        },
-        {
           "quality": "720p HD",
           "size": "1.1GB",
           "server": "Fast Cloud",
@@ -12406,7 +12377,7 @@
       "imdb_id": "tt27369017",
       "tmdb_id": "1058424",
       "createdAt": "2026-12-02T13:25:32.235676+00:00",
-      "updatedAt": "2026-12-17T22:21:08.459667+00:00"
+      "updatedAt": "2026-12-20T05:27:10.922355+00:00"
     },
     {
       "id": "1796217939679",
@@ -12441,16 +12412,6 @@
         }
       ],
       "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "400MB",
-          "server": "Fast Cloud",
-          "direct_url": "https://hubcdn.club/file/vX55zP6oHu20d0BSdqDx866qM",
-          "multi_url": "https://hubcdn.club/file/vX55zP6oHu20d0BSdqDx866qM",
-          "url": "https://hubcdn.club/file/vX55zP6oHu20d0BSdqDx866qM",
-          "filename": "In.a.Holidaze.480p.SD.mkv",
-          "color": "#ffd70f"
-        },
         {
           "quality": "720p HD",
           "size": "810MB",
@@ -12496,7 +12457,7 @@
       "imdb_id": "tt34691287",
       "tmdb_id": "1588626",
       "createdAt": "2026-12-02T13:25:31.136978+00:00",
-      "updatedAt": "2026-12-17T00:26:48.969999+00:00"
+      "updatedAt": "2026-12-20T05:27:34.265974+00:00"
     },
     {
       "id": "1796217935970",
@@ -53435,17 +53396,7 @@
           "url": "https://autoembed.co/movie/imdb/tt10869778"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "600MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/lkvTLC9eCzR6Il9MV4OiLzKaN",
-          "color": "#ffd70f",
-          "filename": "Maidaan.2024.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/lkvTLC9eCzR6Il9MV4OiLzKaN"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Maidaan+2024+trailer",
       "description": "Maidaan (2024) starring Ajay Devgn, Priyamani.",
@@ -53460,7 +53411,7 @@
       "imdb_id": "tt10869778",
       "tmdb_id": "668340",
       "createdAt": "2026-10-10T20:20:41.096839+00:00",
-      "updatedAt": "2026-10-10T20:20:41.096839+00:00"
+      "updatedAt": "2026-12-20T05:27:51.811908+00:00"
     },
     {
       "id": "1791663638210",
@@ -53627,17 +53578,7 @@
           "url": "https://autoembed.co/movie/imdb/tt14753612"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "560MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/ez48WQyjflIaQuWobvoeg7uI6",
-          "color": "#ffd70f",
-          "filename": "Swatantrya.Veer.Savarkar.2024.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/ez48WQyjflIaQuWobvoeg7uI6"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Swatantrya+Veer+Savarkar+2024+trailer",
       "description": "Swatantrya Veer Savarkar (2024) starring Randeep Hooda, Ankita Lokhande.",
@@ -53652,7 +53593,7 @@
       "imdb_id": "tt14753612",
       "tmdb_id": "957328",
       "createdAt": "2026-10-10T20:20:26.963261+00:00",
-      "updatedAt": "2026-10-10T20:20:26.963261+00:00"
+      "updatedAt": "2026-12-20T05:27:36.558090+00:00"
     },
     {
       "id": "1791663056934",
@@ -68820,11 +68761,11 @@
         {
           "quality": "480p SD",
           "size": "420MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.club/file/e9xl01WXyjtigJjfPL6860d6o",
+          "server": "R2 Direct CDN",
+          "url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/dfa78475130bca0f9b03f4668a37ba2d",
           "color": "#ffd70f",
           "filename": "Animals.2026.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/e9xl01WXyjtigJjfPL6860d6o"
+          "direct_url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/dfa78475130bca0f9b03f4668a37ba2d"
         }
       ],
       "seasons": [],
@@ -68841,7 +68782,7 @@
       "imdb_id": "tt31049299",
       "tmdb_id": "1285965",
       "createdAt": "2026-10-09T11:03:25.482092+00:00",
-      "updatedAt": "2026-11-09T08:28:51.799870+00:00"
+      "updatedAt": "2026-12-20T05:27:12.720825+00:00"
     },
     {
       "id": "1791518094299",
@@ -90972,17 +90913,7 @@
           "url": "https://autoembed.co/movie/imdb/tt22987820"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "400MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/PruImIjeSxt1VJK7dGHBjfaOo",
-          "color": "#ffd70f",
-          "filename": "Tillu.Square.2024.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/PruImIjeSxt1VJK7dGHBjfaOo"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Tillu+Square+2024+trailer",
       "description": "Tillu Square (2024) starring Anupama Parameswaran, Muralidhar Goud.",
@@ -90997,7 +90928,7 @@
       "imdb_id": "tt22987820",
       "tmdb_id": "1039482",
       "createdAt": "2026-10-07T19:03:31.841936+00:00",
-      "updatedAt": "2026-11-09T19:57:00.433461+00:00"
+      "updatedAt": "2026-12-20T05:27:32.816651+00:00"
     },
     {
       "id": "1791399819340",
@@ -91741,7 +91672,7 @@
       "tmdb_id": "100911",
       "createdAt": "2026-10-07T18:08:02.352776+00:00",
       "updatedAt": "2026-12-10T07:47:54.628923+00:00",
-      "lastHarvestAttemptAt": "2026-12-17T04:05:16.940235+00:00"
+      "lastHarvestAttemptAt": "2026-12-20T05:27:01.159668+00:00"
     },
     {
       "id": "1791396489483",
@@ -93262,7 +93193,7 @@
       "tmdb_id": "111188",
       "createdAt": "2026-10-07T18:07:56.474684+00:00",
       "updatedAt": "2026-11-30T00:40:15.622220+00:00",
-      "lastHarvestAttemptAt": "2026-12-17T04:05:17.970550+00:00"
+      "lastHarvestAttemptAt": "2026-12-20T05:27:02.979893+00:00"
     },
     {
       "id": "1791396479113",
@@ -95572,7 +95503,7 @@
       "tmdb_id": "66465",
       "createdAt": "2026-10-07T18:07:52.357170+00:00",
       "updatedAt": "2026-12-01T06:03:03.958996+00:00",
-      "lastHarvestAttemptAt": "2026-12-17T04:05:18.806448+00:00"
+      "lastHarvestAttemptAt": "2026-12-20T05:27:03.964698+00:00"
     },
     {
       "id": "1791396458589",
@@ -98030,7 +97961,7 @@
       "tmdb_id": "300507",
       "createdAt": "2026-10-07T18:04:53.535039+00:00",
       "updatedAt": "2026-11-30T14:12:27.994954+00:00",
-      "lastHarvestAttemptAt": "2026-12-17T04:05:20.319578+00:00"
+      "lastHarvestAttemptAt": "2026-12-20T05:27:04.936096+00:00"
     },
     {
       "id": "1791396300360",
@@ -98602,7 +98533,7 @@
       "tmdb_id": "55808",
       "createdAt": "2026-10-07T18:03:48.779153+00:00",
       "updatedAt": "2026-10-07T18:03:48.779153+00:00",
-      "lastHarvestAttemptAt": "2026-12-17T04:05:21.126893+00:00"
+      "lastHarvestAttemptAt": "2026-12-20T05:27:05.877782+00:00"
     },
     {
       "id": "1791396222136",
@@ -99265,7 +99196,7 @@
       "createdAt": "2026-10-06T22:22:36.915549+00:00",
       "updatedAt": "2026-10-06T22:22:36.915549+00:00",
       "category": "series",
-      "lastHarvestAttemptAt": "2026-12-17T04:05:21.929533+00:00"
+      "lastHarvestAttemptAt": "2026-12-20T05:27:06.917012+00:00"
     },
     {
       "id": "1791324201294",
@@ -100029,17 +99960,7 @@
           "url": "https://autoembed.co/movie/imdb/tt27056012"
         }
       ],
-      "downloads": [
-        {
-          "quality": "1080p Full HD",
-          "size": "470MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/tWtJyTjxi7DjiytGmIJNpxY6K",
-          "color": "#10b981",
-          "filename": "Khel.Khel.Mein.2024.1080p.Full.HD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/tWtJyTjxi7DjiytGmIJNpxY6K"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Khel+Khel+Mein+2024+trailer",
       "description": "Khel Khel Mein (2024) starring Akshay Kumar, Taapsee Pannu.",
@@ -100053,7 +99974,7 @@
       "ratingSum": 0,
       "imdb_id": "tt27056012",
       "createdAt": "2026-10-06T13:58:38.579905Z",
-      "updatedAt": "2026-11-10T21:22:54.166466+00:00",
+      "updatedAt": "2026-12-20T05:27:30.457341+00:00",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "tmdb_id": "1241592"
@@ -102343,7 +102264,7 @@
       "industry": "Bollywood",
       "tmdb_id": "1127384",
       "imdb_id": "tt29516222",
-      "lastHarvestAttemptAt": "2026-12-17T04:05:22.789900+00:00"
+      "lastHarvestAttemptAt": "2026-12-20T05:27:07.941403+00:00"
     },
     {
       "id": "1788719836145",
@@ -103115,7 +103036,7 @@
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
     "totalMovies": 590,
-    "lastUpdated": "2026-12-20T03:00:54.552436+00:00",
+    "lastUpdated": "2026-12-20T05:27:53.592448+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -103155,7 +103076,7 @@
       "baseTorrents": 3200,
       "suffix": "+"
     },
-    "lastHealthAudit": "2026-12-19T21:34:01.564190+00:00",
+    "lastHealthAudit": "2026-12-20T05:27:53.592432+00:00",
     "catalogHealthScore": "100.0%"
   }
 }
