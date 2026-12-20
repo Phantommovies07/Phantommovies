@@ -1,6 +1,176 @@
 {
   "movies": [
     {
+      "id": "1797807549251",
+      "type": "movie",
+      "title": "Love Lottery",
+      "genre": "Feature",
+      "year": 2026,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "TRENDING",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYTRkMTE5ZTEtMjMzMy00MGI3LWE2OWYtMzU4Y2ExZjgyOWRhXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BYTRkMTE5ZTEtMjMzMy00MGI3LWE2OWYtMzU4Y2ExZjgyOWRhXkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt40039371?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt40039371?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/1640649"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.me/movie/imdb/tt40039371"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt40039371"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "480p SD",
+          "size": "490MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcloud.mov/drive/vbpqeenn1ea5205",
+          "multi_url": "https://hubdrive.blog/file/2017243728",
+          "url": "https://hubcloud.mov/drive/vbpqeenn1ea5205",
+          "filename": "Love.Lottery.2026.480p.mkv",
+          "color": "#ffd70f"
+        },
+        {
+          "quality": "720p HD",
+          "size": "860MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcloud.mov/drive/j2qbu5p5sasgx09",
+          "multi_url": "https://hubdrive.blog/file/2192506089",
+          "url": "https://hubcloud.mov/drive/j2qbu5p5sasgx09",
+          "filename": "Love.Lottery.2026.720p.mkv",
+          "color": "#06b6d4"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "3.5GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcloud.mov/drive/lxd1iw6aw6te7sz",
+          "multi_url": "https://hubdrive.blog/file/2234787228",
+          "url": "https://hubcloud.mov/drive/lxd1iw6aw6te7sz",
+          "filename": "Love.Lottery.2026.1080p.mkv",
+          "color": "#10b981"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=Love+Lottery+2026+trailer",
+      "description": "Love Lottery (2026) starring Akshay Oberoi, Heli Daruwala.",
+      "featured": false,
+      "trending": true,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 73829,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt40039371",
+      "tmdb_id": "1640649",
+      "createdAt": "2026-12-20T22:59:03.433854+00:00",
+      "updatedAt": "2026-12-20T22:59:03.433854+00:00"
+    },
+    {
+      "id": "1797807542059",
+      "type": "movie",
+      "title": "The Chosen: The Three Kings",
+      "genre": "Tv Special",
+      "year": 2026,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "TRENDING",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNzgwMWIxZmMtZmJhMC00MDE0LWE2ZWEtMzg2ZDJlOTI0NzA4XkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BNzgwMWIxZmMtZmJhMC00MDE0LWE2ZWEtMzg2ZDJlOTI0NzA4XkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt51000136?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt51000136?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/1822888"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.me/movie/imdb/tt51000136"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt51000136"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "480p SD",
+          "size": "240MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcloud.mov/drive/e3xkk3txw37fj0o",
+          "multi_url": "https://hubdrive.blog/file/2033400289",
+          "url": "https://hubcloud.mov/drive/e3xkk3txw37fj0o",
+          "filename": "The.Chosen.The.Three.Kings.2026.480p.mkv",
+          "color": "#ffd70f"
+        },
+        {
+          "quality": "720p HD",
+          "size": "460MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcloud.mov/drive/z7biy3azkkmqczq",
+          "multi_url": "https://hubdrive.blog/file/1848362785",
+          "url": "https://hubcloud.mov/drive/z7biy3azkkmqczq",
+          "filename": "The.Chosen.The.Three.Kings.2026.720p.mkv",
+          "color": "#06b6d4"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "1GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcloud.mov/drive/svz62vj05nnf7j5",
+          "multi_url": "https://hubdrive.blog/file/1845786942",
+          "url": "https://hubcloud.mov/drive/svz62vj05nnf7j5",
+          "filename": "The.Chosen.The.Three.Kings.2026.1080p.mkv",
+          "color": "#10b981"
+        },
+        {
+          "quality": "4K Ultra HD",
+          "size": "11.4GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcloud.mov/drive/3f9xswscsx2x6yv",
+          "multi_url": "https://hubdrive.blog/file/12171253817",
+          "url": "https://hubcloud.mov/drive/3f9xswscsx2x6yv",
+          "filename": "The.Chosen.The.Three.Kings.2026.2160p.mkv",
+          "color": "#8b5cf6"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=The+Chosen:+The+Three+Kings+2026+trailer",
+      "description": "The Chosen: The Three Kings (2026) starring Raj Bond, Sara Anne Burciaga.",
+      "featured": false,
+      "trending": true,
+      "heroSlide": true,
+      "status": "published",
+      "active": true,
+      "views": 94667,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt51000136",
+      "tmdb_id": "1822888",
+      "createdAt": "2026-12-20T22:59:00.476732+00:00",
+      "updatedAt": "2026-12-20T22:59:00.476732+00:00"
+    },
+    {
       "id": "1797613901448",
       "type": "series",
       "title": "Call Me Bae",
@@ -2174,7 +2344,7 @@
       "description": "Chor Nikal Ke Bhaga 2 (2026) starring Yami Gautam, Sunny Kaushal.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 92875,
@@ -3209,7 +3379,7 @@
       "description": "Udta Teer Yaar Ka (2026) starring Nidhi Uttam, Namami Vashishth.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 74807,
@@ -3219,7 +3389,7 @@
       "tmdb_id": "",
       "createdAt": "2026-12-17T20:12:09.655316+00:00",
       "updatedAt": "2026-12-18T22:15:53.358067+00:00",
-      "lastHarvestAttemptAt": "2026-12-17T20:12:37.756702+00:00"
+      "lastHarvestAttemptAt": "2026-12-20T23:00:38.041195+00:00"
     },
     {
       "id": "1797538332725",
@@ -3229,7 +3399,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "4K",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BMjQwYTcwNGMtNGZlYS00NmUxLWE1NjItNjBkMmI3ZDcyZTNhXkEyXkFqcGc@._V1_.jpg",
@@ -3279,7 +3449,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Melcow+Pondicherry+2026+trailer",
       "description": "Melcow Pondicherry (2026) starring Annamma, Arjun Ashokan.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -8636,7 +8806,7 @@
       "description": "Mookuthi Amman 2 (2026) starring Nayanthara, Duniya Vijay.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 13906,
@@ -11987,7 +12157,7 @@
       "description": "WWE Survivor Series WarGames (2026) starring Joe Anoa'i, Marcel Barthel.",
       "featured": false,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 19464,
@@ -12533,7 +12703,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=The+Man+with+the+Bag+2026+trailer",
       "description": "The Man with the Bag (2026) starring Arnold Schwarzenegger, Alan Ritchson.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -22155,7 +22325,7 @@
       "description": "Marshals (2026) starring Luke Grimes, Ash Santos.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 29167,
@@ -23875,7 +24045,41 @@
           "url": "https://www.2embed.cc/embed/tt18933846"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "5.9GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/ijdddirtfkqkbgk",
+          "multi_url": "https://hubdrive.blog/file/5395209580",
+          "url": "https://hubcloud.mov/drive/ijdddirtfkqkbgk",
+          "color": "#c084fc",
+          "filename": "Nooru.Kodi.Vaanavil.2026.2160p.WEB.DL.mkv"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "1.7GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/ngbglyq3rhgo1oa",
+          "multi_url": "https://hubdrive.blog/file/1807904999",
+          "url": "https://hubcloud.mov/drive/ngbglyq3rhgo1oa",
+          "color": "#34d399",
+          "filename": "Nooru.Kodi.Vaanavil.2026.1080p.WEB.DL.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "750MB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/1kkrutvrjaz9t1d",
+          "multi_url": "https://hubdrive.blog/file/2114441255",
+          "url": "https://hubcloud.mov/drive/1kkrutvrjaz9t1d",
+          "color": "#38bdf8",
+          "filename": "Nooru.Kodi.Vaanavil.2026.720p.WEB.DL.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Nooru+Kodi+Vaanavil+2026+trailer",
       "description": "Nooru Kodi Vaanavil (2026) starring Harish Kalyan, Siddhi Idnani.",
@@ -23890,7 +24094,8 @@
       "imdb_id": "tt18933846",
       "tmdb_id": "926867",
       "createdAt": "2026-11-06T15:30:16.418712+00:00",
-      "updatedAt": "2026-12-20T21:50:35.427091+00:00"
+      "updatedAt": "2026-12-20T22:59:29.153231+00:00",
+      "lastHarvestAttemptAt": "2026-12-20T22:59:29.153231+00:00"
     },
     {
       "id": "1793441088828",
@@ -24972,7 +25177,7 @@
       "description": "Heart of the Beast (2026) starring Brad Pitt, J.K. Simmons.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 28452,
@@ -25572,7 +25777,7 @@
       "year": 2026,
       "duration": "",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "series",
       "poster": "https://m.media-amazon.com/images/M/MV5BZGJlZWJhYmYtNjcwOS00OGMxLWJhODMtMGQ5ODQ5MDE0OTFmXkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BZGJlZWJhYmYtNjcwOS00OGMxLWJhODMtMGQ5ODQ5MDE0OTFmXkEyXkFqcGc@._V1_.jpg",
@@ -25723,7 +25928,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=The+Punisher:+One+Last+Kill+2026+trailer",
       "description": "The Punisher: One Last Kill (2026) starring Jon Bernthal, Judith Light.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -25733,7 +25938,8 @@
       "imdb_id": "tt36042156",
       "tmdb_id": "",
       "createdAt": "2026-11-05T04:30:38.920576+00:00",
-      "updatedAt": "2026-12-20T21:50:48.457382+00:00"
+      "updatedAt": "2026-12-20T21:50:48.457382+00:00",
+      "lastHarvestAttemptAt": "2026-12-20T23:00:35.871003+00:00"
     },
     {
       "id": "1793828337309",
@@ -26842,7 +27048,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BMTcyZGI2NWQtOTU3NS00NTEyLTliNDItNTQyNmFkMGZmZGQzXkEyXkFqcGc@._V1_.jpg",
@@ -26894,7 +27100,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Primetime+2026+trailer",
       "description": "Primetime (2026) starring Robert Pattinson, Merritt Wever.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -27305,7 +27511,7 @@
       "description": "How to Ruin Diwali (2026) starring Rosemary Zimu, Jailoshini Naidoo.",
       "featured": false,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 14789,
@@ -28731,7 +28937,7 @@
       "description": "Love Always (2026) starring Gouri G. Kishan, V. Jayaprakash.",
       "featured": false,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 19703,
@@ -28834,7 +29040,7 @@
       "year": 2026,
       "duration": "",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "movie",
       "poster": "https://m.media-amazon.com/images/M/MV5BZjhlYWY1NWUtYjU4Zi00MDg4LWE2N2MtYjQzMjBkMjgwOWI5XkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BZjhlYWY1NWUtYjU4Zi00MDg4LWE2N2MtYjQzMjBkMjgwOWI5XkEyXkFqcGc@._V1_.jpg",
@@ -28881,7 +29087,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Mirzapur:+The+Movie+2026+trailer",
       "description": "Mirzapur: The Movie (2026) starring Ali Fazal, Pankaj Tripathi.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -28901,7 +29107,7 @@
       "year": 2026,
       "duration": "",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "series",
       "poster": "https://m.media-amazon.com/images/M/MV5BMzRiOWExZWItOTlmOS00N2FjLWFiOWQtYTdkNGY4NjBjMGJiXkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BMzRiOWExZWItOTlmOS00N2FjLWFiOWQtYTdkNGY4NjBjMGJiXkEyXkFqcGc@._V1_.jpg",
@@ -29115,7 +29321,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Dead-End+Job+2026+trailer",
       "description": "Dead-End Job (2026) starring Lee Jae-wook, Go Min-si.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -32257,7 +32463,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BNTE1ZDFiMGEtMTRjMS00ZWZlLTgyMDctNjJkZDM2YjI4NGFlXkEyXkFqcGc@._V1_.jpg",
@@ -32293,7 +32499,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Dhoomakethu+2026+trailer",
       "description": "Dhoomakethu (2026) starring Nikhila Vimal, Sidharth Bharathan.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -32561,7 +32767,41 @@
           "url": "https://autoembed.co/movie/imdb/tt28650488"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "18GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/demswcms5bal1h1",
+          "multi_url": "https://hubdrive.blog/file/6601061375",
+          "url": "https://hubcloud.mov/drive/demswcms5bal1h1",
+          "color": "#c084fc",
+          "filename": "The.Super.Mario.Galaxy.Movie.2026.2160p.WEB.DL.mkv"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "1.7GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/x6rix4rxk1xysrr",
+          "multi_url": "https://hubdrive.blog/file/2157859970",
+          "url": "https://hubcloud.mov/drive/x6rix4rxk1xysrr",
+          "color": "#34d399",
+          "filename": "The.Super.Mario.Galaxy.Movie.2026.1080p.WEB.DL.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "750MB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/r8cpho8fr0fs0hl",
+          "multi_url": "https://hubdrive.blog/file/2023248994",
+          "url": "https://hubcloud.mov/drive/r8cpho8fr0fs0hl",
+          "color": "#38bdf8",
+          "filename": "The.Super.Mario.Galaxy.Movie.2026.720p.WEB.DL.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=The+Super+Mario+Galaxy+Movie+2026+trailer",
       "description": "The Super Mario Galaxy Movie (2026) starring Brie Larson, Virginia Dare Jelenic.",
@@ -32576,14 +32816,15 @@
       "imdb_id": "tt28650488",
       "tmdb_id": "1226863",
       "createdAt": "2026-10-22T16:22:54.324780+00:00",
-      "updatedAt": "2026-12-20T21:50:51.421806+00:00",
+      "updatedAt": "2026-12-20T22:59:35.645282+00:00",
       "torrent": {
         "name": "The Super Mario Galaxy Movie 2026 1080p Webrip HEVC x265-RMTeam ",
         "seeders": 1098,
         "size": "2.3 GB",
         "magnet": "magnet:?xt=urn:btih:6CABE9943D9642D8253D38D9D5D41743F79D8ED1&dn=The%20Super%20Mario%20Galaxy%20Movie%202026%201080p%20Webrip%20HEVC%20x265-RMTeam%20&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "6CABE9943D9642D8253D38D9D5D41743F79D8ED1"
-      }
+      },
+      "lastHarvestAttemptAt": "2026-12-20T22:59:35.645282+00:00"
     },
     {
       "id": "1792686175440",
@@ -41012,7 +41253,30 @@
           "url": "https://autoembed.co/movie/imdb/tt27425164"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "17.78GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/gdqszvtzxv8etgp",
+          "multi_url": "https://hubdrive.blog/file/19069180512",
+          "url": "https://hubcloud.mov/drive/gdqszvtzxv8etgp",
+          "color": "#c084fc",
+          "filename": "War.2.2025.2160p.WEB.DL.mkv"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "7.58GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/zafcwybk2p1zitq",
+          "multi_url": "https://hubdrive.blog/file/7750644564",
+          "url": "https://hubcloud.mov/drive/zafcwybk2p1zitq",
+          "color": "#34d399",
+          "filename": "War.2.2025.1080p.WEB.DL.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=War+2+2025+trailer",
       "description": "War 2 (2025) starring Hrithik Roshan, Kiara Advani.",
@@ -41027,14 +41291,15 @@
       "imdb_id": "tt27425164",
       "tmdb_id": "1109086",
       "createdAt": "2026-10-11T23:20:43.830826+00:00",
-      "updatedAt": "2026-12-20T21:50:13.121187+00:00",
+      "updatedAt": "2026-12-20T22:59:40.179437+00:00",
       "torrent": {
         "name": "Avengers.Infinity.War.2018.1080p.BRRip.x264-MP4",
         "seeders": 867,
         "size": "2.4 GB",
         "magnet": "magnet:?xt=urn:btih:866BDCFA006930A718ADBC21D8CAE1F2C7F9D8B3&dn=Avengers.Infinity.War.2018.1080p.BRRip.x264-MP4&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "866BDCFA006930A718ADBC21D8CAE1F2C7F9D8B3"
-      }
+      },
+      "lastHarvestAttemptAt": "2026-12-20T22:59:40.179437+00:00"
     },
     {
       "id": "1791760846049",
@@ -41776,7 +42041,7 @@
       "description": "Michael (2026) starring Jaafar Jackson, Nia Long.",
       "featured": false,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 6755,
@@ -68817,7 +69082,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BZmY3MmZiZjctOTgyYy00OGIxLTkwMDUtNDU3MGNkMGI3YWJlXkEyXkFqcGc@._V1_.jpg",
@@ -68852,7 +69117,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Animals+2026+trailer",
       "description": "Animals (2026) starring Ben Affleck, Kerry Washington.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -71221,7 +71486,30 @@
           "url": "https://autoembed.co/movie/imdb/tt13918776"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "Cloud Fast",
+          "codec": "10-Bit HEVC x265",
+          "server": "R2 Direct CDN",
+          "direct_url": "https://hubcdn.wiki/file/Lb6XOXht07L7UW9WVdXYPJboE",
+          "multi_url": "https://hubcdn.wiki/file/Lb6XOXht07L7UW9WVdXYPJboE",
+          "url": "https://hubcdn.wiki/file/Lb6XOXht07L7UW9WVdXYPJboE",
+          "color": "#34d399",
+          "filename": "The.Night.Agent.2023.1080p.WEB.DL.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "Cloud Fast",
+          "codec": "WEB-DL Clean",
+          "server": "R2 Direct CDN",
+          "direct_url": "https://hubcdn.wiki/file/zo5J7rUW69fDh5Ii2aU8qTkmN",
+          "multi_url": "https://hubcdn.wiki/file/zo5J7rUW69fDh5Ii2aU8qTkmN",
+          "url": "https://hubcdn.wiki/file/zo5J7rUW69fDh5Ii2aU8qTkmN",
+          "color": "#38bdf8",
+          "filename": "The.Night.Agent.2023.720p.WEB.DL.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=The+Night+Agent+2023+trailer",
       "description": "The Night Agent (2023) starring Gabriel Basso, Fola Evans-Akingbola.",
@@ -71236,7 +71524,8 @@
       "imdb_id": "tt13918776",
       "tmdb_id": "129552",
       "createdAt": "2026-10-08T20:57:15.726522+00:00",
-      "updatedAt": "2026-12-20T21:50:30.265369+00:00"
+      "updatedAt": "2026-12-20T22:59:42.511739+00:00",
+      "lastHarvestAttemptAt": "2026-12-20T22:59:42.511739+00:00"
     },
     {
       "id": "1791493037967",
@@ -98586,7 +98875,7 @@
       "description": "Fall 2: Deadpoint (2026) starring Harriet Slater, Arsema Thomas.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 10424,
@@ -102705,7 +102994,7 @@
       "description": "Rebel Devadas joins forces with Chandra in a dangerous world where passion and peril collide. Their turbulent alliance demands bloodshed and tests loyalties as survival becomes the ultimate stake in their fight.",
       "featured": true,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 0,
@@ -103167,8 +103456,8 @@
   "settings": {
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
-    "totalMovies": 590,
-    "lastUpdated": "2026-12-20T21:50:53.094876+00:00",
+    "totalMovies": 592,
+    "lastUpdated": "2026-12-20T22:59:28.576956+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -103201,7 +103490,7 @@
       "buttonText": "📩 Request on Telegram"
     },
     "totalSeries": 172,
-    "totalTitles": 762,
+    "totalTitles": 764,
     "stats": {
       "baseTotal": 5000,
       "base4K": 1800,
