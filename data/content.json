@@ -1,6 +1,4702 @@
 {
   "movies": [
     {
+      "id": "1797869637451",
+      "type": "series",
+      "title": "The Mentalist",
+      "genre": "Tv Series",
+      "year": 2008,
+      "duration": "",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "series",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTQ5OTgzOTczM15BMl5BanBnXkFtZTcwMDM2OTY4MQ@@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BMTQ5OTgzOTczM15BMl5BanBnXkFtZTcwMDM2OTY4MQ@@._V1_.jpg",
+      "combined": false,
+      "streamLink": "https://cinesrc.st/embed/tv/5920?s=1&e=1",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://cinesrc.st/embed/tv/5920?s=1&e=1"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://vidlink.pro/tv/5920/1/1?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 3 (VidSrc HD Mirror)",
+          "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=1&episode=1"
+        },
+        {
+          "name": "Server 4 (Backup Server)",
+          "url": "https://autoembed.me/tv/imdb/tt1196946-1-1"
+        },
+        {
+          "name": "Server 5 (Global Mirror)",
+          "url": "https://www.2embed.cc/embedtv/tt1196946&s=1&e=1"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "1080p Full HD Pack",
+          "size": "20 GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "Season Pack Cloud",
+          "direct_url": "https://hubcloud.mov/drive/1zuosczyq4zsstw",
+          "multi_url": "https://hubcloud.mov/drive/1zuosczyq4zsstw",
+          "url": "https://hubcloud.mov/drive/1zuosczyq4zsstw",
+          "color": "#34d399",
+          "filename": "The.Mentalist.S01.1080p.English.WEB-DL.5.1.ESub.x264.zip"
+        },
+        {
+          "quality": "720p HD Pack",
+          "size": "8.6 GB",
+          "codec": "WEB-DL Clean",
+          "server": "Season Pack Cloud",
+          "direct_url": "https://hubcloud.mov/drive/tibxqmtam6mjmxx",
+          "multi_url": "https://hubcloud.mov/drive/tibxqmtam6mjmxx",
+          "url": "https://hubcloud.mov/drive/tibxqmtam6mjmxx",
+          "color": "#38bdf8",
+          "filename": "The.Mentalist.S01.720p.English.WEB-DL.5.1.ESub.x264.zip"
+        },
+        {
+          "quality": "480p SD Pack",
+          "size": "3.5 GB",
+          "codec": "WEB-DL Clean",
+          "server": "Season Pack Cloud",
+          "direct_url": "https://hubcloud.mov/drive/fc9l7kt6gxs6whh",
+          "multi_url": "https://hubcloud.mov/drive/fc9l7kt6gxs6whh",
+          "url": "https://hubcloud.mov/drive/fc9l7kt6gxs6whh",
+          "color": "#fbbf24",
+          "filename": "The.Mentalist.S01.480p.English.WEB-DL.ESub.x264.zip"
+        }
+      ],
+      "seasons": [
+        {
+          "seasonNumber": 1,
+          "title": "Season 1",
+          "combined": false,
+          "streams": [
+            {
+              "name": "Server 1 (VIP Ultra HD)",
+              "url": "https://cinesrc.st/embed/tv/5920?s=1&e=1"
+            },
+            {
+              "name": "Server 2 (High Speed HD)",
+              "url": "https://vidlink.pro/tv/5920/1/1?primaryColor=0284c7&autoplay=false"
+            },
+            {
+              "name": "Server 3 (VidSrc HD Mirror)",
+              "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=1&episode=1"
+            },
+            {
+              "name": "Server 4 (Backup Server)",
+              "url": "https://autoembed.me/tv/imdb/tt1196946-1-1"
+            },
+            {
+              "name": "Server 5 (Global Mirror)",
+              "url": "https://www.2embed.cc/embedtv/tt1196946&s=1&e=1"
+            }
+          ],
+          "downloads": [
+            {
+              "quality": "1080p Full HD Pack",
+              "size": "20 GB",
+              "codec": "10-Bit HEVC x265",
+              "server": "Season Pack Cloud",
+              "direct_url": "https://hubcloud.mov/drive/1zuosczyq4zsstw",
+              "multi_url": "https://hubcloud.mov/drive/1zuosczyq4zsstw",
+              "url": "https://hubcloud.mov/drive/1zuosczyq4zsstw",
+              "color": "#34d399",
+              "filename": "The.Mentalist.S01.1080p.English.WEB-DL.5.1.ESub.x264.zip"
+            },
+            {
+              "quality": "720p HD Pack",
+              "size": "8.6 GB",
+              "codec": "WEB-DL Clean",
+              "server": "Season Pack Cloud",
+              "direct_url": "https://hubcloud.mov/drive/tibxqmtam6mjmxx",
+              "multi_url": "https://hubcloud.mov/drive/tibxqmtam6mjmxx",
+              "url": "https://hubcloud.mov/drive/tibxqmtam6mjmxx",
+              "color": "#38bdf8",
+              "filename": "The.Mentalist.S01.720p.English.WEB-DL.5.1.ESub.x264.zip"
+            },
+            {
+              "quality": "480p SD Pack",
+              "size": "3.5 GB",
+              "codec": "WEB-DL Clean",
+              "server": "Season Pack Cloud",
+              "direct_url": "https://hubcloud.mov/drive/fc9l7kt6gxs6whh",
+              "multi_url": "https://hubcloud.mov/drive/fc9l7kt6gxs6whh",
+              "url": "https://hubcloud.mov/drive/fc9l7kt6gxs6whh",
+              "color": "#fbbf24",
+              "filename": "The.Mentalist.S01.480p.English.WEB-DL.ESub.x264.zip"
+            }
+          ],
+          "episodes": [
+            {
+              "episodeNumber": 1,
+              "title": "Pilot",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=1&e=1"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/1/1?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=1&episode=1"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-1-1"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=1&e=1"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 2,
+              "title": "Red Hair and Silver Tape",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=1&e=2"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/1/2?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=1&episode=2"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-1-2"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=1&e=2"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 3,
+              "title": "Red Tide",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=1&e=3"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/1/3?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=1&episode=3"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-1-3"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=1&e=3"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 4,
+              "title": "Ladies in Red",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=1&e=4"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/1/4?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=1&episode=4"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-1-4"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=1&e=4"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 5,
+              "title": "Redwood",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=1&e=5"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/1/5?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=1&episode=5"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-1-5"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=1&e=5"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 6,
+              "title": "Red Handed",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=1&e=6"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/1/6?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=1&episode=6"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-1-6"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=1&e=6"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 7,
+              "title": "Seeing Red",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=1&e=7"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/1/7?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=1&episode=7"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-1-7"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=1&e=7"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 8,
+              "title": "The Thin Red Line",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=1&e=8"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/1/8?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=1&episode=8"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-1-8"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=1&e=8"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 9,
+              "title": "Flame Red",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=1&e=9"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/1/9?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=1&episode=9"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-1-9"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=1&e=9"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 10,
+              "title": "Red Brick and Ivy",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=1&e=10"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/1/10?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=1&episode=10"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-1-10"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=1&e=10"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 11,
+              "title": "Red John's Friends",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=1&e=11"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/1/11?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=1&episode=11"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-1-11"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=1&e=11"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 12,
+              "title": "Red Rum",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=1&e=12"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/1/12?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=1&episode=12"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-1-12"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=1&e=12"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 13,
+              "title": "Paint It Red",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=1&e=13"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/1/13?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=1&episode=13"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-1-13"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=1&e=13"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 14,
+              "title": "Crimson Casanova",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=1&e=14"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/1/14?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=1&episode=14"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-1-14"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=1&e=14"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 15,
+              "title": "Scarlett Fever",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=1&e=15"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/1/15?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=1&episode=15"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-1-15"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=1&e=15"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 16,
+              "title": "Bloodshot",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=1&e=16"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/1/16?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=1&episode=16"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-1-16"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=1&e=16"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 17,
+              "title": "Carnelian Inc.",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=1&e=17"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/1/17?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=1&episode=17"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-1-17"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=1&e=17"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 18,
+              "title": "Russet Potatoes",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=1&e=18"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/1/18?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=1&episode=18"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-1-18"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=1&e=18"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 19,
+              "title": "A Dozen Red Roses",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=1&e=19"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/1/19?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=1&episode=19"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-1-19"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=1&e=19"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 20,
+              "title": "Red Sauce",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=1&e=20"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/1/20?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=1&episode=20"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-1-20"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=1&e=20"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 21,
+              "title": "Miss Red",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=1&e=21"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/1/21?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=1&episode=21"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-1-21"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=1&e=21"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 22,
+              "title": "Blood Brothers",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=1&e=22"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/1/22?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=1&episode=22"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-1-22"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=1&e=22"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 23,
+              "title": "Red John's Footsteps",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=1&e=23"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/1/23?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=1&episode=23"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-1-23"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=1&e=23"
+                }
+              ],
+              "downloads": []
+            }
+          ]
+        },
+        {
+          "seasonNumber": 2,
+          "title": "Season 2",
+          "combined": false,
+          "streams": [
+            {
+              "name": "Server 1 (VIP Ultra HD)",
+              "url": "https://cinesrc.st/embed/tv/5920?s=2&e=1"
+            },
+            {
+              "name": "Server 2 (High Speed HD)",
+              "url": "https://vidlink.pro/tv/5920/2/1?primaryColor=0284c7&autoplay=false"
+            },
+            {
+              "name": "Server 3 (VidSrc HD Mirror)",
+              "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=2&episode=1"
+            },
+            {
+              "name": "Server 4 (Backup Server)",
+              "url": "https://autoembed.me/tv/imdb/tt1196946-2-1"
+            },
+            {
+              "name": "Server 5 (Global Mirror)",
+              "url": "https://www.2embed.cc/embedtv/tt1196946&s=2&e=1"
+            }
+          ],
+          "downloads": [
+            {
+              "quality": "1080p Full HD Pack",
+              "size": "19 GB",
+              "codec": "10-Bit HEVC x265",
+              "server": "Season Pack Cloud",
+              "direct_url": "https://hubcloud.mov/drive/jxbcj1v7hdx0g1d",
+              "multi_url": "https://hubcloud.mov/drive/jxbcj1v7hdx0g1d",
+              "url": "https://hubcloud.mov/drive/jxbcj1v7hdx0g1d",
+              "color": "#34d399",
+              "filename": "The.Mentalist.S02.1080p.English.WEB-DL.5.1.ESub.x264.zip"
+            },
+            {
+              "quality": "720p HD Pack",
+              "size": "8.5 GB",
+              "codec": "WEB-DL Clean",
+              "server": "Season Pack Cloud",
+              "direct_url": "https://hubcloud.mov/drive/d2ooofflud1sdeu",
+              "multi_url": "https://hubcloud.mov/drive/d2ooofflud1sdeu",
+              "url": "https://hubcloud.mov/drive/d2ooofflud1sdeu",
+              "color": "#38bdf8",
+              "filename": "The.Mentalist.S02.720p.English.WEB-DL.5.1.ESub.x264.zip"
+            },
+            {
+              "quality": "480p SD Pack",
+              "size": "3.5 GB",
+              "codec": "WEB-DL Clean",
+              "server": "Season Pack Cloud",
+              "direct_url": "https://hubcloud.mov/drive/0u7ewruwwl7luab",
+              "multi_url": "https://hubcloud.mov/drive/0u7ewruwwl7luab",
+              "url": "https://hubcloud.mov/drive/0u7ewruwwl7luab",
+              "color": "#fbbf24",
+              "filename": "The.Mentalist.S02.480p.English.WEB-DL.ESub.x264.zip"
+            }
+          ],
+          "episodes": [
+            {
+              "episodeNumber": 1,
+              "title": "Redemption",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=2&e=1"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/2/1?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=2&episode=1"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-2-1"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=2&e=1"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 2,
+              "title": "The Scarlet Letter",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=2&e=2"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/2/2?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=2&episode=2"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-2-2"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=2&e=2"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 3,
+              "title": "Red Badge",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=2&e=3"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/2/3?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=2&episode=3"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-2-3"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=2&e=3"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 4,
+              "title": "Red Menace",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=2&e=4"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/2/4?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=2&episode=4"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-2-4"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=2&e=4"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 5,
+              "title": "Red Scare",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=2&e=5"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/2/5?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=2&episode=5"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-2-5"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=2&e=5"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 6,
+              "title": "Black Gold and Red Blood",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=2&e=6"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/2/6?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=2&episode=6"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-2-6"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=2&e=6"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 7,
+              "title": "Red Bulls",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=2&e=7"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/2/7?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=2&episode=7"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-2-7"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=2&e=7"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 8,
+              "title": "His Red Right Hand",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=2&e=8"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/2/8?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=2&episode=8"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-2-8"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=2&e=8"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 9,
+              "title": "A Price Above Rubies",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=2&e=9"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/2/9?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=2&episode=9"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-2-9"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=2&e=9"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 10,
+              "title": "Throwing Fire",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=2&e=10"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/2/10?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=2&episode=10"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-2-10"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=2&e=10"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 11,
+              "title": "Rose-Colored Glasses",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=2&e=11"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/2/11?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=2&episode=11"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-2-11"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=2&e=11"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 12,
+              "title": "Bleeding Heart",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=2&e=12"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/2/12?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=2&episode=12"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-2-12"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=2&e=12"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 13,
+              "title": "Redline",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=2&e=13"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/2/13?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=2&episode=13"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-2-13"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=2&e=13"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 14,
+              "title": "Blood In, Blood Out",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=2&e=14"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/2/14?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=2&episode=14"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-2-14"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=2&e=14"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 15,
+              "title": "Red Herring",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=2&e=15"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/2/15?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=2&episode=15"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-2-15"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=2&e=15"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 16,
+              "title": "Code Red",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=2&e=16"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/2/16?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=2&episode=16"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-2-16"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=2&e=16"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 17,
+              "title": "The Red Box",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=2&e=17"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/2/17?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=2&episode=17"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-2-17"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=2&e=17"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 18,
+              "title": "Aingavite Baa",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=2&e=18"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/2/18?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=2&episode=18"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-2-18"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=2&e=18"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 19,
+              "title": "Blood Money",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=2&e=19"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/2/19?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=2&episode=19"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-2-19"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=2&e=19"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 20,
+              "title": "Red All Over",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=2&e=20"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/2/20?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=2&episode=20"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-2-20"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=2&e=20"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 21,
+              "title": "18-5-4",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=2&e=21"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/2/21?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=2&episode=21"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-2-21"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=2&e=21"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 22,
+              "title": "Red Letter",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=2&e=22"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/2/22?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=2&episode=22"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-2-22"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=2&e=22"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 23,
+              "title": "Red Sky in the Morning",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=2&e=23"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/2/23?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=2&episode=23"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-2-23"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=2&e=23"
+                }
+              ],
+              "downloads": []
+            }
+          ]
+        },
+        {
+          "seasonNumber": 3,
+          "title": "Season 3",
+          "combined": false,
+          "streams": [
+            {
+              "name": "Server 1 (VIP Ultra HD)",
+              "url": "https://cinesrc.st/embed/tv/5920?s=3&e=1"
+            },
+            {
+              "name": "Server 2 (High Speed HD)",
+              "url": "https://vidlink.pro/tv/5920/3/1?primaryColor=0284c7&autoplay=false"
+            },
+            {
+              "name": "Server 3 (VidSrc HD Mirror)",
+              "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=3&episode=1"
+            },
+            {
+              "name": "Server 4 (Backup Server)",
+              "url": "https://autoembed.me/tv/imdb/tt1196946-3-1"
+            },
+            {
+              "name": "Server 5 (Global Mirror)",
+              "url": "https://www.2embed.cc/embedtv/tt1196946&s=3&e=1"
+            }
+          ],
+          "downloads": [
+            {
+              "quality": "1080p Full HD Pack",
+              "size": "20 GB",
+              "codec": "10-Bit HEVC x265",
+              "server": "Season Pack Cloud",
+              "direct_url": "https://hubcloud.mov/drive/080jsw9rn86cxcn",
+              "multi_url": "https://hubcloud.mov/drive/080jsw9rn86cxcn",
+              "url": "https://hubcloud.mov/drive/080jsw9rn86cxcn",
+              "color": "#34d399",
+              "filename": "The.Mentalist.S03.1080p.English.WEB-DL.5.1.ESub.x264.zip"
+            },
+            {
+              "quality": "720p HD Pack",
+              "size": "8.8 GB",
+              "codec": "WEB-DL Clean",
+              "server": "Season Pack Cloud",
+              "direct_url": "https://hubcloud.mov/drive/mlxuclmgk4ffgyl",
+              "multi_url": "https://hubcloud.mov/drive/mlxuclmgk4ffgyl",
+              "url": "https://hubcloud.mov/drive/mlxuclmgk4ffgyl",
+              "color": "#38bdf8",
+              "filename": "The.Mentalist.S03.720p.English.WEB-DL.5.1.ESub.x264.zip"
+            },
+            {
+              "quality": "480p SD Pack",
+              "size": "3.6 GB",
+              "codec": "WEB-DL Clean",
+              "server": "Season Pack Cloud",
+              "direct_url": "https://hubcloud.mov/drive/fggatscsge6cfwg",
+              "multi_url": "https://hubcloud.mov/drive/fggatscsge6cfwg",
+              "url": "https://hubcloud.mov/drive/fggatscsge6cfwg",
+              "color": "#fbbf24",
+              "filename": "The.Mentalist.S03.480p.English.WEB-DL.ESub.x264.zip"
+            }
+          ],
+          "episodes": [
+            {
+              "episodeNumber": 1,
+              "title": "Red Sky at Night",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=3&e=1"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/3/1?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=3&episode=1"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-3-1"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=3&e=1"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 2,
+              "title": "Cackle-Bladder Blood",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=3&e=2"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/3/2?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=3&episode=2"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-3-2"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=3&e=2"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 3,
+              "title": "The Blood on His Hands",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=3&e=3"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/3/3?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=3&episode=3"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-3-3"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=3&e=3"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 4,
+              "title": "Red Carpet Treatment",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=3&e=4"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/3/4?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=3&episode=4"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-3-4"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=3&e=4"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 5,
+              "title": "The Red Ponies",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=3&e=5"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/3/5?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=3&episode=5"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-3-5"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=3&e=5"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 6,
+              "title": "Pink Chanel Suit",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=3&e=6"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/3/6?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=3&episode=6"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-3-6"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=3&e=6"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 7,
+              "title": "Red Hot",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=3&e=7"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/3/7?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=3&episode=7"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-3-7"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=3&e=7"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 8,
+              "title": "Ball of Fire",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=3&e=8"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/3/8?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=3&episode=8"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-3-8"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=3&e=8"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 9,
+              "title": "Red Moon",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=3&e=9"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/3/9?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=3&episode=9"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-3-9"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=3&e=9"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 10,
+              "title": "Jolly Red Elf",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=3&e=10"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/3/10?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=3&episode=10"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-3-10"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=3&e=10"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 11,
+              "title": "Bloodsport",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=3&e=11"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/3/11?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=3&episode=11"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-3-11"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=3&e=11"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 12,
+              "title": "Bloodhounds",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=3&e=12"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/3/12?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=3&episode=12"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-3-12"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=3&e=12"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 13,
+              "title": "Red Alert",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=3&e=13"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/3/13?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=3&episode=13"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-3-13"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=3&e=13"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 14,
+              "title": "Blood for Blood",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=3&e=14"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/3/14?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=3&episode=14"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-3-14"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=3&e=14"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 15,
+              "title": "Red Gold",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=3&e=15"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/3/15?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=3&episode=15"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-3-15"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=3&e=15"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 16,
+              "title": "Red Queen",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=3&e=16"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/3/16?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=3&episode=16"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-3-16"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=3&e=16"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 17,
+              "title": "Bloodstream",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=3&e=17"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/3/17?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=3&episode=17"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-3-17"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=3&e=17"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 18,
+              "title": "The Red Mile",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=3&e=18"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/3/18?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=3&episode=18"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-3-18"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=3&e=18"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 19,
+              "title": "Every Rose Has Its Thorn",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=3&e=19"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/3/19?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=3&episode=19"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-3-19"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=3&e=19"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 20,
+              "title": "Redacted",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=3&e=20"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/3/20?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=3&episode=20"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-3-20"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=3&e=20"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 21,
+              "title": "Like a Redheaded Stepchild",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=3&e=21"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/3/21?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=3&episode=21"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-3-21"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=3&e=21"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 22,
+              "title": "Rhapsody in Red",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=3&e=22"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/3/22?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=3&episode=22"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-3-22"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=3&e=22"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 23,
+              "title": "Strawberries and Cream, Part I",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=3&e=23"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/3/23?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=3&episode=23"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-3-23"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=3&e=23"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 24,
+              "title": "Strawberries and Cream, Part II",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=3&e=24"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/3/24?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=3&episode=24"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-3-24"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=3&e=24"
+                }
+              ],
+              "downloads": []
+            }
+          ]
+        },
+        {
+          "seasonNumber": 4,
+          "title": "Season 4",
+          "combined": false,
+          "streams": [
+            {
+              "name": "Server 1 (VIP Ultra HD)",
+              "url": "https://cinesrc.st/embed/tv/5920?s=4&e=1"
+            },
+            {
+              "name": "Server 2 (High Speed HD)",
+              "url": "https://vidlink.pro/tv/5920/4/1?primaryColor=0284c7&autoplay=false"
+            },
+            {
+              "name": "Server 3 (VidSrc HD Mirror)",
+              "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=4&episode=1"
+            },
+            {
+              "name": "Server 4 (Backup Server)",
+              "url": "https://autoembed.me/tv/imdb/tt1196946-4-1"
+            },
+            {
+              "name": "Server 5 (Global Mirror)",
+              "url": "https://www.2embed.cc/embedtv/tt1196946&s=4&e=1"
+            }
+          ],
+          "downloads": [
+            {
+              "quality": "1080p Full HD Pack",
+              "size": "20 GB",
+              "codec": "10-Bit HEVC x265",
+              "server": "Season Pack Cloud",
+              "direct_url": "https://hubcloud.mov/drive/x8lnvlvflxdwwwp",
+              "multi_url": "https://hubcloud.mov/drive/x8lnvlvflxdwwwp",
+              "url": "https://hubcloud.mov/drive/x8lnvlvflxdwwwp",
+              "color": "#34d399",
+              "filename": "The.Mentalist.S04.1080p.English.WEB-DL.5.1.ESub.x264.zip"
+            },
+            {
+              "quality": "720p HD Pack",
+              "size": "8.7 GB",
+              "codec": "WEB-DL Clean",
+              "server": "Season Pack Cloud",
+              "direct_url": "https://hubcloud.mov/drive/wpgrywdfnew1gyd",
+              "multi_url": "https://hubcloud.mov/drive/wpgrywdfnew1gyd",
+              "url": "https://hubcloud.mov/drive/wpgrywdfnew1gyd",
+              "color": "#38bdf8",
+              "filename": "The.Mentalist.S04.720p.English.WEB-DL.5.1.ESub.x264.zip"
+            },
+            {
+              "quality": "480p SD Pack",
+              "size": "3.5 GB",
+              "codec": "WEB-DL Clean",
+              "server": "Season Pack Cloud",
+              "direct_url": "https://hubcloud.mov/drive/qeuhauaat17auhq",
+              "multi_url": "https://hubcloud.mov/drive/qeuhauaat17auhq",
+              "url": "https://hubcloud.mov/drive/qeuhauaat17auhq",
+              "color": "#fbbf24",
+              "filename": "The.Mentalist.S04.480p.English.WEB-DL.ESub.x264.zip"
+            }
+          ],
+          "episodes": [
+            {
+              "episodeNumber": 1,
+              "title": "Scarlet Ribbons",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=4&e=1"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/4/1?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=4&episode=1"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-4-1"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=4&e=1"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 2,
+              "title": "Little Red Book",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=4&e=2"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/4/2?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=4&episode=2"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-4-2"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=4&e=2"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 3,
+              "title": "Pretty Red Balloon",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=4&e=3"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/4/3?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=4&episode=3"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-4-3"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=4&e=3"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 4,
+              "title": "Ring Around the Rosie",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=4&e=4"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/4/4?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=4&episode=4"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-4-4"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=4&e=4"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 5,
+              "title": "Blood and Sand",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=4&e=5"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/4/5?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=4&episode=5"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-4-5"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=4&e=5"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 6,
+              "title": "Where in the World is Carmine O'Brien?",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=4&e=6"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/4/6?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=4&episode=6"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-4-6"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=4&e=6"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 7,
+              "title": "Blinking Red Light",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=4&e=7"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/4/7?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=4&episode=7"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-4-7"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=4&e=7"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 8,
+              "title": "Pink Tops",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=4&e=8"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/4/8?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=4&episode=8"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-4-8"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=4&e=8"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 9,
+              "title": "The Redshirt",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=4&e=9"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/4/9?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=4&episode=9"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-4-9"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=4&e=9"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 10,
+              "title": "Fugue in Red",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=4&e=10"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/4/10?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=4&episode=10"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-4-10"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=4&e=10"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 11,
+              "title": "Always Bet on Red",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=4&e=11"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/4/11?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=4&episode=11"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-4-11"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=4&e=11"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 12,
+              "title": "My Bloody Valentine",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=4&e=12"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/4/12?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=4&episode=12"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-4-12"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=4&e=12"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 13,
+              "title": "Red Is the New Black",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=4&e=13"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/4/13?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=4&episode=13"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-4-13"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=4&e=13"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 14,
+              "title": "At First Blush",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=4&e=14"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/4/14?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=4&episode=14"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-4-14"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=4&e=14"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 15,
+              "title": "War of the Roses",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=4&e=15"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/4/15?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=4&episode=15"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-4-15"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=4&e=15"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 16,
+              "title": "His Thoughts Were Red Thoughts",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=4&e=16"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/4/16?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=4&episode=16"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-4-16"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=4&e=16"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 17,
+              "title": "Cheap Burgundy",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=4&e=17"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/4/17?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=4&episode=17"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-4-17"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=4&e=17"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 18,
+              "title": "Ruddy Cheeks",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=4&e=18"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/4/18?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=4&episode=18"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-4-18"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=4&e=18"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 19,
+              "title": "Pink Champagne on Ice",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=4&e=19"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/4/19?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=4&episode=19"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-4-19"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=4&e=19"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 20,
+              "title": "Something's Rotten in Redmund",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=4&e=20"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/4/20?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=4&episode=20"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-4-20"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=4&e=20"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 21,
+              "title": "Ruby Slippers",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=4&e=21"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/4/21?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=4&episode=21"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-4-21"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=4&e=21"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 22,
+              "title": "So Long, and Thanks for All the Red Snapper",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=4&e=22"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/4/22?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=4&episode=22"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-4-22"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=4&e=22"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 23,
+              "title": "Red Rover, Red Rover",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=4&e=23"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/4/23?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=4&episode=23"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-4-23"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=4&e=23"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 24,
+              "title": "The Crimson Hat",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=4&e=24"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/4/24?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=4&episode=24"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-4-24"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=4&e=24"
+                }
+              ],
+              "downloads": []
+            }
+          ]
+        },
+        {
+          "seasonNumber": 5,
+          "title": "Season 5",
+          "combined": false,
+          "streams": [
+            {
+              "name": "Server 1 (VIP Ultra HD)",
+              "url": "https://cinesrc.st/embed/tv/5920?s=5&e=1"
+            },
+            {
+              "name": "Server 2 (High Speed HD)",
+              "url": "https://vidlink.pro/tv/5920/5/1?primaryColor=0284c7&autoplay=false"
+            },
+            {
+              "name": "Server 3 (VidSrc HD Mirror)",
+              "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=5&episode=1"
+            },
+            {
+              "name": "Server 4 (Backup Server)",
+              "url": "https://autoembed.me/tv/imdb/tt1196946-5-1"
+            },
+            {
+              "name": "Server 5 (Global Mirror)",
+              "url": "https://www.2embed.cc/embedtv/tt1196946&s=5&e=1"
+            }
+          ],
+          "downloads": [
+            {
+              "quality": "4K Ultra HD Pack",
+              "size": "5.7 GB",
+              "codec": "10-Bit HEVC x265",
+              "server": "Season Pack Cloud",
+              "direct_url": "https://hubcloud.mov/drive/wvdtgy7wwczzkzw",
+              "multi_url": "https://hubcloud.mov/drive/wvdtgy7wwczzkzw",
+              "url": "https://hubcloud.mov/drive/wvdtgy7wwczzkzw",
+              "color": "#c084fc",
+              "filename": "The.Mentalist.S05.720p.AMZN.WEB-DL.English.DDP5.1.H.zip"
+            },
+            {
+              "quality": "1080p Full HD Pack",
+              "size": "29 GB",
+              "codec": "10-Bit HEVC x265",
+              "server": "Season Pack Cloud",
+              "direct_url": "https://hubcloud.mov/drive/sdpwjsdis7s1hfw",
+              "multi_url": "https://hubcloud.mov/drive/sdpwjsdis7s1hfw",
+              "url": "https://hubcloud.mov/drive/sdpwjsdis7s1hfw",
+              "color": "#34d399",
+              "filename": "The.Mentalist.S05.1080p.AMZN.WEB-DL.DDP5.1.H.zip"
+            },
+            {
+              "quality": "720p HD Pack",
+              "size": "5.7 GB",
+              "codec": "WEB-DL Clean",
+              "server": "Season Pack Cloud",
+              "direct_url": "https://hubcloud.mov/drive/4vr42jskxxjlz4d",
+              "multi_url": "https://hubcloud.mov/drive/4vr42jskxxjlz4d",
+              "url": "https://hubcloud.mov/drive/4vr42jskxxjlz4d",
+              "color": "#38bdf8",
+              "filename": "The.Mentalist.S05.720p.AMZN.WEB-DL.DDP5.1.H.zip"
+            }
+          ],
+          "episodes": [
+            {
+              "episodeNumber": 1,
+              "title": "The Crimson Ticket",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=5&e=1"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/5/1?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=5&episode=1"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-5-1"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=5&e=1"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 2,
+              "title": "Devil's Cherry",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=5&e=2"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/5/2?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=5&episode=2"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-5-2"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=5&e=2"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 3,
+              "title": "Not One Red Cent",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=5&e=3"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/5/3?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=5&episode=3"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-5-3"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=5&e=3"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 4,
+              "title": "Blood Feud",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=5&e=4"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/5/4?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=5&episode=4"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-5-4"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=5&e=4"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 5,
+              "title": "Red Dawn",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=5&e=5"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/5/5?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=5&episode=5"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-5-5"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=5&e=5"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 6,
+              "title": "Cherry Picked",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=5&e=6"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/5/6?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=5&episode=6"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-5-6"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=5&e=6"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 7,
+              "title": "If It Bleeds, It Leads",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=5&e=7"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/5/7?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=5&episode=7"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-5-7"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=5&e=7"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 8,
+              "title": "Red Sails in the Sunset",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=5&e=8"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/5/8?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=5&episode=8"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-5-8"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=5&e=8"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 9,
+              "title": "Black Cherry",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=5&e=9"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/5/9?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=5&episode=9"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-5-9"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=5&e=9"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 10,
+              "title": "Panama Red",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=5&e=10"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/5/10?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=5&episode=10"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-5-10"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=5&e=10"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 11,
+              "title": "Days of Wine and Roses",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=5&e=11"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/5/11?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=5&episode=11"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-5-11"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=5&e=11"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 12,
+              "title": "Little Red Corvette",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=5&e=12"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/5/12?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=5&episode=12"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-5-12"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=5&e=12"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 13,
+              "title": "The Red Barn",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=5&e=13"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/5/13?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=5&episode=13"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-5-13"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=5&e=13"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 14,
+              "title": "Red in Tooth and Claw",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=5&e=14"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/5/14?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=5&episode=14"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-5-14"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=5&e=14"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 15,
+              "title": "Red Lacquer Nail Polish",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=5&e=15"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/5/15?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=5&episode=15"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-5-15"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=5&e=15"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 16,
+              "title": "There Will Be Blood",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=5&e=16"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/5/16?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=5&episode=16"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-5-16"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=5&e=16"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 17,
+              "title": "Red, White and Blue",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=5&e=17"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/5/17?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=5&episode=17"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-5-17"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=5&e=17"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 18,
+              "title": "Behind the Red Curtain",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=5&e=18"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/5/18?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=5&episode=18"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-5-18"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=5&e=18"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 19,
+              "title": "Red Letter Day",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=5&e=19"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/5/19?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=5&episode=19"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-5-19"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=5&e=19"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 20,
+              "title": "Red Velvet Cupcakes",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=5&e=20"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/5/20?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=5&episode=20"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-5-20"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=5&e=20"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 21,
+              "title": "Red and Itchy",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=5&e=21"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/5/21?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=5&episode=21"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-5-21"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=5&e=21"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 22,
+              "title": "Red John's Rules",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=5&e=22"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/5/22?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=5&episode=22"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-5-22"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=5&e=22"
+                }
+              ],
+              "downloads": []
+            }
+          ]
+        },
+        {
+          "seasonNumber": 6,
+          "title": "Season 6",
+          "combined": false,
+          "streams": [
+            {
+              "name": "Server 1 (VIP Ultra HD)",
+              "url": "https://cinesrc.st/embed/tv/5920?s=6&e=1"
+            },
+            {
+              "name": "Server 2 (High Speed HD)",
+              "url": "https://vidlink.pro/tv/5920/6/1?primaryColor=0284c7&autoplay=false"
+            },
+            {
+              "name": "Server 3 (VidSrc HD Mirror)",
+              "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=6&episode=1"
+            },
+            {
+              "name": "Server 4 (Backup Server)",
+              "url": "https://autoembed.me/tv/imdb/tt1196946-6-1"
+            },
+            {
+              "name": "Server 5 (Global Mirror)",
+              "url": "https://www.2embed.cc/embedtv/tt1196946&s=6&e=1"
+            }
+          ],
+          "downloads": [],
+          "episodes": [
+            {
+              "episodeNumber": 1,
+              "title": "The Desert Rose",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=6&e=1"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/6/1?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=6&episode=1"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-6-1"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=6&e=1"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 2,
+              "title": "Black-Winged Redbird",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=6&e=2"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/6/2?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=6&episode=2"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-6-2"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=6&e=2"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 3,
+              "title": "Wedding in Red",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=6&e=3"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/6/3?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=6&episode=3"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-6-3"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=6&e=3"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 4,
+              "title": "Red Listed",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=6&e=4"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/6/4?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=6&episode=4"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-6-4"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=6&e=4"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 5,
+              "title": "The Red Tattoo",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=6&e=5"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/6/5?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=6&episode=5"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-6-5"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=6&e=5"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 6,
+              "title": "Fire and Brimstone",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=6&e=6"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/6/6?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=6&episode=6"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-6-6"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=6&e=6"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 7,
+              "title": "The Great Red Dragon",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=6&e=7"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/6/7?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=6&episode=7"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-6-7"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=6&e=7"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 8,
+              "title": "Red John",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=6&e=8"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/6/8?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=6&episode=8"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-6-8"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=6&e=8"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 9,
+              "title": "My Blue Heaven",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=6&e=9"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/6/9?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=6&episode=9"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-6-9"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=6&e=9"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 10,
+              "title": "Green Thumb",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=6&e=10"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/6/10?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=6&episode=10"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-6-10"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=6&e=10"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 11,
+              "title": "White Lines",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=6&e=11"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/6/11?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=6&episode=11"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-6-11"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=6&e=11"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 12,
+              "title": "The Golden Hammer",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=6&e=12"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/6/12?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=6&episode=12"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-6-12"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=6&e=12"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 13,
+              "title": "Black Helicopters",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=6&e=13"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/6/13?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=6&episode=13"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-6-13"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=6&e=13"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 14,
+              "title": "Grey Water",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=6&e=14"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/6/14?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=6&episode=14"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-6-14"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=6&e=14"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 15,
+              "title": "White As the Driven Snow",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=6&e=15"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/6/15?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=6&episode=15"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-6-15"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=6&e=15"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 16,
+              "title": "Violets",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=6&e=16"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/6/16?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=6&episode=16"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-6-16"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=6&e=16"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 17,
+              "title": "Silver Wings of Time",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=6&e=17"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/6/17?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=6&episode=17"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-6-17"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=6&e=17"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 18,
+              "title": "Forest Green",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=6&e=18"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/6/18?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=6&episode=18"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-6-18"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=6&e=18"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 19,
+              "title": "Brown Eyed Girls",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=6&e=19"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/6/19?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=6&episode=19"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-6-19"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=6&e=19"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 20,
+              "title": "Il Tavolo Bianco",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=6&e=20"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/6/20?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=6&episode=20"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-6-20"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=6&e=20"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 21,
+              "title": "Black Hearts",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=6&e=21"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/6/21?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=6&episode=21"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-6-21"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=6&e=21"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 22,
+              "title": "Blue Bird",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=6&e=22"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/6/22?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=6&episode=22"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-6-22"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=6&e=22"
+                }
+              ],
+              "downloads": []
+            }
+          ]
+        },
+        {
+          "seasonNumber": 7,
+          "title": "Season 7",
+          "combined": false,
+          "streams": [
+            {
+              "name": "Server 1 (VIP Ultra HD)",
+              "url": "https://cinesrc.st/embed/tv/5920?s=7&e=1"
+            },
+            {
+              "name": "Server 2 (High Speed HD)",
+              "url": "https://vidlink.pro/tv/5920/7/1?primaryColor=0284c7&autoplay=false"
+            },
+            {
+              "name": "Server 3 (VidSrc HD Mirror)",
+              "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=7&episode=1"
+            },
+            {
+              "name": "Server 4 (Backup Server)",
+              "url": "https://autoembed.me/tv/imdb/tt1196946-7-1"
+            },
+            {
+              "name": "Server 5 (Global Mirror)",
+              "url": "https://www.2embed.cc/embedtv/tt1196946&s=7&e=1"
+            }
+          ],
+          "downloads": [],
+          "episodes": [
+            {
+              "episodeNumber": 1,
+              "title": "Nothing But Blue Skies",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=7&e=1"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/7/1?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=7&episode=1"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-7-1"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=7&e=1"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 2,
+              "title": "The Greybar Hotel",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=7&e=2"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/7/2?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=7&episode=2"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-7-2"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=7&e=2"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 3,
+              "title": "Orange Blossom Ice Cream",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=7&e=3"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/7/3?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=7&episode=3"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-7-3"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=7&e=3"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 4,
+              "title": "Black Market",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=7&e=4"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/7/4?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=7&episode=4"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-7-4"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=7&e=4"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 5,
+              "title": "The Silver Briefcase",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=7&e=5"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/7/5?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=7&episode=5"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-7-5"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=7&e=5"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 6,
+              "title": "Green Light",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=7&e=6"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/7/6?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=7&episode=6"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-7-6"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=7&e=6"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 7,
+              "title": "Little Yellow House",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=7&e=7"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/7/7?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=7&episode=7"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-7-7"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=7&e=7"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 8,
+              "title": "The Whites of His Eyes",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=7&e=8"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/7/8?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=7&episode=8"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-7-8"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=7&e=8"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 9,
+              "title": "Copper Bullet",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=7&e=9"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/7/9?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=7&episode=9"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-7-9"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=7&e=9"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 10,
+              "title": "Nothing Gold Can Stay",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=7&e=10"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/7/10?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=7&episode=10"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-7-10"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=7&e=10"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 11,
+              "title": "Byzantium",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=7&e=11"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/7/11?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=7&episode=11"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-7-11"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=7&e=11"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 12,
+              "title": "Brown Shag Carpet",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=7&e=12"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/7/12?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=7&episode=12"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-7-12"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=7&e=12"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 13,
+              "title": "White Orchids",
+              "duration": "60m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/5920?s=7&e=13"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/5920/7/13?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=5920&season=7&episode=13"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt1196946-7-13"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt1196946&s=7&e=13"
+                }
+              ],
+              "downloads": []
+            }
+          ]
+        }
+      ],
+      "trailerLink": "https://www.youtube.com/results?search_query=The+Mentalist+2008+trailer",
+      "description": "The Mentalist (2008) starring Simon Baker, Robin Tunney.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 9554,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt1196946",
+      "tmdb_id": "5920",
+      "createdAt": "2026-12-21T16:13:55.601466+00:00",
+      "updatedAt": "2026-12-21T16:13:55.601466+00:00"
+    },
+    {
       "id": "1797823432451",
       "type": "series",
       "title": "She Hulk: Attorney at Law",
@@ -2299,7 +6995,7 @@
       "description": "Frisco King (2026) starring Samuel L. Jackson, Asa Germann.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 93561,
@@ -4044,7 +8740,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Melcow+Pondicherry+2026+trailer",
       "description": "Melcow Pondicherry (2026) starring Annamma, Arjun Ashokan.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -7259,7 +11955,7 @@
       "description": "The Murder of JonBenét Ramsey (2026) starring Melissa McCarthy, Clive Owen.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 25082,
@@ -7541,7 +12237,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BYzMzZGQ1MDQtOWI1Ny00YTE3LTg0ZmQtZTM0MTcxOTZlZjY2XkEyXkFqcGc@._V1_.jpg",
@@ -7591,8 +12287,8 @@
       "trailerLink": "https://www.youtube.com/results?search_query=How+to+Rob+a+Bank+2026+trailer",
       "description": "How to Rob a Bank (2026) starring Nicholas Hoult, Zoë Kravitz.",
       "featured": false,
-      "trending": false,
-      "heroSlide": true,
+      "trending": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 8667,
@@ -9237,7 +13933,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=The+Gallerist+2026+trailer",
       "description": "The Gallerist (2026) starring Natalie Portman, Jenna Ortega.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -9395,8 +14091,8 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Mookuthi+Amman+2+2026+trailer",
       "description": "Mookuthi Amman 2 (2026) starring Nayanthara, Duniya Vijay.",
       "featured": false,
-      "trending": false,
-      "heroSlide": false,
+      "trending": true,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 13906,
@@ -10343,7 +15039,7 @@
       "year": 2026,
       "duration": "",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "series",
       "poster": "https://m.media-amazon.com/images/M/MV5BNjE5NmZhZGUtOTIxMC00NzE0LTg1NDYtMTMxM2ZjMzdiODk5XkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BNjE5NmZhZGUtOTIxMC00NzE0LTg1NDYtMTMxM2ZjMzdiODk5XkEyXkFqcGc@._V1_.jpg",
@@ -11354,7 +16050,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Pride+and+Prejudice+2026+trailer",
       "description": "Pride and Prejudice (2026) starring Emma Corrin, Olivia Colman.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -12697,7 +17393,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BYWFkYzE3OWEtZjUyYy00YzI2LWE2OGQtMjE2MjIwZmRjYjMyXkEyXkFqcGc@._V1_.jpg",
@@ -12747,8 +17443,8 @@
       "trailerLink": "https://www.youtube.com/results?search_query=WWE+Survivor+Series+WarGames+2026+trailer",
       "description": "WWE Survivor Series WarGames (2026) starring Joe Anoa'i, Marcel Barthel.",
       "featured": false,
-      "trending": true,
-      "heroSlide": true,
+      "trending": false,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 19464,
@@ -12985,8 +17681,8 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Trinity+2026+trailer",
       "description": "Trinity (2026) starring Gugu Mbatha-Raw, Richard Madden.",
       "featured": false,
-      "trending": true,
-      "heroSlide": true,
+      "trending": false,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 18004,
@@ -13076,7 +17772,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BZjE3ZDI0MmItMDIyMC00NzU2LTk2OTQtZTUxYTlkMjlkNmY3XkEyXkFqcGc@._V1_.jpg",
@@ -13126,7 +17822,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Hope+2026+trailer",
       "description": "Hope (2026) starring Hwang Jung-min, Zo In-sung.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -24702,7 +29398,7 @@
       "description": "Nooru Kodi Vaanavil (2026) starring Harish Kalyan, Siddhi Idnani.",
       "featured": false,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 24795,
@@ -26394,7 +31090,7 @@
       "year": 2026,
       "duration": "",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "series",
       "poster": "https://m.media-amazon.com/images/M/MV5BZGJlZWJhYmYtNjcwOS00OGMxLWJhODMtMGQ5ODQ5MDE0OTFmXkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BZGJlZWJhYmYtNjcwOS00OGMxLWJhODMtMGQ5ODQ5MDE0OTFmXkEyXkFqcGc@._V1_.jpg",
@@ -26545,7 +31241,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=The+Punisher:+One+Last+Kill+2026+trailer",
       "description": "The Punisher: One Last Kill (2026) starring Jon Bernthal, Judith Light.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -27512,7 +32208,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BNDBmN2E2YTQtMWE2Ni00ZjMxLWE4NGItODk2ZDZjZDU0MjdlXkEyXkFqcGc@._V1_.jpg",
@@ -27575,7 +32271,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=The+Mongoose+2026+trailer",
       "description": "The Mongoose (2026) starring Liam Neeson, Marisa Tomei.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -27706,8 +32402,8 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Primetime+2026+trailer",
       "description": "Primetime (2026) starring Robert Pattinson, Merritt Wever.",
       "featured": false,
-      "trending": false,
-      "heroSlide": false,
+      "trending": true,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 23760,
@@ -29694,7 +34390,7 @@
       "description": "Mirzapur: The Movie (2026) starring Ali Fazal, Pankaj Tripathi.",
       "featured": false,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 16537,
@@ -29713,7 +34409,7 @@
       "year": 2026,
       "duration": "",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "series",
       "poster": "https://m.media-amazon.com/images/M/MV5BMzRiOWExZWItOTlmOS00N2FjLWFiOWQtYTdkNGY4NjBjMGJiXkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BMzRiOWExZWItOTlmOS00N2FjLWFiOWQtYTdkNGY4NjBjMGJiXkEyXkFqcGc@._V1_.jpg",
@@ -29927,8 +34623,8 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Dead-End+Job+2026+trailer",
       "description": "Dead-End Job (2026) starring Lee Jae-wook, Go Min-si.",
       "featured": false,
-      "trending": false,
-      "heroSlide": false,
+      "trending": true,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 9581,
@@ -30062,7 +34758,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BYjg0ZTIyMTctZGJiOC00ODcxLTg2MGUtZjMyMDg5OTVjNDVjXkEyXkFqcGc@._V1_.jpg",
@@ -30103,8 +34799,8 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Cold+Call+2026+trailer",
       "description": "Cold Call (2026) starring Krishna Vijay, Shree Vaishnav.",
       "featured": false,
-      "trending": false,
-      "heroSlide": false,
+      "trending": true,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 19287,
@@ -32882,7 +37578,7 @@
       "description": "Pehla Pyaar Doosri Baar (2026) starring Alisha Chopra, Sparsh Walia.",
       "featured": false,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 20622,
@@ -33097,7 +37793,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BNTE1ZDFiMGEtMTRjMS00ZWZlLTgyMDctNjJkZDM2YjI4NGFlXkEyXkFqcGc@._V1_.jpg",
@@ -33133,7 +37829,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Dhoomakethu+2026+trailer",
       "description": "Dhoomakethu (2026) starring Nikhila Vimal, Sidharth Bharathan.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -35099,7 +39795,7 @@
       "description": "Ghost in the Cell (2026) starring Abimana Aryasatya, Almanzo Konoralma.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 15367,
@@ -43560,7 +48256,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "south_new",
       "industry": "South",
       "poster": "https://m.media-amazon.com/images/M/MV5BMGFhZDkxYjYtZGViYy00MTgyLTliNWQtOWFlZmNmZmI4MWZkXkEyXkFqcGc@._V1_.jpg",
@@ -43599,7 +48295,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Gatta+Kusthi+2+2026+trailer",
       "description": "Gatta Kusthi 2 (2026) starring Vishnu Vishal, Aishwarya Lekshmi.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -69675,7 +74371,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BZmY3MmZiZjctOTgyYy00OGIxLTkwMDUtNDU3MGNkMGI3YWJlXkEyXkFqcGc@._V1_.jpg",
@@ -69710,7 +74406,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Animals+2026+trailer",
       "description": "Animals (2026) starring Ben Affleck, Kerry Washington.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -73055,7 +77751,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BYzRmMDQ1MjAtOWEwMi00YWMxLTg0YTQtZmRkMjM5MjgwYmZlXkEyXkFqcGc@._V1_.jpg",
@@ -73090,7 +77786,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Epic+-+First+Semester+2026+trailer",
       "description": "Epic - First Semester (2026) starring Anand Deverakonda, Vaishnavi Chaitanya.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -99398,7 +104094,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Fall+2:+Deadpoint+2026+trailer",
       "description": "Fall 2: Deadpoint (2026) starring Harriet Slater, Arsema Thomas.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -99464,7 +104160,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BNmViYjA1ODAtZmZiYy00NzJlLTk2MzQtOWE2NDE0YTc2ZTBlXkEyXkFqcGc@._V1_.jpg",
@@ -99499,7 +104195,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Bombay+Stories+2026+trailer",
       "description": "Bombay Stories (2026) starring Monica Aggarwal, Bilal Ahamad Bhagat.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -100319,7 +105015,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "poster": "https://m.media-amazon.com/images/M/MV5BMzJlNzY1MTQtM2VmMy00OWQ4LTk0ZDQtODZiODUwMWZkZWYyXkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BMzJlNzY1MTQtM2VmMy00OWQ4LTk0ZDQtODZiODUwMWZkZWYyXkEyXkFqcGc@._V1_.jpg",
       "streamLink": "https://vidlink.pro/movie/tt27050858?primaryColor=0284c7&autoplay=false",
@@ -100376,7 +105072,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Drishyam:+The+Conclusion+2026+trailer",
       "description": "Drishyam: The Conclusion (2026) starring Shriya Saran, Ishita Dutta.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -103508,7 +108204,7 @@
       "description": "Rebel Devadas joins forces with Chandra in a dangerous world where passion and peril collide. Their turbulent alliance demands bloodshed and tests loyalties as survival becomes the ultimate stake in their fight.",
       "featured": true,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 0,
@@ -103962,7 +108658,7 @@
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
     "totalMovies": 592,
-    "lastUpdated": "2026-12-21T15:55:11.474689+00:00",
+    "lastUpdated": "2026-12-21T16:14:00.427536+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -103994,8 +108690,8 @@
       "telegramLink": "https://t.me/+RiHbn8NTbuZhMDE1",
       "buttonText": "📩 Request on Telegram"
     },
-    "totalSeries": 173,
-    "totalTitles": 765,
+    "totalSeries": 174,
+    "totalTitles": 766,
     "stats": {
       "baseTotal": 5000,
       "base4K": 1800,
