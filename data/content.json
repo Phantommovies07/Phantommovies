@@ -6786,8 +6786,9 @@
           "quality": "4K Ultra HD",
           "size": "12.8GB",
           "server": "Fast Cloud",
-          "url": "https://hubdrive.blog/file/9750489635",
-          "color": "#8b5cf6"
+          "url": "https://hubcloud.mov/drive/xpg0ekvaf01ahkz",
+          "color": "#8b5cf6",
+          "direct_url": "https://hubcloud.mov/drive/xpg0ekvaf01ahkz"
         }
       ],
       "seasons": [
@@ -6861,7 +6862,7 @@
       "imdb_id": "tt9502308",
       "tmdb_id": "",
       "createdAt": "2026-12-11T09:56:27.877363+00:00",
-      "updatedAt": "2026-12-19T12:37:29.198676+00:00",
+      "updatedAt": "2026-12-21T15:54:22.450200+00:00",
       "lastHarvestAttemptAt": "2026-12-21T11:25:24.881020+00:00"
     },
     {
@@ -8511,8 +8512,9 @@
               "quality": "4K Ultra HD",
               "size": "40GB",
               "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/file/29046607660",
-              "color": "#8b5cf6"
+              "url": "https://hubcloud.mov/drive/qwo17fqshtchjao",
+              "color": "#8b5cf6",
+              "direct_url": "https://hubcloud.mov/drive/qwo17fqshtchjao"
             }
           ],
           "episodes": []
@@ -8560,7 +8562,7 @@
       "imdb_id": "tt28756872",
       "tmdb_id": "233732",
       "createdAt": "2026-12-04T10:03:37.684576+00:00",
-      "updatedAt": "2026-12-12T14:58:05.613709+00:00",
+      "updatedAt": "2026-12-21T15:54:21.613791+00:00",
       "lastHarvestAttemptAt": "2026-12-20T09:51:37.308274+00:00"
     },
     {
@@ -12935,8 +12937,9 @@
               "quality": "1080p Full HD",
               "size": "4.2GB",
               "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/file/6308359467",
-              "color": "#10b981"
+              "url": "https://hubcloud.mov/drive/y8geisy1girrg96",
+              "color": "#10b981",
+              "direct_url": "https://hubcloud.mov/drive/y8geisy1girrg96"
             },
             {
               "quality": "4K Ultra HD",
@@ -12992,7 +12995,7 @@
       "imdb_id": "tt37433759",
       "tmdb_id": "294607",
       "createdAt": "2026-12-02T13:25:35.703733+00:00",
-      "updatedAt": "2026-12-21T05:59:47.365151+00:00",
+      "updatedAt": "2026-12-21T15:54:34.181347+00:00",
       "lastHarvestAttemptAt": "2026-12-20T09:51:41.455652+00:00"
     },
     {
@@ -13182,9 +13185,9 @@
           "quality": "1080p Full HD",
           "size": "7GB",
           "server": "Fast Cloud",
-          "direct_url": "https://hubdrive.blog/file/9105751341",
+          "direct_url": "https://hubcloud.mov/drive/tr1imnlie1r6m0o",
           "multi_url": "https://hubdrive.blog/file/9105751341",
-          "url": "https://hubdrive.blog/file/9105751341",
+          "url": "https://hubcloud.mov/drive/tr1imnlie1r6m0o",
           "filename": "In.a.Holidaze.1080p.Full.HD.mkv",
           "color": "#10b981"
         },
@@ -13213,7 +13216,7 @@
       "imdb_id": "tt34691287",
       "tmdb_id": "1588626",
       "createdAt": "2026-12-02T13:25:31.136978+00:00",
-      "updatedAt": "2026-12-20T05:27:34.265974+00:00"
+      "updatedAt": "2026-12-21T15:54:22.985775+00:00"
     },
     {
       "id": "1796217935970",
@@ -27566,17 +27569,6 @@
           "url": "https://hubcloud.mov/drive/8ojrggjjgjx58g8",
           "color": "#38bdf8",
           "filename": "The.Mongoose.2026.720p.WEB.DL.mkv"
-        },
-        {
-          "quality": "480p SD",
-          "size": "390MB",
-          "codec": "WEB-DL Clean",
-          "server": "R2 Direct CDN",
-          "direct_url": "https://hubcdn.club/file/eRGRbqXJRzHNCVMGa4IcKacBG",
-          "multi_url": "https://hubcdn.club/file/eRGRbqXJRzHNCVMGa4IcKacBG",
-          "url": "https://hubcdn.club/file/eRGRbqXJRzHNCVMGa4IcKacBG",
-          "color": "#fbbf24",
-          "filename": "The.Mongoose.2026.480p.WEB.DL.mkv"
         }
       ],
       "seasons": [],
@@ -27593,7 +27585,7 @@
       "imdb_id": "tt13611778",
       "tmdb_id": "1294189",
       "createdAt": "2026-11-04T15:52:59.606089+00:00",
-      "updatedAt": "2026-12-09T17:00:20.713567+00:00"
+      "updatedAt": "2026-12-21T15:54:26.139951+00:00"
     },
     {
       "id": "1793765559340",
@@ -40580,17 +40572,7 @@
           "url": "https://autoembed.co/movie/imdb/tt3890160"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "400MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/PhSHXFPS8Ut9pOHK7gyOVq4oP",
-          "color": "#ffd70f",
-          "filename": "Baby.Driver.2017.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/PhSHXFPS8Ut9pOHK7gyOVq4oP"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Baby+Driver+2017+trailer",
       "description": "Baby Driver (2017) starring Ansel Elgort, Jon Bernthal.",
@@ -40605,7 +40587,7 @@
       "imdb_id": "tt3890160",
       "tmdb_id": "339403",
       "createdAt": "2026-10-12T03:35:01.137835+00:00",
-      "updatedAt": "2026-10-12T03:35:01.137835+00:00",
+      "updatedAt": "2026-12-21T15:54:42.734286+00:00",
       "torrent": {
         "name": "Baby.Driver.2017.1080p.BluRay.DDP5.1.x265.10bit-GalaxyRG265",
         "seeders": 214,
@@ -53508,17 +53490,7 @@
           "url": "https://autoembed.co/movie/imdb/tt27657791"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "550MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/lv4AHsgo7vZ3tMAEdRwbi8KVs",
-          "color": "#ffd70f",
-          "filename": "Gaami.2024.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/lv4AHsgo7vZ3tMAEdRwbi8KVs"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Gaami+2024+trailer",
       "description": "Gaami (2024) starring Vishwak Sen, Abhinaya.",
@@ -53533,7 +53505,7 @@
       "imdb_id": "tt27657791",
       "tmdb_id": "886385",
       "createdAt": "2026-10-10T20:23:38.960741+00:00",
-      "updatedAt": "2026-10-10T20:23:38.960741+00:00"
+      "updatedAt": "2026-12-21T15:55:05.069616+00:00"
     },
     {
       "id": "1791663819612",
@@ -53890,17 +53862,7 @@
           "url": "https://autoembed.co/movie/imdb/tt21626774"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "460MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/YOspESUJ4wNwBT4PSq5azwjgv",
-          "color": "#ffd70f",
-          "filename": "Sector.36.2024.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/YOspESUJ4wNwBT4PSq5azwjgv"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Sector+36+2024+trailer",
       "description": "Sector 36 (2024) starring Vikrant Massey, Deepak Dobriyal.",
@@ -53915,7 +53877,7 @@
       "imdb_id": "tt21626774",
       "tmdb_id": "1245700",
       "createdAt": "2026-10-10T20:21:07.103581+00:00",
-      "updatedAt": "2026-11-09T08:28:51.794865+00:00"
+      "updatedAt": "2026-12-21T15:54:44.693367+00:00"
     },
     {
       "id": "1791663664948",
@@ -72897,17 +72859,7 @@
           "url": "https://autoembed.co/movie/imdb/tt24059780"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "530MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/G1fZgbmjsDXtSfTWGZaKc6nWH",
-          "color": "#ffd70f",
-          "filename": "Virupaksha.2023.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/G1fZgbmjsDXtSfTWGZaKc6nWH"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Virupaksha+2023+trailer",
       "description": "Virupaksha (2023) starring Sai Dharam Tej, Samyuktha Menon.",
@@ -72922,7 +72874,7 @@
       "imdb_id": "tt24059780",
       "tmdb_id": "1034590",
       "createdAt": "2026-10-08T20:57:13.304251+00:00",
-      "updatedAt": "2026-11-09T08:28:51.800466+00:00"
+      "updatedAt": "2026-12-21T15:55:09.433309+00:00"
     },
     {
       "id": "1791493042264",
@@ -76890,17 +76842,7 @@
           "url": "https://autoembed.co/movie/imdb/tt11112808"
         }
       ],
-      "downloads": [
-        {
-          "quality": "720p HD",
-          "size": "700MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/4sybGli853qfpEwFmSCGFgXJE",
-          "color": "#06b6d4",
-          "filename": "Cirkus.2022.720p.HD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/4sybGli853qfpEwFmSCGFgXJE"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Cirkus+2022+trailer",
       "description": "Cirkus (2022) starring Ranveer Singh, Varun Sharma.",
@@ -76915,7 +76857,7 @@
       "imdb_id": "tt11112808",
       "tmdb_id": "755045",
       "createdAt": "2026-10-08T04:31:00.321439+00:00",
-      "updatedAt": "2026-10-08T04:31:00.321439+00:00"
+      "updatedAt": "2026-12-21T15:55:02.838258+00:00"
     },
     {
       "id": "1791433868575",
@@ -82551,17 +82493,7 @@
           "url": "https://www.2embed.cc/embedtv/tt22297178&s=1&e=1"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "400MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/hWIqxEnRK5ZHgHo4AlsovgBll",
-          "color": "#ffd70f",
-          "filename": "Scoop.2023.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/hWIqxEnRK5ZHgHo4AlsovgBll"
-        }
-      ],
+      "downloads": [],
       "seasons": [
         {
           "seasonNumber": 1,
@@ -82633,7 +82565,7 @@
       "imdb_id": "tt22297178",
       "tmdb_id": "226531",
       "createdAt": "2026-10-07T19:38:52.377715+00:00",
-      "updatedAt": "2026-10-07T19:38:52.377715+00:00",
+      "updatedAt": "2026-12-21T15:54:30.064630+00:00",
       "lastHarvestAttemptAt": "2026-12-19T09:47:26.244167+00:00"
     },
     {
@@ -90645,17 +90577,7 @@
           "url": "https://autoembed.co/movie/imdb/tt0347304"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "700MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/XnDvW5pYvSfBIb0hxmG6xtufJ",
-          "color": "#ffd70f",
-          "filename": "Kal.Ho.Naa.Ho.2003.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/XnDvW5pYvSfBIb0hxmG6xtufJ"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Kal+Ho+Naa+Ho+2003+trailer",
       "description": "Kal Ho Naa Ho (2003) starring Preity G Zinta, Shah Rukh Khan.",
@@ -90670,7 +90592,7 @@
       "imdb_id": "tt0347304",
       "tmdb_id": "4254",
       "createdAt": "2026-10-07T19:24:10.255397+00:00",
-      "updatedAt": "2026-10-07T19:24:10.255397+00:00"
+      "updatedAt": "2026-12-21T15:54:41.546275+00:00"
     },
     {
       "id": "1791401059014",
@@ -102817,11 +102739,11 @@
         {
           "quality": "480p SD",
           "size": "500MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/ARCeCglTGSRIvfHnjMbVsYx3E",
+          "server": "R2 Direct CDN",
+          "url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/e8d9c266c15123886cacc06bf7415aae",
           "color": "#ffd70f",
           "filename": "Pitt.Siyapa.2026.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/ARCeCglTGSRIvfHnjMbVsYx3E"
+          "direct_url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/e8d9c266c15123886cacc06bf7415aae"
         },
         {
           "quality": "720p HD",
@@ -102845,7 +102767,7 @@
       "ratingCount": 0,
       "ratingSum": 0,
       "createdAt": "2026-09-15T17:36:02.297Z",
-      "updatedAt": "2026-09-15T17:36:02.297Z",
+      "updatedAt": "2026-12-21T15:54:24.773086+00:00",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "tmdb_id": "1650939",
@@ -102941,17 +102863,7 @@
           "url": "https://autoembed.co/movie/imdb/tt7212726"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "560MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/892RjmYRN2bUi06ecyvsctyEg",
-          "color": "#ffd70f",
-          "filename": "Simmba.2018.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/892RjmYRN2bUi06ecyvsctyEg"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "",
       "description": "A corrupt police officer enjoys all the perks of being an immoral and unethical police officer until an event which transforms his life completely and forces him to choose the righteous path.",
@@ -102964,7 +102876,7 @@
       "ratingCount": 0,
       "ratingSum": 0,
       "createdAt": "2026-09-13T18:19:34.284Z",
-      "updatedAt": "2026-09-13T18:19:34.284Z",
+      "updatedAt": "2026-12-21T15:55:08.162162+00:00",
       "category": "bollywood_classic",
       "industry": "Bollywood",
       "tmdb_id": "496524",
@@ -103927,15 +103839,6 @@
       ],
       "downloads": [
         {
-          "quality": "480p SD",
-          "size": "490MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/SLW6G9kAeg7kFlL2YUNg4wwWX",
-          "color": "#ffd70f",
-          "filename": "Siddharth.Roy.2024.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/SLW6G9kAeg7kFlL2YUNg4wwWX"
-        },
-        {
           "quality": "720p HD",
           "size": "820MB",
           "server": "Fast Cloud Mirror",
@@ -103957,7 +103860,7 @@
       "ratingCount": 0,
       "ratingSum": 0,
       "createdAt": "2026-08-07T17:45:23.331Z",
-      "updatedAt": "2026-12-09T17:50:37.953625+00:00",
+      "updatedAt": "2026-12-21T15:54:58.650778+00:00",
       "category": "south_new",
       "industry": "South",
       "tmdb_id": "1191542",
@@ -104059,7 +103962,7 @@
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
     "totalMovies": 592,
-    "lastUpdated": "2026-12-21T11:25:16.789159+00:00",
+    "lastUpdated": "2026-12-21T15:55:11.474689+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -104099,7 +104002,7 @@
       "baseTorrents": 3200,
       "suffix": "+"
     },
-    "lastHealthAudit": "2026-12-21T05:59:58.873955+00:00",
+    "lastHealthAudit": "2026-12-21T15:55:11.474669+00:00",
     "catalogHealthScore": "100.0%"
   }
 }
