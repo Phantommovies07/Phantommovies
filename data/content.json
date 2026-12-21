@@ -1402,13 +1402,6 @@
               "server": "Fast Cloud",
               "url": "https://hubdrive.blog/packs/kidmhglc",
               "color": "#06b6d4"
-            },
-            {
-              "quality": "480p SD",
-              "size": "",
-              "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/packs/tigavmsu",
-              "color": "#ffd70f"
             }
           ],
           "episodes": [
@@ -1652,7 +1645,7 @@
       "imdb_id": "tt21908964",
       "tmdb_id": "238108",
       "createdAt": "2026-12-18T17:11:38.914005+00:00",
-      "updatedAt": "2026-12-20T09:50:55.559683+00:00"
+      "updatedAt": "2026-12-21T05:59:50.934500+00:00"
     },
     {
       "id": "1797697210473",
@@ -1742,13 +1735,6 @@
             }
           ],
           "downloads": [
-            {
-              "quality": "480p SD",
-              "size": "",
-              "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/packs/erorzvhe",
-              "color": "#ffd70f"
-            },
             {
               "quality": "720p HD",
               "size": "",
@@ -2013,7 +1999,7 @@
       "imdb_id": "tt36634761",
       "tmdb_id": "289729",
       "createdAt": "2026-12-19T16:20:05.403996+00:00",
-      "updatedAt": "2026-12-20T21:50:21.681955+00:00",
+      "updatedAt": "2026-12-21T05:59:17.974333+00:00",
       "lastHarvestAttemptAt": "2026-12-19T16:20:40.108217+00:00"
     },
     {
@@ -3976,8 +3962,9 @@
               "quality": "4K Ultra HD",
               "size": "19.5GB",
               "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/file/10886260748",
-              "color": "#8b5cf6"
+              "url": "https://hubcloud.mov/drive/2vl1zcmea9c1qn2",
+              "color": "#8b5cf6",
+              "direct_url": "https://hubcloud.mov/drive/2vl1zcmea9c1qn2"
             }
           ],
           "episodes": []
@@ -3996,7 +3983,7 @@
       "imdb_id": "tt40478556",
       "tmdb_id": "",
       "createdAt": "2026-12-17T20:12:09.655316+00:00",
-      "updatedAt": "2026-12-18T22:15:53.358067+00:00",
+      "updatedAt": "2026-12-21T05:59:22.047170+00:00",
       "lastHarvestAttemptAt": "2026-12-20T23:00:38.041195+00:00"
     },
     {
@@ -5613,13 +5600,6 @@
           "filename": "Signal.S01.1080p.NF.WEB-DL.AAC2.0.x264-ZinkMovies.zip"
         },
         {
-          "quality": "480p SD",
-          "size": "",
-          "server": "Fast Cloud",
-          "url": "https://hubdrive.blog/packs/pzrsrjke",
-          "color": "#ffd70f"
-        },
-        {
           "quality": "1080p Full HD",
           "size": "",
           "server": "Fast Cloud",
@@ -5719,7 +5699,7 @@
       "imdb_id": "tt5332206",
       "tmdb_id": "64840",
       "createdAt": "2026-12-12T23:34:04.590299+00:00",
-      "updatedAt": "2026-12-19T12:37:29.753468+00:00",
+      "updatedAt": "2026-12-21T05:59:39.290346+00:00",
       "lastHarvestAttemptAt": "2026-12-19T09:47:19.341591+00:00"
     },
     {
@@ -9213,10 +9193,10 @@
         {
           "quality": "480p SD",
           "size": "350MB",
-          "server": "Fast Cloud",
-          "direct_url": "https://hubcdn.club/file/eby8TgmP3OKU9GR2EnZWqOrIm",
+          "server": "R2 Direct CDN",
+          "direct_url": "https://pub-157aa9e83fc845aea480bba2bcdf55e2.r2.dev/bd76dc020c6c3a1cc0635e9db3391a88",
           "multi_url": "https://hubcdn.club/file/eby8TgmP3OKU9GR2EnZWqOrIm",
-          "url": "https://hubcdn.club/file/eby8TgmP3OKU9GR2EnZWqOrIm",
+          "url": "https://pub-157aa9e83fc845aea480bba2bcdf55e2.r2.dev/bd76dc020c6c3a1cc0635e9db3391a88",
           "filename": "The.Gallerist.480p.SD.mkv",
           "color": "#ffd70f"
         },
@@ -9265,7 +9245,7 @@
       "imdb_id": "tt34382912",
       "tmdb_id": "1379537",
       "createdAt": "2026-12-04T20:09:33.104858+00:00",
-      "updatedAt": "2026-12-20T21:50:30.833429+00:00"
+      "updatedAt": "2026-12-21T05:59:55.478277+00:00"
     },
     {
       "id": "1796378633289",
@@ -10160,8 +10140,9 @@
               "quality": "4K Ultra HD",
               "size": "10.5GB",
               "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/file/11927850460",
-              "color": "#8b5cf6"
+              "url": "https://hubcloud.mov/drive/dkxp7tywm6ygi6p",
+              "color": "#8b5cf6",
+              "direct_url": "https://hubcloud.mov/drive/dkxp7tywm6ygi6p"
             }
           ],
           "episodes": []
@@ -10180,7 +10161,7 @@
       "imdb_id": "tt36912546",
       "tmdb_id": "233221",
       "createdAt": "2026-12-03T17:42:00.283672+00:00",
-      "updatedAt": "2026-12-19T12:37:36.912581+00:00"
+      "updatedAt": "2026-12-21T05:59:33.236979+00:00"
     },
     {
       "id": "1796319725170",
@@ -12917,8 +12898,9 @@
           "quality": "4K Ultra HD",
           "size": "48GB",
           "server": "Fast Cloud",
-          "url": "https://hubdrive.blog/file/9219222199",
-          "color": "#8b5cf6"
+          "url": "https://hubcloud.mov/drive/wqvgkkcvcgwey51",
+          "color": "#8b5cf6",
+          "direct_url": "https://hubcloud.mov/drive/wqvgkkcvcgwey51"
         }
       ],
       "seasons": [
@@ -13010,7 +12992,7 @@
       "imdb_id": "tt37433759",
       "tmdb_id": "294607",
       "createdAt": "2026-12-02T13:25:35.703733+00:00",
-      "updatedAt": "2026-12-16T17:27:33.595860+00:00",
+      "updatedAt": "2026-12-21T05:59:47.365151+00:00",
       "lastHarvestAttemptAt": "2026-12-20T09:51:41.455652+00:00"
     },
     {
@@ -22121,11 +22103,11 @@
         {
           "quality": "480p SD",
           "size": "460MB",
-          "server": "Fast Cloud",
-          "url": "https://hubcdn.club/file/0BnVEoos5WT2GX35A8dqYijN7",
+          "server": "R2 Direct CDN",
+          "url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/cff3b5f2c5dd8fba6c1864ff8eef147a",
           "color": "#ffd70f",
           "filename": "All.the.Pretty.Horses.2000.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/0BnVEoos5WT2GX35A8dqYijN7"
+          "direct_url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/cff3b5f2c5dd8fba6c1864ff8eef147a"
         }
       ],
       "seasons": [],
@@ -22142,7 +22124,7 @@
       "imdb_id": "tt0149624",
       "tmdb_id": "21355",
       "createdAt": "2026-11-09T23:55:18.027854+00:00",
-      "updatedAt": "2026-12-09T17:00:20.700110+00:00"
+      "updatedAt": "2026-12-21T05:59:57.143865+00:00"
     },
     {
       "id": "1794268522102",
@@ -24591,17 +24573,7 @@
               "url": "https://www.2embed.cc/embedtv/tt2661044&s=6&e=1"
             }
           ],
-          "downloads": [
-            {
-              "quality": "480p SD",
-              "size": "520MB",
-              "server": "Fast Cloud",
-              "url": "https://hubcdn.club/file/dqydaoX4nOxrRFs6Qf15qGcsR",
-              "color": "#ffd70f",
-              "filename": "The.100.2014.480p.SD.mkv",
-              "direct_url": "https://hubcdn.club/file/dqydaoX4nOxrRFs6Qf15qGcsR"
-            }
-          ],
+          "downloads": [],
           "episodes": []
         }
       ],
@@ -24618,7 +24590,7 @@
       "imdb_id": "tt2661044",
       "tmdb_id": "48866",
       "createdAt": "2026-11-06T15:30:16.876729+00:00",
-      "updatedAt": "2026-12-07T21:01:30.904988+00:00",
+      "updatedAt": "2026-12-21T05:59:43.323387+00:00",
       "lastHarvestAttemptAt": "2026-12-18T03:27:40.184349+00:00"
     },
     {
@@ -30088,17 +30060,7 @@
           "url": "https://www.2embed.cc/embed/tt38349121"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "510MB",
-          "server": "Fast Cloud",
-          "url": "https://hubcdn.club/file/ZY14rkEgtYCwJfcjEnL9D9hGn",
-          "color": "#ffd70f",
-          "filename": "Cold.Call.2026.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/ZY14rkEgtYCwJfcjEnL9D9hGn"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Cold+Call+2026+trailer",
       "description": "Cold Call (2026) starring Krishna Vijay, Shree Vaishnav.",
@@ -30113,7 +30075,7 @@
       "imdb_id": "tt38349121",
       "tmdb_id": "1773328",
       "createdAt": "2026-10-31T10:04:47.045295+00:00",
-      "updatedAt": "2026-12-09T17:00:20.719370+00:00"
+      "updatedAt": "2026-12-21T05:59:20.303003+00:00"
     },
     {
       "id": "1793381537829",
@@ -30688,17 +30650,7 @@
           "url": "https://www.2embed.cc/embed/tt32089596"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "560MB",
-          "server": "Fast Cloud",
-          "url": "https://hubcdn.club/file/0zOdRtua1hx6fKt0cAm63H3DU",
-          "color": "#ffd70f",
-          "filename": "Comrade.Kalyan.2026.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/0zOdRtua1hx6fKt0cAm63H3DU"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Comrade+Kalyan+2026+trailer",
       "description": "Comrade Kalyan (2026) starring Mahima Nambiar, Radhika Sarathkumar.",
@@ -30713,7 +30665,7 @@
       "imdb_id": "tt32089596",
       "tmdb_id": "1428295",
       "createdAt": "2026-10-30T17:32:15.316341+00:00",
-      "updatedAt": "2026-12-09T17:27:25.231425+00:00"
+      "updatedAt": "2026-12-21T05:59:39.088054+00:00"
     },
     {
       "id": "1793381535963",
@@ -39686,7 +39638,7 @@
         "magnet": "magnet:?xt=urn:btih:8419372EC6A48BC91E04CD8CD3AF869C74141AEB&dn=NBA.2016.FINALS.G2.%2805%20jun%29.CLE.Cavaliers.v.GS.Warriors.720p.60f&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "8419372EC6A48BC91E04CD8CD3AF869C74141AEB"
       },
-      "lastHarvestAttemptAt": "2026-12-18T03:27:09.814522+00:00"
+      "lastHarvestAttemptAt": "2026-12-21T05:59:15.330959+00:00"
     },
     {
       "id": "1791776136437",
@@ -55996,17 +55948,6 @@
       ],
       "downloads": [
         {
-          "quality": "4K Ultra HD",
-          "size": "560MB",
-          "codec": "10-Bit HEVC x265",
-          "server": "R2 Direct CDN",
-          "direct_url": "https://hubcdn.wiki/file/nAzYXHOD596kJEFlFiTIljREF",
-          "multi_url": "https://hubcdn.wiki/file/nAzYXHOD596kJEFlFiTIljREF",
-          "url": "https://hubcdn.wiki/file/nAzYXHOD596kJEFlFiTIljREF",
-          "color": "#c084fc",
-          "filename": "Naa.Saami.Ranga.2024.2160p.WEB.DL.mkv"
-        },
-        {
           "quality": "1080p Full HD",
           "size": "3.8GB",
           "codec": "10-Bit HEVC x265",
@@ -56032,7 +55973,7 @@
       "imdb_id": "tt23790602",
       "tmdb_id": "1171096",
       "createdAt": "2026-10-10T20:10:06.500507+00:00",
-      "updatedAt": "2026-12-17T14:47:20.089174+00:00",
+      "updatedAt": "2026-12-21T05:59:37.164765+00:00",
       "lastHarvestAttemptAt": "2026-12-17T14:47:20.089174+00:00"
     },
     {
@@ -72096,17 +72037,6 @@
       ],
       "downloads": [
         {
-          "quality": "1080p Full HD",
-          "size": "Cloud Fast",
-          "codec": "10-Bit HEVC x265",
-          "server": "R2 Direct CDN",
-          "direct_url": "https://hubcdn.wiki/file/Lb6XOXht07L7UW9WVdXYPJboE",
-          "multi_url": "https://hubcdn.wiki/file/Lb6XOXht07L7UW9WVdXYPJboE",
-          "url": "https://hubcdn.wiki/file/Lb6XOXht07L7UW9WVdXYPJboE",
-          "color": "#34d399",
-          "filename": "The.Night.Agent.2023.1080p.WEB.DL.mkv"
-        },
-        {
           "quality": "720p HD",
           "size": "Cloud Fast",
           "codec": "WEB-DL Clean",
@@ -72132,7 +72062,7 @@
       "imdb_id": "tt13918776",
       "tmdb_id": "129552",
       "createdAt": "2026-10-08T20:57:15.726522+00:00",
-      "updatedAt": "2026-12-20T22:59:42.511739+00:00",
+      "updatedAt": "2026-12-21T05:59:40.893364+00:00",
       "lastHarvestAttemptAt": "2026-12-20T22:59:42.511739+00:00"
     },
     {
@@ -90968,17 +90898,7 @@
           "url": "https://autoembed.co/movie/imdb/tt11011104"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "590MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/TZco1qh4htGtHXoKyta9JWDf1",
-          "color": "#ffd70f",
-          "filename": "Game.Changer.2019.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/TZco1qh4htGtHXoKyta9JWDf1"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Game+Changer+2019+trailer",
       "description": "Game Changer (2019) starring Sam Reich, Ashley Kron.",
@@ -90993,7 +90913,7 @@
       "imdb_id": "tt11011104",
       "tmdb_id": "129412",
       "createdAt": "2026-10-07T19:04:24.702148+00:00",
-      "updatedAt": "2026-12-18T05:42:34.083982+00:00"
+      "updatedAt": "2026-12-21T05:59:25.877302+00:00"
     },
     {
       "id": "1791399867947",
@@ -95354,15 +95274,6 @@
       ],
       "downloads": [
         {
-          "quality": "480p SD",
-          "size": "750MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.club/file/JZ1g9Nmax0tgKnubILv9co6ZC",
-          "color": "#ffd70f",
-          "filename": "Mirzapur.2018.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/JZ1g9Nmax0tgKnubILv9co6ZC"
-        },
-        {
           "quality": "720p HD",
           "size": "1.2GB",
           "server": "Fast Cloud Mirror",
@@ -96450,7 +96361,7 @@
       "imdb_id": "tt6473300",
       "tmdb_id": "84105",
       "createdAt": "2026-10-07T18:07:52.948507+00:00",
-      "updatedAt": "2026-12-07T21:01:30.951453+00:00"
+      "updatedAt": "2026-12-21T05:59:24.014025+00:00"
     },
     {
       "id": "1791396480021",
@@ -100427,9 +100338,9 @@
           "size": "520MB",
           "codec": "10-Bit HEVC x265",
           "server": "R2 Direct CDN",
-          "direct_url": "https://hubcdn.club/file/85UpAvnqqfOC5GgdifymsR6qq",
+          "direct_url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/307d6ba84a88756347a7dcd2c4bf9c05",
           "multi_url": "https://hubcdn.club/file/85UpAvnqqfOC5GgdifymsR6qq",
-          "url": "https://hubcdn.club/file/85UpAvnqqfOC5GgdifymsR6qq",
+          "url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/307d6ba84a88756347a7dcd2c4bf9c05",
           "color": "#c084fc",
           "filename": "Drishyam.The.Conclusion.2026.2160p.WEB.DL.mkv"
         },
@@ -100470,7 +100381,7 @@
       "imdb_id": "tt27050858",
       "tmdb_id": "1269325",
       "createdAt": "2026-10-06T22:03:23.919424+00:00",
-      "updatedAt": "2026-11-10T21:22:48.977080+00:00",
+      "updatedAt": "2026-12-21T05:59:21.294345+00:00",
       "category": "bollywood_new",
       "industry": "Bollywood"
     },
@@ -104065,7 +103976,7 @@
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
     "totalMovies": 592,
-    "lastUpdated": "2026-12-21T03:23:58.404293+00:00",
+    "lastUpdated": "2026-12-21T05:59:58.873975+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -104105,7 +104016,7 @@
       "baseTorrents": 3200,
       "suffix": "+"
     },
-    "lastHealthAudit": "2026-12-20T21:50:53.094857+00:00",
+    "lastHealthAudit": "2026-12-21T05:59:58.873955+00:00",
     "catalogHealthScore": "100.0%"
   }
 }
