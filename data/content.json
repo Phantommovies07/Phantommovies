@@ -1,6 +1,96 @@
 {
   "movies": [
     {
+      "id": "1797885548095",
+      "type": "movie",
+      "title": "The Cat in the Hat",
+      "genre": "Feature",
+      "year": 2026,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "TRENDING",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZmJhNzk4OGMtOTlmNC00ODAxLWFkYjYtY2RhYWVmNDg5YmViXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BZmJhNzk4OGMtOTlmNC00ODAxLWFkYjYtY2RhYWVmNDg5YmViXkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt2321555?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt2321555?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/1117898"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.me/movie/imdb/tt2321555"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt2321555"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "480p SD",
+          "size": "420MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/1841952607",
+          "multi_url": "https://hubdrive.blog/file/1841952607",
+          "url": "https://hubdrive.blog/file/1841952607",
+          "filename": "The.Cat.in.the.Hat.2026.480p.mkv",
+          "color": "#ffd70f"
+        },
+        {
+          "quality": "720p HD",
+          "size": "810MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/1838256419",
+          "multi_url": "https://hubdrive.blog/file/1838256419",
+          "url": "https://hubdrive.blog/file/1838256419",
+          "filename": "The.Cat.in.the.Hat.2026.720p.mkv",
+          "color": "#06b6d4"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "1.5GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/3081368754",
+          "multi_url": "https://hubdrive.blog/file/3081368754",
+          "url": "https://hubdrive.blog/file/3081368754",
+          "filename": "The.Cat.in.the.Hat.2026.1080p.mkv",
+          "color": "#10b981"
+        },
+        {
+          "quality": "4K Ultra HD",
+          "size": "12GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubcloud.mov/drive/3dkdszlszigu3is",
+          "multi_url": "https://hubdrive.blog/file/8542152849",
+          "url": "https://hubcloud.mov/drive/3dkdszlszigu3is",
+          "filename": "The.Cat.in.the.Hat.2026.2160p.mkv",
+          "color": "#8b5cf6"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=The+Cat+in+the+Hat+2026+trailer",
+      "description": "The Cat in the Hat (2026) starring Bill Hader, Mayabella Sage Mccrillis.",
+      "featured": false,
+      "trending": true,
+      "heroSlide": true,
+      "status": "published",
+      "active": true,
+      "views": 91490,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt2321555",
+      "tmdb_id": "1117898",
+      "createdAt": "2026-12-21T20:39:03.784345+00:00",
+      "updatedAt": "2026-12-21T20:39:03.784345+00:00"
+    },
+    {
       "id": "1797869637451",
       "type": "series",
       "title": "The Mentalist",
@@ -4694,7 +4784,8 @@
       "imdb_id": "tt1196946",
       "tmdb_id": "5920",
       "createdAt": "2026-12-21T16:13:55.601466+00:00",
-      "updatedAt": "2026-12-21T16:13:55.601466+00:00"
+      "updatedAt": "2026-12-21T16:13:55.601466+00:00",
+      "lastHarvestAttemptAt": "2026-12-21T20:40:00.340042+00:00"
     },
     {
       "id": "1797823432451",
@@ -5373,7 +5464,7 @@
       "description": "Love Lottery (2026) starring Akshay Oberoi, Heli Daruwala.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 73829,
@@ -6686,7 +6777,7 @@
       "description": "Unaccustomed Earth (2026) starring Freida Pinto, Siddharth.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 59355,
@@ -6995,7 +7086,7 @@
       "description": "Frisco King (2026) starring Samuel L. Jackson, Asa Germann.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 93561,
@@ -7404,7 +7495,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BZmE1ODE1ZTUtNzc4OS00NmFhLTlkMTYtOGE5OThhNTczOGIyXkEyXkFqcGc@._V1_.jpg",
@@ -7456,7 +7547,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Avengers:+Doomsday+2026+trailer",
       "description": "Avengers: Doomsday (2026) starring Robert Downey Jr., Pedro Pascal.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -7570,7 +7661,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "4K",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BYThhM2VmNmItMDI3YS00YzU2LWEyOTEtYjUwNTFlNmQ0MDdhXkEyXkFqcGc@._V1_.jpg",
@@ -7633,7 +7724,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Chor+Nikal+Ke+Bhaga+2+2026+trailer",
       "description": "Chor Nikal Ke Bhaga 2 (2026) starring Yami Gautam, Sunny Kaushal.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -7653,7 +7744,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "4K",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BNDlhODU4ZTUtZjVhMi00M2M1LTljMmYtY2YzM2RhMWQ5NWRkXkEyXkFqcGc@._V1_.jpg",
@@ -7723,7 +7814,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Ishqnama+2026+trailer",
       "description": "Ishqnama (2026) starring Jayy Randhawa, Shehnaaz Gill.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -13489,8 +13580,8 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Clayface+2026+trailer",
       "description": "Clayface (2026) starring Tom Rhys Harries, Tim Faraday.",
       "featured": false,
-      "trending": false,
-      "heroSlide": false,
+      "trending": true,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 5084,
@@ -14092,7 +14183,7 @@
       "description": "Mookuthi Amman 2 (2026) starring Nayanthara, Duniya Vijay.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 13906,
@@ -17374,7 +17465,7 @@
       "description": "The Narmada Story (2026) starring Raghubir Yadav, Mukesh Tiwari.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 5541,
@@ -17823,7 +17914,7 @@
       "description": "Hope (2026) starring Hwang Jung-min, Zo In-sung.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 9514,
@@ -32403,7 +32494,7 @@
       "description": "Primetime (2026) starring Robert Pattinson, Merritt Wever.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 23760,
@@ -34624,7 +34715,7 @@
       "description": "Dead-End Job (2026) starring Lee Jae-wook, Go Min-si.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 9581,
@@ -34800,7 +34891,7 @@
       "description": "Cold Call (2026) starring Krishna Vijay, Shree Vaishnav.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 19287,
@@ -35188,7 +35279,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Sigma+2026+trailer",
       "description": "Sigma (2026) starring Sundeep Kishan, Faria Abdullah.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -36496,7 +36587,7 @@
       "tmdb_id": "296721",
       "createdAt": "2026-10-23T16:12:27.059040+00:00",
       "updatedAt": "2026-12-07T21:01:30.908099+00:00",
-      "lastHarvestAttemptAt": "2026-12-18T10:13:29.737507+00:00"
+      "lastHarvestAttemptAt": "2026-12-21T20:40:02.346472+00:00"
     },
     {
       "id": "1792771953492",
@@ -37476,7 +37567,7 @@
       "tmdb_id": "335535",
       "createdAt": "2026-10-23T16:12:23.355927+00:00",
       "updatedAt": "2026-11-09T08:28:51.788593+00:00",
-      "lastHarvestAttemptAt": "2026-12-18T10:13:30.617200+00:00"
+      "lastHarvestAttemptAt": "2026-12-21T20:40:03.629795+00:00"
     },
     {
       "id": "1792771947940",
@@ -39795,7 +39886,7 @@
       "description": "Ghost in the Cell (2026) starring Abimana Aryasatya, Almanzo Konoralma.",
       "featured": false,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 15367,
@@ -41470,7 +41561,7 @@
         "magnet": "magnet:?xt=urn:btih:898591EC671379048AF17CB019FA89C22A175421&dn=Private%20Eyes%20West%20Coast%20S01E01%201080p%20HEVC%20x265-MeGusta&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "898591EC671379048AF17CB019FA89C22A175421"
       },
-      "lastHarvestAttemptAt": "2026-12-18T10:13:31.506592+00:00"
+      "lastHarvestAttemptAt": "2026-12-21T20:40:05.001411+00:00"
     },
     {
       "id": "1792139939618",
@@ -42086,7 +42177,7 @@
         "magnet": "magnet:?xt=urn:btih:3BAFF473F5CB5FC1742512279B67EE9899DACAAC&dn=The%20Diplomat%20US%20S04E02%201080p%20WEB%20H264-CAKES&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "3BAFF473F5CB5FC1742512279B67EE9899DACAAC"
       },
-      "lastHarvestAttemptAt": "2026-12-18T10:13:32.055402+00:00"
+      "lastHarvestAttemptAt": "2026-12-21T20:40:05.700958+00:00"
     },
     {
       "id": "1792018459444",
@@ -42865,7 +42956,7 @@
         "magnet": "magnet:?xt=urn:btih:B66FD8C9CFF3FE7F1424C0BC84BF7A11C2E80675&dn=The.Parent.Trap.1998.1080p.BluRay.x265-RARBn&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "B66FD8C9CFF3FE7F1424C0BC84BF7A11C2E80675"
       },
-      "lastHarvestAttemptAt": "2026-12-18T10:13:33.785230+00:00"
+      "lastHarvestAttemptAt": "2026-12-21T20:40:08.383211+00:00"
     },
     {
       "id": "1791804696142",
@@ -45268,7 +45359,30 @@
           "url": "https://autoembed.co/movie/imdb/tt3890160"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "5.2GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/x2d2jj80xjc2xjz",
+          "multi_url": "https://hubdrive.blog/file/4345538723",
+          "url": "https://hubcloud.mov/drive/x2d2jj80xjc2xjz",
+          "color": "#c084fc",
+          "filename": "Baby.Driver.2017.2160p.WEB.DL.mkv"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "7.4GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/bw1iute8vf1oxia",
+          "multi_url": "https://hubdrive.blog/file/1814771686",
+          "url": "https://hubcloud.mov/drive/bw1iute8vf1oxia",
+          "color": "#34d399",
+          "filename": "Baby.Driver.2017.1080p.WEB.DL.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Baby+Driver+2017+trailer",
       "description": "Baby Driver (2017) starring Ansel Elgort, Jon Bernthal.",
@@ -45283,14 +45397,15 @@
       "imdb_id": "tt3890160",
       "tmdb_id": "339403",
       "createdAt": "2026-10-12T03:35:01.137835+00:00",
-      "updatedAt": "2026-12-21T15:54:42.734286+00:00",
+      "updatedAt": "2026-12-21T20:39:31.959694+00:00",
       "torrent": {
         "name": "Baby.Driver.2017.1080p.BluRay.DDP5.1.x265.10bit-GalaxyRG265",
         "seeders": 214,
         "size": "3.2 GB",
         "magnet": "magnet:?xt=urn:btih:A6F9D64F76A3D4CC30D4A5E338BE86A6754E44EF&dn=Baby.Driver.2017.1080p.BluRay.DDP5.1.x265.10bit-GalaxyRG265&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "A6F9D64F76A3D4CC30D4A5E338BE86A6754E44EF"
-      }
+      },
+      "lastHarvestAttemptAt": "2026-12-21T20:39:31.959694+00:00"
     },
     {
       "id": "1791776100405",
@@ -58186,7 +58301,19 @@
           "url": "https://autoembed.co/movie/imdb/tt27657791"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "8.2GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/kddnenssldkagma",
+          "multi_url": "https://hubdrive.blog/file/5321751450",
+          "url": "https://hubcloud.mov/drive/kddnenssldkagma",
+          "color": "#c084fc",
+          "filename": "Gaami.2024.2160p.WEB.DL.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Gaami+2024+trailer",
       "description": "Gaami (2024) starring Vishwak Sen, Abhinaya.",
@@ -58201,7 +58328,8 @@
       "imdb_id": "tt27657791",
       "tmdb_id": "886385",
       "createdAt": "2026-10-10T20:23:38.960741+00:00",
-      "updatedAt": "2026-12-21T15:55:05.069616+00:00"
+      "updatedAt": "2026-12-21T20:39:36.490086+00:00",
+      "lastHarvestAttemptAt": "2026-12-21T20:39:36.490086+00:00"
     },
     {
       "id": "1791663819612",
@@ -58558,7 +58686,30 @@
           "url": "https://autoembed.co/movie/imdb/tt21626774"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "12.5GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/cbpqcqotzhqq3cc",
+          "multi_url": "https://hubcloud.mov/drive/cbpqcqotzhqq3cc",
+          "url": "https://hubcloud.mov/drive/cbpqcqotzhqq3cc",
+          "color": "#c084fc",
+          "filename": "Sector.36.2024.2160p.WEB.DL.mkv"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "5GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/wkymtml6fmimw8t",
+          "multi_url": "https://hubdrive.blog/file/2074109765",
+          "url": "https://hubcloud.mov/drive/wkymtml6fmimw8t",
+          "color": "#34d399",
+          "filename": "Sector.36.2024.1080p.WEB.DL.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Sector+36+2024+trailer",
       "description": "Sector 36 (2024) starring Vikrant Massey, Deepak Dobriyal.",
@@ -58573,7 +58724,8 @@
       "imdb_id": "tt21626774",
       "tmdb_id": "1245700",
       "createdAt": "2026-10-10T20:21:07.103581+00:00",
-      "updatedAt": "2026-12-21T15:54:44.693367+00:00"
+      "updatedAt": "2026-12-21T20:39:41.005374+00:00",
+      "lastHarvestAttemptAt": "2026-12-21T20:39:41.005374+00:00"
     },
     {
       "id": "1791663664948",
@@ -77555,7 +77707,41 @@
           "url": "https://autoembed.co/movie/imdb/tt24059780"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "19.1GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/de3mnm6maf3vvea",
+          "multi_url": "https://hubcloud.mov/drive/de3mnm6maf3vvea",
+          "url": "https://hubcloud.mov/drive/de3mnm6maf3vvea",
+          "color": "#c084fc",
+          "filename": "Virupaksha.2023.2160p.WEB.DL.mkv"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "1.9GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/idrxknc5fyrfivp",
+          "multi_url": "https://hubcloud.mov/drive/idrxknc5fyrfivp",
+          "url": "https://hubcloud.mov/drive/idrxknc5fyrfivp",
+          "color": "#34d399",
+          "filename": "Virupaksha.2023.1080p.WEB.DL.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "880MB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/x69uj9y9un66sxs",
+          "multi_url": "https://hubcloud.mov/drive/x69uj9y9un66sxs",
+          "url": "https://hubcloud.mov/drive/x69uj9y9un66sxs",
+          "color": "#38bdf8",
+          "filename": "Virupaksha.2023.720p.WEB.DL.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Virupaksha+2023+trailer",
       "description": "Virupaksha (2023) starring Sai Dharam Tej, Samyuktha Menon.",
@@ -77570,7 +77756,8 @@
       "imdb_id": "tt24059780",
       "tmdb_id": "1034590",
       "createdAt": "2026-10-08T20:57:13.304251+00:00",
-      "updatedAt": "2026-12-21T15:55:09.433309+00:00"
+      "updatedAt": "2026-12-21T20:39:44.427945+00:00",
+      "lastHarvestAttemptAt": "2026-12-21T20:39:44.427945+00:00"
     },
     {
       "id": "1791493042264",
@@ -81538,7 +81725,41 @@
           "url": "https://autoembed.co/movie/imdb/tt11112808"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "2.6 GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/mtwwm1t4hhmhsvz",
+          "multi_url": "https://hubcloud.mov/drive/mtwwm1t4hhmhsvz",
+          "url": "https://hubcloud.mov/drive/mtwwm1t4hhmhsvz",
+          "color": "#34d399",
+          "filename": "Cirkus.2022.1080p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "1.1 GB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/f10kv88lcxfen08",
+          "multi_url": "https://hubcloud.mov/drive/f10kv88lcxfen08",
+          "url": "https://hubcloud.mov/drive/f10kv88lcxfen08",
+          "color": "#38bdf8",
+          "filename": "Cirkus.2022.720p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
+        },
+        {
+          "quality": "480p SD",
+          "size": "416 MB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/1swyyjhm9jcmswb",
+          "multi_url": "https://hubcloud.mov/drive/1swyyjhm9jcmswb",
+          "url": "https://hubcloud.mov/drive/1swyyjhm9jcmswb",
+          "color": "#fbbf24",
+          "filename": "Cirkus.2022.480p.Hindi.WEB-DL.ESub.x264.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Cirkus+2022+trailer",
       "description": "Cirkus (2022) starring Ranveer Singh, Varun Sharma.",
@@ -81553,7 +81774,8 @@
       "imdb_id": "tt11112808",
       "tmdb_id": "755045",
       "createdAt": "2026-10-08T04:31:00.321439+00:00",
-      "updatedAt": "2026-12-21T15:55:02.838258+00:00"
+      "updatedAt": "2026-12-21T20:39:47.298452+00:00",
+      "lastHarvestAttemptAt": "2026-12-21T20:39:47.298452+00:00"
     },
     {
       "id": "1791433868575",
@@ -95273,7 +95495,30 @@
           "url": "https://autoembed.co/movie/imdb/tt0347304"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "3.7 GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/v41p2p2vexnfoih",
+          "multi_url": "https://hubcloud.mov/drive/v41p2p2vexnfoih",
+          "url": "https://hubcloud.mov/drive/v41p2p2vexnfoih",
+          "color": "#34d399",
+          "filename": "Kal.Ho.Naa.Ho.2003.1080p.BluRay.Hindi.5.1.ESub.x264.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "1.6 GB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/aaqohyaqpwnkydy",
+          "multi_url": "https://hubcloud.mov/drive/aaqohyaqpwnkydy",
+          "url": "https://hubcloud.mov/drive/aaqohyaqpwnkydy",
+          "color": "#38bdf8",
+          "filename": "Kal.Ho.Naa.Ho.2003.720p.BluRay.Hindi.5.1.ESub.x264.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Kal+Ho+Naa+Ho+2003+trailer",
       "description": "Kal Ho Naa Ho (2003) starring Preity G Zinta, Shah Rukh Khan.",
@@ -95288,7 +95533,8 @@
       "imdb_id": "tt0347304",
       "tmdb_id": "4254",
       "createdAt": "2026-10-07T19:24:10.255397+00:00",
-      "updatedAt": "2026-12-21T15:54:41.546275+00:00"
+      "updatedAt": "2026-12-21T20:39:52.845074+00:00",
+      "lastHarvestAttemptAt": "2026-12-21T20:39:52.845074+00:00"
     },
     {
       "id": "1791401059014",
@@ -107559,7 +107805,30 @@
           "url": "https://autoembed.co/movie/imdb/tt7212726"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "6.5GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/vaqq3yuhhxexbhj",
+          "multi_url": "https://hubdrive.blog/file/2065515123",
+          "url": "https://hubcloud.mov/drive/vaqq3yuhhxexbhj",
+          "color": "#34d399",
+          "filename": "Simmba.2018.1080p.WEB.DL.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "957 MB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/1dpxsvrrtvbjili",
+          "multi_url": "https://hubcloud.mov/drive/1dpxsvrrtvbjili",
+          "url": "https://hubcloud.mov/drive/1dpxsvrrtvbjili",
+          "color": "#38bdf8",
+          "filename": "Simmba.2018.720p.HEVC.Hindi.BluRay.5.1.ESub.x265.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "",
       "description": "A corrupt police officer enjoys all the perks of being an immoral and unethical police officer until an event which transforms his life completely and forces him to choose the righteous path.",
@@ -107572,11 +107841,12 @@
       "ratingCount": 0,
       "ratingSum": 0,
       "createdAt": "2026-09-13T18:19:34.284Z",
-      "updatedAt": "2026-12-21T15:55:08.162162+00:00",
+      "updatedAt": "2026-12-21T20:39:56.384658+00:00",
       "category": "bollywood_classic",
       "industry": "Bollywood",
       "tmdb_id": "496524",
-      "imdb_id": "tt7212726"
+      "imdb_id": "tt7212726",
+      "lastHarvestAttemptAt": "2026-12-21T20:39:56.384658+00:00"
     },
     {
       "id": "1789321893351",
@@ -107731,7 +108001,7 @@
       "description": "A goofy group of townies stumbles into superpowers and fights rising evil as doomsday panic grows in this wild, turn-of-the-century action comedy.",
       "featured": true,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 0,
@@ -108204,7 +108474,7 @@
       "description": "Rebel Devadas joins forces with Chandra in a dangerous world where passion and peril collide. Their turbulent alliance demands bloodshed and tests loyalties as survival becomes the ultimate stake in their fight.",
       "featured": true,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 0,
@@ -108657,8 +108927,8 @@
   "settings": {
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
-    "totalMovies": 592,
-    "lastUpdated": "2026-12-21T16:14:00.427536+00:00",
+    "totalMovies": 593,
+    "lastUpdated": "2026-12-21T20:39:31.550881+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -108691,7 +108961,7 @@
       "buttonText": "📩 Request on Telegram"
     },
     "totalSeries": 174,
-    "totalTitles": 766,
+    "totalTitles": 767,
     "stats": {
       "baseTotal": 5000,
       "base4K": 1800,
