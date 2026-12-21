@@ -1,6 +1,614 @@
 {
   "movies": [
     {
+      "id": "1797823432451",
+      "type": "series",
+      "title": "She Hulk: Attorney at Law",
+      "genre": "Tv Mini-Series",
+      "year": 2022,
+      "duration": "",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "series",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNjg4ZTQ1MjctNzEyMS00YWM2LTk1ZTQtNDU3ZDJjNjhhMDhkXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BNjg4ZTQ1MjctNzEyMS00YWM2LTk1ZTQtNDU3ZDJjNjhhMDhkXkEyXkFqcGc@._V1_.jpg",
+      "combined": false,
+      "streamLink": "https://cinesrc.st/embed/tv/92783?s=1&e=1",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://cinesrc.st/embed/tv/92783?s=1&e=1"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://vidlink.pro/tv/92783/1/1?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 3 (VidSrc HD Mirror)",
+          "url": "https://vidsrc.sh/embed/tv?tmdb=92783&season=1&episode=1"
+        },
+        {
+          "name": "Server 4 (Backup Server)",
+          "url": "https://autoembed.me/tv/imdb/tt10857160-1-1"
+        },
+        {
+          "name": "Server 5 (Global Mirror)",
+          "url": "https://www.2embed.cc/embedtv/tt10857160&s=1&e=1"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "1080p Full HD Pack",
+          "size": "4.9 GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "Season Pack Cloud",
+          "direct_url": "https://hubcloud.mov/drive/ob1m_oqhj_orphm",
+          "multi_url": "https://hubcloud.mov/drive/ob1m_oqhj_orphm",
+          "url": "https://hubcloud.mov/drive/ob1m_oqhj_orphm",
+          "color": "#34d399",
+          "filename": "She-Hulk.Attorney.at.Law.S01.1080p.WEB-DL.Hindi.English.AAC.5.1.ESub.x264.zip"
+        },
+        {
+          "quality": "720p HD Pack",
+          "size": "2.5 GB",
+          "codec": "WEB-DL Clean",
+          "server": "Season Pack Cloud",
+          "direct_url": "https://hubcloud.mov/drive/wwbw1wtq9gc2fqg",
+          "multi_url": "https://hubcloud.mov/drive/wwbw1wtq9gc2fqg",
+          "url": "https://hubcloud.mov/drive/wwbw1wtq9gc2fqg",
+          "color": "#38bdf8",
+          "filename": "She-Hulk.Attorney.at.Law.S01.720p.WEB-DL.Hindi.English.AAC.5.1.ESub.x264.zip"
+        },
+        {
+          "quality": "480p SD Pack",
+          "size": "1 GB",
+          "codec": "WEB-DL Clean",
+          "server": "Season Pack Cloud",
+          "direct_url": "https://hubcloud.mov/drive/1fmajgghguyq1ha",
+          "multi_url": "https://hubcloud.mov/drive/1fmajgghguyq1ha",
+          "url": "https://hubcloud.mov/drive/1fmajgghguyq1ha",
+          "color": "#fbbf24",
+          "filename": "She-Hulk.Attorney.at.Law.S01.480p.WEB-DL.Hindi.English.AAC.2.0.ESub.x264.zip"
+        }
+      ],
+      "seasons": [
+        {
+          "seasonNumber": 1,
+          "title": "Season 1",
+          "combined": false,
+          "streams": [
+            {
+              "name": "Server 1 (VIP Ultra HD)",
+              "url": "https://cinesrc.st/embed/tv/92783?s=1&e=1"
+            },
+            {
+              "name": "Server 2 (High Speed HD)",
+              "url": "https://vidlink.pro/tv/92783/1/1?primaryColor=0284c7&autoplay=false"
+            },
+            {
+              "name": "Server 3 (VidSrc HD Mirror)",
+              "url": "https://vidsrc.sh/embed/tv?tmdb=92783&season=1&episode=1"
+            },
+            {
+              "name": "Server 4 (Backup Server)",
+              "url": "https://autoembed.me/tv/imdb/tt10857160-1-1"
+            },
+            {
+              "name": "Server 5 (Global Mirror)",
+              "url": "https://www.2embed.cc/embedtv/tt10857160&s=1&e=1"
+            }
+          ],
+          "downloads": [
+            {
+              "quality": "1080p Full HD Pack",
+              "size": "4.9 GB",
+              "codec": "10-Bit HEVC x265",
+              "server": "Season Pack Cloud",
+              "direct_url": "https://hubcloud.mov/drive/ob1m_oqhj_orphm",
+              "multi_url": "https://hubcloud.mov/drive/ob1m_oqhj_orphm",
+              "url": "https://hubcloud.mov/drive/ob1m_oqhj_orphm",
+              "color": "#34d399",
+              "filename": "She-Hulk.Attorney.at.Law.S01.1080p.WEB-DL.Hindi.English.AAC.5.1.ESub.x264.zip"
+            },
+            {
+              "quality": "720p HD Pack",
+              "size": "2.5 GB",
+              "codec": "WEB-DL Clean",
+              "server": "Season Pack Cloud",
+              "direct_url": "https://hubcloud.mov/drive/wwbw1wtq9gc2fqg",
+              "multi_url": "https://hubcloud.mov/drive/wwbw1wtq9gc2fqg",
+              "url": "https://hubcloud.mov/drive/wwbw1wtq9gc2fqg",
+              "color": "#38bdf8",
+              "filename": "She-Hulk.Attorney.at.Law.S01.720p.WEB-DL.Hindi.English.AAC.5.1.ESub.x264.zip"
+            },
+            {
+              "quality": "480p SD Pack",
+              "size": "1 GB",
+              "codec": "WEB-DL Clean",
+              "server": "Season Pack Cloud",
+              "direct_url": "https://hubcloud.mov/drive/1fmajgghguyq1ha",
+              "multi_url": "https://hubcloud.mov/drive/1fmajgghguyq1ha",
+              "url": "https://hubcloud.mov/drive/1fmajgghguyq1ha",
+              "color": "#fbbf24",
+              "filename": "She-Hulk.Attorney.at.Law.S01.480p.WEB-DL.Hindi.English.AAC.2.0.ESub.x264.zip"
+            }
+          ],
+          "episodes": [
+            {
+              "episodeNumber": 1,
+              "title": "A Normal Amount of Rage",
+              "duration": "38m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/92783?s=1&e=1"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/92783/1/1?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=92783&season=1&episode=1"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt10857160-1-1"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt10857160&s=1&e=1"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 2,
+              "title": "Superhuman Law",
+              "duration": "28m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/92783?s=1&e=2"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/92783/1/2?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=92783&season=1&episode=2"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt10857160-1-2"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt10857160&s=1&e=2"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "1080p Full HD",
+                  "size": "322 MB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/1ewagw1jrtfww11",
+                  "multi_url": "https://hubcloud.mov/drive/1ewagw1jrtfww11",
+                  "url": "https://hubcloud.mov/drive/1ewagw1jrtfww11",
+                  "color": "#34d399",
+                  "filename": "She-Hulk.Attorney.at.Law.S01E02.Superhuman.Law.1080p.10bit.WEB-DL.Hindi.English.AAC.5.1.ESub.x265.mkv"
+                },
+                {
+                  "quality": "720p HD",
+                  "size": "252 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/zjtwry3vcqt1rrq",
+                  "multi_url": "https://hubcloud.mov/drive/zjtwry3vcqt1rrq",
+                  "url": "https://hubcloud.mov/drive/zjtwry3vcqt1rrq",
+                  "color": "#38bdf8",
+                  "filename": "She-Hulk.Attorney.at.Law.S01E02.Superhuman.Law.720p.WEB-DL.Hindi.English.AAC.5.1.ESub.x264.mkv"
+                },
+                {
+                  "quality": "480p SD",
+                  "size": "106 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/cqfocwvtrffoqlv",
+                  "multi_url": "https://hubcloud.mov/drive/cqfocwvtrffoqlv",
+                  "url": "https://hubcloud.mov/drive/cqfocwvtrffoqlv",
+                  "color": "#fbbf24",
+                  "filename": "She-Hulk.Attorney.at.Law.S01E02.Superhuman.Law.480p.WEB-DL.Hindi.English.AAC.2.0.ESub.x264.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 3,
+              "title": "The People vs. Emil Blonsky",
+              "duration": "35m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/92783?s=1&e=3"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/92783/1/3?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=92783&season=1&episode=3"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt10857160-1-3"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt10857160&s=1&e=3"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "1080p Full HD",
+                  "size": "403 MB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/kwzp_fulpmuku1o",
+                  "multi_url": "https://hubcloud.mov/drive/kwzp_fulpmuku1o",
+                  "url": "https://hubcloud.mov/drive/kwzp_fulpmuku1o",
+                  "color": "#34d399",
+                  "filename": "She-Hulk.Attorney.at.Law.S01E03.1080p.10bit.WEB-DL.Hindi.English.AAC.5.1.ESub.x265.mkv"
+                },
+                {
+                  "quality": "720p HD",
+                  "size": "198 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/fu1sp9vspv_udo9",
+                  "multi_url": "https://hubcloud.mov/drive/fu1sp9vspv_udo9",
+                  "url": "https://hubcloud.mov/drive/fu1sp9vspv_udo9",
+                  "color": "#38bdf8",
+                  "filename": "She-Hulk.Attorney.at.Law.S01E03.720p.10bit.WEB-DL.Hindi.English.AAC.5.1.ESub.x265.mkv"
+                },
+                {
+                  "quality": "480p SD",
+                  "size": "111 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/3dauqt9qvqlbq55",
+                  "multi_url": "https://hubcloud.mov/drive/3dauqt9qvqlbq55",
+                  "url": "https://hubcloud.mov/drive/3dauqt9qvqlbq55",
+                  "color": "#fbbf24",
+                  "filename": "She-Hulk.Attorney.at.Law.S01E03.Episode.3.480p.WEB-DL.Hindi.English.AAC.2.0.ESub.x264.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 4,
+              "title": "Is This Not Real Magic?",
+              "duration": "34m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/92783?s=1&e=4"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/92783/1/4?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=92783&season=1&episode=4"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt10857160-1-4"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt10857160&s=1&e=4"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 5,
+              "title": "Mean, Green, and Straight Poured into These Jeans",
+              "duration": "31m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/92783?s=1&e=5"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/92783/1/5?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=92783&season=1&episode=5"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt10857160-1-5"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt10857160&s=1&e=5"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "1080p Full HD",
+                  "size": "493 MB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/ssecyxttcuec7u1",
+                  "multi_url": "https://hubcloud.mov/drive/ssecyxttcuec7u1",
+                  "url": "https://hubcloud.mov/drive/ssecyxttcuec7u1",
+                  "color": "#34d399",
+                  "filename": "She-Hulk.Attorney.at.Law.S01E05.Mean.Green.and.Straight.Poured.into.These.Jeans.1080p.Hindi.DDP.5.1.English.ESub.x264.mkv"
+                },
+                {
+                  "quality": "720p HD",
+                  "size": "167 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/sch_hmxwwh_jiwi",
+                  "multi_url": "https://hubcloud.mov/drive/sch_hmxwwh_jiwi",
+                  "url": "https://hubcloud.mov/drive/sch_hmxwwh_jiwi",
+                  "color": "#38bdf8",
+                  "filename": "She-Hulk.Attorney.at.Law.S01E05.720p.10bit.WEB-DL.Hindi.English.AAC.5.1.ESub.x265.mkv"
+                },
+                {
+                  "quality": "480p SD",
+                  "size": "110 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/5it2lrbotdhzx2b",
+                  "multi_url": "https://hubcloud.mov/drive/5it2lrbotdhzx2b",
+                  "url": "https://hubcloud.mov/drive/5it2lrbotdhzx2b",
+                  "color": "#fbbf24",
+                  "filename": "She-Hulk.Attorney.at.Law.S01E05.Mean.Green.and.Straight.Poured.into.These.Jeans.480p.WEB-DL.Hindi.English.AAC.2.0.ESub.x264.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 6,
+              "title": "Just Jen",
+              "duration": "29m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/92783?s=1&e=6"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/92783/1/6?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=92783&season=1&episode=6"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt10857160-1-6"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt10857160&s=1&e=6"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "1080p Full HD",
+                  "size": "470 MB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/xrc8u5x88x1vayl",
+                  "multi_url": "https://hubcloud.mov/drive/xrc8u5x88x1vayl",
+                  "url": "https://hubcloud.mov/drive/xrc8u5x88x1vayl",
+                  "color": "#34d399",
+                  "filename": "She-Hulk.Attorney.at.Law.S01E06.Just.Jen.1080p.WEB-DL.Hindi.English.AAC.5.1.ESub.x264.mkv"
+                },
+                {
+                  "quality": "720p HD",
+                  "size": "246 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/1_tahftu9qxi_1d",
+                  "multi_url": "https://hubcloud.mov/drive/1_tahftu9qxi_1d",
+                  "url": "https://hubcloud.mov/drive/1_tahftu9qxi_1d",
+                  "color": "#38bdf8",
+                  "filename": "She-Hulk.Attorney.at.Law.S01E06.Just.Jen.720p.WEB-DL.Hindi.English.AAC.5.1.ESub.x264.mkv"
+                },
+                {
+                  "quality": "480p SD",
+                  "size": "109 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/ggiagwijvrd0g0n",
+                  "multi_url": "https://hubcloud.mov/drive/ggiagwijvrd0g0n",
+                  "url": "https://hubcloud.mov/drive/ggiagwijvrd0g0n",
+                  "color": "#fbbf24",
+                  "filename": "She-Hulk.Attorney.at.Law.S01E06.Just.Jen.480p.WEB-DL.Hindi.English.AAC.2.0.ESub.x264.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 7,
+              "title": "The Retreat",
+              "duration": "32m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/92783?s=1&e=7"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/92783/1/7?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=92783&season=1&episode=7"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt10857160-1-7"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt10857160&s=1&e=7"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "1080p Full HD",
+                  "size": "533 MB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/lbx5nbczlk1ezme",
+                  "multi_url": "https://hubcloud.mov/drive/lbx5nbczlk1ezme",
+                  "url": "https://hubcloud.mov/drive/lbx5nbczlk1ezme",
+                  "color": "#34d399",
+                  "filename": "She-Hulk.Attorney.at.Law.S01E07.The.Retreat.1080p.WEB-DL.Hindi.English.AAC.5.1.ESub.x264.mkv"
+                },
+                {
+                  "quality": "720p HD",
+                  "size": "244 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/iyoiyrixb6hfvzi",
+                  "multi_url": "https://hubcloud.mov/drive/iyoiyrixb6hfvzi",
+                  "url": "https://hubcloud.mov/drive/iyoiyrixb6hfvzi",
+                  "color": "#38bdf8",
+                  "filename": "She-Hulk.Attorney.at.Law.S01E07.The.Retreat.720p.10bit.WEB-DL.Hindi.English.AAC.5.1.ESub.HEVC.mkv"
+                },
+                {
+                  "quality": "480p SD",
+                  "size": "124 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/m1kcmn5bcjdcctv",
+                  "multi_url": "https://hubcloud.mov/drive/m1kcmn5bcjdcctv",
+                  "url": "https://hubcloud.mov/drive/m1kcmn5bcjdcctv",
+                  "color": "#fbbf24",
+                  "filename": "She-Hulk.Attorney.at.Law.S01E07.The.Retreat.480p.WEB-DL.Hindi.English.AAC.2.0.ESub.x264.mkv"
+                }
+              ]
+            },
+            {
+              "episodeNumber": 8,
+              "title": "Ribbit and Rip it",
+              "duration": "34m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/92783?s=1&e=8"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/92783/1/8?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=92783&season=1&episode=8"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt10857160-1-8"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt10857160&s=1&e=8"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 9,
+              "title": "Whose Show Is This?",
+              "duration": "35m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/92783?s=1&e=9"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/92783/1/9?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=92783&season=1&episode=9"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt10857160-1-9"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt10857160&s=1&e=9"
+                }
+              ],
+              "downloads": [
+                {
+                  "quality": "1080p Full HD",
+                  "size": "447 MB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/55aottue6lhn3ov",
+                  "multi_url": "https://hubcloud.mov/drive/55aottue6lhn3ov",
+                  "url": "https://hubcloud.mov/drive/55aottue6lhn3ov",
+                  "color": "#34d399",
+                  "filename": "She-Hulk.Attorney.at.Law.S01E09.Whose.Show.is.This.1080p.10bit.WEB-DL.Hindi.English.AAC.5.1.ESub.HEVC.mkv.mkv"
+                },
+                {
+                  "quality": "720p HD",
+                  "size": "205 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/qzaaleoqt5eelek",
+                  "multi_url": "https://hubcloud.mov/drive/qzaaleoqt5eelek",
+                  "url": "https://hubcloud.mov/drive/qzaaleoqt5eelek",
+                  "color": "#38bdf8",
+                  "filename": "She-Hulk.Attorney.at.Law.S01E09.Whose.Show.is.This.720p.10bit.WEB-DL.Hindi.English.AAC.5.1.ESub.HEVC.mkv"
+                },
+                {
+                  "quality": "480p SD",
+                  "size": "123 MB",
+                  "codec": "WEB-DL Clean",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/t9dxjo5ntxwjla1",
+                  "multi_url": "https://hubcloud.mov/drive/t9dxjo5ntxwjla1",
+                  "url": "https://hubcloud.mov/drive/t9dxjo5ntxwjla1",
+                  "color": "#fbbf24",
+                  "filename": "She-Hulk.Attorney.at.Law.S01E09.Whose.Show.is.This.480p.WEB-DL.Hindi.English.AAC.2.0.ESub.x264.mkv"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "trailerLink": "https://www.youtube.com/results?search_query=She+Hulk:+Attorney+at+Law+2022+trailer",
+      "description": "She Hulk: Attorney at Law (2022) starring Tatiana Maslany, Ginger Gonzaga.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 27835,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt10857160",
+      "tmdb_id": "92783",
+      "createdAt": "2026-12-21T03:23:49.312167+00:00",
+      "updatedAt": "2026-12-21T03:23:49.312167+00:00"
+    },
+    {
       "id": "1797807549251",
       "type": "movie",
       "title": "Love Lottery",
@@ -69,7 +677,7 @@
       "description": "Love Lottery (2026) starring Akshay Oberoi, Heli Daruwala.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 73829,
@@ -2095,7 +2703,7 @@
       "description": "Your Mother Your Mother Your Mother (2026) starring Mahershala Ali, John Cho.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 90681,
@@ -6670,7 +7278,7 @@
       "description": "The Murder of JonBenét Ramsey (2026) starring Melissa McCarthy, Clive Owen.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 25082,
@@ -6952,7 +7560,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BYzMzZGQ1MDQtOWI1Ny00YTE3LTg0ZmQtZTM0MTcxOTZlZjY2XkEyXkFqcGc@._V1_.jpg",
@@ -7002,7 +7610,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=How+to+Rob+a+Bank+2026+trailer",
       "description": "How to Rob a Bank (2026) starring Nicholas Hoult, Zoë Kravitz.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -8647,7 +9255,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=The+Gallerist+2026+trailer",
       "description": "The Gallerist (2026) starring Natalie Portman, Jenna Ortega.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -8805,7 +9413,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Mookuthi+Amman+2+2026+trailer",
       "description": "Mookuthi Amman 2 (2026) starring Nayanthara, Duniya Vijay.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -9732,7 +10340,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=My+Crazy+Feminist+Girlfriend+2026+trailer",
       "description": "My Crazy Feminist Girlfriend (2026) starring Mei Nagano, Taisei Kido.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -12086,7 +12694,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=The+Narmada+Story+2026+trailer",
       "description": "The Narmada Story (2026) starring Raghubir Yadav, Mukesh Tiwari.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -12106,7 +12714,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BYWFkYzE3OWEtZjUyYy00YzI2LWE2OGQtMjE2MjIwZmRjYjMyXkEyXkFqcGc@._V1_.jpg",
@@ -12156,7 +12764,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=WWE+Survivor+Series+WarGames+2026+trailer",
       "description": "WWE Survivor Series WarGames (2026) starring Joe Anoa'i, Marcel Barthel.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -12613,7 +13221,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=In+a+Holidaze+2026+trailer",
       "description": "In a Holidaze (2026) starring Rob Lowe, Patton Oswalt.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -22325,7 +22933,7 @@
       "description": "Marshals (2026) starring Luke Grimes, Ash Santos.",
       "featured": false,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 29167,
@@ -25177,7 +25785,7 @@
       "description": "Heart of the Beast (2026) starring Brad Pitt, J.K. Simmons.",
       "featured": false,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 28452,
@@ -27048,7 +27656,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "4K",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BMTcyZGI2NWQtOTU3NS00NTEyLTliNDItNTQyNmFkMGZmZGQzXkEyXkFqcGc@._V1_.jpg",
@@ -27100,7 +27708,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Primetime+2026+trailer",
       "description": "Primetime (2026) starring Robert Pattinson, Merritt Wever.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -27121,7 +27729,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BNTU3NTcwZWQtZDZkOC00NzliLTliMDktZWMzZGI2NzhhYzA0XkEyXkFqcGc@._V1_.jpg",
@@ -27173,7 +27781,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Anakapalli+2026+trailer",
       "description": "Anakapalli (2026) starring Vikram Sahidev, Sandhya Vashishta.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -34429,7 +35037,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BYWYzM2ZiYWQtMTVmOS00NTMyLWI0YjktOTU3ZDQ2MzE4NDc0XkEyXkFqcGc@._V1_.jpg",
@@ -34464,7 +35072,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Ghost+in+the+Cell+2026+trailer",
       "description": "Ghost in the Cell (2026) starring Abimana Aryasatya, Almanzo Konoralma.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -42001,7 +42609,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "south_new",
       "industry": "South",
       "poster": "https://m.media-amazon.com/images/M/MV5BNzllNmRlN2EtMDQyOC00ODJjLTg4OWQtZDNmNGU3YzlkNjc1XkEyXkFqcGc@._V1_.jpg",
@@ -42040,7 +42648,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Michael+2026+trailer",
       "description": "Michael (2026) starring Jaafar Jackson, Nia Long.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -42936,7 +43544,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "south_new",
       "industry": "South",
       "poster": "https://m.media-amazon.com/images/M/MV5BMGFhZDkxYjYtZGViYy00MTgyLTliNWQtOWFlZmNmZmI4MWZkXkEyXkFqcGc@._V1_.jpg",
@@ -42975,7 +43583,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Gatta+Kusthi+2+2026+trailer",
       "description": "Gatta Kusthi 2 (2026) starring Vishnu Vishal, Aishwarya Lekshmi.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -69082,7 +69690,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BZmY3MmZiZjctOTgyYy00OGIxLTkwMDUtNDU3MGNkMGI3YWJlXkEyXkFqcGc@._V1_.jpg",
@@ -69117,7 +69725,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Animals+2026+trailer",
       "description": "Animals (2026) starring Ben Affleck, Kerry Washington.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -98826,7 +99434,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "4K",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BOTI4MjNjNDgtOWY2ZC00YTdjLThhMGItZjZiYjRhNmVhY2JhXkEyXkFqcGc@._V1_.jpg",
@@ -98874,7 +99482,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Fall+2:+Deadpoint+2026+trailer",
       "description": "Fall 2: Deadpoint (2026) starring Harriet Slater, Arsema Thomas.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -102994,7 +103602,7 @@
       "description": "Rebel Devadas joins forces with Chandra in a dangerous world where passion and peril collide. Their turbulent alliance demands bloodshed and tests loyalties as survival becomes the ultimate stake in their fight.",
       "featured": true,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 0,
@@ -103457,7 +104065,7 @@
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
     "totalMovies": 592,
-    "lastUpdated": "2026-12-20T22:59:28.576956+00:00",
+    "lastUpdated": "2026-12-21T03:23:58.404293+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -103489,8 +104097,8 @@
       "telegramLink": "https://t.me/+RiHbn8NTbuZhMDE1",
       "buttonText": "📩 Request on Telegram"
     },
-    "totalSeries": 172,
-    "totalTitles": 764,
+    "totalSeries": 173,
+    "totalTitles": 765,
     "stats": {
       "baseTotal": 5000,
       "base4K": 1800,
