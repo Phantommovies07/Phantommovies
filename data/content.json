@@ -677,7 +677,7 @@
       "description": "Love Lottery (2026) starring Akshay Oberoi, Heli Daruwala.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 73829,
@@ -767,7 +767,7 @@
       "description": "The Chosen: The Three Kings (2026) starring Raj Bond, Sara Anne Burciaga.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 94667,
@@ -2689,7 +2689,7 @@
       "description": "Your Mother Your Mother Your Mother (2026) starring Mahershala Ali, John Cho.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 90681,
@@ -2938,7 +2938,7 @@
       "description": "Chor Nikal Ke Bhaga 2 (2026) starring Yami Gautam, Sunny Kaushal.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 92875,
@@ -3121,7 +3121,7 @@
       "tmdb_id": "",
       "createdAt": "2026-12-18T10:13:03.872138+00:00",
       "updatedAt": "2026-12-19T12:37:37.243177+00:00",
-      "lastHarvestAttemptAt": "2026-12-18T10:13:27.741261+00:00"
+      "lastHarvestAttemptAt": "2026-12-21T11:25:50.084484+00:00"
     },
     {
       "id": "1797588783295",
@@ -3876,7 +3876,7 @@
       "tmdb_id": "85201",
       "createdAt": "2026-12-18T10:13:00.297578+00:00",
       "updatedAt": "2026-12-19T12:37:16.896456+00:00",
-      "lastHarvestAttemptAt": "2026-12-18T10:13:28.536707+00:00"
+      "lastHarvestAttemptAt": "2026-12-21T11:25:50.602660+00:00"
     },
     {
       "id": "1797538336629",
@@ -3974,7 +3974,7 @@
       "description": "Udta Teer Yaar Ka (2026) starring Nidhi Uttam, Namami Vashishth.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 74807,
@@ -4044,7 +4044,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Melcow+Pondicherry+2026+trailer",
       "description": "Melcow Pondicherry (2026) starring Annamma, Arjun Ashokan.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -6862,7 +6862,7 @@
       "tmdb_id": "",
       "createdAt": "2026-12-11T09:56:27.877363+00:00",
       "updatedAt": "2026-12-19T12:37:29.198676+00:00",
-      "lastHarvestAttemptAt": "2026-12-18T03:27:21.946218+00:00"
+      "lastHarvestAttemptAt": "2026-12-21T11:25:24.881020+00:00"
     },
     {
       "id": "1796982992665",
@@ -7591,7 +7591,7 @@
       "description": "How to Rob a Bank (2026) starring Nicholas Hoult, Zoë Kravitz.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 8667,
@@ -12746,7 +12746,7 @@
       "description": "WWE Survivor Series WarGames (2026) starring Joe Anoa'i, Marcel Barthel.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 19464,
@@ -12982,8 +12982,8 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Trinity+2026+trailer",
       "description": "Trinity (2026) starring Gugu Mbatha-Raw, Richard Madden.",
       "featured": false,
-      "trending": false,
-      "heroSlide": false,
+      "trending": true,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 18004,
@@ -20057,7 +20057,7 @@
       "tmdb_id": "11436",
       "createdAt": "2026-10-30T17:32:09.993463+00:00",
       "updatedAt": "2026-12-07T21:01:30.903128+00:00",
-      "lastHarvestAttemptAt": "2026-12-18T03:27:22.663074+00:00"
+      "lastHarvestAttemptAt": "2026-12-21T11:25:25.554199+00:00"
     },
     {
       "id": "1794883406018",
@@ -20734,7 +20734,7 @@
       "tmdb_id": "334412",
       "createdAt": "2026-11-16T04:04:05.847525+00:00",
       "updatedAt": "2026-12-07T21:01:30.903421+00:00",
-      "lastHarvestAttemptAt": "2026-12-18T03:27:24.776953+00:00"
+      "lastHarvestAttemptAt": "2026-12-21T11:25:27.581011+00:00"
     },
     {
       "id": "1794423873127",
@@ -20838,7 +20838,7 @@
       "tmdb_id": "115690",
       "createdAt": "2026-11-11T19:04:32.523507+00:00",
       "updatedAt": "2026-12-07T21:01:30.903448+00:00",
-      "lastHarvestAttemptAt": "2026-12-18T03:27:26.412096+00:00"
+      "lastHarvestAttemptAt": "2026-12-21T11:25:29.221949+00:00"
     },
     {
       "id": "1794543886631",
@@ -21071,7 +21071,7 @@
       "tmdb_id": "",
       "createdAt": "2026-11-14T04:20:22.079950+00:00",
       "updatedAt": "2026-12-07T21:01:30.903604+00:00",
-      "lastHarvestAttemptAt": "2026-12-18T03:27:26.975904+00:00"
+      "lastHarvestAttemptAt": "2026-12-21T11:25:29.748999+00:00"
     },
     {
       "id": "1794606287824",
@@ -21641,7 +21641,7 @@
       "tmdb_id": "233347",
       "createdAt": "2026-11-12T12:00:33.749426+00:00",
       "updatedAt": "2026-12-07T21:01:30.903864+00:00",
-      "lastHarvestAttemptAt": "2026-12-18T03:27:27.660155+00:00"
+      "lastHarvestAttemptAt": "2026-12-21T11:25:30.459219+00:00"
     },
     {
       "id": "1794520745831",
@@ -21929,7 +21929,7 @@
       "tmdb_id": "291507",
       "createdAt": "2026-11-11T19:04:33.538695+00:00",
       "updatedAt": "2026-12-07T21:01:30.903950+00:00",
-      "lastHarvestAttemptAt": "2026-12-18T03:27:29.038619+00:00"
+      "lastHarvestAttemptAt": "2026-12-21T11:25:31.790583+00:00"
     },
     {
       "id": "1794423881489",
@@ -22445,7 +22445,7 @@
       "tmdb_id": "213562",
       "createdAt": "2026-11-09T12:23:31.819210+00:00",
       "updatedAt": "2026-12-07T21:01:30.904152+00:00",
-      "lastHarvestAttemptAt": "2026-12-18T03:27:30.931751+00:00"
+      "lastHarvestAttemptAt": "2026-12-21T11:25:33.669559+00:00"
     },
     {
       "id": "1794196484382",
@@ -22925,7 +22925,7 @@
       "tmdb_id": "290856",
       "createdAt": "2026-11-08T23:20:28.039096+00:00",
       "updatedAt": "2026-12-07T21:01:30.904414+00:00",
-      "lastHarvestAttemptAt": "2026-12-18T03:27:31.964454+00:00"
+      "lastHarvestAttemptAt": "2026-12-21T11:25:34.684690+00:00"
     },
     {
       "id": "1794158843122",
@@ -23614,7 +23614,7 @@
       "tmdb_id": "303044",
       "createdAt": "2026-11-08T10:56:48.791223+00:00",
       "updatedAt": "2026-12-07T21:01:30.904597+00:00",
-      "lastHarvestAttemptAt": "2026-12-18T03:27:33.855187+00:00"
+      "lastHarvestAttemptAt": "2026-12-21T11:25:36.526353+00:00"
     },
     {
       "id": "1794135417976",
@@ -23867,7 +23867,7 @@
       "tmdb_id": "222759",
       "createdAt": "2026-11-08T03:41:01.232842+00:00",
       "updatedAt": "2026-12-16T02:30:22.753071+00:00",
-      "lastHarvestAttemptAt": "2026-12-18T03:27:35.586579+00:00"
+      "lastHarvestAttemptAt": "2026-12-21T11:25:38.040765+00:00"
     },
     {
       "id": "1794093433782",
@@ -24166,7 +24166,7 @@
       "tmdb_id": "225385",
       "createdAt": "2026-11-07T17:13:49.063714+00:00",
       "updatedAt": "2026-12-07T21:01:30.904773+00:00",
-      "lastHarvestAttemptAt": "2026-12-18T03:27:36.996331+00:00"
+      "lastHarvestAttemptAt": "2026-12-21T11:25:39.304036+00:00"
     },
     {
       "id": "1794048656749",
@@ -24277,7 +24277,7 @@
       "tmdb_id": "",
       "createdAt": "2026-11-07T10:50:47.750349+00:00",
       "updatedAt": "2026-12-07T21:01:30.904858+00:00",
-      "lastHarvestAttemptAt": "2026-12-18T03:27:38.813714+00:00"
+      "lastHarvestAttemptAt": "2026-12-21T11:25:40.458732+00:00"
     },
     {
       "id": "1793979023321",
@@ -24573,7 +24573,41 @@
               "url": "https://www.2embed.cc/embedtv/tt2661044&s=6&e=1"
             }
           ],
-          "downloads": [],
+          "downloads": [
+            {
+              "quality": "4K Ultra HD Pack",
+              "size": "15 GB",
+              "codec": "10-Bit HEVC x265",
+              "server": "Season Pack Cloud",
+              "direct_url": "https://hubcloud.mov/drive/ilj8wju0jiccf18",
+              "multi_url": "https://hubcloud.mov/drive/ilj8wju0jiccf18",
+              "url": "https://hubcloud.mov/drive/ilj8wju0jiccf18",
+              "color": "#c084fc",
+              "filename": "The.100.S06.1080p.AMZN.WEB-DL.English.DDP5.1.H.zip"
+            },
+            {
+              "quality": "1080p Full HD Pack",
+              "size": "15 GB",
+              "codec": "10-Bit HEVC x265",
+              "server": "Season Pack Cloud",
+              "direct_url": "https://hubcloud.mov/drive/n1igpuaccplw2gt",
+              "multi_url": "https://hubcloud.mov/drive/n1igpuaccplw2gt",
+              "url": "https://hubcloud.mov/drive/n1igpuaccplw2gt",
+              "color": "#34d399",
+              "filename": "The.100.S06.1080p.AMZN.WEB-DL.DDP5.1.H.265-XDMovies.zip"
+            },
+            {
+              "quality": "720p HD Pack",
+              "size": "23 GB",
+              "codec": "WEB-DL Clean",
+              "server": "Season Pack Cloud",
+              "direct_url": "https://hubcloud.mov/drive/pygf1lyycwsogsg",
+              "multi_url": "https://hubcloud.mov/drive/pygf1lyycwsogsg",
+              "url": "https://hubcloud.mov/drive/pygf1lyycwsogsg",
+              "color": "#38bdf8",
+              "filename": "The.100.S06.720p.AMZN.WEB-DL.DDP5.1.H.264-XDMovies.zip"
+            }
+          ],
           "episodes": []
         }
       ],
@@ -24590,8 +24624,8 @@
       "imdb_id": "tt2661044",
       "tmdb_id": "48866",
       "createdAt": "2026-11-06T15:30:16.876729+00:00",
-      "updatedAt": "2026-12-21T05:59:43.323387+00:00",
-      "lastHarvestAttemptAt": "2026-12-18T03:27:40.184349+00:00"
+      "updatedAt": "2026-12-21T11:25:41.705693+00:00",
+      "lastHarvestAttemptAt": "2026-12-21T11:25:41.705693+00:00"
     },
     {
       "id": "1793979023124",
@@ -24665,7 +24699,7 @@
       "description": "Nooru Kodi Vaanavil (2026) starring Harish Kalyan, Siddhi Idnani.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 24795,
@@ -25912,7 +25946,7 @@
       "tmdb_id": "",
       "createdAt": "2026-11-05T21:48:17.145496+00:00",
       "updatedAt": "2026-12-07T21:01:30.905524+00:00",
-      "lastHarvestAttemptAt": "2026-12-18T03:27:41.325368+00:00"
+      "lastHarvestAttemptAt": "2026-12-21T11:25:42.756736+00:00"
     },
     {
       "id": "1793915301706",
@@ -26357,7 +26391,7 @@
       "year": 2026,
       "duration": "",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "series",
       "poster": "https://m.media-amazon.com/images/M/MV5BZGJlZWJhYmYtNjcwOS00OGMxLWJhODMtMGQ5ODQ5MDE0OTFmXkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BZGJlZWJhYmYtNjcwOS00OGMxLWJhODMtMGQ5ODQ5MDE0OTFmXkEyXkFqcGc@._V1_.jpg",
@@ -26508,7 +26542,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=The+Punisher:+One+Last+Kill+2026+trailer",
       "description": "The Punisher: One Last Kill (2026) starring Jon Bernthal, Judith Light.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -28101,7 +28135,7 @@
       "tmdb_id": "336241",
       "createdAt": "2026-11-02T11:53:58.718317+00:00",
       "updatedAt": "2026-12-07T21:01:30.906288+00:00",
-      "lastHarvestAttemptAt": "2026-12-18T03:27:42.050092+00:00"
+      "lastHarvestAttemptAt": "2026-12-21T11:25:43.485988+00:00"
     },
     {
       "id": "1793620437024",
@@ -29527,7 +29561,7 @@
       "tmdb_id": "337054",
       "createdAt": "2026-11-01T17:27:32.302535+00:00",
       "updatedAt": "2026-12-07T21:01:30.906764+00:00",
-      "lastHarvestAttemptAt": "2026-12-18T03:27:43.248113+00:00"
+      "lastHarvestAttemptAt": "2026-12-21T11:25:44.694739+00:00"
     },
     {
       "id": "1793554052387",
@@ -29668,7 +29702,7 @@
       "description": "Mirzapur: The Movie (2026) starring Ali Fazal, Pankaj Tripathi.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 16537,
@@ -29912,7 +29946,7 @@
       "tmdb_id": "289517",
       "createdAt": "2026-10-30T15:03:19.458340+00:00",
       "updatedAt": "2026-12-20T12:43:53.892590+00:00",
-      "lastHarvestAttemptAt": "2026-12-18T03:27:45.125798+00:00"
+      "lastHarvestAttemptAt": "2026-12-21T11:25:46.532296+00:00"
     },
     {
       "id": "1793464618735",
@@ -30060,7 +30094,19 @@
           "url": "https://www.2embed.cc/embed/tt38349121"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "7.7GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/v8akle4wagycefl",
+          "multi_url": "https://hubdrive.blog/file/9523939312",
+          "url": "https://hubcloud.mov/drive/v8akle4wagycefl",
+          "color": "#34d399",
+          "filename": "Cold.Call.2026.1080p.WEB.DL.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Cold+Call+2026+trailer",
       "description": "Cold Call (2026) starring Krishna Vijay, Shree Vaishnav.",
@@ -30075,7 +30121,8 @@
       "imdb_id": "tt38349121",
       "tmdb_id": "1773328",
       "createdAt": "2026-10-31T10:04:47.045295+00:00",
-      "updatedAt": "2026-12-21T05:59:20.303003+00:00"
+      "updatedAt": "2026-12-21T11:25:17.422853+00:00",
+      "lastHarvestAttemptAt": "2026-12-21T11:25:17.422853+00:00"
     },
     {
       "id": "1793381537829",
@@ -30286,7 +30333,7 @@
       "tmdb_id": "243555",
       "createdAt": "2026-10-30T17:32:08.515985+00:00",
       "updatedAt": "2026-12-07T21:01:30.907017+00:00",
-      "lastHarvestAttemptAt": "2026-12-18T03:27:47.988123+00:00"
+      "lastHarvestAttemptAt": "2026-12-21T11:25:48.377118+00:00"
     },
     {
       "id": "1793381537755",
@@ -30650,7 +30697,41 @@
           "url": "https://www.2embed.cc/embed/tt32089596"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "18.2GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/hotqhyq3saqcaot",
+          "multi_url": "https://hubdrive.blog/file/10993100136",
+          "url": "https://hubcloud.mov/drive/hotqhyq3saqcaot",
+          "color": "#c084fc",
+          "filename": "Comrade.Kalyan.2026.2160p.WEB.DL.mkv"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "2GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/mnfqtwyymmvvqdo",
+          "multi_url": "https://hubdrive.blog/file/1992704628",
+          "url": "https://hubcloud.mov/drive/mnfqtwyymmvvqdo",
+          "color": "#34d399",
+          "filename": "Comrade.Kalyan.2026.1080p.WEB.DL.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "900MB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/mmpkylxpo5olqac",
+          "multi_url": "https://hubdrive.blog/file/2404724308",
+          "url": "https://hubcloud.mov/drive/mmpkylxpo5olqac",
+          "color": "#38bdf8",
+          "filename": "Comrade.Kalyan.2026.720p.WEB.DL.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Comrade+Kalyan+2026+trailer",
       "description": "Comrade Kalyan (2026) starring Mahima Nambiar, Radhika Sarathkumar.",
@@ -30665,7 +30746,8 @@
       "imdb_id": "tt32089596",
       "tmdb_id": "1428295",
       "createdAt": "2026-10-30T17:32:15.316341+00:00",
-      "updatedAt": "2026-12-21T05:59:39.088054+00:00"
+      "updatedAt": "2026-12-21T11:25:20.302209+00:00",
+      "lastHarvestAttemptAt": "2026-12-21T11:25:20.302209+00:00"
     },
     {
       "id": "1793381535963",
@@ -31550,7 +31632,7 @@
         "magnet": "magnet:?xt=urn:btih:7CEF4FBC4FA1430E514D1EFCC5E32DB9D0741A85&dn=The%20Punisher%20One%20Last%20Kill%20%282026%29%20%5B2160p%5D%20%5BWEBRip%5D%20%5Bx265%5D%20%5B10bit%5D%20%5B5.1%5D&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "7CEF4FBC4FA1430E514D1EFCC5E32DB9D0741A85"
       },
-      "lastHarvestAttemptAt": "2026-12-18T03:27:48.848058+00:00"
+      "lastHarvestAttemptAt": "2026-12-21T11:25:49.204999+00:00"
     },
     {
       "id": "1792771948987",
@@ -32808,7 +32890,7 @@
       "description": "Pehla Pyaar Doosri Baar (2026) starring Alisha Chopra, Sparsh Walia.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 20622,
@@ -42561,7 +42643,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "south_new",
       "industry": "South",
       "poster": "https://m.media-amazon.com/images/M/MV5BNzllNmRlN2EtMDQyOC00ODJjLTg4OWQtZDNmNGU3YzlkNjc1XkEyXkFqcGc@._V1_.jpg",
@@ -42600,7 +42682,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Michael+2026+trailer",
       "description": "Michael (2026) starring Jaafar Jackson, Nia Long.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -90913,7 +90995,8 @@
       "imdb_id": "tt11011104",
       "tmdb_id": "129412",
       "createdAt": "2026-10-07T19:04:24.702148+00:00",
-      "updatedAt": "2026-12-21T05:59:25.877302+00:00"
+      "updatedAt": "2026-12-21T05:59:25.877302+00:00",
+      "lastHarvestAttemptAt": "2026-12-21T11:25:23.980852+00:00"
     },
     {
       "id": "1791399867947",
@@ -103581,7 +103664,7 @@
       "description": "Follows a grandfather and grandson whose relationship transforms through the child's imagination when they encounter aliens.",
       "featured": true,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 0,
@@ -103976,7 +104059,7 @@
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
     "totalMovies": 592,
-    "lastUpdated": "2026-12-21T05:59:58.873975+00:00",
+    "lastUpdated": "2026-12-21T11:25:16.789159+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
