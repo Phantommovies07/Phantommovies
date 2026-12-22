@@ -1,6 +1,156 @@
 {
   "movies": [
     {
+      "id": "1797953278955",
+      "type": "movie",
+      "title": "The Killer",
+      "genre": "Feature",
+      "year": 2023,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYzU2MTlkMTctNWI3MC00ODUzLTlmYzQtMzZjYjVmMmYwZGU0XkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BYzU2MTlkMTctNWI3MC00ODUzLTlmYzQtMzZjYjVmMmYwZGU0XkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt1136617?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt1136617?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/800158"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.me/movie/imdb/tt1136617"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt1136617"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "480p SD",
+          "size": "430MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/2157470010",
+          "multi_url": "https://hubdrive.blog/file/2157470010",
+          "url": "https://hubdrive.blog/file/2157470010",
+          "filename": "The.Killer.2023.480p.mkv",
+          "color": "#ffd70f"
+        },
+        {
+          "quality": "720p HD",
+          "size": "770MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/2492865166",
+          "multi_url": "https://hubdrive.blog/file/2492865166",
+          "url": "https://hubdrive.blog/file/2492865166",
+          "filename": "The.Killer.2023.720p.mkv",
+          "color": "#06b6d4"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "1.7GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/3479806836",
+          "multi_url": "https://hubdrive.blog/file/3479806836",
+          "url": "https://hubdrive.blog/file/3479806836",
+          "filename": "The.Killer.2023.1080p.mkv",
+          "color": "#10b981"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=The+Killer+2023+trailer",
+      "description": "The Killer (2023) starring Michael Fassbender, Tilda Swinton.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 17591,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt1136617",
+      "tmdb_id": "800158",
+      "createdAt": "2026-12-22T15:27:54.536653+00:00",
+      "updatedAt": "2026-12-22T15:27:54.536653+00:00"
+    },
+    {
+      "id": "1797953275015",
+      "type": "movie",
+      "title": "Rama Banam",
+      "genre": "Feature",
+      "year": 2023,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZTI5ZTFmOGItZjZlNi00Mjg1LWEwNDgtZDI2ZjJkMjU4ODU1XkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BZTI5ZTFmOGItZjZlNi00Mjg1LWEwNDgtZDI2ZjJkMjU4ODU1XkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt26324936?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt26324936?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/1074641"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.me/movie/imdb/tt26324936"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt26324936"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "540MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/1847795726",
+          "multi_url": "https://hubdrive.blog/file/1847795726",
+          "url": "https://hubdrive.blog/file/1847795726",
+          "filename": "Rama.Banam.2023.2160p.mkv",
+          "color": "#8b5cf6"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "2GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/2506521200",
+          "multi_url": "https://hubdrive.blog/file/2506521200",
+          "url": "https://hubdrive.blog/file/2506521200",
+          "filename": "Rama.Banam.2023.1080p.mkv",
+          "color": "#10b981"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=Rama+Banam+2023+trailer",
+      "description": "Rama Banam (2023) starring Gopichand, Dimple Hayathi.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 13809,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt26324936",
+      "tmdb_id": "1074641",
+      "createdAt": "2026-12-22T15:27:52.160749+00:00",
+      "updatedAt": "2026-12-22T15:27:52.160749+00:00"
+    },
+    {
       "id": "1797885548095",
       "type": "movie",
       "title": "The Cat in the Hat",
@@ -7384,7 +7534,7 @@
       "tmdb_id": "288586",
       "createdAt": "2026-12-19T09:46:36.256375+00:00",
       "updatedAt": "2026-12-22T14:27:51.713776+00:00",
-      "lastHarvestAttemptAt": "2026-12-19T09:47:18.342967+00:00"
+      "lastHarvestAttemptAt": "2026-12-22T15:28:40.316290+00:00"
     },
     {
       "id": "1797673600205",
@@ -7714,7 +7864,7 @@
       "description": "Chor Nikal Ke Bhaga 2 (2026) starring Yami Gautam, Sunny Kaushal.",
       "featured": false,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 92875,
@@ -10466,7 +10616,7 @@
       "tmdb_id": "64840",
       "createdAt": "2026-12-12T23:34:04.590299+00:00",
       "updatedAt": "2026-12-22T00:54:06.186126+00:00",
-      "lastHarvestAttemptAt": "2026-12-19T09:47:19.341591+00:00"
+      "lastHarvestAttemptAt": "2026-12-22T15:28:41.333963+00:00"
     },
     {
       "id": "1797279373975",
@@ -15090,7 +15240,7 @@
       "description": "My Crazy Feminist Girlfriend (2026) starring Mei Nagano, Taisei Kido.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 15731,
@@ -29080,7 +29230,41 @@
           "url": "https://www.2embed.cc/embed/tt33834346"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "4.9GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/l9xwwuxmmxujh9n",
+          "multi_url": "https://hubdrive.blog/file/3023313156",
+          "url": "https://hubcloud.mov/drive/l9xwwuxmmxujh9n",
+          "color": "#34d399",
+          "filename": "Kankaan.De.Ohle.2026.1080p.WEB.DL.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "566 MB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/becct51cec15x1i",
+          "multi_url": "https://hubcloud.mov/drive/becct51cec15x1i",
+          "url": "https://hubcloud.mov/drive/becct51cec15x1i",
+          "color": "#38bdf8",
+          "filename": "Kankaan.De.Ohle.(2026).Punjabi.HDTC.720p.x265.HEVC.mkv"
+        },
+        {
+          "quality": "480p SD",
+          "size": "360 MB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/1q4cmbmiygqi4ew",
+          "multi_url": "https://hubcloud.mov/drive/1q4cmbmiygqi4ew",
+          "url": "https://hubcloud.mov/drive/1q4cmbmiygqi4ew",
+          "color": "#fbbf24",
+          "filename": "Kankaan.De.Ohle.(2026).Punjabi.HDTC.480p.x264.AAC.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Kankaan+De+Ohle+2026+trailer",
       "description": "Kankaan De Ohle (2026) starring Gurpreet Ghuggi, Parminder Gill.",
@@ -29095,7 +29279,8 @@
       "imdb_id": "tt33834346",
       "tmdb_id": "1738641",
       "createdAt": "2026-11-06T15:30:17.320409+00:00",
-      "updatedAt": "2026-12-22T14:27:47.859857+00:00"
+      "updatedAt": "2026-12-22T15:28:16.100602+00:00",
+      "lastHarvestAttemptAt": "2026-12-22T15:28:16.100602+00:00"
     },
     {
       "id": "1793979021372",
@@ -34860,7 +35045,7 @@
       "description": "Cold Call (2026) starring Krishna Vijay, Shree Vaishnav.",
       "featured": false,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 19287,
@@ -35529,7 +35714,41 @@
           "url": "https://www.2embed.cc/embed/tt39536070"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "18.1GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/ppjsd5rjae1sksk",
+          "multi_url": "https://hubdrive.blog/file/9133936556",
+          "url": "https://hubcloud.mov/drive/ppjsd5rjae1sksk",
+          "color": "#c084fc",
+          "filename": "Meethe.Mein.Kya.Hai.2026.2160p.WEB.DL.mkv"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "1.6GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/hwwwxpa03ber83x",
+          "multi_url": "https://hubdrive.blog/file/3403202269",
+          "url": "https://hubcloud.mov/drive/hwwwxpa03ber83x",
+          "color": "#34d399",
+          "filename": "Meethe.Mein.Kya.Hai.2026.1080p.WEB.DL.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "700MB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/qrfvwwaasrvuf1f",
+          "multi_url": "https://hubdrive.blog/file/1876615769",
+          "url": "https://hubcloud.mov/drive/qrfvwwaasrvuf1f",
+          "color": "#38bdf8",
+          "filename": "Meethe.Mein.Kya.Hai.2026.720p.WEB.DL.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Meethe+Mein+Kya+Hai+2026+trailer",
       "description": "Meethe Mein Kya Hai (2026) starring Ritwik Bhowmik, Rohini Hattangadi.",
@@ -35544,7 +35763,8 @@
       "imdb_id": "tt39536070",
       "tmdb_id": "1802464",
       "createdAt": "2026-10-30T17:32:15.053121+00:00",
-      "updatedAt": "2026-12-22T14:27:37.883621+00:00"
+      "updatedAt": "2026-12-22T15:28:19.550966+00:00",
+      "lastHarvestAttemptAt": "2026-12-22T15:28:19.550966+00:00"
     },
     {
       "id": "1793381540673",
@@ -36050,7 +36270,8 @@
       "imdb_id": "tt19499670",
       "tmdb_id": "1578488",
       "createdAt": "2026-10-30T14:59:58.561277+00:00",
-      "updatedAt": "2026-12-22T14:28:01.457743+00:00"
+      "updatedAt": "2026-12-22T14:28:01.457743+00:00",
+      "lastHarvestAttemptAt": "2026-12-22T15:28:23.971059+00:00"
     },
     {
       "id": "1793372169685",
@@ -38575,7 +38796,7 @@
       "description": "The Paradise (2026) starring Keerthy Suresh, Nani.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 10157,
@@ -40634,7 +40855,41 @@
           "url": "https://autoembed.co/movie/imdb/tt28773062"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "490MB",
+          "codec": "10-Bit HEVC x265",
+          "server": "R2 Direct CDN",
+          "direct_url": "https://pub-157aa9e83fc845aea480bba2bcdf55e2.r2.dev/8688501187e71a5f46a8be6b6968dc1a",
+          "multi_url": "https://hubcdn.club/file/zGnPQdKYKpi9t8rr3QGnXUqNE",
+          "url": "https://pub-157aa9e83fc845aea480bba2bcdf55e2.r2.dev/8688501187e71a5f46a8be6b6968dc1a",
+          "color": "#c084fc",
+          "filename": "Prahaar.The.Untold.Story.of.Ujjwal.Nikam.2026.2160p.WEB.DL.mkv"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "2.2GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/okcddg1brqcbpdl",
+          "multi_url": "https://hubdrive.blog/file/3213754313",
+          "url": "https://hubcloud.mov/drive/okcddg1brqcbpdl",
+          "color": "#34d399",
+          "filename": "Prahaar.The.Untold.Story.of.Ujjwal.Nikam.2026.1080p.WEB.DL.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "990MB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/8j123j7jps2tppk",
+          "multi_url": "https://hubdrive.blog/file/1952748822",
+          "url": "https://hubcloud.mov/drive/8j123j7jps2tppk",
+          "color": "#38bdf8",
+          "filename": "Prahaar.The.Untold.Story.of.Ujjwal.Nikam.2026.720p.WEB.DL.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Prahaar:+The+Untold+Story+of+Ujjwal+Nikam+2026+trailer",
       "description": "Prahaar: The Untold Story of Ujjwal Nikam (2026) starring Jaideep Ahlawat, Wamiqa Gabbi.",
@@ -40649,14 +40904,15 @@
       "imdb_id": "tt28773062",
       "tmdb_id": "1081010",
       "createdAt": "2026-10-16T22:21:45.656847+00:00",
-      "updatedAt": "2026-12-22T14:27:56.565632+00:00",
+      "updatedAt": "2026-12-22T15:28:25.134025+00:00",
       "torrent": {
         "name": "Prahaar 1991 Hindi Untouched WebDL x264 AVC AAC - Hon3y",
         "seeders": 5,
         "size": "1.4 GB",
         "magnet": "magnet:?xt=urn:btih:1F579C1E8B88F0FC852CD75E62A4D05FD936F330&dn=Prahaar%201991%20Hindi%20Untouched%20WebDL%20x264%20AVC%20AAC%20-%20Hon3y&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "1F579C1E8B88F0FC852CD75E62A4D05FD936F330"
-      }
+      },
+      "lastHarvestAttemptAt": "2026-12-22T15:28:25.134025+00:00"
     },
     {
       "id": "1792177792907",
@@ -51854,7 +52110,30 @@
           "url": "https://autoembed.co/movie/imdb/tt8239946"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "5.8GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/sbw4yjpcwzkzna4",
+          "multi_url": "https://hubdrive.blog/file/6706175636",
+          "url": "https://hubcloud.mov/drive/sbw4yjpcwzkzna4",
+          "color": "#34d399",
+          "filename": "Tumbbad.2018.1080p.WEB.DL.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "1002 MB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/g1p9_j1c3k0n9bb",
+          "multi_url": "https://hubcloud.mov/drive/g1p9_j1c3k0n9bb",
+          "url": "https://hubcloud.mov/drive/g1p9_j1c3k0n9bb",
+          "color": "#38bdf8",
+          "filename": "Tumbbad.2018.720p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Tumbbad+2018+trailer",
       "description": "Tumbbad (2018) starring Sohum Shah, Jyoti Malshe.",
@@ -51869,14 +52148,15 @@
       "imdb_id": "tt8239946",
       "tmdb_id": "538858",
       "createdAt": "2026-10-10T23:07:48.324819+00:00",
-      "updatedAt": "2026-12-22T14:27:42.853726+00:00",
+      "updatedAt": "2026-12-22T15:28:27.420695+00:00",
       "torrent": {
         "name": "Tumbbad.2018.Hindi.1080p.WEB-DL.x264.[1.5GB].[MP4]",
         "seeders": 65,
         "size": "1.5 GB",
         "magnet": "magnet:?xt=urn:btih:B5D91122D2719084CF6855537BCF0CBD97FB4F7C&dn=Tumbbad.2018.Hindi.1080p.WEB-DL.x264.%5B1.5GB%5D.%5BMP4%5D&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "B5D91122D2719084CF6855537BCF0CBD97FB4F7C"
-      }
+      },
+      "lastHarvestAttemptAt": "2026-12-22T15:28:27.420695+00:00"
     },
     {
       "id": "1791673674328",
@@ -66897,7 +67177,7 @@
       "tmdb_id": "200881",
       "createdAt": "2026-10-10T10:19:48.864224+00:00",
       "updatedAt": "2026-12-07T21:01:30.932457+00:00",
-      "lastHarvestAttemptAt": "2026-12-18T23:16:20.970384+00:00"
+      "lastHarvestAttemptAt": "2026-12-22T15:28:35.408465+00:00"
     },
     {
       "id": "1791627595853",
@@ -68589,7 +68869,7 @@
       "tmdb_id": "218539",
       "createdAt": "2026-10-10T03:38:59.748319+00:00",
       "updatedAt": "2026-11-27T12:53:25.695520+00:00",
-      "lastHarvestAttemptAt": "2026-12-18T23:16:22.012556+00:00"
+      "lastHarvestAttemptAt": "2026-12-22T15:28:36.412631+00:00"
     },
     {
       "id": "1791603544614",
@@ -69042,7 +69322,7 @@
       "tmdb_id": "253960",
       "createdAt": "2026-10-10T03:38:57.383324+00:00",
       "updatedAt": "2026-11-27T12:53:32.509775+00:00",
-      "lastHarvestAttemptAt": "2026-12-18T23:16:22.644094+00:00"
+      "lastHarvestAttemptAt": "2026-12-22T15:28:36.995261+00:00"
     },
     {
       "id": "1791603539553",
@@ -69860,7 +70140,7 @@
       "tmdb_id": "127862",
       "createdAt": "2026-10-09T23:44:49.008373+00:00",
       "updatedAt": "2026-10-09T23:44:49.008373+00:00",
-      "lastHarvestAttemptAt": "2026-12-19T03:22:00.036568+00:00"
+      "lastHarvestAttemptAt": "2026-12-22T15:28:37.803593+00:00"
     },
     {
       "id": "1791589491516",
@@ -70299,7 +70579,7 @@
       "tmdb_id": "126098",
       "createdAt": "2026-10-09T23:44:46.832859+00:00",
       "updatedAt": "2026-12-07T21:01:30.934200+00:00",
-      "lastHarvestAttemptAt": "2026-12-19T03:22:01.840871+00:00"
+      "lastHarvestAttemptAt": "2026-12-22T15:28:38.353680+00:00"
     },
     {
       "id": "1791589490831",
@@ -70810,7 +71090,7 @@
       "tmdb_id": "105759",
       "createdAt": "2026-10-09T23:44:44.577605+00:00",
       "updatedAt": "2026-12-07T21:01:30.934422+00:00",
-      "lastHarvestAttemptAt": "2026-12-19T03:22:03.007899+00:00"
+      "lastHarvestAttemptAt": "2026-12-22T15:28:39.348703+00:00"
     },
     {
       "id": "1791568096241",
@@ -72795,7 +73075,8 @@
       "imdb_id": "tt6773088",
       "tmdb_id": "1414413",
       "createdAt": "2026-10-09T11:03:44.002247+00:00",
-      "updatedAt": "2026-12-22T14:27:49.384815+00:00"
+      "updatedAt": "2026-12-22T14:27:49.384815+00:00",
+      "lastHarvestAttemptAt": "2026-12-22T15:28:29.181665+00:00"
     },
     {
       "id": "1791543829018",
@@ -75778,7 +76059,7 @@
       "tmdb_id": "230020",
       "createdAt": "2026-10-09T03:54:44.723261+00:00",
       "updatedAt": "2026-12-07T21:01:30.937092+00:00",
-      "lastHarvestAttemptAt": "2026-12-19T09:47:20.342289+00:00"
+      "lastHarvestAttemptAt": "2026-12-22T15:28:42.328568+00:00"
     },
     {
       "id": "1791518089222",
@@ -76368,7 +76649,7 @@
       "tmdb_id": "96312",
       "createdAt": "2026-10-09T03:54:41.984294+00:00",
       "updatedAt": "2026-12-07T21:01:30.937399+00:00",
-      "lastHarvestAttemptAt": "2026-12-19T09:47:21.323698+00:00"
+      "lastHarvestAttemptAt": "2026-12-22T15:28:43.307879+00:00"
     },
     {
       "id": "1791518083057",
@@ -76738,7 +77019,7 @@
       "tmdb_id": "220842",
       "createdAt": "2026-10-08T20:57:17.279556+00:00",
       "updatedAt": "2026-10-08T20:57:17.279556+00:00",
-      "lastHarvestAttemptAt": "2026-12-19T09:47:22.817720+00:00"
+      "lastHarvestAttemptAt": "2026-12-22T15:28:44.853970+00:00"
     },
     {
       "id": "1791493045111",
@@ -77879,7 +78160,7 @@
       "tmdb_id": "275204",
       "createdAt": "2026-10-08T20:57:11.870423+00:00",
       "updatedAt": "2026-11-27T23:41:58.887577+00:00",
-      "lastHarvestAttemptAt": "2026-12-19T09:47:23.401761+00:00"
+      "lastHarvestAttemptAt": "2026-12-22T15:28:45.409659+00:00"
     },
     {
       "id": "1791493022145",
@@ -81499,7 +81780,7 @@
       "tmdb_id": "69710",
       "createdAt": "2026-10-08T04:31:02.053422+00:00",
       "updatedAt": "2026-11-28T08:15:40.403787+00:00",
-      "lastHarvestAttemptAt": "2026-12-19T09:47:23.980338+00:00"
+      "lastHarvestAttemptAt": "2026-12-22T15:28:45.982180+00:00"
     },
     {
       "id": "1791433863845",
@@ -86229,7 +86510,7 @@
       "tmdb_id": "248259",
       "createdAt": "2026-10-07T19:38:58.848973+00:00",
       "updatedAt": "2026-11-28T17:49:11.404924+00:00",
-      "lastHarvestAttemptAt": "2026-12-19T09:47:24.939431+00:00"
+      "lastHarvestAttemptAt": "2026-12-22T15:28:46.913348+00:00"
     },
     {
       "id": "1791401937680",
@@ -86867,7 +87148,7 @@
       "tmdb_id": "216636",
       "createdAt": "2026-10-07T19:38:56.171258+00:00",
       "updatedAt": "2026-10-07T19:38:56.171258+00:00",
-      "lastHarvestAttemptAt": "2026-12-19T09:47:25.680665+00:00"
+      "lastHarvestAttemptAt": "2026-12-22T15:28:47.703559+00:00"
     },
     {
       "id": "1791401940486",
@@ -87362,7 +87643,41 @@
           "url": "https://www.2embed.cc/embedtv/tt22297178&s=1&e=1"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "1080p Full HD Pack",
+          "size": "4.2 GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "Season Pack Cloud",
+          "direct_url": "https://hubcloud.mov/drive/s3umiaiu3nmusu1",
+          "multi_url": "https://hubcloud.mov/drive/s3umiaiu3nmusu1",
+          "url": "https://hubcloud.mov/drive/s3umiaiu3nmusu1",
+          "color": "#34d399",
+          "filename": "Scoop.S01.1080p.10bit.HEVC.WEB-DL.AAC.5.1.ESub.x265.zip"
+        },
+        {
+          "quality": "720p HD Pack",
+          "size": "2.3 GB",
+          "codec": "WEB-DL Clean",
+          "server": "Season Pack Cloud",
+          "direct_url": "https://hubcloud.mov/drive/oawfaccnjdpn62k",
+          "multi_url": "https://hubcloud.mov/drive/oawfaccnjdpn62k",
+          "url": "https://hubcloud.mov/drive/oawfaccnjdpn62k",
+          "color": "#38bdf8",
+          "filename": "Scoop.S01.720p.10bit.HEVC.WEB-DL.AAC.5.1.ESub.x265.zip"
+        },
+        {
+          "quality": "480p SD Pack",
+          "size": "1.1 GB",
+          "codec": "WEB-DL Clean",
+          "server": "Season Pack Cloud",
+          "direct_url": "https://hubcloud.mov/drive/o8183onokoov93o",
+          "multi_url": "https://hubcloud.mov/drive/o8183onokoov93o",
+          "url": "https://hubcloud.mov/drive/o8183onokoov93o",
+          "color": "#fbbf24",
+          "filename": "Scoop.S01.480p.WEB-DL.ESub.x264.zip"
+        }
+      ],
       "seasons": [
         {
           "seasonNumber": 1,
@@ -87435,7 +87750,7 @@
       "tmdb_id": "226531",
       "createdAt": "2026-10-07T19:38:52.377715+00:00",
       "updatedAt": "2026-12-21T15:54:30.064630+00:00",
-      "lastHarvestAttemptAt": "2026-12-19T09:47:26.244167+00:00"
+      "lastHarvestAttemptAt": "2026-12-22T15:28:48.250674+00:00"
     },
     {
       "id": "1791401932152",
@@ -103169,7 +103484,19 @@
           "url": "https://autoembed.co/movie/imdb/tt27487934"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "8GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/sewis5n58b82isl",
+          "multi_url": "https://hubdrive.blog/file/6014386200",
+          "url": "https://hubcloud.mov/drive/sewis5n58b82isl",
+          "color": "#34d399",
+          "filename": "The.Greatest.of.All.Time.2024.1080p.WEB.DL.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=The+Greatest+of+All+Time+2024+trailer",
       "description": "The Greatest of All Time (2024) starring Joseph Vijay, Prashanth.",
@@ -103184,7 +103511,8 @@
       "imdb_id": "tt27487934",
       "tmdb_id": "1129608",
       "createdAt": "2026-10-07T18:06:07.823323+00:00",
-      "updatedAt": "2026-12-22T14:27:34.975832+00:00"
+      "updatedAt": "2026-12-22T15:28:30.052273+00:00",
+      "lastHarvestAttemptAt": "2026-12-22T15:28:30.052273+00:00"
     },
     {
       "id": "1791396376112",
@@ -104000,7 +104328,30 @@
           "url": "https://autoembed.co/movie/imdb/tt27470893"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "15.5GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/vhgtavg1hu8winv",
+          "multi_url": "https://hubdrive.blog/file/15025480608",
+          "url": "https://hubcloud.mov/drive/vhgtavg1hu8winv",
+          "color": "#c084fc",
+          "filename": "Chandu.Champion.2024.2160p.WEB.DL.mkv"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "8GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/l1i1scd8yidyjd8",
+          "multi_url": "https://hubdrive.blog/file/7350483927",
+          "url": "https://hubcloud.mov/drive/l1i1scd8yidyjd8",
+          "color": "#34d399",
+          "filename": "Chandu.Champion.2024.1080p.WEB.DL.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Chandu+Champion+2024+trailer",
       "description": "Chandu Champion (2024) starring Kartik Aaryan, Vijay Raaz.",
@@ -104015,7 +104366,8 @@
       "imdb_id": "tt27470893",
       "tmdb_id": "1020951",
       "createdAt": "2026-10-07T18:04:48.837888+00:00",
-      "updatedAt": "2026-12-22T14:27:31.891771+00:00"
+      "updatedAt": "2026-12-22T15:28:32.967069+00:00",
+      "lastHarvestAttemptAt": "2026-12-22T15:28:32.967069+00:00"
     },
     {
       "id": "1791396287944",
@@ -108858,8 +109210,8 @@
   "settings": {
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
-    "totalMovies": 593,
-    "lastUpdated": "2026-12-22T14:28:03.084202+00:00",
+    "totalMovies": 595,
+    "lastUpdated": "2026-12-22T15:28:15.506905+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -108892,7 +109244,7 @@
       "buttonText": "📩 Request on Telegram"
     },
     "totalSeries": 174,
-    "totalTitles": 767,
+    "totalTitles": 769,
     "stats": {
       "baseTotal": 5000,
       "base4K": 1800,
