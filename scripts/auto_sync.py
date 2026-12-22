@@ -1854,40 +1854,79 @@ def sync_single_title(
     media_type: str = "auto",
     year: Optional[int] = None,
     tmdb_key: Optional[str] = None,
+    imdb_id: str = "",
+    tmdb_id: str = "",
+    poster: str = "",
+    banner: str = "",
+    overview: str = "",
+    rating: Optional[float] = None,
+    genre: str = "",
+    industry: str = "",
 ) -> Dict:
     """
-    Manual single-title scraper & publisher: takes a movie/series name, resolves
-    IMDb/TMDB metadata, scrapes live direct links & embeds (plus full seasons/episodes
-    for TV series), and adds or enriches it cleanly in data/content.json + shards + sitemap.
+    Manual single-title scraper & publisher: takes a movie/series name (plus optional exact
+    TMDB/IMDb IDs from the Admin TMDB Picker), scrapes live direct links & embeds (plus full
+    seasons/episodes for TV series), and adds or enriches it cleanly in content.json + shards + sitemap.
     """
     clean_query = (title or "").strip()
     if not clean_query:
         return {"success": False, "error": "Title is required"}
 
+    exact_imdb = str(imdb_id or "").strip()
+    exact_tmdb = str(tmdb_id or "").strip()
+
     print("=" * 68)
-    print(f"⚡ Manual Auto-Scrape: '{clean_query}' (type={media_type}, year={year or 'auto'})")
+    print(f"⚡ Manual Auto-Scrape: '{clean_query}' (type={media_type}, year={year or 'auto'}, imdb={exact_imdb or '-'}, tmdb={exact_tmdb or '-'})")
     print("=" * 68)
 
     content_data = load_content()
     catalog = content_data.get("movies", [])
     dedup = DeduplicationIndex(catalog)
 
-    imdb = IMDbSearchEngine()
     prefer_series = (media_type == "series")
-    meta = imdb.search(clean_query, prefer_series=prefer_series)
-    if not meta:
+    if exact_imdb or exact_tmdb:
         meta = {
             "title": clean_query,
             "year": int(year) if year else datetime.now(timezone.utc).year,
-            "imdb_id": "",
-            "tmdb_id": "",
+            "imdb_id": exact_imdb,
+            "tmdb_id": exact_tmdb,
             "is_series": prefer_series,
-            "poster": "",
-            "banner": "",
-            "overview": f"Watch {clean_query} online in HD & 4K with fast direct servers.",
+            "poster": (poster or "").strip(),
+            "banner": (banner or poster or "").strip(),
+            "overview": (overview or "").strip() or f"Watch {clean_query} online in HD & 4K with fast direct servers.",
+            "rating": float(rating) if rating else 7.5,
+            "genre": (genre or "").strip() or ("Tv Series" if prefer_series else "Feature"),
+            "industry": (industry or "").strip(),
         }
-    elif year:
-        meta["year"] = int(year)
+        # Fill missing poster/imdb/cast from IMDb suggestion only if needed
+        if not meta["poster"] or not meta["imdb_id"]:
+            try:
+                imdb_hit = IMDbSearchEngine().search(clean_query, prefer_series=prefer_series)
+                if imdb_hit:
+                    if not meta["imdb_id"]:
+                        meta["imdb_id"] = imdb_hit.get("imdb_id", "")
+                    if not meta["poster"]:
+                        meta["poster"] = imdb_hit.get("poster", "")
+                    if not meta["banner"]:
+                        meta["banner"] = imdb_hit.get("banner") or meta["poster"]
+            except Exception:
+                pass
+    else:
+        imdb = IMDbSearchEngine()
+        meta = imdb.search(clean_query, prefer_series=prefer_series)
+        if not meta:
+            meta = {
+                "title": clean_query,
+                "year": int(year) if year else datetime.now(timezone.utc).year,
+                "imdb_id": "",
+                "tmdb_id": "",
+                "is_series": prefer_series,
+                "poster": "",
+                "banner": "",
+                "overview": f"Watch {clean_query} online in HD & 4K with fast direct servers.",
+            }
+        elif year:
+            meta["year"] = int(year)
 
     if media_type == "movie":
         meta["is_series"] = False
@@ -2014,7 +2053,25 @@ def process_manual_queue(tmdb_key: Optional[str] = None) -> Dict:
         mtype = (entry.get("type") or "auto").strip()
         yr_raw = entry.get("year")
         yr = int(yr_raw) if str(yr_raw or "").strip().isdigit() else None
-        res = sync_single_title(t, media_type=mtype, year=yr, tmdb_key=tmdb_key)
+        r_raw = entry.get("rating")
+        try:
+            rt = float(r_raw) if str(r_raw or "").strip() else None
+        except (TypeError, ValueError):
+            rt = None
+        res = sync_single_title(
+            t,
+            media_type=mtype,
+            year=yr,
+            tmdb_key=tmdb_key,
+            imdb_id=entry.get("imdb_id", ""),
+            tmdb_id=entry.get("tmdb_id", ""),
+            poster=entry.get("poster", ""),
+            banner=entry.get("banner", ""),
+            overview=entry.get("overview", ""),
+            rating=rt,
+            genre=entry.get("genre", ""),
+            industry=entry.get("industry", ""),
+        )
         results.append(res)
 
     try:
@@ -2037,6 +2094,8 @@ def main():
     parser.add_argument("--title", type=str, default=None, help="Manually scrape & add/enrich a single movie or series by title")
     parser.add_argument("--type", type=str, default="auto", choices=["auto", "movie", "series"], help="Media type hint for --title")
     parser.add_argument("--year", type=int, default=None, help="Optional release year hint for --title")
+    parser.add_argument("--imdb-id", type=str, default="", help="Optional exact IMDb ID (tt...) for --title")
+    parser.add_argument("--tmdb-id", type=str, default="", help="Optional exact TMDB ID for --title")
     parser.add_argument("--process-queue", action="store_true", help="Process queued titles from data/manual_requests.json")
     args = parser.parse_args()
 
@@ -2046,7 +2105,14 @@ def main():
         return
 
     if args.title:
-        res = sync_single_title(args.title, media_type=args.type, year=args.year, tmdb_key=args.tmdb_key)
+        res = sync_single_title(
+            args.title,
+            media_type=args.type,
+            year=args.year,
+            tmdb_key=args.tmdb_key,
+            imdb_id=args.imdb_id,
+            tmdb_id=args.tmdb_id,
+        )
         print("\nManual Scrape Summary:", json.dumps(res, ensure_ascii=False))
         return
 

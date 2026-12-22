@@ -21,6 +21,16 @@ on:
         required: false
         default: ''
         type: string
+      imdb_id:
+        description: 'Exact IMDb ID (optional, e.g. tt1234567)'
+        required: false
+        default: ''
+        type: string
+      tmdb_id:
+        description: 'Exact TMDB ID (optional)'
+        required: false
+        default: ''
+        type: string
   push:
     branches: [main]
     paths:
@@ -58,11 +68,19 @@ jobs:
           TARGET_TITLE: ${{ github.event.inputs.title }}
           TARGET_TYPE: ${{ github.event.inputs.type }}
           TARGET_YEAR: ${{ github.event.inputs.year }}
+          TARGET_IMDB: ${{ github.event.inputs.imdb_id }}
+          TARGET_TMDB: ${{ github.event.inputs.tmdb_id }}
         run: |
           if [ -n "$TARGET_TITLE" ]; then
             ARGS=(--title "$TARGET_TITLE" --type "${TARGET_TYPE:-auto}")
             if [ -n "$TARGET_YEAR" ]; then
               ARGS+=(--year "$TARGET_YEAR")
+            fi
+            if [ -n "$TARGET_IMDB" ]; then
+              ARGS+=(--imdb-id "$TARGET_IMDB")
+            fi
+            if [ -n "$TARGET_TMDB" ]; then
+              ARGS+=(--tmdb-id "$TARGET_TMDB")
             fi
             python -u scripts/auto_sync.py "${ARGS[@]}"
           else

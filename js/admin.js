@@ -1226,12 +1226,15 @@ async function searchTMDB() {
             const poster = r.poster_path ? `https://image.tmdb.org/t/p/w342${r.poster_path}` : '';
 
             return `
-                <div class="tmdb-card" onclick="selectTMDBResult(${r.id}, '${r.media_type}')">
-                    <img src="${poster || 'data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22180%22 height=%22270%22><rect fill=%22%23111%22 width=%22180%22 height=%22270%22/><text fill=%22%235bc4f5%22 x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 font-size=%2212%22>No Poster</text></svg>'}" alt="${escapeAttr(title)}" loading="lazy">
+                <div class="tmdb-card">
+                    <img src="${poster || 'data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22180%22 height=%22270%22><rect fill=%22%23111%22 width=%22180%22 height=%22270%22/><text fill=%22%235bc4f5%22 x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 font-size=%2212%22>No Poster</text></svg>'}" alt="${escapeAttr(title)}" loading="lazy" onclick="selectTMDBResult(${r.id}, '${r.media_type}')">
                     <div class="tmdb-card-info">
                         <strong>${escapeAttr(title)}</strong>
                         <span>${isMovie ? 'Movie' : 'TV Series'} ${year ? '• ' + year : ''}</span>
-                        <button type="button" class="btn-small btn-primary btn-populate">📥 Populate Form</button>
+                        <div style="display:flex; flex-direction:column; gap:6px; margin-top:6px;">
+                            <button type="button" class="btn-small btn-primary" onclick="autoScrapeFromTMDBSelection(${r.id}, '${r.media_type}', 'tmdb', null, 'bulk')">⚡ Auto-Scrape &amp; Publish</button>
+                            <button type="button" class="btn-small btn-secondary btn-populate" onclick="selectTMDBResult(${r.id}, '${r.media_type}')">📥 Populate Form</button>
+                        </div>
                     </div>
                 </div>
             `;
@@ -1709,17 +1712,223 @@ function openManualWorkflowFallback() {
     window.open(url, '_blank', 'noopener,noreferrer');
 }
 
-async function triggerManualAutoScrape(source = 'bulk') {
+window._pickerCandidates = {};
+
+async function fetchMetadataSearchCandidates(query, typeFilter = 'auto', yearHint = '') {
+    const token = getTMDBToken();
+    const candidates = [];
+    const seenKeys = new Set();
+
+    // 1. Primary: TMDB API (movie / tv / multi)
+    try {
+        const searchMode = typeFilter === 'movie' ? 'movie' : (typeFilter === 'series' ? 'tv' : 'multi');
+        const yearParam = yearHint && searchMode !== 'multi' ? `&${searchMode === 'movie' ? 'year' : 'first_air_date_year'}=${encodeURIComponent(yearHint)}` : '';
+        const base = `https://api.themoviedb.org/3/search/${searchMode}?query=${encodeURIComponent(query)}&include_adult=false&language=en-US&page=1${yearParam}`;
+        const url = token ? base : `${base}&api_key=4b706c9bc9e5c3b9b4a48dc776bf7744`;
+        const ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+        const tid = ctrl ? setTimeout(() => ctrl.abort(), 5000) : null;
+        const resp = await fetch(url, { headers: token ? tmdbHeaders() : {}, ...(ctrl ? { signal: ctrl.signal } : {}) });
+        if (tid) clearTimeout(tid);
+        if (resp.ok) {
+            const data = await resp.json();
+            (data.results || []).forEach((r) => {
+                const mediaType = searchMode === 'multi' ? r.media_type : searchMode;
+                if (mediaType !== 'movie' && mediaType !== 'tv') return;
+                const isMovie = mediaType === 'movie';
+                const title = isMovie ? (r.title || r.original_title || '') : (r.name || r.original_name || '');
+                const year = String((isMovie ? r.release_date : r.first_air_date) || '').slice(0, 4);
+                if (!title) return;
+                const k = `tmdb:${mediaType}:${r.id}`;
+                if (seenKeys.has(k)) return;
+                seenKeys.add(k);
+                candidates.push({
+                    key: k,
+                    provider: 'TMDB',
+                    tmdb_id: String(r.id),
+                    imdb_id: '',
+                    type: isMovie ? 'movie' : 'series',
+                    media_type: mediaType,
+                    title,
+                    year,
+                    rating: r.vote_average ? Number(r.vote_average).toFixed(1) : '',
+                    poster: r.poster_path ? `https://image.tmdb.org/t/p/w500${r.poster_path}` : '',
+                    thumb: r.poster_path ? `https://image.tmdb.org/t/p/w342${r.poster_path}` : '',
+                    banner: r.backdrop_path ? `https://image.tmdb.org/t/p/original${r.backdrop_path}` : '',
+                    overview: r.overview || '',
+                    genre: '',
+                    industry: r.original_language === 'hi' ? 'Bollywood' : (['te', 'ta', 'ml', 'kn'].includes(r.original_language) ? 'South' : ''),
+                });
+            });
+        }
+    } catch (_) { }
+
+    // 2. Fallback: Stremio Cinemeta (works in India even when api.themoviedb.org is ISP-blocked)
+    if (!candidates.length) {
+        const typesToQuery = typeFilter === 'movie' ? ['movie'] : (typeFilter === 'series' ? ['series'] : ['movie', 'series']);
+        await Promise.all(typesToQuery.map(async (cType) => {
+            try {
+                const url = `https://v3-cinemeta.strem.io/catalog/${cType}/top/search=${encodeURIComponent(query)}.json`;
+                const r = await fetch(url);
+                if (!r.ok) return;
+                const j = await r.json();
+                (j.metas || []).slice(0, 10).forEach((m) => {
+                    const imdbId = String(m.imdb_id || m.id || '').trim();
+                    if (!m.name || !/^tt\d+$/i.test(imdbId)) return;
+                    const yr = String(m.releaseInfo || m.year || '').match(/\d{4}/)?.[0] || '';
+                    const k = `imdb:${cType}:${imdbId}`;
+                    if (seenKeys.has(k)) return;
+                    seenKeys.add(k);
+                    candidates.push({
+                        key: k,
+                        provider: 'IMDb/Cinemeta',
+                        tmdb_id: '',
+                        imdb_id: imdbId,
+                        type: cType === 'series' ? 'series' : 'movie',
+                        media_type: cType === 'series' ? 'tv' : 'movie',
+                        title: m.name,
+                        year: yr,
+                        rating: m.imdbRating ? String(m.imdbRating) : '',
+                        poster: m.poster || '',
+                        thumb: m.poster || '',
+                        banner: m.background || m.poster || '',
+                        overview: m.description || '',
+                        genre: Array.isArray(m.genres) && m.genres[0] ? m.genres[0] : '',
+                        industry: '',
+                    });
+                });
+            } catch (_) { }
+        }));
+    }
+
+    return candidates.slice(0, 14);
+}
+
+async function searchPickerForAutoAdd(source = 'catalog') {
     const isCatalog = source === 'catalog';
     const titleInput = document.getElementById(isCatalog ? 'catalogAutoTitle' : 'autoScrapeTitle');
     const typeSelect = document.getElementById(isCatalog ? 'catalogAutoType' : 'autoScrapeType');
     const yearInput = isCatalog ? null : document.getElementById('autoScrapeYear');
+    const pickerEl = document.getElementById(isCatalog ? 'catalogAutoPicker' : 'bulkAutoPicker');
+    const query = (titleInput?.value || '').trim();
+    const typeFilter = typeSelect?.value || 'auto';
+    const yearHint = (yearInput?.value || '').trim();
+
+    if (!query) {
+        alert('Please enter a Movie or Web Series name first.');
+        titleInput?.focus();
+        return;
+    }
+    if (!pickerEl) return;
+
+    pickerEl.innerHTML = '<div style="grid-column:1/-1; padding:12px 0; color:var(--muted); font-size:13px;">Searching TMDB &amp; IMDb catalog...</div>';
+    const items = await fetchMetadataSearchCandidates(query, typeFilter, yearHint);
+
+    if (!items.length) {
+        pickerEl.innerHTML = `
+            <div style="grid-column:1/-1; padding:14px; background:rgba(255,255,255,0.03); border:1px solid var(--border); border-radius:8px; display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap;">
+                <span style="color:var(--muted); font-size:13px;">No TMDB match found for "<strong>${escapeAttr(query)}</strong>". You can still scrape it directly:</span>
+                <button type="button" class="btn-small btn-primary" onclick="triggerManualAutoScrape('${source}')">⚡ Direct Add "${escapeAttr(query)}"</button>
+            </div>
+        `;
+        return;
+    }
+
+    items.forEach((it) => { window._pickerCandidates[it.key] = it; });
+
+    pickerEl.innerHTML = items.map((it) => {
+        const typeLabel = it.type === 'series' ? 'TV Series' : 'Movie';
+        const fallbackSvg = 'data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22180%22 height=%22270%22><rect fill=%22%23111%22 width=%22180%22 height=%22270%22/><text fill=%22%235bc4f5%22 x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 font-size=%2212%22>No Poster</text></svg>';
+        return `
+            <div class="tmdb-card" style="cursor:default;">
+                <img src="${it.thumb || fallbackSvg}" alt="${escapeAttr(it.title)}" loading="lazy">
+                <div class="tmdb-card-info">
+                    <strong>${escapeAttr(it.title)}</strong>
+                    <span>${typeLabel}${it.year ? ' • ' + escapeAttr(it.year) : ''}${it.rating ? ' • ★ ' + escapeAttr(it.rating) : ''}</span>
+                    <button type="button" class="btn-small btn-primary btn-populate" style="margin-top:6px;" onclick="selectPickerCandidateAndScrape('${escapeAttr(it.key)}', '${source}')">
+                        ⚡ Select &amp; Auto-Scrape
+                    </button>
+                </div>
+            </div>
+        `;
+    }).join('');
+}
+
+async function selectPickerCandidateAndScrape(candidateKey, source = 'catalog') {
+    const item = window._pickerCandidates?.[candidateKey];
+    if (!item) return;
+    if (item.tmdb_id && !item.imdb_id) {
+        return autoScrapeFromTMDBSelection(item.tmdb_id, item.media_type || (item.type === 'series' ? 'tv' : 'movie'), 'tmdb', item, source);
+    }
+    return triggerManualAutoScrape(source, item);
+}
+
+async function autoScrapeFromTMDBSelection(tmdbId, mediaType, _unused = 'tmdb', baseItem = null, source = 'bulk') {
+    const token = getTMDBToken();
+    const isMovie = mediaType === 'movie';
+    const payload = baseItem ? { ...baseItem } : {
+        title: '',
+        type: isMovie ? 'movie' : 'series',
+        year: '',
+        tmdb_id: String(tmdbId || ''),
+        imdb_id: '',
+        poster: '',
+        banner: '',
+        rating: '',
+        overview: '',
+        genre: '',
+        industry: ''
+    };
+
+    try {
+        const baseUrl = `https://api.themoviedb.org/3/${isMovie ? 'movie' : 'tv'}/${encodeURIComponent(tmdbId)}`;
+        const url = token ? `${baseUrl}?append_to_response=external_ids` : `${baseUrl}?api_key=4b706c9bc9e5c3b9b4a48dc776bf7744&append_to_response=external_ids`;
+        const resp = await fetch(url, { headers: token ? tmdbHeaders() : {} });
+        if (resp.ok) {
+            const d = await resp.json();
+            payload.title = (isMovie ? d.title : d.name) || payload.title;
+            payload.type = isMovie ? 'movie' : 'series';
+            payload.year = String((isMovie ? d.release_date : d.first_air_date) || payload.year || '').slice(0, 4);
+            payload.tmdb_id = String(d.id || tmdbId || '');
+            payload.imdb_id = d.external_ids?.imdb_id || payload.imdb_id || '';
+            if (d.poster_path) payload.poster = `https://image.tmdb.org/t/p/w500${d.poster_path}`;
+            if (d.backdrop_path) payload.banner = `https://image.tmdb.org/t/p/original${d.backdrop_path}`;
+            if (d.vote_average) payload.rating = d.vote_average.toFixed(1);
+            if (d.overview) payload.overview = d.overview;
+            if (d.genres && d.genres.length) payload.genre = d.genres[0].name;
+            const lang = d.original_language || '';
+            if (lang === 'hi') payload.industry = 'Bollywood';
+            else if (['te', 'ta', 'ml', 'kn'].includes(lang)) payload.industry = 'South';
+            else if (lang) payload.industry = 'Hollywood';
+        }
+    } catch (_) { }
+
+    if (!payload.title) {
+        alert('Could not load TMDB title details. Try Direct Add instead.');
+        return;
+    }
+
+    if (source === 'bulk') {
+        const bulkTabBtn = document.querySelector('.admin-tab-btn[data-tab="bulk"]');
+        const activePanel = document.querySelector('.admin-tab-panel.active');
+        if (activePanel && activePanel.id === 'tabTmdb' && bulkTabBtn) {
+            switchAdminTab('bulk');
+        }
+    }
+    return triggerManualAutoScrape(source, payload);
+}
+
+async function triggerManualAutoScrape(source = 'bulk', pickedItem = null) {
+    const isCatalog = source === 'catalog';
+    const titleInput = document.getElementById(isCatalog ? 'catalogAutoTitle' : 'autoScrapeTitle');
+    const typeSelect = document.getElementById(isCatalog ? 'catalogAutoType' : 'autoScrapeType');
+    const yearInput = isCatalog ? null : document.getElementById('autoScrapeYear');
+    const pickerEl = document.getElementById(isCatalog ? 'catalogAutoPicker' : 'bulkAutoPicker');
     const logEl = document.getElementById(isCatalog ? 'catalogAutoLog' : 'autoScrapeLog');
     const btn = document.getElementById(isCatalog ? 'btnCatalogAutoScrape' : 'btnAutoScrapeDispatch');
 
-    const title = (titleInput?.value || '').trim();
-    const type = typeSelect?.value || 'auto';
-    const year = (yearInput?.value || '').trim();
+    const title = ((pickedItem && pickedItem.title) || titleInput?.value || '').trim();
+    const type = (pickedItem && pickedItem.type) || typeSelect?.value || 'auto';
+    const year = String((pickedItem && pickedItem.year) || yearInput?.value || '').trim();
 
     if (!title) {
         alert('Please enter a Movie or Web Series name first.');
@@ -1731,9 +1940,13 @@ async function triggerManualAutoScrape(source = 'bulk') {
         return;
     }
 
+    if (pickerEl && pickedItem) {
+        pickerEl.innerHTML = '';
+    }
     if (logEl) {
         logEl.style.display = 'block';
-        logEl.textContent = `Starting auto-scrape for "${title}" (${type}${year ? ', ' + year : ''})...\n`;
+        const idTag = pickedItem ? ` [${[pickedItem.tmdb_id ? 'TMDB:' + pickedItem.tmdb_id : '', pickedItem.imdb_id ? 'IMDb:' + pickedItem.imdb_id : ''].filter(Boolean).join(', ')}]` : '';
+        logEl.textContent = `Starting auto-scrape for "${title}" (${type}${year ? ', ' + year : ''})${idTag}...\n`;
     }
     if (btn) btn.disabled = true;
 
@@ -1774,13 +1987,19 @@ async function triggerManualAutoScrape(source = 'bulk') {
             headers: githubAPI.getHeaders(),
             body: JSON.stringify({
                 ref: 'main',
-                inputs: { title, type, year }
+                inputs: {
+                    title,
+                    type,
+                    year,
+                    imdb_id: pickedItem?.imdb_id || '',
+                    tmdb_id: pickedItem?.tmdb_id || ''
+                }
             })
         });
 
         if (resp.status === 204 || resp.ok) {
             if (logEl) {
-                logEl.textContent += `Workflow dispatched! Scraping metadata, embed servers, episode guides, and direct downloads...\n`;
+                logEl.textContent += `Workflow dispatched! Scraping exact TMDB/IMDb match, embed servers, episode guides, and direct downloads...\n`;
             }
             startPollingRuns();
             return;
@@ -1788,7 +2007,7 @@ async function triggerManualAutoScrape(source = 'bulk') {
 
         // 2. Fallback for PATs with Contents:Write (without Actions/workflow scope): commit to data/manual_requests.json to auto-trigger workflow!
         if (logEl) {
-            logEl.textContent += `Direct workflow dispatch unavailable (HTTP ${resp.status}). Queuing via repo commit (works with standard Contents PAT)...\n`;
+            logEl.textContent += `Queuing exact selection via repo commit (works with standard Contents PAT)...\n`;
         }
         let existingQueue = [];
         let fileSha = null;
@@ -1805,6 +2024,14 @@ async function triggerManualAutoScrape(source = 'bulk') {
             title,
             type,
             year: year || '',
+            imdb_id: pickedItem?.imdb_id || '',
+            tmdb_id: pickedItem?.tmdb_id || '',
+            poster: pickedItem?.poster || '',
+            banner: pickedItem?.banner || '',
+            rating: pickedItem?.rating || '',
+            overview: pickedItem?.overview || '',
+            genre: pickedItem?.genre || '',
+            industry: pickedItem?.industry || '',
             requestedAt: new Date().toISOString()
         });
         await githubAPI.updateFile(

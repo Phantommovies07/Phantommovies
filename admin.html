@@ -1385,20 +1385,24 @@ TMDB Fill
 
                     <div style="background: rgba(91, 196, 245, 0.08); border: 1px solid rgba(91, 196, 245, 0.28); border-radius: 10px; padding: 14px; margin-bottom: 18px;">
                         <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:8px;">
-                            <strong style="font-size:13px; color:#5bc4f5;">Quick Auto-Add Movie / Web Series by Name</strong>
-                            <span style="font-size:11px; color:var(--muted);">Just type name &mdash; links, poster &amp; episodes auto-scrape in ~45s</span>
+                            <strong style="font-size:13px; color:#5bc4f5;">Quick Auto-Add Movie / Web Series from TMDB</strong>
+                            <span style="font-size:11px; color:var(--muted);">Search TMDB, pick exact movie/series, and auto-scrape links &amp; episodes (~45s)</span>
                         </div>
                         <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
-                            <input type="text" id="catalogAutoTitle" placeholder="Type Movie or Series name (e.g. Pushpa 2, Chor Nikal Ke Bhaga 2)..." style="flex:1; min-width:220px;" onkeydown="if(event.key==='Enter'){event.preventDefault(); triggerManualAutoScrape('catalog');}">
+                            <input type="text" id="catalogAutoTitle" placeholder="Type Movie or Series name (e.g. Pushpa 2, The Mentalist, Doomsday)..." style="flex:1; min-width:220px;" onkeydown="if(event.key==='Enter'){event.preventDefault(); searchPickerForAutoAdd('catalog');}">
                             <select id="catalogAutoType" style="width:140px;">
-                                <option value="auto">Auto Detect</option>
-                                <option value="movie">Movie</option>
-                                <option value="series">Series</option>
+                                <option value="auto">All (Movies &amp; TV)</option>
+                                <option value="movie">Movies Only</option>
+                                <option value="series">TV / Web Series</option>
                             </select>
-                            <button type="button" class="btn-small btn-primary" id="btnCatalogAutoScrape" onclick="triggerManualAutoScrape('catalog')" data-icon="search">
-                                Auto-Add Title
+                            <button type="button" class="btn-small btn-primary" id="btnCatalogPickerSearch" onclick="searchPickerForAutoAdd('catalog')" data-icon="search">
+                                Find on TMDB
+                            </button>
+                            <button type="button" class="btn-small btn-secondary" id="btnCatalogAutoScrape" onclick="triggerManualAutoScrape('catalog')" title="Skip picker and auto-add directly by typed name">
+                                Direct Add
                             </button>
                         </div>
+                        <div class="tmdb-results" id="catalogAutoPicker" style="margin-top:12px;"></div>
                         <div id="catalogAutoLog" style="margin-top:10px; font-size:12px; font-family:var(--font-mono); color: var(--muted); white-space:pre-wrap; background: rgba(0,0,0,0.3); padding: 10px; border-radius: 6px; border: 1px solid var(--border); display:none;"></div>
                     </div>
 
@@ -1778,21 +1782,21 @@ S1E1 | Download | 720p | 900MB | https://..."></textarea>
                 <div class="admin-card" style="margin-bottom: 20px; border-color: rgba(91, 196, 245, 0.35);">
                     <div class="card-header-bar">
                         <div class="card-title-group">
-                            <h2>Auto-Scrape &amp; Publish by Title</h2>
-                            <p>Just enter a Movie or Web Series name. The GitHub Action scraper automatically fetches metadata, posters, streaming servers, all episode lists, direct cloud downloads, and publishes live to your site.</p>
+                            <h2>Auto-Scrape &amp; Publish from TMDB</h2>
+                            <p>Search TMDB to pick the exact Movie or TV Series (avoiding wrong-year/remake matches), then scrape embed servers, episode lists, and direct cloud downloads live.</p>
                         </div>
                     </div>
 
                     <div class="grid-3">
                         <div class="form-group" style="margin-bottom: 0;">
                             <label>Movie / Web Series Name <span class="req">*</span></label>
-                            <input type="text" id="autoScrapeTitle" placeholder="e.g. Pushpa 2, Mirzapur, Stree 2" onkeydown="if(event.key==='Enter'){event.preventDefault(); triggerManualAutoScrape();}">
+                            <input type="text" id="autoScrapeTitle" placeholder="e.g. Pushpa 2, Mirzapur, Stree 2" onkeydown="if(event.key==='Enter'){event.preventDefault(); searchPickerForAutoAdd('bulk');}">
                         </div>
                         <div class="form-group" style="margin-bottom: 0;">
                             <label>Type</label>
                             <select id="autoScrapeType">
-                                <option value="auto">Auto Detect (Recommended)</option>
-                                <option value="movie">Movie</option>
+                                <option value="auto">All (Movies &amp; TV)</option>
+                                <option value="movie">Movies Only</option>
                                 <option value="series">TV / Web Series</option>
                             </select>
                         </div>
@@ -1803,13 +1807,17 @@ S1E1 | Download | 720p | 900MB | https://..."></textarea>
                     </div>
 
                     <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap; margin-top: 14px;">
-                        <button type="button" class="btn-primary" id="btnAutoScrapeDispatch" onclick="triggerManualAutoScrape()" data-icon="search">
-                            Scrape All Links &amp; Publish
+                        <button type="button" class="btn-primary" id="btnBulkPickerSearch" onclick="searchPickerForAutoAdd('bulk')" data-icon="search">
+                            Search TMDB &amp; Select
+                        </button>
+                        <button type="button" class="btn-secondary" id="btnAutoScrapeDispatch" onclick="triggerManualAutoScrape('bulk')">
+                            Direct Scrape Without Picking
                         </button>
                         <button type="button" class="btn-secondary" onclick="openManualWorkflowFallback()" data-icon="external-link">
                             Open GitHub Actions Runner
                         </button>
                     </div>
+                    <div class="tmdb-results" id="bulkAutoPicker" style="margin-top:14px;"></div>
                     <div id="autoScrapeLog" style="margin-top:14px; font-size:12px; font-family:var(--font-mono); color: var(--muted); white-space:pre-wrap; background: rgba(0,0,0,0.3); padding: 12px; border-radius: 8px; border: 1px solid var(--border); display:none;"></div>
                 </div>
 
@@ -2156,8 +2164,8 @@ S1E1 | Download | 720p | 900MB | https://..."></textarea>
     </div>
 
     <!-- Scripts -->
-    <script src="js/icons.js?v=20261218_v11"></script>
-    <script src="js/github-api.js?v=20261218_v11"></script>
-    <script src="js/admin.js?v=20261218_v11"></script>
+    <script src="js/icons.js?v=20261222_v12"></script>
+    <script src="js/github-api.js?v=20261222_v12"></script>
+    <script src="js/admin.js?v=20261222_v12"></script>
 </body>
 </html>
