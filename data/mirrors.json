@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T15:54:16.966080+00:00",
+  "updatedAt": "2026-12-22T00:53:48.231280+00:00",
   "downloadWorker": {
     "enabled": false,
     "url": "/api/d1",
@@ -32,17 +32,17 @@
       "mirrors": [
         "https://kmmovies.homes"
       ],
-      "latency_ms": 168,
+      "latency_ms": 248,
       "status": "online"
     },
     "rogmovies": {
       "active": "https://rogmovies.in",
       "mirrors": [
         "https://1vegamovies.fit",
-        "https://rogmovies.boats",
+        "https://rogmovies.hair",
         "https://rogmovies.in"
       ],
-      "latency_ms": 184,
+      "latency_ms": 207,
       "status": "online"
     },
     "vegamovies": {
@@ -50,11 +50,11 @@
       "portal": "https://vegamovies.is",
       "mirrors": [
         "https://vegamovies.is",
-        "https://vegamoviez.cv",
+        "https://vegamoviez.im",
         "https://1vegamovies.fit",
         "https://vegamovies.ph"
       ],
-      "latency_ms": 223,
+      "latency_ms": 208,
       "status": "online"
     }
   },

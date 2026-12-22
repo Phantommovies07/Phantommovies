@@ -6182,13 +6182,6 @@
               "server": "Fast Cloud",
               "url": "https://hubdrive.blog/file/13353846025",
               "color": "#8b5cf6"
-            },
-            {
-              "quality": "720p HD",
-              "size": "",
-              "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/packs/kidmhglc",
-              "color": "#06b6d4"
             }
           ],
           "episodes": [
@@ -6432,7 +6425,7 @@
       "imdb_id": "tt21908964",
       "tmdb_id": "238108",
       "createdAt": "2026-12-18T17:11:38.914005+00:00",
-      "updatedAt": "2026-12-21T05:59:50.934500+00:00"
+      "updatedAt": "2026-12-22T00:54:09.953929+00:00"
     },
     {
       "id": "1797697210473",
@@ -6522,13 +6515,6 @@
             }
           ],
           "downloads": [
-            {
-              "quality": "720p HD",
-              "size": "",
-              "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/packs/lmbtxkpi",
-              "color": "#06b6d4"
-            },
             {
               "quality": "1080p Full HD",
               "size": "",
@@ -6786,7 +6772,7 @@
       "imdb_id": "tt36634761",
       "tmdb_id": "289729",
       "createdAt": "2026-12-19T16:20:05.403996+00:00",
-      "updatedAt": "2026-12-21T05:59:17.974333+00:00",
+      "updatedAt": "2026-12-22T00:54:21.385016+00:00",
       "lastHarvestAttemptAt": "2026-12-19T16:20:40.108217+00:00"
     },
     {
@@ -7154,8 +7140,9 @@
           "quality": "1080p Full HD",
           "size": "5.6GB",
           "server": "Fast Cloud",
-          "url": "https://hubdrive.blog/file/7430590501",
-          "color": "#10b981"
+          "url": "https://hubcloud.mov/drive/y8iykjbfp1f2ib6",
+          "color": "#10b981",
+          "direct_url": "https://hubcloud.mov/drive/y8iykjbfp1f2ib6"
         }
       ],
       "seasons": [
@@ -7394,7 +7381,7 @@
       "imdb_id": "tt36260876",
       "tmdb_id": "288586",
       "createdAt": "2026-12-19T09:46:36.256375+00:00",
-      "updatedAt": "2026-12-20T21:50:48.533325+00:00",
+      "updatedAt": "2026-12-22T00:54:20.186526+00:00",
       "lastHarvestAttemptAt": "2026-12-19T09:47:18.342967+00:00"
     },
     {
@@ -9508,8 +9495,9 @@
           "quality": "1080p Full HD",
           "size": "2.6GB",
           "server": "Fast Cloud",
-          "url": "https://hubdrive.blog/file/2859243313",
-          "color": "#10b981"
+          "url": "https://hubcloud.mov/drive/4b004y4mogmwmae",
+          "color": "#10b981",
+          "direct_url": "https://hubcloud.mov/drive/4b004y4mogmwmae"
         },
         {
           "quality": "4K Ultra HD",
@@ -9551,9 +9539,10 @@
             {
               "quality": "480p SD",
               "size": "710MB",
-              "server": "Fast Cloud",
-              "url": "https://hubcdn.club/file/Gl6Vyi0uJSR7M5r5tUObJvKBp",
-              "color": "#ffd70f"
+              "server": "R2 Direct CDN",
+              "url": "https://pub-157aa9e83fc845aea480bba2bcdf55e2.r2.dev/9ae77ab27fbc247864c0bdbcbb684854",
+              "color": "#ffd70f",
+              "direct_url": "https://pub-157aa9e83fc845aea480bba2bcdf55e2.r2.dev/9ae77ab27fbc247864c0bdbcbb684854"
             },
             {
               "quality": "720p HD",
@@ -9573,8 +9562,9 @@
               "quality": "4K Ultra HD",
               "size": "23.9GB",
               "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/file/17522459564",
-              "color": "#8b5cf6"
+              "url": "https://hubcloud.mov/drive/zz6jdzdzdiazwao",
+              "color": "#8b5cf6",
+              "direct_url": "https://hubcloud.mov/drive/zz6jdzdzdiazwao"
             }
           ],
           "episodes": []
@@ -9593,7 +9583,7 @@
       "imdb_id": "tt0268093",
       "tmdb_id": "1990",
       "createdAt": "2026-12-17T14:46:39.584094+00:00",
-      "updatedAt": "2026-12-20T05:27:51.889754+00:00",
+      "updatedAt": "2026-12-22T00:54:21.068181+00:00",
       "lastHarvestAttemptAt": "2026-12-20T16:36:21.011507+00:00"
     },
     {
@@ -10385,13 +10375,6 @@
           "url": "https://hubcloud.mov/drive/ty4hujs1uyljay4",
           "color": "#34d399",
           "filename": "Signal.S01.1080p.NF.WEB-DL.AAC2.0.x264-ZinkMovies.zip"
-        },
-        {
-          "quality": "1080p Full HD",
-          "size": "",
-          "server": "Fast Cloud",
-          "url": "https://hubdrive.blog/packs/ghabaqgu",
-          "color": "#10b981"
         }
       ],
       "seasons": [
@@ -10486,7 +10469,7 @@
       "imdb_id": "tt5332206",
       "tmdb_id": "64840",
       "createdAt": "2026-12-12T23:34:04.590299+00:00",
-      "updatedAt": "2026-12-21T05:59:39.290346+00:00",
+      "updatedAt": "2026-12-22T00:54:06.186126+00:00",
       "lastHarvestAttemptAt": "2026-12-19T09:47:19.341591+00:00"
     },
     {
@@ -14988,10 +14971,10 @@
         {
           "quality": "480p SD",
           "size": "460MB",
-          "server": "Fast Cloud",
-          "direct_url": "https://hubcdn.club/file/1CKfl7keQy3FnutqXbrPmC8pw",
+          "server": "R2 Direct CDN",
+          "direct_url": "https://pub-157aa9e83fc845aea480bba2bcdf55e2.r2.dev/1b18cb592af8f13458cfc7de1bdd9a13",
           "multi_url": "https://hubcdn.club/file/1CKfl7keQy3FnutqXbrPmC8pw",
-          "url": "https://hubcdn.club/file/1CKfl7keQy3FnutqXbrPmC8pw",
+          "url": "https://pub-157aa9e83fc845aea480bba2bcdf55e2.r2.dev/1b18cb592af8f13458cfc7de1bdd9a13",
           "filename": "Bluey.480p.SD.mkv",
           "color": "#ffd70f"
         },
@@ -15040,7 +15023,7 @@
       "imdb_id": "tt7678620",
       "tmdb_id": "82728",
       "createdAt": "2026-12-03T17:41:57.058872+00:00",
-      "updatedAt": "2026-12-11T23:49:07.372334+00:00"
+      "updatedAt": "2026-12-22T00:54:18.244748+00:00"
     },
     {
       "id": "1796319719281",
@@ -30260,11 +30243,11 @@
         {
           "quality": "480p SD",
           "size": "530MB",
-          "server": "Fast Cloud",
-          "url": "https://hubcdn.club/file/pMRyexZpY7DsjfNIHXuyuTpde",
+          "server": "R2 Direct CDN",
+          "url": "https://pub-157aa9e83fc845aea480bba2bcdf55e2.r2.dev/ef1d224334eceb044436d2917cc1a4e4",
           "color": "#ffd70f",
           "filename": "Oh.Sukumari.2026.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/pMRyexZpY7DsjfNIHXuyuTpde"
+          "direct_url": "https://pub-157aa9e83fc845aea480bba2bcdf55e2.r2.dev/ef1d224334eceb044436d2917cc1a4e4"
         }
       ],
       "seasons": [],
@@ -30281,7 +30264,7 @@
       "imdb_id": "tt38907371",
       "tmdb_id": "1592679",
       "createdAt": "2026-11-06T15:30:13.941439+00:00",
-      "updatedAt": "2026-12-09T17:00:20.709794+00:00"
+      "updatedAt": "2026-12-22T00:54:19.733195+00:00"
     },
     {
       "id": "1793939410765",
@@ -40143,7 +40126,7 @@
         "magnet": "magnet:?xt=urn:btih:1158F6A69A383AA3C11DC2F221B302522C1F9E96&dn=Merry%20Christmas%20Ted%20Cooper%202025%201080p%20WEB-DL%20HEVC%20x265%20BONE&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "1158F6A69A383AA3C11DC2F221B302522C1F9E96"
       },
-      "lastHarvestAttemptAt": "2026-12-18T23:15:51.826419+00:00"
+      "lastHarvestAttemptAt": "2026-12-22T00:53:51.657523+00:00"
     },
     {
       "id": "1792377515827",
@@ -40504,17 +40487,6 @@
           "url": "https://hubcloud.mov/drive/ijq1qnbm7q3kovw",
           "color": "#38bdf8",
           "filename": "Aryabhatt.Ka.Zero.2026.720p.WEB.DL.mkv"
-        },
-        {
-          "quality": "480p SD",
-          "size": "400MB",
-          "codec": "WEB-DL Clean",
-          "server": "R2 Direct CDN",
-          "direct_url": "https://hubcdn.club/file/9MMF8HZzd6elgTc9aGjoR4dIR",
-          "multi_url": "https://hubcdn.club/file/9MMF8HZzd6elgTc9aGjoR4dIR",
-          "url": "https://hubcdn.club/file/9MMF8HZzd6elgTc9aGjoR4dIR",
-          "color": "#fbbf24",
-          "filename": "Aryabhatt.Ka.Zero.2026.480p.WEB.DL.mkv"
         }
       ],
       "seasons": [],
@@ -40531,7 +40503,7 @@
       "imdb_id": "tt38961362",
       "tmdb_id": "1714993",
       "createdAt": "2026-10-18T15:10:22.477777+00:00",
-      "updatedAt": "2026-11-09T08:28:51.790105+00:00"
+      "updatedAt": "2026-12-22T00:54:01.925340+00:00"
     },
     {
       "id": "1792260268485",
@@ -43202,17 +43174,7 @@
           "url": "https://autoembed.co/movie/imdb/tt26659814"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "450MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/SlyCC2Exf2uRHi7qpUH5V0tBq",
-          "color": "#ffd70f",
-          "filename": "Auron.Mein.Kahan.Dum.Tha.2024.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/SlyCC2Exf2uRHi7qpUH5V0tBq"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Auron+Mein+Kahan+Dum+Tha+2024+trailer",
       "description": "Auron Mein Kahan Dum Tha (2024) starring Ajay Devgn, Tabu.",
@@ -43227,7 +43189,7 @@
       "imdb_id": "tt26659814",
       "tmdb_id": "1083590",
       "createdAt": "2026-10-12T11:31:27.670363+00:00",
-      "updatedAt": "2026-10-12T11:31:27.670363+00:00",
+      "updatedAt": "2026-12-22T00:54:07.825597+00:00",
       "torrent": {
         "name": "Auron Mein Kahan Dum Tha (2024) Hindi 1080p HDRip x264 AAC 5.1 ESubs [2.8GB] - Q",
         "seeders": 13,
@@ -45056,17 +45018,7 @@
           "url": "https://autoembed.co/movie/imdb/tt0085933"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "460MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/64HwmZUrRBskZjZ4NsCd2Zphf",
-          "color": "#ffd70f",
-          "filename": "Merry.Christmas.Mr.Lawrence.1983.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/64HwmZUrRBskZjZ4NsCd2Zphf"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Merry+Christmas+Mr.+Lawrence+1983+trailer",
       "description": "Merry Christmas Mr. Lawrence (1983) starring David Bowie, Tom Conti.",
@@ -45081,7 +45033,7 @@
       "imdb_id": "tt0085933",
       "tmdb_id": "11948",
       "createdAt": "2026-10-12T03:35:11.281030+00:00",
-      "updatedAt": "2026-10-12T03:35:11.281030+00:00",
+      "updatedAt": "2026-12-22T00:54:24.898596+00:00",
       "torrent": {
         "name": "Merry.Christmas.Mr.Lawrence.1983.1080p.BluRay.x264.AAC-ETRG",
         "seeders": 23,
@@ -47460,17 +47412,7 @@
           "url": "https://www.2embed.cc/embed/tt11378946"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "500MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/CILmSviduZR4UDLWO5YkfLW6v",
-          "color": "#ffd70f",
-          "filename": "Michael.2026.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/CILmSviduZR4UDLWO5YkfLW6v"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Michael+2026+trailer",
       "description": "Michael (2026) starring Jaafar Jackson, Nia Long.",
@@ -47485,7 +47427,7 @@
       "imdb_id": "tt11378946",
       "tmdb_id": "936075",
       "createdAt": "2026-10-11T17:08:30.361018+00:00",
-      "updatedAt": "2026-12-18T05:42:17.534285+00:00",
+      "updatedAt": "2026-12-22T00:53:56.015780+00:00",
       "torrent": {
         "name": "Michael (2026) [1080p] [WEBRip] [5.1] ",
         "seeders": 1575,
@@ -60067,17 +60009,7 @@
           "url": "https://autoembed.co/movie/imdb/tt28221135"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "390MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/QEgkdJjrhSZBawC7xGgJbZTYX",
-          "color": "#ffd70f",
-          "filename": "Bastar.The.Naxal.Story.2024.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/QEgkdJjrhSZBawC7xGgJbZTYX"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Bastar:+The+Naxal+Story+2024+trailer",
       "description": "Bastar: The Naxal Story (2024) starring Adah Sharma, Indira Tiwari.",
@@ -60092,7 +60024,7 @@
       "imdb_id": "tt28221135",
       "tmdb_id": "1169534",
       "createdAt": "2026-10-10T20:10:24.560523+00:00",
-      "updatedAt": "2026-10-10T20:10:24.560523+00:00"
+      "updatedAt": "2026-12-22T00:54:23.269965+00:00"
     },
     {
       "id": "1791663027965",
@@ -96442,17 +96374,7 @@
           "url": "https://autoembed.co/movie/imdb/tt5525650"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "620MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/3jZeZzym5NODtT6Ej1AGKyfxf",
-          "color": "#ffd70f",
-          "filename": "The.Goat.Life.2024.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/3jZeZzym5NODtT6Ej1AGKyfxf"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=The+Goat+Life+2024+trailer",
       "description": "The Goat Life (2024) starring Prithviraj Sukumaran, Jimmy Jean-Louis.",
@@ -96467,7 +96389,7 @@
       "imdb_id": "tt5525650",
       "tmdb_id": "472221",
       "createdAt": "2026-10-07T19:03:37.476632+00:00",
-      "updatedAt": "2026-12-18T05:42:29.151902+00:00"
+      "updatedAt": "2026-12-22T00:53:57.842875+00:00"
     },
     {
       "id": "1791399819438",
@@ -103751,17 +103673,6 @@
           "url": "https://hubcloud.mov/drive/oqrkn8kuz8jl8ku",
           "color": "#34d399",
           "filename": "Article.370.2024.1080p.WEB.DL.mkv"
-        },
-        {
-          "quality": "480p SD",
-          "size": "500MB",
-          "codec": "WEB-DL Clean",
-          "server": "R2 Direct CDN",
-          "direct_url": "https://hubcdn.wiki/file/y8DCbjvpOOnf8mMBUYeqzYjCf",
-          "multi_url": "https://hubcdn.wiki/file/y8DCbjvpOOnf8mMBUYeqzYjCf",
-          "url": "https://hubcdn.wiki/file/y8DCbjvpOOnf8mMBUYeqzYjCf",
-          "color": "#fbbf24",
-          "filename": "Article.370.2024.480p.WEB.DL.mkv"
         }
       ],
       "seasons": [],
@@ -103778,7 +103689,7 @@
       "imdb_id": "tt30970235",
       "tmdb_id": "1233531",
       "createdAt": "2026-10-07T18:04:54.396179+00:00",
-      "updatedAt": "2026-11-30T14:12:26.758877+00:00"
+      "updatedAt": "2026-12-22T00:54:05.863399+00:00"
     },
     {
       "id": "1791396298173",
@@ -103937,17 +103848,7 @@
           "url": "https://autoembed.co/movie/imdb/tt27995594"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "400MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/TENHR9lootlBnLcPsFHIYMWz0",
-          "color": "#ffd70f",
-          "filename": "Munjya.2024.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/TENHR9lootlBnLcPsFHIYMWz0"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Munjya+2024+trailer",
       "description": "Munjya (2024) starring Sharvari, Abhay Verma.",
@@ -103962,7 +103863,7 @@
       "imdb_id": "tt27995594",
       "tmdb_id": "1187058",
       "createdAt": "2026-10-07T18:04:50.887106+00:00",
-      "updatedAt": "2026-11-10T15:05:41.385462+00:00"
+      "updatedAt": "2026-12-22T00:53:59.857064+00:00"
     },
     {
       "id": "1791396293435",
@@ -105541,17 +105442,7 @@
           "url": "https://autoembed.co/movie/imdb/tt27744786"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "460MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/VvZc8tPTpRwa2EqvbpgLmvJ5G",
-          "color": "#ffd70f",
-          "filename": "Shaitaan.2024.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/VvZc8tPTpRwa2EqvbpgLmvJ5G"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Shaitaan+2024+trailer",
       "description": "Shaitaan (2024) starring Ajay Devgn, Madhavan.",
@@ -105565,7 +105456,7 @@
       "ratingSum": 0,
       "imdb_id": "tt27744786",
       "createdAt": "2026-10-06T18:58:50.602091+00:00",
-      "updatedAt": "2026-11-10T21:22:51.633898+00:00",
+      "updatedAt": "2026-12-22T00:54:09.738303+00:00",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "tmdb_id": "1187619"
@@ -108928,7 +108819,7 @@
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
     "totalMovies": 593,
-    "lastUpdated": "2026-12-21T20:39:31.550881+00:00",
+    "lastUpdated": "2026-12-22T00:54:27.784872+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -108968,7 +108859,7 @@
       "baseTorrents": 3200,
       "suffix": "+"
     },
-    "lastHealthAudit": "2026-12-21T15:55:11.474669+00:00",
+    "lastHealthAudit": "2026-12-22T00:54:27.784851+00:00",
     "catalogHealthScore": "100.0%"
   }
 }
