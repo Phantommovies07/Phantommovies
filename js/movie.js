@@ -27,10 +27,11 @@ window.addEventListener('click', (e) => {
         const href = (navEl.getAttribute && navEl.getAttribute('href')) || '';
         if (!href.startsWith('#') && !href.toLowerCase().startsWith('javascript:')) {
             isUserNavigatingPhantom = true;
+            window.__phantomAllowUserNav = true;
             if (document.activeElement && document.activeElement.tagName === 'IFRAME') {
                 try { document.activeElement.blur(); } catch (_) { }
             }
-            setTimeout(() => { isUserNavigatingPhantom = false; }, 3500);
+            setTimeout(() => { isUserNavigatingPhantom = false; window.__phantomAllowUserNav = false; }, 3500);
         }
     }
 }, true);
@@ -165,8 +166,29 @@ let currentPlayerController = null;
 let currentSubtitles = [];
 let activeMovieSubLang = 'eng';
 
+function isBackupMirrorEmbed(url) {
+    try {
+        const host = new URL(url, window.location.href).hostname.replace(/^www\./, '').toLowerCase();
+        return host === 'autoembed.me' || host.endsWith('.autoembed.me')
+            || host === 'autoembed.co' || host.endsWith('.autoembed.co')
+            || host === 'autoembed.cc' || host.endsWith('.autoembed.cc')
+            || host === '2embed.cc' || host.endsWith('.2embed.cc');
+    } catch (_) {
+        return false;
+    }
+}
+
 function isSandboxForbiddenEmbed(url) {
-    return /vidlink\.|vidsrc\.|2embed\./i.test(url || '');
+    try {
+        const host = new URL(url, window.location.href).hostname.replace(/^www\./, '').toLowerCase();
+        return host === 'vidlink.pro' || host.endsWith('.vidlink.pro')
+            || host === 'vidlink.online' || host.endsWith('.vidlink.online')
+            || host === 'vidsrc.sh' || host.endsWith('.vidsrc.sh')
+            || host === 'vidsrc.me' || host.endsWith('.vidsrc.me')
+            || isBackupMirrorEmbed(url);
+    } catch (_) {
+        return /vidlink\.|vidsrc\.|2embed\.|autoembed\./i.test(url || '');
+    }
 }
 
 function playerMarkup(movie, streamUrl) {
@@ -181,12 +203,15 @@ function playerMarkup(movie, streamUrl) {
     }
 
     if (streamLink) {
-        // Apply strict sandbox (no allow-popups, no allow-top-navigation) on compatible embeds (CineSrc, AutoEmbed, etc.),
-        // while omitting sandbox only for providers that explicitly block sandboxed frames (VidLink, VidSrc, 2Embed).
+        // Apply strict sandbox on compatible embeds (CineSrc, etc.), while omitting sandbox for providers
+        // that block sandboxed frames (VidLink, VidSrc, AutoEmbed, 2Embed).
         const sandboxAttr = isSandboxForbiddenEmbed(streamLink)
             ? ''
             : ' sandbox="allow-scripts allow-same-origin allow-forms allow-presentation"';
-        return `<iframe class="stream-frame" src="${escapeHTML(streamLink)}" title="${escapeHTML(movie.title)}" allowfullscreen allow="autoplay; fullscreen; picture-in-picture; encrypted-media; accelerometer; gyroscope" referrerpolicy="no-referrer-when-downgrade"${sandboxAttr}></iframe>`;
+        const backupShieldAttr = isBackupMirrorEmbed(streamLink)
+            ? ' data-backup-ad-shield="1"'
+            : '';
+        return `<iframe class="stream-frame" src="${escapeHTML(streamLink)}" title="${escapeHTML(movie.title)}" allowfullscreen allow="autoplay; fullscreen; picture-in-picture; encrypted-media; accelerometer; gyroscope" referrerpolicy="no-referrer-when-downgrade"${sandboxAttr}${backupShieldAttr}></iframe>`;
     }
 
     if (trailerEmbed) {

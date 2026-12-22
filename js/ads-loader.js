@@ -82,6 +82,41 @@
   window.__phantomNativeOpen = nativeOpen;
 
   let lastSafeDownloadIntentAt = 0;
+  let lastBackupIframeInteractionAt = 0;
+
+  function hasActiveBackupAdShield() {
+    return Boolean(typeof document !== 'undefined' && document.querySelector('iframe[data-backup-ad-shield="1"]'));
+  }
+
+  function isBackupShieldIframeFocused() {
+    const active = typeof document !== 'undefined' ? document.activeElement : null;
+    return Boolean(active && active.tagName === 'IFRAME' && active.getAttribute('data-backup-ad-shield') === '1');
+  }
+
+  // Track focus loss into Backup/Global Mirror embeds (autoembed / 2embed) and reclaim tab focus from popunders
+  if (typeof window !== 'undefined') {
+    window.addEventListener('blur', function() {
+      if (!hasActiveBackupAdShield()) return;
+      if (isBackupShieldIframeFocused()) {
+        lastBackupIframeInteractionAt = Date.now();
+        clearSafeIntent();
+        [15, 75, 200].forEach(function(delay) {
+          setTimeout(function() {
+            try { window.focus(); } catch (_) {}
+          }, delay);
+        });
+      }
+    });
+
+    window.addEventListener('beforeunload', function(e) {
+      if (!hasActiveBackupAdShield()) return;
+      if (window.__phantomAllowUserNav) return;
+      if (isBackupShieldIframeFocused() || (Date.now() - lastBackupIframeInteractionAt < 3000)) {
+        e.preventDefault();
+        e.returnValue = '';
+      }
+    });
+  }
 
   function createMockWindow(url = '') {
     return {
@@ -217,6 +252,11 @@
     const active = document.activeElement;
     if (active && (active.tagName === 'IFRAME' || active.closest('.player-box'))) {
       console.warn('[Phantom Ad-Shield] Defused popup attempt while player embed focused:', url);
+      return false;
+    }
+
+    if (hasActiveBackupAdShield() && (Date.now() - lastBackupIframeInteractionAt < 3500)) {
+      console.warn('[Phantom Ad-Shield] Defused delayed backup-server popup attempt:', url);
       return false;
     }
 
