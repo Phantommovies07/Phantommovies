@@ -93,25 +93,47 @@
     return Boolean(active && active.tagName === 'IFRAME' && active.getAttribute('data-backup-ad-shield') === '1');
   }
 
-  // Track focus loss into Backup/Global Mirror embeds (autoembed / 2embed) and reclaim tab focus from popunders
+  // Track focus loss / visibility return / pointer touch on Backup/Global Mirror embeds (autoembed / 2embed) ONLY
   if (typeof window !== 'undefined') {
+    const reclaimFocusOnBackup = function() {
+      [15, 60, 150, 350].forEach(function(delay) {
+        setTimeout(function() {
+          try { window.focus(); } catch (_) {}
+        }, delay);
+      });
+    };
+
     window.addEventListener('blur', function() {
       if (!hasActiveBackupAdShield()) return;
       if (isBackupShieldIframeFocused()) {
         lastBackupIframeInteractionAt = Date.now();
         clearSafeIntent();
-        [15, 75, 200].forEach(function(delay) {
-          setTimeout(function() {
-            try { window.focus(); } catch (_) {}
-          }, delay);
-        });
+        reclaimFocusOnBackup();
       }
     });
+
+    if (typeof document !== 'undefined') {
+      document.addEventListener('visibilitychange', function() {
+        if (!hasActiveBackupAdShield()) return;
+        if (!document.hidden && (Date.now() - lastBackupIframeInteractionAt < 6000)) {
+          clearSafeIntent();
+          reclaimFocusOnBackup();
+        }
+      });
+
+      document.addEventListener('pointerdown', function(e) {
+        if (!hasActiveBackupAdShield()) return;
+        if (e.target && typeof e.target.closest === 'function' && e.target.closest('.player-box')) {
+          lastBackupIframeInteractionAt = Date.now();
+          clearSafeIntent();
+        }
+      }, true);
+    }
 
     window.addEventListener('beforeunload', function(e) {
       if (!hasActiveBackupAdShield()) return;
       if (window.__phantomAllowUserNav) return;
-      if (isBackupShieldIframeFocused() || (Date.now() - lastBackupIframeInteractionAt < 3000)) {
+      if (isBackupShieldIframeFocused() || (Date.now() - lastBackupIframeInteractionAt < 5000)) {
         e.preventDefault();
         e.returnValue = '';
       }
@@ -194,7 +216,13 @@
       clean.includes('adsterra') ||
       clean.includes('popads') ||
       clean.includes('popcash') ||
-      clean.includes('acscdn')
+      clean.includes('acscdn') ||
+      clean.includes('adplox.com') ||
+      clean.includes('clickadu') ||
+      clean.includes('hilltopads') ||
+      clean.includes('propellerads') ||
+      clean.includes('exoclick') ||
+      clean.includes('realsrv')
     );
   }
 
@@ -255,7 +283,7 @@
       return false;
     }
 
-    if (hasActiveBackupAdShield() && (Date.now() - lastBackupIframeInteractionAt < 3500)) {
+    if (hasActiveBackupAdShield() && (Date.now() - lastBackupIframeInteractionAt < 5000)) {
       console.warn('[Phantom Ad-Shield] Defused delayed backup-server popup attempt:', url);
       return false;
     }

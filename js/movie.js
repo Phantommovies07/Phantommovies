@@ -165,14 +165,12 @@ let liveMirrorsConfig = null;
 let currentPlayerController = null;
 let currentSubtitles = [];
 let activeMovieSubLang = 'eng';
+let backupStrictSandbox = false;
 
 function isBackupMirrorEmbed(url) {
     try {
         const host = new URL(url, window.location.href).hostname.replace(/^www\./, '').toLowerCase();
-        return host === 'autoembed.me' || host.endsWith('.autoembed.me')
-            || host === 'autoembed.co' || host.endsWith('.autoembed.co')
-            || host === 'autoembed.cc' || host.endsWith('.autoembed.cc')
-            || host === '2embed.cc' || host.endsWith('.2embed.cc');
+        return /(?:^|\.)(autoembed|2embed)\.[a-z0-9-]+$/i.test(host);
     } catch (_) {
         return false;
     }
@@ -181,13 +179,34 @@ function isBackupMirrorEmbed(url) {
 function isSandboxForbiddenEmbed(url) {
     try {
         const host = new URL(url, window.location.href).hostname.replace(/^www\./, '').toLowerCase();
-        return host === 'vidlink.pro' || host.endsWith('.vidlink.pro')
+        if (host === 'vidlink.pro' || host.endsWith('.vidlink.pro')
             || host === 'vidlink.online' || host.endsWith('.vidlink.online')
             || host === 'vidsrc.sh' || host.endsWith('.vidsrc.sh')
-            || host === 'vidsrc.me' || host.endsWith('.vidsrc.me')
-            || isBackupMirrorEmbed(url);
+            || host === 'vidsrc.me' || host.endsWith('.vidsrc.me')) {
+            return true;
+        }
+        if (isBackupMirrorEmbed(url)) {
+            return !backupStrictSandbox;
+        }
+        return false;
     } catch (_) {
         return /vidlink\.|vidsrc\.|2embed\.|autoembed\./i.test(url || '');
+    }
+}
+
+function toggleBackupStrictSandbox() {
+    backupStrictSandbox = !backupStrictSandbox;
+    const activeStream = (currentStreams && currentStreams[currentStreamIndex]) || (currentStreams && currentStreams[0]);
+    if (activeStream && isBackupMirrorEmbed(activeStream.url) && isPlaybackStarted) {
+        mountMovieStream(activeStream);
+        showToast(
+            backupStrictSandbox
+                ? 'Strict Ad-Block Sandbox ON (blocks iframe popups; turn OFF if player blocks playback)'
+                : 'Standard Ad-Shield ON (compatible with all backup mirrors)',
+            'info'
+        );
+    } else {
+        refreshMovieFailoverBar();
     }
 }
 
@@ -494,6 +513,7 @@ function triggerPlayerInstantDownload() {
 
 function renderFailoverBar() {
     const activeStream = (currentStreams && currentStreams[currentStreamIndex]) || (currentStreams && currentStreams[0]);
+    const isBackupMirror = Boolean(activeStream && isBackupMirrorEmbed(activeStream.url));
     const extrasHtml = window.PhantomPlayer?.renderToolbarExtrasHtml?.({
         qualities: activeStream?.qualities || [],
         activeQualityIndex: activeStream?.activeQualityIndex || 0,
@@ -501,6 +521,9 @@ function renderFailoverBar() {
         activeSubLang: activeMovieSubLang,
         prefix: 'movie'
     }) || '';
+    const backupShieldBtn = isBackupMirror
+        ? `<button type="button" class="failover-quick-btn" id="btnMovieBackupShield" onclick="toggleBackupStrictSandbox()" title="Toggle strict iframe sandbox popup-blocker for Backup / Global Mirror servers">${backupStrictSandbox ? 'Ad-Block: Strict' : 'Ad-Block: Standard'}</button>`
+        : '';
     return `
         <div class="stream-failover-bar" id="streamFailoverBar">
             <div class="failover-status">
@@ -509,6 +532,7 @@ function renderFailoverBar() {
             </div>
             <div class="failover-actions">
                 ${extrasHtml}
+                ${backupShieldBtn}
                 <button type="button" class="btn-player-quick-dl" id="btnPlayerQuickDl" onclick="triggerPlayerInstantDownload()" title="Download Video">
                     <span>Download</span>
                 </button>
