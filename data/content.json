@@ -34475,9 +34475,9 @@
           "quality": "1080p Full HD",
           "size": "1.9GB",
           "server": "Fast Cloud",
-          "direct_url": "https://hubdrive.blog/file/3124860671",
+          "direct_url": "https://hubcloud.mov/drive/dkadmhzosxgmtgy",
           "multi_url": "https://hubdrive.blog/file/3124860671",
-          "url": "https://hubdrive.blog/file/3124860671",
+          "url": "https://hubcloud.mov/drive/dkadmhzosxgmtgy",
           "filename": "The.Man.with.the.Bag.1080p.Full.HD.mkv",
           "color": "#10b981"
         },
@@ -34506,7 +34506,7 @@
       "imdb_id": "tt16995302",
       "tmdb_id": "1137888",
       "createdAt": "2026-12-02T13:25:30.184369+00:00",
-      "updatedAt": "2026-12-17T22:21:21.538911+00:00"
+      "updatedAt": "2026-12-23T23:21:59.654449+00:00"
     },
     {
       "id": "1796131420619",
@@ -54214,11 +54214,11 @@
         {
           "quality": "480p SD",
           "size": "440MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.club/file/48A1jOqvUFg5FR1jmjWxraRWE",
+          "server": "R2 Direct CDN",
+          "url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/4774d787e67b3971618d937a8c8acf55",
           "color": "#ffd70f",
           "filename": "The.Invite.2026.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/48A1jOqvUFg5FR1jmjWxraRWE"
+          "direct_url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/4774d787e67b3971618d937a8c8acf55"
         }
       ],
       "seasons": [],
@@ -54235,7 +54235,7 @@
       "imdb_id": "tt14173636",
       "tmdb_id": "950028",
       "createdAt": "2026-10-23T08:58:31.931382+00:00",
-      "updatedAt": "2026-11-09T08:28:51.788593+00:00",
+      "updatedAt": "2026-12-23T23:22:13.176079+00:00",
       "torrent": {
         "name": "The Invite (2026) [1080p] [WEBRip] [5.1]",
         "seeders": 3107,
@@ -74865,17 +74865,7 @@
           "url": "https://autoembed.co/movie/imdb/tt26997803"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "550MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/iLfrtNmPoGbhkkSEzh6yTrazq",
-          "color": "#ffd70f",
-          "filename": "Bhimaa.2024.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/iLfrtNmPoGbhkkSEzh6yTrazq"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Bhimaa+2024+trailer",
       "description": "Bhimaa (2024) starring Gopichand, Priya Bhavani Shankar.",
@@ -74890,7 +74880,7 @@
       "imdb_id": "tt26997803",
       "tmdb_id": "1226886",
       "createdAt": "2026-10-10T20:23:42.018164+00:00",
-      "updatedAt": "2026-10-10T20:23:42.018164+00:00"
+      "updatedAt": "2026-12-23T23:21:58.314191+00:00"
     },
     {
       "id": "1791663827032",
@@ -75670,17 +75660,6 @@
           "url": "https://hubcloud.mov/drive/i9lkfvpicv1f4v6",
           "color": "#34d399",
           "filename": "Ruslaan.2024.1080p.WEB.DL.mkv"
-        },
-        {
-          "quality": "480p SD",
-          "size": "480MB",
-          "codec": "WEB-DL Clean",
-          "server": "R2 Direct CDN",
-          "direct_url": "https://hubcdn.wiki/file/NFHGbb9nIUfMqNRj55u1bAe62",
-          "multi_url": "https://hubcdn.wiki/file/NFHGbb9nIUfMqNRj55u1bAe62",
-          "url": "https://hubcdn.wiki/file/NFHGbb9nIUfMqNRj55u1bAe62",
-          "color": "#fbbf24",
-          "filename": "Ruslaan.2024.480p.WEB.DL.mkv"
         }
       ],
       "seasons": [],
@@ -75697,7 +75676,7 @@
       "imdb_id": "tt24245466",
       "tmdb_id": "1196940",
       "createdAt": "2026-10-10T20:20:45.714338+00:00",
-      "updatedAt": "2026-12-10T02:02:57.659285+00:00",
+      "updatedAt": "2026-12-23T23:22:29.878233+00:00",
       "lastHarvestAttemptAt": "2026-12-10T02:02:57.659285+00:00"
     },
     {
@@ -93609,8 +93588,8 @@
       "imdb_id": "tt13918776",
       "tmdb_id": "129552",
       "createdAt": "2026-10-08T20:57:15.726522+00:00",
-      "updatedAt": "2026-12-23T06:21:46.952878+00:00",
-      "lastHarvestAttemptAt": "2026-12-20T22:59:42.511739+00:00"
+      "updatedAt": "2026-12-23T23:22:26.413719+00:00",
+      "lastHarvestAttemptAt": "2026-12-23T23:21:01.709546+00:00"
     },
     {
       "id": "1791493037967",
@@ -102156,17 +102135,6 @@
       ],
       "downloads": [
         {
-          "quality": "4K Ultra HD",
-          "size": "590MB",
-          "codec": "10-Bit HEVC x265",
-          "server": "R2 Direct CDN",
-          "direct_url": "https://hubcdn.wiki/file/PVQlh22e21AbP5Se1p3BtXPvj",
-          "multi_url": "https://hubcdn.wiki/file/PVQlh22e21AbP5Se1p3BtXPvj",
-          "url": "https://hubcdn.wiki/file/PVQlh22e21AbP5Se1p3BtXPvj",
-          "color": "#c084fc",
-          "filename": "Tiger.3.2023.2160p.WEB.DL.mkv"
-        },
-        {
           "quality": "1080p Full HD",
           "size": "4.6GB",
           "codec": "10-Bit HEVC x265",
@@ -102192,7 +102160,7 @@
       "imdb_id": "tt18411490",
       "tmdb_id": "720557",
       "createdAt": "2026-10-07T19:39:50.553466+00:00",
-      "updatedAt": "2026-11-28T17:49:07.509703+00:00"
+      "updatedAt": "2026-12-23T23:22:10.536793+00:00"
     },
     {
       "id": "1791401990006",
@@ -110550,19 +110518,7 @@
           "url": "https://autoembed.co/movie/imdb/tt4052886"
         }
       ],
-      "downloads": [
-        {
-          "quality": "1080p Full HD",
-          "size": "Cloud Fast",
-          "codec": "10-Bit HEVC x265",
-          "server": "R2 Direct CDN",
-          "direct_url": "https://hubcdn.wiki/file/YMnrCcdb0RrhysLITt76eAKWt",
-          "multi_url": "https://hubcdn.wiki/file/YMnrCcdb0RrhysLITt76eAKWt",
-          "url": "https://hubcdn.wiki/file/YMnrCcdb0RrhysLITt76eAKWt",
-          "color": "#34d399",
-          "filename": "Lucifer.2016.1080p.WEB.DL.mkv"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Lucifer+2016+trailer",
       "description": "Lucifer (2016) starring Tom Ellis, Lauren German.",
@@ -110577,7 +110533,7 @@
       "imdb_id": "tt4052886",
       "tmdb_id": "63174",
       "createdAt": "2026-10-07T19:35:19.313415+00:00",
-      "updatedAt": "2026-12-23T14:10:00.897704+00:00"
+      "updatedAt": "2026-12-23T23:22:28.253445+00:00"
     },
     {
       "id": "1791401720330",
@@ -112860,17 +112816,7 @@
           "url": "https://autoembed.co/movie/imdb/tt23018924"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "550MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/i787aZKQGfwDS5yzHpZQgfAuD",
-          "color": "#ffd70f",
-          "filename": "Thangalaan.2024.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/i787aZKQGfwDS5yzHpZQgfAuD"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Thangalaan+2024+trailer",
       "description": "Thangalaan (2024) starring Vikram, Parvathy Thiruvothu.",
@@ -112885,7 +112831,7 @@
       "imdb_id": "tt23018924",
       "tmdb_id": "910784",
       "createdAt": "2026-10-07T19:04:18.418988+00:00",
-      "updatedAt": "2026-10-07T19:04:18.418988+00:00"
+      "updatedAt": "2026-12-23T23:22:12.098986+00:00"
     },
     {
       "id": "1791399861174",
@@ -125722,7 +125668,7 @@
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
     "totalMovies": 603,
-    "lastUpdated": "2026-12-23T21:00:10.056215+00:00",
+    "lastUpdated": "2026-12-23T23:22:50.221678+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -125762,7 +125708,7 @@
       "baseTorrents": 3200,
       "suffix": "+"
     },
-    "lastHealthAudit": "2026-12-23T14:10:23.303831+00:00",
+    "lastHealthAudit": "2026-12-23T23:22:50.221658+00:00",
     "catalogHealthScore": "100.0%"
   }
 }
