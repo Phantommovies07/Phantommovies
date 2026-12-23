@@ -6809,13 +6809,6 @@
           ],
           "downloads": [
             {
-              "quality": "1080p Full HD",
-              "size": "",
-              "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/packs/mkuvbjqt",
-              "color": "#10b981"
-            },
-            {
               "quality": "4K Ultra HD",
               "size": "67.2GB",
               "server": "Fast Cloud",
@@ -7065,7 +7058,7 @@
       "imdb_id": "tt36634761",
       "tmdb_id": "289729",
       "createdAt": "2026-12-19T16:20:05.403996+00:00",
-      "updatedAt": "2026-12-23T06:21:45.774809+00:00",
+      "updatedAt": "2026-12-23T14:10:16.659847+00:00",
       "lastHarvestAttemptAt": "2026-12-22T21:12:00.228187+00:00"
     },
     {
@@ -9695,13 +9688,6 @@
           ],
           "downloads": [
             {
-              "quality": "1080p Full HD",
-              "size": "",
-              "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/packs/ilhwiiqr",
-              "color": "#10b981"
-            },
-            {
               "quality": "4K Ultra HD",
               "size": "40.7GB",
               "server": "Fast Cloud",
@@ -9726,7 +9712,7 @@
       "imdb_id": "tt6470478",
       "tmdb_id": "71712",
       "createdAt": "2026-12-15T17:49:18.265054+00:00",
-      "updatedAt": "2026-12-22T14:27:41.540528+00:00"
+      "updatedAt": "2026-12-23T14:10:11.718085+00:00"
     },
     {
       "id": "1797518806840",
@@ -13911,8 +13897,9 @@
           "quality": "720p HD",
           "size": "840MB",
           "server": "Fast Cloud",
-          "url": "https://hubdrive.blog/file/2099585427",
-          "color": "#06b6d4"
+          "url": "https://hubcloud.mov/drive/689bhdxdmdmobhd",
+          "color": "#06b6d4",
+          "direct_url": "https://hubcloud.mov/drive/689bhdxdmdmobhd"
         },
         {
           "quality": "1080p Full HD",
@@ -14024,7 +14011,7 @@
       "imdb_id": "tt0093688",
       "tmdb_id": "47850",
       "createdAt": "2026-12-05T05:28:35.494342+00:00",
-      "updatedAt": "2026-12-20T05:27:17.891009+00:00",
+      "updatedAt": "2026-12-23T14:10:16.236179+00:00",
       "lastHarvestAttemptAt": "2026-12-20T09:51:39.512705+00:00"
     },
     {
@@ -14113,8 +14100,9 @@
               "quality": "720p HD",
               "size": "1.4GB",
               "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/file/3242214362",
-              "color": "#06b6d4"
+              "url": "https://hubcloud.mov/drive/atwmioh6o5msn55",
+              "color": "#06b6d4",
+              "direct_url": "https://hubcloud.mov/drive/atwmioh6o5msn55"
             }
           ],
           "episodes": []
@@ -14133,7 +14121,7 @@
       "imdb_id": "tt35933285",
       "tmdb_id": "281722",
       "createdAt": "2026-12-04T10:03:37.854918+00:00",
-      "updatedAt": "2026-12-19T12:37:14.892699+00:00",
+      "updatedAt": "2026-12-23T14:09:51.826124+00:00",
       "lastHarvestAttemptAt": "2026-12-20T09:51:40.156713+00:00"
     },
     {
@@ -17899,7 +17887,7 @@
       "tmdb_id": "316702",
       "createdAt": "2026-12-02T13:25:35.871303+00:00",
       "updatedAt": "2026-12-20T12:43:27.079173+00:00",
-      "lastHarvestAttemptAt": "2026-12-20T09:51:40.797860+00:00"
+      "lastHarvestAttemptAt": "2026-12-23T14:09:39.628238+00:00"
     },
     {
       "id": "1796217941064",
@@ -19340,11 +19328,11 @@
         {
           "quality": "480p SD",
           "size": "540MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.club/file/2uDwQchcNYYZfqirx9tIQBgpl",
+          "server": "R2 Direct CDN",
+          "url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/4ad1362f3fd6263ade82c06fdc48b009",
           "color": "#ffd70f",
           "filename": "Pradhama.Drishtiya.Kuttakkar.2026.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/2uDwQchcNYYZfqirx9tIQBgpl"
+          "direct_url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/4ad1362f3fd6263ade82c06fdc48b009"
         },
         {
           "quality": "720p HD",
@@ -19387,7 +19375,7 @@
       "imdb_id": "tt38265603",
       "tmdb_id": "1544847",
       "createdAt": "2026-11-17T12:39:46.763919+00:00",
-      "updatedAt": "2026-12-09T16:56:55.171239+00:00"
+      "updatedAt": "2026-12-23T14:10:13.803150+00:00"
     },
     {
       "id": "1795020669685",
@@ -29314,11 +29302,11 @@
             {
               "quality": "480p SD",
               "size": "460MB",
-              "server": "Fast Cloud",
-              "url": "https://hubcdn.club/file/cilQoVRzmwnnpUlCsoi7wKafU",
+              "server": "R2 Direct CDN",
+              "url": "https://pub-157aa9e83fc845aea480bba2bcdf55e2.r2.dev/120dd1cac9fc65e7c2d1e2105f4ba8ec",
               "color": "#ffd70f",
               "filename": "Ronnie.Terry.Inside.the.V.V.A.2022.480p.SD.mkv",
-              "direct_url": "https://hubcdn.club/file/cilQoVRzmwnnpUlCsoi7wKafU"
+              "direct_url": "https://pub-157aa9e83fc845aea480bba2bcdf55e2.r2.dev/120dd1cac9fc65e7c2d1e2105f4ba8ec"
             }
           ],
           "episodes": []
@@ -29337,7 +29325,7 @@
       "imdb_id": "tt22647870",
       "tmdb_id": "",
       "createdAt": "2026-11-07T10:50:47.750349+00:00",
-      "updatedAt": "2026-12-07T21:01:30.904858+00:00",
+      "updatedAt": "2026-12-23T14:09:41.684530+00:00",
       "lastHarvestAttemptAt": "2026-12-21T11:25:40.458732+00:00"
     },
     {
@@ -30617,15 +30605,6 @@
       ],
       "downloads": [
         {
-          "quality": "480p SD",
-          "size": "510MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.club/file/6GTt1G8Bmdo3TDJqfuu8uze0k",
-          "color": "#ffd70f",
-          "filename": "Kick.Buttowski.Suburban.Daredevil.2010.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/6GTt1G8Bmdo3TDJqfuu8uze0k"
-        },
-        {
           "quality": "720p HD",
           "size": "820MB",
           "server": "Fast Cloud Mirror",
@@ -30768,7 +30747,7 @@
       "imdb_id": "tt1600757",
       "tmdb_id": "17572",
       "createdAt": "2026-11-06T04:30:08.733817+00:00",
-      "updatedAt": "2026-12-20T12:44:16.706625+00:00",
+      "updatedAt": "2026-12-23T14:09:47.475823+00:00",
       "lastHarvestAttemptAt": "2026-12-20T16:36:19.659817+00:00"
     },
     {
@@ -36024,7 +36003,41 @@
           "url": "https://www.2embed.cc/embed/tt38999812"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "11.6GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/oyv58itdutqtddi",
+          "multi_url": "https://hubdrive.blog/file/9433171092",
+          "url": "https://hubcloud.mov/drive/oyv58itdutqtddi",
+          "color": "#c084fc",
+          "filename": "The.Birthday.Gift.2026.2160p.WEB.DL.mkv"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "1.5GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/yqiwmchdu14qyh1",
+          "multi_url": "https://hubdrive.blog/file/1824412498",
+          "url": "https://hubcloud.mov/drive/yqiwmchdu14qyh1",
+          "color": "#34d399",
+          "filename": "The.Birthday.Gift.2026.1080p.WEB.DL.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "680MB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/accu04ze24tteia",
+          "multi_url": "https://hubdrive.blog/file/2272869524",
+          "url": "https://hubcloud.mov/drive/accu04ze24tteia",
+          "color": "#38bdf8",
+          "filename": "The.Birthday.Gift.2026.720p.WEB.DL.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=The+Birthday+Gift+2026+trailer",
       "description": "The Birthday Gift (2026) starring Enzo Brumm, Sogol Faghani.",
@@ -36039,7 +36052,8 @@
       "imdb_id": "tt38999812",
       "tmdb_id": "1789549",
       "createdAt": "2026-10-30T17:32:14.404936+00:00",
-      "updatedAt": "2026-12-23T06:21:37.455712+00:00"
+      "updatedAt": "2026-12-23T14:09:15.895972+00:00",
+      "lastHarvestAttemptAt": "2026-12-23T14:09:15.895972+00:00"
     },
     {
       "id": "1793381530052",
@@ -40957,7 +40971,52 @@
           "url": "https://www.2embed.cc/embed/tt40855841"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "15.8GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/le4ummw1et0mwdq",
+          "multi_url": "https://hubdrive.blog/file/3839267862",
+          "url": "https://hubcloud.mov/drive/le4ummw1et0mwdq",
+          "color": "#c084fc",
+          "filename": "Nayi.Naveli.2026.2160p.WEB.DL.mkv"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "1.8GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/6ozozozmt5vryyj",
+          "multi_url": "https://hubdrive.blog/file/2618761845",
+          "url": "https://hubcloud.mov/drive/6ozozozmt5vryyj",
+          "color": "#34d399",
+          "filename": "Nayi.Naveli.2026.1080p.WEB.DL.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "910MB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/n0meo0zt60zxmm0",
+          "multi_url": "https://hubdrive.blog/file/2591119943",
+          "url": "https://hubcloud.mov/drive/n0meo0zt60zxmm0",
+          "color": "#38bdf8",
+          "filename": "Nayi.Naveli.2026.720p.WEB.DL.mkv"
+        },
+        {
+          "quality": "480p SD",
+          "size": "490MB",
+          "codec": "WEB-DL Clean",
+          "server": "R2 Direct CDN",
+          "direct_url": "https://pub-157aa9e83fc845aea480bba2bcdf55e2.r2.dev/5dd92489c62d3d24e03624583e3e1fef",
+          "multi_url": "https://hubcdn.club/file/guP2QY5bSOwAlLglrAx703vvg",
+          "url": "https://pub-157aa9e83fc845aea480bba2bcdf55e2.r2.dev/5dd92489c62d3d24e03624583e3e1fef",
+          "color": "#fbbf24",
+          "filename": "Nayi.Naveli.2026.480p.WEB.DL.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Nayi+Naveli+2026+trailer",
       "description": "Nayi Naveli (2026) starring Yami Gautam, Sunita Rajwar.",
@@ -40972,7 +41031,8 @@
       "imdb_id": "tt40855841",
       "tmdb_id": "1654581",
       "createdAt": "2026-10-16T22:21:47.629022+00:00",
-      "updatedAt": "2026-12-23T06:22:03.294353+00:00"
+      "updatedAt": "2026-12-23T14:09:24.188930+00:00",
+      "lastHarvestAttemptAt": "2026-12-23T14:09:24.188930+00:00"
     },
     {
       "id": "1792189309321",
@@ -43330,17 +43390,7 @@
           "url": "https://autoembed.co/movie/imdb/tt19838634"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "460MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/t8xj84rdU8wqPgDnx7ipVi4Rp",
-          "color": "#ffd70f",
-          "filename": "Ulajh.2024.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/t8xj84rdU8wqPgDnx7ipVi4Rp"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Ulajh+2024+trailer",
       "description": "Ulajh (2024) starring Janhvi Kapoor, Arun Malik.",
@@ -43355,7 +43405,7 @@
       "imdb_id": "tt19838634",
       "tmdb_id": "1124876",
       "createdAt": "2026-10-12T11:31:34.347946+00:00",
-      "updatedAt": "2026-10-12T11:31:34.347946+00:00",
+      "updatedAt": "2026-12-23T14:10:19.316641+00:00",
       "torrent": {
         "name": "Ulajh (2024) 1080p WEBRip 5.1-WORLD",
         "seeders": 1,
@@ -58796,7 +58846,30 @@
           "url": "https://autoembed.co/movie/imdb/tt23461428"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "1.9GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/prnjjy6umuyrrxj",
+          "multi_url": "https://hubcloud.mov/drive/prnjjy6umuyrrxj",
+          "url": "https://hubcloud.mov/drive/prnjjy6umuyrrxj",
+          "color": "#34d399",
+          "filename": "Lal.Salaam.2024.1080p.WEB.DL.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "1.2GB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/obllwjijbidjehd",
+          "multi_url": "https://hubcloud.mov/drive/obllwjijbidjehd",
+          "url": "https://hubcloud.mov/drive/obllwjijbidjehd",
+          "color": "#38bdf8",
+          "filename": "Lal.Salaam.2024.720p.WEB.DL.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Lal+Salaam+2024+trailer",
       "description": "Lal Salaam (2024) starring Rajinikanth, Ananthika Sanilkumar.",
@@ -58811,7 +58884,8 @@
       "imdb_id": "tt23461428",
       "tmdb_id": "1044552",
       "createdAt": "2026-10-10T20:23:32.740192+00:00",
-      "updatedAt": "2026-12-23T06:22:01.200649+00:00"
+      "updatedAt": "2026-12-23T14:09:29.839689+00:00",
+      "lastHarvestAttemptAt": "2026-12-23T14:09:29.839689+00:00"
     },
     {
       "id": "1791663816414",
@@ -59338,17 +59412,7 @@
           "url": "https://autoembed.co/movie/imdb/tt32308617"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "410MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/jd9PwcZ4sdMi3rGYnAJp3PyZ0",
-          "color": "#ffd70f",
-          "filename": "Savi.2024.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/jd9PwcZ4sdMi3rGYnAJp3PyZ0"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Savi+2024+trailer",
       "description": "Savi (2024) starring Anil Kapoor, Divya Khossla.",
@@ -59363,7 +59427,7 @@
       "imdb_id": "tt32308617",
       "tmdb_id": "1264800",
       "createdAt": "2026-10-10T20:20:49.585677+00:00",
-      "updatedAt": "2026-10-10T20:20:49.585677+00:00"
+      "updatedAt": "2026-12-23T14:10:21.446294+00:00"
     },
     {
       "id": "1791663655227",
@@ -71325,7 +71389,52 @@
           "url": "https://autoembed.co/movie/imdb/tt0254481"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "11 GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/4hux71dwyiedy0i",
+          "multi_url": "https://hubcloud.mov/drive/4hux71dwyiedy0i",
+          "url": "https://hubcloud.mov/drive/4hux71dwyiedy0i",
+          "color": "#c084fc",
+          "filename": "Koi.Mil.Gaya.2003.1080p.AMZN.WEB-DL.Hindi.DDP2.0.H.mkv"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "11 GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/fyju2jlrjwr4bwo",
+          "multi_url": "https://hubcloud.mov/drive/fyju2jlrjwr4bwo",
+          "url": "https://hubcloud.mov/drive/fyju2jlrjwr4bwo",
+          "color": "#34d399",
+          "filename": "Koi.Mil.Gaya.2003.1080p.CBR.AMZN.WEB-DL.Hindi.DDP2.0.H.264-themoviesboss.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "1.6 GB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/17ah11wu7whwau8",
+          "multi_url": "https://hubcloud.mov/drive/17ah11wu7whwau8",
+          "url": "https://hubcloud.mov/drive/17ah11wu7whwau8",
+          "color": "#38bdf8",
+          "filename": "Koi.Mil.Gaya.2003.720p.AMZN.WEB-DL.Hindi.AAC2.0.H.264-themoviesboss.mkv"
+        },
+        {
+          "quality": "480p SD",
+          "size": "622 MB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/6mospszmbrmrdys",
+          "multi_url": "https://hubcloud.mov/drive/6mospszmbrmrdys",
+          "url": "https://hubcloud.mov/drive/6mospszmbrmrdys",
+          "color": "#fbbf24",
+          "filename": "Koi.Mil.Gaya.2003.480p.AMZN.WEB-DL.Hindi.AAC2.0.H.264-themoviesboss.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Koi...+Mil+Gaya+2003+trailer",
       "description": "Koi... Mil Gaya (2003) starring Rekha, Hrithik Roshan.",
@@ -71340,7 +71449,8 @@
       "imdb_id": "tt0254481",
       "tmdb_id": "25516",
       "createdAt": "2026-10-09T17:48:13.057908+00:00",
-      "updatedAt": "2026-12-23T06:22:16.222142+00:00"
+      "updatedAt": "2026-12-23T14:09:32.559868+00:00",
+      "lastHarvestAttemptAt": "2026-12-23T14:09:32.559868+00:00"
     },
     {
       "id": "1791568100044",
@@ -78580,7 +78690,41 @@
           "url": "https://autoembed.co/movie/imdb/tt15816190"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "2.7 GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/rgodnor15qr2oi1",
+          "multi_url": "https://hubcloud.mov/drive/rgodnor15qr2oi1",
+          "url": "https://hubcloud.mov/drive/rgodnor15qr2oi1",
+          "color": "#34d399",
+          "filename": "Ravanasura.Hindi.2023.1080p.WEB-DL.AAC.5.1.ESub.x264.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "1.2 GB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/mcnqnn3lxcqafmc",
+          "multi_url": "https://hubcloud.mov/drive/mcnqnn3lxcqafmc",
+          "url": "https://hubcloud.mov/drive/mcnqnn3lxcqafmc",
+          "color": "#38bdf8",
+          "filename": "Ravanasura.Hindi.2023.720p.WEB-DL.AAC.5.1.ESub.x264.mkv"
+        },
+        {
+          "quality": "480p SD",
+          "size": "438 MB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/cu8wndo3munbrmu",
+          "multi_url": "https://hubcloud.mov/drive/cu8wndo3munbrmu",
+          "url": "https://hubcloud.mov/drive/cu8wndo3munbrmu",
+          "color": "#fbbf24",
+          "filename": "Ravanasura.Hindi.2023.480p.WEB-DL.ESub.x264.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Ravanasura+2023+trailer",
       "description": "Ravanasura (2023) starring Ravi Teja, Jayaram.",
@@ -78595,7 +78739,8 @@
       "imdb_id": "tt15816190",
       "tmdb_id": "892269",
       "createdAt": "2026-10-08T15:06:17.398155+00:00",
-      "updatedAt": "2026-12-23T06:21:41.306030+00:00"
+      "updatedAt": "2026-12-23T14:09:34.353037+00:00",
+      "lastHarvestAttemptAt": "2026-12-23T14:09:34.353037+00:00"
     },
     {
       "id": "1791471983341",
@@ -83769,17 +83914,6 @@
           "filename": "Varisu.2023.1080p.HEVC.WEB-DL.5.1.ESub.x265.mkv"
         },
         {
-          "quality": "720p HD",
-          "size": "900MB",
-          "codec": "WEB-DL Clean",
-          "server": "R2 Direct CDN",
-          "direct_url": "https://hubcdn.wiki/file/uhGxcJM1EnasOlkhDtf0wMRnL",
-          "multi_url": "https://hubcdn.wiki/file/uhGxcJM1EnasOlkhDtf0wMRnL",
-          "url": "https://hubcdn.wiki/file/uhGxcJM1EnasOlkhDtf0wMRnL",
-          "color": "#38bdf8",
-          "filename": "Varisu.2023.720p.WEB.DL.mkv"
-        },
-        {
           "quality": "480p SD",
           "size": "522 MB",
           "codec": "WEB-DL Clean",
@@ -83805,7 +83939,7 @@
       "imdb_id": "tt11998558",
       "tmdb_id": "835017",
       "createdAt": "2026-10-07T23:57:27.786600+00:00",
-      "updatedAt": "2026-10-07T23:57:27.786600+00:00"
+      "updatedAt": "2026-12-23T14:10:05.746265+00:00"
     },
     {
       "id": "1791417449460",
@@ -85738,17 +85872,7 @@
           "url": "https://autoembed.co/movie/imdb/tt15732324"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "480MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/VB69Dr6S9awGXqidNU6gMp7q9",
-          "color": "#ffd70f",
-          "filename": "OMG.2.2023.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/VB69Dr6S9awGXqidNU6gMp7q9"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=OMG+2+2023+trailer",
       "description": "OMG 2 (2023) starring Pankaj Tripathi, Akshay Kumar.",
@@ -85763,7 +85887,7 @@
       "imdb_id": "tt15732324",
       "tmdb_id": "888710",
       "createdAt": "2026-10-07T19:39:51.506598+00:00",
-      "updatedAt": "2026-10-07T19:39:51.506598+00:00"
+      "updatedAt": "2026-12-23T14:10:08.313849+00:00"
     },
     {
       "id": "1791401993605",
@@ -94200,17 +94324,6 @@
           "url": "https://hubcdn.wiki/file/YMnrCcdb0RrhysLITt76eAKWt",
           "color": "#34d399",
           "filename": "Lucifer.2016.1080p.WEB.DL.mkv"
-        },
-        {
-          "quality": "720p HD",
-          "size": "Cloud Fast",
-          "codec": "WEB-DL Clean",
-          "server": "R2 Direct CDN",
-          "direct_url": "https://hubcdn.wiki/file/gbv3BDCNOvQwq980TwVSQSZ1W",
-          "multi_url": "https://hubcdn.wiki/file/gbv3BDCNOvQwq980TwVSQSZ1W",
-          "url": "https://hubcdn.wiki/file/gbv3BDCNOvQwq980TwVSQSZ1W",
-          "color": "#38bdf8",
-          "filename": "Lucifer.2016.720p.WEB.DL.mkv"
         }
       ],
       "seasons": [],
@@ -94227,7 +94340,7 @@
       "imdb_id": "tt4052886",
       "tmdb_id": "63174",
       "createdAt": "2026-10-07T19:35:19.313415+00:00",
-      "updatedAt": "2026-11-29T07:51:29.171675+00:00"
+      "updatedAt": "2026-12-23T14:10:00.897704+00:00"
     },
     {
       "id": "1791401720330",
@@ -96922,17 +97035,6 @@
           "url": "https://hubcloud.mov/drive/b8dfqjw7ebee9ud",
           "color": "#34d399",
           "filename": "Premalu.2024.1080p.WEB.DL.mkv"
-        },
-        {
-          "quality": "480p SD",
-          "size": "560MB",
-          "codec": "WEB-DL Clean",
-          "server": "R2 Direct CDN",
-          "direct_url": "https://hubcdn.wiki/file/SgKWZgenZzrzScG8Zy2N49QLV",
-          "multi_url": "https://hubcdn.wiki/file/SgKWZgenZzrzScG8Zy2N49QLV",
-          "url": "https://hubcdn.wiki/file/SgKWZgenZzrzScG8Zy2N49QLV",
-          "color": "#fbbf24",
-          "filename": "Premalu.2024.480p.WEB.DL.mkv"
         }
       ],
       "seasons": [],
@@ -96949,7 +97051,7 @@
       "imdb_id": "tt28288786",
       "tmdb_id": "1149791",
       "createdAt": "2026-10-07T19:03:35.832337+00:00",
-      "updatedAt": "2026-12-12T04:54:27.147013+00:00",
+      "updatedAt": "2026-12-23T14:09:45.694462+00:00",
       "lastHarvestAttemptAt": "2026-12-12T04:54:27.147013+00:00"
     },
     {
@@ -109119,11 +109221,11 @@
         {
           "quality": "480p SD",
           "size": "570MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/b0gFhQsr1lqaXz7ZtWvw0Q8M1",
+          "server": "R2 Direct CDN",
+          "url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/443e5d46ab897ba39c90cc56f715ca2d",
           "color": "#ffd70f",
           "filename": "Main.Vaapas.Aaunga.2026.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/b0gFhQsr1lqaXz7ZtWvw0Q8M1"
+          "direct_url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/443e5d46ab897ba39c90cc56f715ca2d"
         },
         {
           "quality": "720p HD",
@@ -109147,7 +109249,7 @@
       "ratingCount": 0,
       "ratingSum": 0,
       "createdAt": "2026-08-12T17:05:02.150Z",
-      "updatedAt": "2026-11-11T01:21:05.286440+00:00",
+      "updatedAt": "2026-12-23T14:10:10.770330+00:00",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "tmdb_id": "1431068",
@@ -109383,7 +109485,7 @@
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
     "totalMovies": 597,
-    "lastUpdated": "2026-12-23T06:22:19.877586+00:00",
+    "lastUpdated": "2026-12-23T14:10:23.303854+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -109423,7 +109525,7 @@
       "baseTorrents": 3200,
       "suffix": "+"
     },
-    "lastHealthAudit": "2026-12-23T06:22:19.877565+00:00",
+    "lastHealthAudit": "2026-12-23T14:10:23.303831+00:00",
     "catalogHealthScore": "100.0%"
   }
 }
