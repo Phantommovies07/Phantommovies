@@ -1,6 +1,665 @@
 {
   "movies": [
     {
+      "id": "1798039461522",
+      "type": "movie",
+      "title": "Maarrich",
+      "genre": "Feature",
+      "year": 2022,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNjk5MjM2ZTctZTk3NS00ZWUxLTkxMDUtNTUyYWJjZTVhOWNmXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BNjk5MjM2ZTctZTk3NS00ZWUxLTkxMDUtNTUyYWJjZTVhOWNmXkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt13878694?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt13878694?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/787538"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.me/movie/imdb/tt13878694"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt13878694"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "480p SD",
+          "size": "430MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/1828408095",
+          "multi_url": "https://hubdrive.blog/file/1828408095",
+          "url": "https://hubdrive.blog/file/1828408095",
+          "filename": "Maarrich.2022.480p.mkv",
+          "color": "#ffd70f"
+        },
+        {
+          "quality": "720p HD",
+          "size": "780MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/1819703993",
+          "multi_url": "https://hubdrive.blog/file/1819703993",
+          "url": "https://hubdrive.blog/file/1819703993",
+          "filename": "Maarrich.2022.720p.mkv",
+          "color": "#06b6d4"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "3.5GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/3454249280",
+          "multi_url": "https://hubdrive.blog/file/3454249280",
+          "url": "https://hubdrive.blog/file/3454249280",
+          "filename": "Maarrich.2022.1080p.mkv",
+          "color": "#10b981"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=Maarrich+2022+trailer",
+      "description": "Maarrich (2022) starring Tusshar Kapoor, Chelsha Gosai.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 11144,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt13878694",
+      "tmdb_id": "787538",
+      "createdAt": "2026-12-23T15:24:16.748941+00:00",
+      "updatedAt": "2026-12-23T15:24:16.748941+00:00"
+    },
+    {
+      "id": "1798039457583",
+      "type": "movie",
+      "title": "The Further Mis-Adventures of Cliff Booth",
+      "genre": "Feature",
+      "year": 2026,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "TRENDING",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMDgzOWExNGMtOWVhNy00ZGVlLTg1MDQtODA4NWFjOTM5MzE1XkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BMDgzOWExNGMtOWVhNy00ZGVlLTg1MDQtODA4NWFjOTM5MzE1XkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt36408401?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt36408401?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/1457866"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.me/movie/imdb/tt36408401"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt36408401"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "480p SD",
+          "size": "560MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/2062575855",
+          "multi_url": "https://hubdrive.blog/file/2062575855",
+          "url": "https://hubdrive.blog/file/2062575855",
+          "filename": "The.Further.Mis.Adventures.of.Cliff.Booth.2026.480p.mkv",
+          "color": "#ffd70f"
+        },
+        {
+          "quality": "720p HD",
+          "size": "1.1GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/1984405742",
+          "multi_url": "https://hubdrive.blog/file/1984405742",
+          "url": "https://hubdrive.blog/file/1984405742",
+          "filename": "The.Further.Mis.Adventures.of.Cliff.Booth.2026.720p.mkv",
+          "color": "#06b6d4"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "2.4GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/2656162749",
+          "multi_url": "https://hubdrive.blog/file/2656162749",
+          "url": "https://hubdrive.blog/file/2656162749",
+          "filename": "The.Further.Mis.Adventures.of.Cliff.Booth.2026.1080p.mkv",
+          "color": "#10b981"
+        },
+        {
+          "quality": "4K Ultra HD",
+          "size": "27GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/28134739248",
+          "multi_url": "https://hubdrive.blog/file/28134739248",
+          "url": "https://hubdrive.blog/file/28134739248",
+          "filename": "The.Further.Mis.Adventures.of.Cliff.Booth.2026.2160p.mkv",
+          "color": "#8b5cf6"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=The+Further+Mis-Adventures+of+Cliff+Booth+2026+trailer",
+      "description": "The Further Mis-Adventures of Cliff Booth (2026) starring Brad Pitt, Elizabeth Debicki.",
+      "featured": false,
+      "trending": true,
+      "heroSlide": true,
+      "status": "published",
+      "active": true,
+      "views": 71552,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt36408401",
+      "tmdb_id": "1457866",
+      "createdAt": "2026-12-23T15:24:13.609585+00:00",
+      "updatedAt": "2026-12-23T15:24:13.609585+00:00"
+    },
+    {
+      "id": "1798039450108",
+      "type": "series",
+      "title": "The Substitute",
+      "genre": "Tv Series",
+      "year": 2026,
+      "duration": "",
+      "rating": 7.5,
+      "badge": "TRENDING",
+      "category": "series",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNmE1ZjRiOWUtNzg2Zi00YWM2LWFiMDItOTVjZmRkNGNkMTAzXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BNmE1ZjRiOWUtNzg2Zi00YWM2LWFiMDItOTVjZmRkNGNkMTAzXkEyXkFqcGc@._V1_.jpg",
+      "combined": false,
+      "streamLink": "https://cinesrc.st/embed/tv/303552?s=1&e=1",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://cinesrc.st/embed/tv/303552?s=1&e=1"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://vidlink.pro/tv/303552/1/1?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 3 (VidSrc HD Mirror)",
+          "url": "https://vidsrc.sh/embed/tv?tmdb=303552&season=1&episode=1"
+        },
+        {
+          "name": "Server 4 (Backup Server)",
+          "url": "https://autoembed.me/tv/imdb/tt50164002-1-1"
+        },
+        {
+          "name": "Server 5 (Global Mirror)",
+          "url": "https://www.2embed.cc/embedtv/tt50164002&s=1&e=1"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "480p SD",
+          "size": "",
+          "server": "Fast Cloud",
+          "url": "https://hubdrive.blog/packs/omnfwplu",
+          "color": "#ffd70f"
+        },
+        {
+          "quality": "720p HD",
+          "size": "",
+          "server": "Fast Cloud",
+          "url": "https://hubdrive.blog/packs/rkdvbemi",
+          "color": "#06b6d4"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "",
+          "server": "Fast Cloud",
+          "url": "https://hubdrive.blog/packs/aodilwmo",
+          "color": "#10b981"
+        }
+      ],
+      "seasons": [
+        {
+          "seasonNumber": 1,
+          "title": "Season 1",
+          "combined": false,
+          "streams": [
+            {
+              "name": "Server 1 (VIP Ultra HD)",
+              "url": "https://cinesrc.st/embed/tv/303552?s=1&e=1"
+            },
+            {
+              "name": "Server 2 (High Speed HD)",
+              "url": "https://vidlink.pro/tv/303552/1/1?primaryColor=0284c7&autoplay=false"
+            },
+            {
+              "name": "Server 3 (VidSrc HD Mirror)",
+              "url": "https://vidsrc.sh/embed/tv?tmdb=303552&season=1&episode=1"
+            },
+            {
+              "name": "Server 4 (Backup Server)",
+              "url": "https://autoembed.me/tv/imdb/tt50164002-1-1"
+            },
+            {
+              "name": "Server 5 (Global Mirror)",
+              "url": "https://www.2embed.cc/embedtv/tt50164002&s=1&e=1"
+            }
+          ],
+          "downloads": [
+            {
+              "quality": "480p SD",
+              "size": "",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/packs/omnfwplu",
+              "color": "#ffd70f"
+            },
+            {
+              "quality": "720p HD",
+              "size": "",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/packs/rkdvbemi",
+              "color": "#06b6d4"
+            },
+            {
+              "quality": "1080p Full HD",
+              "size": "",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/packs/aodilwmo",
+              "color": "#10b981"
+            }
+          ],
+          "episodes": [
+            {
+              "episodeNumber": 1,
+              "title": "Episode 1",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/303552?s=1&e=1"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/303552/1/1?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=303552&season=1&episode=1"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt50164002-1-1"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt50164002&s=1&e=1"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 2,
+              "title": "Episode 2",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/303552?s=1&e=2"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/303552/1/2?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=303552&season=1&episode=2"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt50164002-1-2"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt50164002&s=1&e=2"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 3,
+              "title": "Episode 3",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/303552?s=1&e=3"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/303552/1/3?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=303552&season=1&episode=3"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt50164002-1-3"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt50164002&s=1&e=3"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 4,
+              "title": "Episode 4",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/303552?s=1&e=4"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/303552/1/4?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=303552&season=1&episode=4"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt50164002-1-4"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt50164002&s=1&e=4"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 5,
+              "title": "Episode 5",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/303552?s=1&e=5"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/303552/1/5?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=303552&season=1&episode=5"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt50164002-1-5"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt50164002&s=1&e=5"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 6,
+              "title": "Episode 6",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/303552?s=1&e=6"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/303552/1/6?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=303552&season=1&episode=6"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt50164002-1-6"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt50164002&s=1&e=6"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 7,
+              "title": "Episode 7",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/303552?s=1&e=7"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/303552/1/7?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=303552&season=1&episode=7"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt50164002-1-7"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt50164002&s=1&e=7"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 8,
+              "title": "Episode 8",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/303552?s=1&e=8"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/303552/1/8?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=303552&season=1&episode=8"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt50164002-1-8"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt50164002&s=1&e=8"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 9,
+              "title": "Episode 9",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/303552?s=1&e=9"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/303552/1/9?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=303552&season=1&episode=9"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt50164002-1-9"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt50164002&s=1&e=9"
+                }
+              ],
+              "downloads": []
+            },
+            {
+              "episodeNumber": 10,
+              "title": "Episode 10",
+              "duration": "45m",
+              "streams": [
+                {
+                  "name": "Server 1 (VIP Ultra HD)",
+                  "url": "https://cinesrc.st/embed/tv/303552?s=1&e=10"
+                },
+                {
+                  "name": "Server 2 (High Speed HD)",
+                  "url": "https://vidlink.pro/tv/303552/1/10?primaryColor=0284c7&autoplay=false"
+                },
+                {
+                  "name": "Server 3 (VidSrc HD Mirror)",
+                  "url": "https://vidsrc.sh/embed/tv?tmdb=303552&season=1&episode=10"
+                },
+                {
+                  "name": "Server 4 (Backup Server)",
+                  "url": "https://autoembed.me/tv/imdb/tt50164002-1-10"
+                },
+                {
+                  "name": "Server 5 (Global Mirror)",
+                  "url": "https://www.2embed.cc/embedtv/tt50164002&s=1&e=10"
+                }
+              ],
+              "downloads": []
+            }
+          ]
+        }
+      ],
+      "trailerLink": "https://www.youtube.com/results?search_query=The+Substitute+2026+trailer",
+      "description": "The Substitute (2026) starring Bae Hyun-Sung, Cha Kang-Yoon.",
+      "featured": false,
+      "trending": true,
+      "heroSlide": true,
+      "status": "published",
+      "active": true,
+      "views": 113159,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt50164002",
+      "tmdb_id": "303552",
+      "createdAt": "2026-12-23T15:24:09.065940+00:00",
+      "updatedAt": "2026-12-23T15:24:09.065940+00:00",
+      "lastHarvestAttemptAt": "2026-12-23T15:25:00.281956+00:00"
+    },
+    {
+      "id": "1798039452311",
+      "type": "movie",
+      "title": "Pluto",
+      "genre": "Tv Mini-Series",
+      "year": 2023,
+      "duration": "0h 45m",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZTI1YTYxMzgtMzM5MS00YWQzLTk1YTAtNWE2NTJhODVhNTZlXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BZTI1YTYxMzgtMzM5MS00YWQzLTk1YTAtNWE2NTJhODVhNTZlXkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt26737616?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt26737616?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/tt26737616"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.me/movie/imdb/tt26737616"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt26737616"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "480p SD",
+          "size": "510MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/2087659173",
+          "multi_url": "https://hubdrive.blog/file/2087659173",
+          "url": "https://hubdrive.blog/file/2087659173",
+          "filename": "Pluto.2023.480p.mkv",
+          "color": "#ffd70f"
+        },
+        {
+          "quality": "720p HD",
+          "size": "820MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/1815239402",
+          "multi_url": "https://hubdrive.blog/file/1815239402",
+          "url": "https://hubdrive.blog/file/1815239402",
+          "filename": "Pluto.2023.720p.mkv",
+          "color": "#06b6d4"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "6.8GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/6057514517",
+          "multi_url": "https://hubdrive.blog/file/6057514517",
+          "url": "https://hubdrive.blog/file/6057514517",
+          "filename": "Pluto.2023.1080p.mkv",
+          "color": "#10b981"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=Pluto+2023+trailer",
+      "description": "Pluto (2023) starring Shinshû Fuji, Yoko Hikasa.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 19960,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt26737616",
+      "tmdb_id": "",
+      "createdAt": "2026-12-23T15:24:06.305780+00:00",
+      "updatedAt": "2026-12-23T15:24:06.305780+00:00"
+    },
+    {
       "id": "1797973898683",
       "type": "movie",
       "title": "Sengkolo: The Catastrophe of One Suro",
@@ -8,7 +667,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BOTRjYTA5ZjctYzQxMy00ZjU5LTg1NjEtNjg3NTg0MDQzYTFiXkEyXkFqcGc@._V1_.jpg",
@@ -68,7 +727,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Sengkolo:+The+Catastrophe+of+One+Suro+2026+trailer",
       "description": "Sengkolo: The Catastrophe of One Suro (2026) starring Aulia Sarah, Agla Artalidia.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -139,7 +798,7 @@
       "description": "Tu Hai Meri Kiran (2026) starring Sonakshi Sinha, Zaheer Iqbal.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 83730,
@@ -379,7 +1038,7 @@
       "description": "The Cat in the Hat (2026) starring Bill Hader, Mayabella Sage Mccrillis.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 91490,
@@ -7358,7 +8017,7 @@
       "description": "Frisco King (2026) starring Samuel L. Jackson, Asa Germann.",
       "featured": false,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 93561,
@@ -7660,7 +8319,7 @@
       "description": "The Twelve Dates 'Til Christmas (2025) starring Mae Whitman, Julian Morris.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 71073,
@@ -12312,7 +12971,7 @@
       "tmdb_id": "270596",
       "createdAt": "2026-12-10T19:06:23.679345+00:00",
       "updatedAt": "2026-12-19T21:33:49.299431+00:00",
-      "lastHarvestAttemptAt": "2026-12-20T09:51:33.566663+00:00"
+      "lastHarvestAttemptAt": "2026-12-23T15:25:00.963728+00:00"
     },
     {
       "id": "1796929591414",
@@ -12490,7 +13149,7 @@
       "tmdb_id": "87375",
       "createdAt": "2026-12-10T02:01:54.950075+00:00",
       "updatedAt": "2026-12-18T05:42:18.100425+00:00",
-      "lastHarvestAttemptAt": "2026-12-20T09:51:35.815159+00:00"
+      "lastHarvestAttemptAt": "2026-12-23T15:25:03.293549+00:00"
     },
     {
       "id": "1796806247127",
@@ -12796,7 +13455,7 @@
       "tmdb_id": "233717",
       "createdAt": "2026-12-07T05:31:02.148349+00:00",
       "updatedAt": "2026-12-07T21:01:30.896016+00:00",
-      "lastHarvestAttemptAt": "2026-12-20T09:51:36.682746+00:00"
+      "lastHarvestAttemptAt": "2026-12-23T15:25:04.063618+00:00"
     },
     {
       "id": "1796621463834",
@@ -13606,7 +14265,7 @@
       "tmdb_id": "233732",
       "createdAt": "2026-12-04T10:03:37.684576+00:00",
       "updatedAt": "2026-12-21T15:54:21.613791+00:00",
-      "lastHarvestAttemptAt": "2026-12-20T09:51:37.308274+00:00"
+      "lastHarvestAttemptAt": "2026-12-23T15:25:04.852910+00:00"
     },
     {
       "id": "1796489029250",
@@ -14012,7 +14671,7 @@
       "tmdb_id": "47850",
       "createdAt": "2026-12-05T05:28:35.494342+00:00",
       "updatedAt": "2026-12-23T14:10:16.236179+00:00",
-      "lastHarvestAttemptAt": "2026-12-20T09:51:39.512705+00:00"
+      "lastHarvestAttemptAt": "2026-12-23T15:25:07.114432+00:00"
     },
     {
       "id": "1796378623572",
@@ -14022,7 +14681,7 @@
       "year": 2026,
       "duration": "",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "series",
       "poster": "https://m.media-amazon.com/images/M/MV5BOWY3YzZiNWEtN2YzMS00NmZhLTg1MzItYmFiNzVlYjg1MzQ0XkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BOWY3YzZiNWEtN2YzMS00NmZhLTg1MzItYmFiNzVlYjg1MzQ0XkEyXkFqcGc@._V1_.jpg",
@@ -14111,7 +14770,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=O+Saathi+Re+2026+trailer",
       "description": "O Saathi Re (2026) starring Aditi Rao Hydari, Arjun Rampal.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -14122,7 +14781,7 @@
       "tmdb_id": "281722",
       "createdAt": "2026-12-04T10:03:37.854918+00:00",
       "updatedAt": "2026-12-23T14:09:51.826124+00:00",
-      "lastHarvestAttemptAt": "2026-12-20T09:51:40.156713+00:00"
+      "lastHarvestAttemptAt": "2026-12-23T15:25:07.769929+00:00"
     },
     {
       "id": "1796414975499",
@@ -14282,7 +14941,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=The+Gallerist+2026+trailer",
       "description": "The Gallerist (2026) starring Natalie Portman, Jenna Ortega.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -15200,7 +15859,7 @@
       "description": "Oh My Ghost Clients (2025) starring Jung Kyung-ho, Seol In-ah.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 25571,
@@ -15370,7 +16029,7 @@
       "description": "My Crazy Feminist Girlfriend (2026) starring Mei Nagano, Taisei Kido.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 15731,
@@ -17724,7 +18383,7 @@
       "description": "The Narmada Story (2026) starring Raghubir Yadav, Mukesh Tiwari.",
       "featured": false,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 5541,
@@ -18042,7 +18701,7 @@
       "tmdb_id": "294607",
       "createdAt": "2026-12-02T13:25:35.703733+00:00",
       "updatedAt": "2026-12-21T15:54:34.181347+00:00",
-      "lastHarvestAttemptAt": "2026-12-20T09:51:41.455652+00:00"
+      "lastHarvestAttemptAt": "2026-12-23T15:25:08.418004+00:00"
     },
     {
       "id": "1796217934979",
@@ -18252,7 +18911,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=In+a+Holidaze+2026+trailer",
       "description": "In a Holidaze (2026) starring Rob Lowe, Patton Oswalt.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -19109,7 +19768,7 @@
       "tmdb_id": "80707",
       "createdAt": "2026-11-25T13:45:59.176654+00:00",
       "updatedAt": "2026-12-07T21:01:30.899516+00:00",
-      "lastHarvestAttemptAt": "2026-12-20T09:51:43.133346+00:00"
+      "lastHarvestAttemptAt": "2026-12-23T15:25:10.098774+00:00"
     },
     {
       "id": "1795576580099",
@@ -19300,7 +19959,7 @@
       "year": 2026,
       "duration": "",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "movie",
       "poster": "https://m.media-amazon.com/images/M/MV5BZmViMzIwM2ItZGUxNi00MmM5LTk0Y2EtNWI5ZWY0MjA2YmZjXkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BZmViMzIwM2ItZGUxNi00MmM5LTk0Y2EtNWI5ZWY0MjA2YmZjXkEyXkFqcGc@._V1_.jpg",
@@ -19365,7 +20024,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Pradhama+Drishtiya+Kuttakkar+2026+trailer",
       "description": "Pradhama Drishtiya Kuttakkar (2026) starring Parvathy Thiruvothu, Vinay Forrt.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -20974,7 +21633,7 @@
       "tmdb_id": "259909",
       "createdAt": "2026-10-31T22:57:11.444356+00:00",
       "updatedAt": "2026-12-07T21:01:30.900552+00:00",
-      "lastHarvestAttemptAt": "2026-12-20T09:51:44.318093+00:00"
+      "lastHarvestAttemptAt": "2026-12-23T15:25:11.236132+00:00"
     },
     {
       "id": "1791627574973",
@@ -21109,7 +21768,7 @@
       "tmdb_id": "247718",
       "createdAt": "2026-10-10T10:19:32.445970+00:00",
       "updatedAt": "2026-11-18T21:27:32.623583+00:00",
-      "lastHarvestAttemptAt": "2026-12-20T09:51:46.159876+00:00"
+      "lastHarvestAttemptAt": "2026-12-23T15:25:13.036735+00:00"
     },
     {
       "id": "1793720408191",
@@ -29709,7 +30368,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "4K",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BYmU3MjAzMDgtZDViOC00ODgyLWE1NzUtZGY1MzkxYTVkMjMxXkEyXkFqcGc@._V1_.jpg",
@@ -29772,8 +30431,8 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Nooru+Kodi+Vaanavil+2026+trailer",
       "description": "Nooru Kodi Vaanavil (2026) starring Harish Kalyan, Siddhi Idnani.",
       "featured": false,
-      "trending": true,
-      "heroSlide": true,
+      "trending": false,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 24795,
@@ -32637,7 +33296,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=The+Mongoose+2026+trailer",
       "description": "The Mongoose (2026) starring Liam Neeson, Marisa Tomei.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -34775,7 +35434,7 @@
       "year": 2026,
       "duration": "",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "series",
       "poster": "https://m.media-amazon.com/images/M/MV5BMzRiOWExZWItOTlmOS00N2FjLWFiOWQtYTdkNGY4NjBjMGJiXkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BMzRiOWExZWItOTlmOS00N2FjLWFiOWQtYTdkNGY4NjBjMGJiXkEyXkFqcGc@._V1_.jpg",
@@ -34989,7 +35648,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Dead-End+Job+2026+trailer",
       "description": "Dead-End Job (2026) starring Lee Jae-wook, Go Min-si.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -35668,7 +36327,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BZmY3YmNjMGUtMTliZS00NzUzLWFmMmItNjVkOTkwMDMxMDMwXkEyXkFqcGc@._V1_.jpg",
@@ -35731,7 +36390,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Don't+Trouble+the+Trouble+2026+trailer",
       "description": "Don't Trouble the Trouble (2026) starring Fahadh Faasil, Ssara Palekar.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -35816,7 +36475,7 @@
       "description": "Comrade Kalyan (2026) starring Mahima Nambiar, Radhika Sarathkumar.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 24966,
@@ -35836,7 +36495,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "4K",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BMDBhYzUyODQtOWNhZS00NzM5LWE2ZmYtZDYxMDE1N2U2NjhhXkEyXkFqcGc@._V1_.jpg",
@@ -35899,7 +36558,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Meethe+Mein+Kya+Hai+2026+trailer",
       "description": "Meethe Mein Kya Hai (2026) starring Ritwik Bhowmik, Rohini Hattangadi.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -38225,7 +38884,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BNTE1ZDFiMGEtMTRjMS00ZWZlLTgyMDctNjJkZDM2YjI4NGFlXkEyXkFqcGc@._V1_.jpg",
@@ -38261,7 +38920,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Dhoomakethu+2026+trailer",
       "description": "Dhoomakethu (2026) starring Nikhila Vimal, Sidharth Bharathan.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -38568,7 +39227,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=The+Super+Mario+Galaxy+Movie+2026+trailer",
       "description": "The Super Mario Galaxy Movie (2026) starring Brie Larson, Virginia Dare Jelenic.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -38930,7 +39589,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BMGI3N2I1ZWUtYzMyZS00MTRlLThlNDUtNWZhY2MxZTlmMDJjXkEyXkFqcGc@._V1_.jpg",
@@ -38966,7 +39625,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=The+Paradise+2026+trailer",
       "description": "The Paradise (2026) starring Keerthy Suresh, Nani.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -40191,7 +40850,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BYWYzM2ZiYWQtMTVmOS00NTMyLWI0YjktOTU3ZDQ2MzE4NDc0XkEyXkFqcGc@._V1_.jpg",
@@ -40226,7 +40885,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Ghost+in+the+Cell+2026+trailer",
       "description": "Ghost in the Cell (2026) starring Abimana Aryasatya, Almanzo Konoralma.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -43390,7 +44049,30 @@
           "url": "https://autoembed.co/movie/imdb/tt19838634"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "6.6GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/4gphtwngdwppomm",
+          "multi_url": "https://hubdrive.blog/file/8424927006",
+          "url": "https://hubcloud.mov/drive/4gphtwngdwppomm",
+          "color": "#34d399",
+          "filename": "Ulajh.2024.1080p.WEB.DL.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "816 MB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/ouxweczxc1bobxh",
+          "multi_url": "https://hubcloud.mov/drive/ouxweczxc1bobxh",
+          "url": "https://hubcloud.mov/drive/ouxweczxc1bobxh",
+          "color": "#38bdf8",
+          "filename": "Ulajh.2024.720p.HEVC.Hindi.WEB-DL.5.1.ESub.x265.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Ulajh+2024+trailer",
       "description": "Ulajh (2024) starring Janhvi Kapoor, Arun Malik.",
@@ -43405,14 +44087,15 @@
       "imdb_id": "tt19838634",
       "tmdb_id": "1124876",
       "createdAt": "2026-10-12T11:31:34.347946+00:00",
-      "updatedAt": "2026-12-23T14:10:19.316641+00:00",
+      "updatedAt": "2026-12-23T15:24:42.311948+00:00",
       "torrent": {
         "name": "Ulajh (2024) 1080p WEBRip 5.1-WORLD",
         "seeders": 1,
         "size": "2.4 GB",
         "magnet": "magnet:?xt=urn:btih:806AD2563C9D15D97CE77A483C9D9CA5F11D1800&dn=Ulajh%20%282024%29%201080p%20WEBRip%205.1-WORLD&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "806AD2563C9D15D97CE77A483C9D9CA5F11D1800"
-      }
+      },
+      "lastHarvestAttemptAt": "2026-12-23T15:24:42.311948+00:00"
     },
     {
       "id": "1791804694097",
@@ -47824,7 +48507,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "4K",
       "category": "south_new",
       "industry": "South",
       "poster": "https://m.media-amazon.com/images/M/MV5BNzllNmRlN2EtMDQyOC00ODJjLTg4OWQtZDNmNGU3YzlkNjc1XkEyXkFqcGc@._V1_.jpg",
@@ -47887,7 +48570,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Michael+2026+trailer",
       "description": "Michael (2026) starring Jaafar Jackson, Nia Long.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -59412,7 +60095,30 @@
           "url": "https://autoembed.co/movie/imdb/tt32308617"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "5GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/10a1zs1ba0c1p4b",
+          "multi_url": "https://hubdrive.blog/file/4648973414",
+          "url": "https://hubcloud.mov/drive/10a1zs1ba0c1p4b",
+          "color": "#34d399",
+          "filename": "Savi.2024.1080p.WEB.DL.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "754 MB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/ceaklyrcalhpotr",
+          "multi_url": "https://hubcloud.mov/drive/ceaklyrcalhpotr",
+          "url": "https://hubcloud.mov/drive/ceaklyrcalhpotr",
+          "color": "#38bdf8",
+          "filename": "Savi.2024.720p.HEVC.Hindi.WEB-DL.5.1.ESub.x265.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Savi+2024+trailer",
       "description": "Savi (2024) starring Anil Kapoor, Divya Khossla.",
@@ -59427,7 +60133,8 @@
       "imdb_id": "tt32308617",
       "tmdb_id": "1264800",
       "createdAt": "2026-10-10T20:20:49.585677+00:00",
-      "updatedAt": "2026-12-23T14:10:21.446294+00:00"
+      "updatedAt": "2026-12-23T15:24:47.808186+00:00",
+      "lastHarvestAttemptAt": "2026-12-23T15:24:47.808186+00:00"
     },
     {
       "id": "1791663655227",
@@ -64373,7 +65080,7 @@
       "year": 2026,
       "duration": "",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "series",
       "poster": "https://m.media-amazon.com/images/M/MV5BYzRjZjU3NTktOTY5My00YTEzLTliYjAtMDNjYjhiN2MyYjllXkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BYzRjZjU3NTktOTY5My00YTEzLTliYjAtMDNjYjhiN2MyYjllXkEyXkFqcGc@._V1_.jpg",
@@ -64481,7 +65188,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Below+2026+trailer",
       "description": "Below (2026) starring Josh Hartnett, Mackenzie Davis.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -72022,7 +72729,7 @@
       "tmdb_id": "136460",
       "createdAt": "2026-10-09T17:48:11.605255+00:00",
       "updatedAt": "2026-12-07T21:01:30.934628+00:00",
-      "lastHarvestAttemptAt": "2026-12-20T09:51:31.712671+00:00"
+      "lastHarvestAttemptAt": "2026-12-23T15:24:58.513646+00:00"
     },
     {
       "id": "1791568096181",
@@ -74933,7 +75640,7 @@
       "tmdb_id": "331750",
       "createdAt": "2026-10-09T11:03:28.207047+00:00",
       "updatedAt": "2026-12-07T21:01:30.936292+00:00",
-      "lastHarvestAttemptAt": "2026-12-20T09:51:32.468501+00:00"
+      "lastHarvestAttemptAt": "2026-12-23T15:24:59.192621+00:00"
     },
     {
       "id": "1791543811049",
@@ -85872,7 +86579,41 @@
           "url": "https://autoembed.co/movie/imdb/tt15732324"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "5.7GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/x2e5xax9m2lg6zz",
+          "multi_url": "https://hubdrive.blog/file/1696662261",
+          "url": "https://hubcloud.mov/drive/x2e5xax9m2lg6zz",
+          "color": "#34d399",
+          "filename": "OMG.2.2023.1080p.WEB.DL.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "851 MB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/dd1r9bolhbgvaej",
+          "multi_url": "https://hubcloud.mov/drive/dd1r9bolhbgvaej",
+          "url": "https://hubcloud.mov/drive/dd1r9bolhbgvaej",
+          "color": "#38bdf8",
+          "filename": "OMG-2.2023.720p.HEVC.Hindi.WEB-DL.ESub.x265.mkv"
+        },
+        {
+          "quality": "480p SD",
+          "size": "468 MB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/_2tuvlf5hu5wtxr",
+          "multi_url": "https://hubcloud.mov/drive/_2tuvlf5hu5wtxr",
+          "url": "https://hubcloud.mov/drive/_2tuvlf5hu5wtxr",
+          "color": "#fbbf24",
+          "filename": "OMG.2.2023.480p.Hindi.HDCAM.AAC.x264.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=OMG+2+2023+trailer",
       "description": "OMG 2 (2023) starring Pankaj Tripathi, Akshay Kumar.",
@@ -85887,7 +86628,8 @@
       "imdb_id": "tt15732324",
       "tmdb_id": "888710",
       "createdAt": "2026-10-07T19:39:51.506598+00:00",
-      "updatedAt": "2026-12-23T14:10:08.313849+00:00"
+      "updatedAt": "2026-12-23T15:24:52.498163+00:00",
+      "lastHarvestAttemptAt": "2026-12-23T15:24:52.498163+00:00"
     },
     {
       "id": "1791401993605",
@@ -103582,7 +104324,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "south_new",
       "industry": "South",
       "poster": "https://m.media-amazon.com/images/M/MV5BZjUwNzM2MmMtYjZmNS00N2QwLWJhYWUtODFkOTgzM2M2ZTc3XkEyXkFqcGc@._V1_.jpg",
@@ -103634,8 +104376,8 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Jailer+2+2026+trailer",
       "description": "Jailer 2 (2026) starring Vijay Sethupathi, Hrithik Roshan.",
       "featured": false,
-      "trending": false,
-      "heroSlide": true,
+      "trending": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 5883,
@@ -105843,7 +106585,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Drishyam:+The+Conclusion+2026+trailer",
       "description": "Drishyam: The Conclusion (2026) starring Shriya Saran, Ishita Dutta.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -109484,8 +110226,8 @@
   "settings": {
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
-    "totalMovies": 597,
-    "lastUpdated": "2026-12-23T14:10:23.303854+00:00",
+    "totalMovies": 600,
+    "lastUpdated": "2026-12-23T15:24:41.488920+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -109517,8 +110259,8 @@
       "telegramLink": "https://t.me/+RiHbn8NTbuZhMDE1",
       "buttonText": "📩 Request on Telegram"
     },
-    "totalSeries": 174,
-    "totalTitles": 771,
+    "totalSeries": 175,
+    "totalTitles": 775,
     "stats": {
       "baseTotal": 5000,
       "base4K": 1800,
