@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import http from 'node:http';
 import {
   isAllowedTargetUrl,
+  isTelegramOrTrapUrl,
   sanitizeFilename,
   isDirectMediaCandidate,
   detectArchiveExtension,
@@ -33,6 +34,12 @@ async function runTests() {
   assert.equal(isAllowedTargetUrl('https://4khdhub.one/file/123'), false);
   assert.equal(isAllowedTargetUrl('https://greenmotors.club/?id=abc'), false);
   assert.equal(isAllowedTargetUrl('https://z1.kmphotos.cv/file.mkv'), false);
+  assert.equal(isAllowedTargetUrl('https://hubcloud.mov/tg/go?id=abc'), false);
+  assert.equal(isAllowedTargetUrl('https://hubcloud.mov/tg/bot/?start=abc'), false);
+  assert.equal(isAllowedTargetUrl('https://t.me/somebot?start=xyz'), false);
+  assert.equal(isTelegramOrTrapUrl('https://hubcloud.mov/tg/go?id=abc'), true);
+  assert.equal(isTelegramOrTrapUrl('https://ddl2.cloudserver-1692962394.workers.dev/123/file.zip', 'Download From Telegram'), true);
+  assert.equal(isDirectMediaCandidate('https://ddl2.cloudserver-1692962394.workers.dev/1398024387/abc/file'), true);
   assert.equal(isAllowedTargetUrl('https://hubcloud.mov/drive/5xpf1qrnoepcpzu'), true);
   assert.equal(isAllowedTargetUrl('https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/abc'), true);
   assert.equal(isAllowedTargetUrl('https://storage.googleapis.com/photos-web-downloads-anonymous/abc/file'), true);
@@ -93,6 +100,8 @@ async function runTests() {
   assert.equal(blockedD1Res.status, 403);
   const blockedSubRes = await handleRequest(new Request('https://phantommovies.online/api/d1?sub=https://evil.example/sub.srt'));
   assert.equal(blockedSubRes.status, 403);
+  const blockedTgRes = await handleRequest(new Request('https://phantommovies.online/api/d1?url=' + encodeURIComponent('https://hubcloud.mov/tg/go?id=abc')));
+  assert.equal(blockedTgRes.status, 403);
   console.log('  [PASS] Health & 403 SSRF/subtitle guard tests (/dl and /api/d1)');
 
   assert.equal(isCloudflareHandoffSafeUrl('https://storage.googleapis.com/bucket/file'), true);
@@ -109,6 +118,70 @@ async function runTests() {
     assert.equal(hJson.service, 'phantom-dl-worker');
   } finally {
     await new Promise((resolve) => handoffSrv.close(resolve));
+  }
+
+  // Mocked TBOX vs Telegram HubCloud resolution tests (runs in --unit mode)
+  const origFetch = globalThis.fetch;
+  const tboxCdnUrl = 'https://ddl2.cloudserver-1692962394.workers.dev/1398024387/hash/Killer.Soup.S01E01.720p.mkv.zip';
+  try {
+    globalThis.fetch = async (input) => {
+      const u = typeof input === 'string' ? input : input.url;
+      if (u === 'https://hubcloud.mov/drive/mocktbox01') {
+        return new Response('<a id="download" href="https://gamerxyt.com/hubcloud.php?host=hubcloud&id=mocktbox01">Download</a>', {
+          status: 200,
+          headers: { 'content-type': 'text/html' }
+        });
+      }
+      if (u.startsWith('https://gamerxyt.com/hubcloud.php?host=hubcloud&id=mocktbox01')) {
+        return new Response(
+          '<a href="https://pixeldrain.dev/u/negn6f">Download [PixelServer : 2]</a>' +
+          '<a href="https://hubcloud.mov/drive/zd/mockzd01">Download [TBOX Server]</a>' +
+          '<a href="https://hubcloud.mov/tg/go?id=mocktg">Download From Telegram</a>',
+          { status: 200, headers: { 'content-type': 'text/html' } }
+        );
+      }
+      if (u === 'https://hubcloud.mov/drive/zd/mockzd01') {
+        return new Response(
+          '<script>var T = "mockzd01", S = {"state":"ready","link":"' + tboxCdnUrl.replace(/\//g, '\\/') + '"};</script>',
+          { status: 200, headers: { 'content-type': 'text/html' } }
+        );
+      }
+      if (u === 'https://hubcloud.mov/drive/mocktgonly01') {
+        return new Response('<a id="download" href="https://gamerxyt.com/hubcloud.php?host=hubcloud&id=mocktgonly01">Download</a>', {
+          status: 200,
+          headers: { 'content-type': 'text/html' }
+        });
+      }
+      if (u.startsWith('https://gamerxyt.com/hubcloud.php?host=hubcloud&id=mocktgonly01')) {
+        return new Response(
+          '<a href="https://hubcloud.mov/tg/go?id=mocktg">Download From Telegram</a>',
+          { status: 200, headers: { 'content-type': 'text/html' } }
+        );
+      }
+      if (u === tboxCdnUrl) {
+        return new Response(new Uint8Array([0x50, 0x4b, 0x03, 0x04]), {
+          status: 206,
+          headers: {
+            'content-type': 'application/x-zip',
+            'content-range': 'bytes 0-3/100',
+            'content-length': '4'
+          }
+        });
+      }
+      return new Response('Not Found', { status: 404, headers: { 'content-type': 'text/html' } });
+    };
+
+    const mockTboxJson = await (await handleRequest(new Request('https://dl.phantommovies.online/dl?url=' + encodeURIComponent('https://hubcloud.mov/drive/mocktbox01') + '&name=Killer.Soup.S01E01.720p.mkv&mode=json&nocache=1'))).json();
+    assert.equal(mockTboxJson.ok, true);
+    assert.equal(mockTboxJson.resolvedUrl, tboxCdnUrl);
+    assert.equal(mockTboxJson.filename, 'Killer.Soup.S01E01.720p.zip');
+
+    const mockTgOnlyRes = await handleRequest(new Request('https://dl.phantommovies.online/dl?url=' + encodeURIComponent('https://hubcloud.mov/drive/mocktgonly01') + '&name=Fallback.Test.mkv&nocache=1'));
+    assert.equal(mockTgOnlyRes.status, 302);
+    assert.equal(mockTgOnlyRes.headers.get('location'), 'https://hubcloud.mov/drive/mocktgonly01', 'Fallback must never overwrite lastGatewayUrl with /tg/go');
+    console.log('  [PASS] Mocked TBOX unwrap & Telegram-skip regression tests');
+  } finally {
+    globalThis.fetch = origFetch;
   }
 
   if (UNIT_ONLY) {

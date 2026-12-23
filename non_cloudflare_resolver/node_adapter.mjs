@@ -53,7 +53,7 @@ export async function serveNodeRequest(req, res, options = {}) {
       const resolveRes = await handleRequest(new Request(resolveUrl.toString(), { method: 'GET', headers: reqHeaders }));
       if (resolveRes.status === 200) {
         const j = await resolveRes.json().catch(() => null);
-        if (j?.ok && j.resolvedUrl) {
+        if (j?.ok && j.resolvedUrl && !/\/tg\/(?:go|bot)\b|(?:t\.me|telegram\.me)/i.test(j.resolvedUrl)) {
           if (isInlinePlay && /\.(zip|rar|7z)$/i.test(j.filename || '')) {
             res.writeHead(502, {
               'Content-Type': 'application/json; charset=utf-8',

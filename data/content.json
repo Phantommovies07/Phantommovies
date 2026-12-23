@@ -139,7 +139,7 @@
       "description": "Tu Hai Meri Kiran (2026) starring Sonakshi Sinha, Zaheer Iqbal.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 83730,
@@ -5764,7 +5764,7 @@
       "description": "Love Lottery (2026) starring Akshay Oberoi, Heli Daruwala.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 73829,
@@ -7365,7 +7365,7 @@
       "description": "Frisco King (2026) starring Samuel L. Jackson, Asa Germann.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 93561,
@@ -7667,7 +7667,7 @@
       "description": "The Twelve Dates 'Til Christmas (2025) starring Mae Whitman, Julian Morris.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 71073,
@@ -14124,7 +14124,7 @@
       "description": "O Saathi Re (2026) starring Aditi Rao Hydari, Arjun Rampal.",
       "featured": false,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 9475,
@@ -17736,7 +17736,7 @@
       "description": "The Narmada Story (2026) starring Raghubir Yadav, Mukesh Tiwari.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 5541,
@@ -17755,7 +17755,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BYWFkYzE3OWEtZjUyYy00YzI2LWE2OGQtMjE2MjIwZmRjYjMyXkEyXkFqcGc@._V1_.jpg",
@@ -17805,7 +17805,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=WWE+Survivor+Series+WarGames+2026+trailer",
       "description": "WWE Survivor Series WarGames (2026) starring Joe Anoa'i, Marcel Barthel.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -18134,7 +18134,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BZjE3ZDI0MmItMDIyMC00NzU2LTk2OTQtZTUxYTlkMjlkNmY3XkEyXkFqcGc@._V1_.jpg",
@@ -18184,7 +18184,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Hope+2026+trailer",
       "description": "Hope (2026) starring Hwang Jung-min, Zo In-sung.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -18264,7 +18264,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=In+a+Holidaze+2026+trailer",
       "description": "In a Holidaze (2026) starring Rob Lowe, Patton Oswalt.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -29785,7 +29785,7 @@
       "description": "Nooru Kodi Vaanavil (2026) starring Harish Kalyan, Siddhi Idnani.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 24795,
@@ -35921,7 +35921,7 @@
       "description": "Meethe Mein Kya Hai (2026) starring Ritwik Bhowmik, Rohini Hattangadi.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 24976,
@@ -40837,7 +40837,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Aryabhatt+Ka+Zero+2026+trailer",
       "description": "Aryabhatt Ka Zero (2026) starring Himansh Kohli, Ravi Kishan.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -87438,6 +87438,17 @@
               ],
               "downloads": [
                 {
+                  "quality": "1080p Full HD",
+                  "size": "1.2 GB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/bup_pkfynurogph",
+                  "multi_url": "https://hubcloud.mov/drive/bup_pkfynurogph",
+                  "url": "https://hubcloud.mov/drive/bup_pkfynurogph",
+                  "color": "#34d399",
+                  "filename": "Killer.Soup.S01E02.1080p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
+                },
+                {
                   "quality": "720p HD",
                   "size": "514 MB",
                   "codec": "WEB-DL Clean",
@@ -87478,6 +87489,17 @@
                 }
               ],
               "downloads": [
+                {
+                  "quality": "1080p Full HD",
+                  "size": "873 MB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/mt16nze8xpnq8lm",
+                  "multi_url": "https://hubcloud.mov/drive/mt16nze8xpnq8lm",
+                  "url": "https://hubcloud.mov/drive/mt16nze8xpnq8lm",
+                  "color": "#34d399",
+                  "filename": "Killer.Soup.S01E03.1080p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
+                },
                 {
                   "quality": "720p HD",
                   "size": "378 MB",
@@ -87520,15 +87542,15 @@
               ],
               "downloads": [
                 {
-                  "quality": "720p HD",
-                  "size": "406 MB",
-                  "codec": "WEB-DL Clean",
+                  "quality": "1080p Full HD",
+                  "size": "935 MB",
+                  "codec": "10-Bit HEVC x265",
                   "server": "VIP Cloud Direct",
-                  "direct_url": "https://hubcloud.mov/drive/7vzp9v7jz1k63b3",
-                  "multi_url": "https://hubcloud.mov/drive/7vzp9v7jz1k63b3",
-                  "url": "https://hubcloud.mov/drive/7vzp9v7jz1k63b3",
-                  "color": "#38bdf8",
-                  "filename": "Killer.Soup.S01.E04.720p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
+                  "direct_url": "https://hubcloud.mov/drive/x7bi5axo9x7su1r",
+                  "multi_url": "https://hubcloud.mov/drive/x7bi5axo9x7su1r",
+                  "url": "https://hubcloud.mov/drive/x7bi5axo9x7su1r",
+                  "color": "#34d399",
+                  "filename": "Killer.Soup.S01E04.1080p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
                 }
               ],
               "streamLink": "https://cinesrc.st/embed/tv/238419?s=1&e=4"
@@ -87560,6 +87582,17 @@
                 }
               ],
               "downloads": [
+                {
+                  "quality": "1080p Full HD",
+                  "size": "1 GB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/zjmpchiqe3jewnj",
+                  "multi_url": "https://hubcloud.mov/drive/zjmpchiqe3jewnj",
+                  "url": "https://hubcloud.mov/drive/zjmpchiqe3jewnj",
+                  "color": "#34d399",
+                  "filename": "Killer.Soup.S01E05.1080p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
+                },
                 {
                   "quality": "720p HD",
                   "size": "459 MB",
@@ -87643,6 +87676,17 @@
               ],
               "downloads": [
                 {
+                  "quality": "1080p Full HD",
+                  "size": "1 GB",
+                  "codec": "10-Bit HEVC x265",
+                  "server": "VIP Cloud Direct",
+                  "direct_url": "https://hubcloud.mov/drive/han1apny4vueuuf",
+                  "multi_url": "https://hubcloud.mov/drive/han1apny4vueuuf",
+                  "url": "https://hubcloud.mov/drive/han1apny4vueuuf",
+                  "color": "#34d399",
+                  "filename": "Killer.Soup.S01E07.1080p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
+                },
+                {
                   "quality": "720p HD",
                   "size": "446 MB",
                   "codec": "WEB-DL Clean",
@@ -87684,15 +87728,15 @@
               ],
               "downloads": [
                 {
-                  "quality": "720p HD",
-                  "size": "458 MB",
-                  "codec": "WEB-DL Clean",
+                  "quality": "1080p Full HD",
+                  "size": "1 GB",
+                  "codec": "10-Bit HEVC x265",
                   "server": "VIP Cloud Direct",
-                  "direct_url": "https://hubcloud.mov/drive/r1fryirabb4af46",
-                  "multi_url": "https://hubcloud.mov/drive/r1fryirabb4af46",
-                  "url": "https://hubcloud.mov/drive/r1fryirabb4af46",
-                  "color": "#38bdf8",
-                  "filename": "Killer.Soup.S01.E08.720p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
+                  "direct_url": "https://hubcloud.mov/drive/n0zpvjznvppzl1x",
+                  "multi_url": "https://hubcloud.mov/drive/n0zpvjznvppzl1x",
+                  "url": "https://hubcloud.mov/drive/n0zpvjznvppzl1x",
+                  "color": "#34d399",
+                  "filename": "Killer.Soup.S01E08.1080p.Hindi.WEB-DL.5.1.ESub.x264.mkv"
                 }
               ],
               "streamLink": "https://cinesrc.st/embed/tv/238419?s=1&e=8"
@@ -87714,7 +87758,7 @@
       "imdb_id": "tt22297290",
       "tmdb_id": "238419",
       "createdAt": "2026-10-07T19:38:53.601714+00:00",
-      "updatedAt": "2026-12-07T21:01:30.943828+00:00"
+      "updatedAt": "2026-12-23T10:50:23.111112+00:00"
     },
     {
       "id": "1791401941748",
@@ -103489,7 +103533,7 @@
       "description": "Jailer 2 (2026) starring Vijay Sethupathi, Hrithik Roshan.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 5883,
@@ -107994,7 +108038,7 @@
       "description": "In a small-town boxing hub, two brothers investigate a shocking murder while navigating a troubled reunion with their father, a renowned coach.",
       "featured": false,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 0,

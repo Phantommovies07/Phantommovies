@@ -251,7 +251,8 @@
             clean.includes('kmphotos.cv') ||
             clean.includes('magiclinks.my') ||
             clean.includes('winexch.com') ||
-            clean.includes('search-recover.php')
+            clean.includes('search-recover.php') ||
+            /\/tg\/(?:go|bot)\b|(?:^|\/\/)(?:[a-z0-9-]+\.)*(?:t\.me|telegram\.me|telegram\.dog|tx\.me)(?:\/|$)/i.test(clean)
         ) {
             return false;
         }

@@ -49,6 +49,8 @@ assert.equal(ps.isValidDownloadUrl('https://greenmotors.club/?id=123'), false);
 assert.equal(ps.isValidDownloadUrl('https://hubdrive.bar/file/123'), false);
 assert.equal(ps.isValidDownloadUrl('https://linkrit.com/linkspw/drive/embed.php?id=123'), false);
 assert.equal(ps.isValidDownloadUrl('https://z1.kmphotos.cv/file.mkv'), false);
+assert.equal(ps.isValidDownloadUrl('https://hubcloud.mov/tg/go?id=abc'), false);
+assert.equal(ps.isValidDownloadUrl('https://t.me/some_bot'), false);
 assert.equal(ps.isValidDownloadUrl('https://vidlink.pro/movie/tt12345'), false);
 
 assert.equal(ps.isDirectMediaUrl('https://storage.googleapis.com/photos-web-downloads-anonymous/abc/def'), true);

@@ -54,6 +54,11 @@ TRAP_OR_DEAD_DOMAINS = (
     'magiclinks.my',
     'winexch.com',
     'inventoryidea.com',
+    't.me/',
+    'telegram.me/',
+    'telegram.dog/',
+    '/tg/go',
+    '/tg/bot',
 )
 
 QUALITY_TIERS = [
@@ -337,6 +342,25 @@ def resolve_gateway_for_catalog(url: str, timeout: float = 6.0) -> Dict[str, Any
             if 'file not found' in r.text.lower() or 'deleted' in r.text.lower():
                 return res
             if 'gamerxyt.com/hubcloud.php' in r.text or 'id="download"' in r.text:
+                gx_m = re.search(r'https?://gamerxyt\.com/hubcloud\.php[^\s"\'<>]+', r.text)
+                if gx_m:
+                    try:
+                        gr = requests.get(gx_m.group(0), headers={**HEADERS, 'Referer': url}, timeout=timeout, verify=False)
+                        if gr.status_code == 200 and ('<a ' in gr.text or 'href=' in gr.text):
+                            gsoup = BeautifulSoup(gr.text, 'html.parser')
+                            usable = []
+                            for a in gsoup.find_all('a', href=True):
+                                h = a['href'].strip()
+                                lbl = a.get_text(' ', strip=True).lower()
+                                hl = h.lower()
+                                if '/tg/go' in hl or '/tg/bot' in hl or 't.me/' in hl or 'telegram' in lbl or '/u/negn6f' in hl:
+                                    continue
+                                if any(k in hl or k in lbl for k in ['.r2.dev', 'r2.cloudflarestorage', 'storage.googleapis', 'googleusercontent', 'fsl', 'zipdisk', 'gpdl', 'cloudserver-', '/drive/zd/', 'tbox', '10gbps', 'pixeldrain']):
+                                    usable.append(h)
+                            if not usable and ('/tg/go' in gr.text.lower() or 'download from telegram' in gr.text.lower()):
+                                return res
+                    except Exception:
+                        pass
                 res.update({'alive': True, 'url': url, 'direct_url': url, 'multi_url': url})
         except Exception:
             pass

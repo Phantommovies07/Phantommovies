@@ -95,8 +95,19 @@ const ALLOWED_HOST_SUFFIXES = [
   'workers.dev'
 ];
 
+export function isTelegramOrTrapUrl(rawUrl, label = '') {
+  const u = String(rawUrl || '').trim().toLowerCase();
+  const l = String(label || '').trim().toLowerCase();
+  if (!u && !l) return false;
+  if (/\/tg\/(?:go|bot)\b/i.test(u)) return true;
+  if (/(?:^|\/\/)(?:[a-z0-9-]+\.)*(?:t\.me|telegram\.me|telegram\.dog|tx\.me)(?:\/|$)/i.test(u)) return true;
+  if (/\btelegram\b/i.test(l)) return true;
+  return false;
+}
+
 export function isAllowedTargetUrl(rawUrl) {
   if (!rawUrl || typeof rawUrl !== 'string') return false;
+  if (isTelegramOrTrapUrl(rawUrl)) return false;
   let parsed;
   try {
     parsed = new URL(rawUrl);
@@ -158,6 +169,7 @@ export function isDirectMediaCandidate(rawUrl) {
   if (host === 'storage.googleapis.com' && path.length > 5) return true;
   if (host.endsWith('.r2.dev') || host.endsWith('.r2.cloudflarestorage.com')) return true;
   if (/^pixeldrain\.(dev|com)$/.test(host) && path.startsWith('/api/file/')) return true;
+  if (host.endsWith('.workers.dev') && /cloudserver-/i.test(host)) return true;
   if (/\.(mkv|mp4|avi|webm|m4v|ts|zip|rar|7z)$/i.test(path)) return true;
   return false;
 }
@@ -276,10 +288,59 @@ function unwrapDirectParamUrl(rawUrl) {
   return rawUrl;
 }
 
+async function resolveTboxPage(html, pageUrl) {
+  const parseStateObj = (src) => {
+    const sMatch = src.match(/(?:var\s+)?S\s*=\s*(\{[\s\S]*?\})\s*(?:,|;|\n)/);
+    if (sMatch && sMatch[1]) {
+      try {
+        return JSON.parse(sMatch[1]);
+      } catch {}
+    }
+    const linkMatch = src.match(/["']link["']\s*:\s*["'](https?:\\?\/\\?\/[^"']+)["']/i);
+    if (linkMatch && linkMatch[1]) {
+      return { state: 'ready', link: linkMatch[1].replace(/\\\//g, '/') };
+    }
+    return null;
+  };
+
+  const pickLink = (st) => {
+    if (!st) return '';
+    const arr = Array.isArray(st.links) ? st.links : [];
+    const cand = arr[0] || st.link || '';
+    return typeof cand === 'string' ? cand.replace(/\\\//g, '/').trim() : '';
+  };
+
+  let stateObj = parseStateObj(html);
+  let candidate = pickLink(stateObj);
+  if (candidate && isAllowedTargetUrl(candidate) && !isTelegramOrTrapUrl(candidate)) {
+    return candidate;
+  }
+
+  // If TBOX is still preparing a small file (eta <= 4s), poll api.php once
+  const tMatch = html.match(/var\s+T\s*=\s*["']([^"']+)["']/);
+  if (tMatch && tMatch[1] && stateObj && stateObj.state === 'working') {
+    const eta = Number(stateObj.eta || 0);
+    if (eta >= 0 && eta <= 4) {
+      await new Promise((resolve) => setTimeout(resolve, Math.min(3500, Math.max(800, eta * 1000))));
+    }
+    try {
+      const apiUrl = new URL(`/drive/zd/api.php?t=${encodeURIComponent(tMatch[1])}&_=${Date.now()}`, pageUrl).toString();
+      const resp = await fetch(apiUrl, { headers: { 'User-Agent': UA, 'Referer': pageUrl }, signal: AbortSignal.timeout(6000) });
+      if (resp.ok) {
+        const nextState = await resp.json().catch(() => null);
+        candidate = pickLink(nextState);
+        if (candidate && isAllowedTargetUrl(candidate) && !isTelegramOrTrapUrl(candidate)) return candidate;
+      }
+    } catch {}
+  }
+
+  return '';
+}
+
 export async function resolveFinalMediaUrl(startUrl, depth = 0, visited = new Set(), referer = '', tracker = null) {
   if (!startUrl || depth > 7) throw new Error('Resolution depth exceeded');
   let url = unwrapDirectParamUrl(startUrl.trim());
-  if (!isAllowedTargetUrl(url)) throw new Error('Blocked or unsupported host');
+  if (!isAllowedTargetUrl(url) || isTelegramOrTrapUrl(url)) throw new Error('Blocked or unsupported host');
   if (visited.has(url)) throw new Error('Redirect loop detected');
   visited.add(url);
 
@@ -289,8 +350,28 @@ export async function resolveFinalMediaUrl(startUrl, depth = 0, visited = new Se
 
   const u = new URL(url);
   const host = u.hostname.toLowerCase();
-  if (tracker && /^(?:[a-z0-9-]+\.)*(?:hubcloud|hubdrive|hubcdn|vcloud|fastdl|vegadrive|nexdrive)\./i.test(host) && !host.startsWith('gpdl') && !host.startsWith('pixel.')) {
+  if (
+    tracker &&
+    !isTelegramOrTrapUrl(url) &&
+    !/\/drive\/zd\//i.test(u.pathname) &&
+    /^(?:[a-z0-9-]+\.)*(?:hubcloud|hubdrive|hubcdn|vcloud|fastdl|vegadrive|nexdrive)\./i.test(host) &&
+    !host.startsWith('gpdl') &&
+    !host.startsWith('pixel.')
+  ) {
     tracker.lastGatewayUrl = url;
+  }
+
+  // HubCloud TBOX /drive/zd/<token> -> extract ddl*.cloudserver-*.workers.dev direct file
+  if (host.includes('hubcloud.') && /^\/drive\/zd\//i.test(u.pathname)) {
+    const { status: zdStatus, finalUrl: zdFinal, text: zdText } = await fetchHtml(url, referer || 'https://gamerxyt.com/');
+    if (zdStatus < 400 && zdText) {
+      const tboxUrl = await resolveTboxPage(zdText, zdFinal);
+      if (tboxUrl && isAllowedTargetUrl(tboxUrl) && !isTelegramOrTrapUrl(tboxUrl)) {
+        const check = await probeBinaryUrl(tboxUrl, zdFinal);
+        if (check.ok) return check.url;
+      }
+    }
+    throw new Error('TBOX download link not ready or unavailable');
   }
 
   // Pixeldrain view page -> API direct download endpoint
@@ -389,7 +470,8 @@ export async function resolveFinalMediaUrl(startUrl, depth = 0, visited = new Se
     const hLow = href.toLowerCase();
     const lLow = label.toLowerCase();
 
-    // Skip dead/blog nav/tutorial links
+    // Skip dead/blog nav/tutorial/Telegram links
+    if (isTelegramOrTrapUrl(href, label)) continue;
     if (/kmphotos\.cv|winexch|tinyurl|\/terms|\/dmca|\/contact|\/admin|signup\.php/i.test(hLow)) continue;
     if (hLow.endsWith('.ms') || hLow.endsWith('.lol/') || hLow.endsWith('.blog')) continue;
 
@@ -402,6 +484,8 @@ export async function resolveFinalMediaUrl(startUrl, depth = 0, visited = new Se
     else if (hLow.includes('gamerxyt.com/hubcloud.php')) score = 88;
     else if (lLow.includes('fsl') || lLow.includes('zipdisk')) score = 85;
     else if (hLow.includes('gpdl') && hLow.includes('hubcloud')) score = 80;
+    else if (hLow.includes('.workers.dev/') && (hLow.includes('cloudserver-') || lLow.includes('tbox'))) score = 78;
+    else if (hLow.includes('/drive/zd/') || lLow.includes('tbox')) score = 76;
     else if (lLow.includes('10gbps') || lLow.includes('direct download') || lLow.includes('generate direct')) score = 75;
     else if (hLow.includes('hubcloud.') || lLow.includes('hubcloud')) score = 70;
     else if (hLow.includes('fastdl.') || lLow.includes('g-direct') || lLow.includes('instant')) score = 68;
@@ -419,19 +503,17 @@ export async function resolveFinalMediaUrl(startUrl, depth = 0, visited = new Se
   for (const cand of scored) {
     try {
       const nextHref = unwrapDirectParamUrl(cand.href);
+      if (isTelegramOrTrapUrl(nextHref)) continue;
       if (isDirectMediaCandidate(nextHref)) {
         const check = await probeBinaryUrl(nextHref, finalUrl);
         if (check.ok) return check.url;
         continue;
       }
       const resolved = await resolveFinalMediaUrl(nextHref, depth + 1, visited, finalUrl, tracker);
-      if (resolved) {
-        if (isDirectMediaCandidate(resolved)) {
-          const check = await probeBinaryUrl(resolved, finalUrl);
-          if (check.ok) return check.url;
-          continue;
-        }
-        return resolved;
+      if (resolved && !isTelegramOrTrapUrl(resolved)) {
+        const check = await probeBinaryUrl(resolved, finalUrl);
+        if (check.ok) return check.url;
+        continue;
       }
     } catch {
       continue;
@@ -439,7 +521,7 @@ export async function resolveFinalMediaUrl(startUrl, depth = 0, visited = new Se
   }
 
   // Fallback check: embedded direct URL inside script text
-  const rawDirect = text.match(/https?:\/\/(?:pub-[a-z0-9]+\.r2\.dev|[a-z0-9.-]+\.r2\.cloudflarestorage\.com|storage\.googleapis\.com|video-downloads\.googleusercontent\.com|cdn-files\.alcyone\.so)\/[^\s"'<>\\]+/gi);
+  const rawDirect = text.match(/https?:\/\/(?:pub-[a-z0-9]+\.r2\.dev|[a-z0-9.-]+\.r2\.cloudflarestorage\.com|storage\.googleapis\.com|video-downloads\.googleusercontent\.com|cdn-files\.alcyone\.so|ddl[0-9]*\.cloudserver-[0-9]+\.workers\.dev)\/[^\s"'<>\\]+/gi);
   if (rawDirect) {
     for (const candidate of rawDirect) {
       if (isAllowedTargetUrl(candidate)) {
@@ -628,8 +710,11 @@ export async function handleRequest(request) {
     // Never serve an upstream HTML page disguised as a video download
     if (!upstream.ok || upType.includes('text/html')) {
       RESOLVED_URL_CACHE.delete(rawTarget);
-      const fallbackTarget = (tracker.lastGatewayUrl && isAllowedTargetUrl(tracker.lastGatewayUrl)) ? tracker.lastGatewayUrl : rawTarget;
-      if (mode === 'stream' && !isInlinePlay && !rangeHdr && !strictMode && isAllowedTargetUrl(fallbackTarget)) {
+      const safeGateway = (tracker.lastGatewayUrl && isAllowedTargetUrl(tracker.lastGatewayUrl) && !isTelegramOrTrapUrl(tracker.lastGatewayUrl))
+        ? tracker.lastGatewayUrl
+        : '';
+      const fallbackTarget = safeGateway || (!isTelegramOrTrapUrl(rawTarget) ? rawTarget : '');
+      if (mode === 'stream' && !isInlinePlay && !rangeHdr && !strictMode && fallbackTarget && isAllowedTargetUrl(fallbackTarget)) {
         return Response.redirect(fallbackTarget, 302);
       }
       return jsonResponse({
@@ -676,8 +761,11 @@ export async function handleRequest(request) {
       headers: outHeaders
     });
   } catch (err) {
-    const fallbackTarget = (tracker.lastGatewayUrl && isAllowedTargetUrl(tracker.lastGatewayUrl)) ? tracker.lastGatewayUrl : rawTarget;
-    if (mode === 'stream' && !isInlinePlay && !rangeHdr && !strictMode && isAllowedTargetUrl(fallbackTarget)) {
+    const safeGateway = (tracker.lastGatewayUrl && isAllowedTargetUrl(tracker.lastGatewayUrl) && !isTelegramOrTrapUrl(tracker.lastGatewayUrl))
+      ? tracker.lastGatewayUrl
+      : '';
+    const fallbackTarget = safeGateway || (!isTelegramOrTrapUrl(rawTarget) ? rawTarget : '');
+    if (mode === 'stream' && !isInlinePlay && !rangeHdr && !strictMode && fallbackTarget && isAllowedTargetUrl(fallbackTarget)) {
       return Response.redirect(fallbackTarget, 302);
     }
     return jsonResponse({
