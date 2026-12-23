@@ -6765,13 +6765,6 @@
       ],
       "downloads": [
         {
-          "quality": "480p SD",
-          "size": "",
-          "server": "Fast Cloud",
-          "url": "https://hubdrive.blog/packs/erorzvhe",
-          "color": "#ffd70f"
-        },
-        {
           "quality": "720p HD",
           "size": "",
           "server": "Fast Cloud",
@@ -7072,7 +7065,7 @@
       "imdb_id": "tt36634761",
       "tmdb_id": "289729",
       "createdAt": "2026-12-19T16:20:05.403996+00:00",
-      "updatedAt": "2026-12-22T00:54:21.385016+00:00",
+      "updatedAt": "2026-12-23T06:21:45.774809+00:00",
       "lastHarvestAttemptAt": "2026-12-22T21:12:00.228187+00:00"
     },
     {
@@ -9845,8 +9838,9 @@
               "quality": "720p HD",
               "size": "1.1GB",
               "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/file/3009408760",
-              "color": "#06b6d4"
+              "url": "https://hubcloud.mov/drive/s7dsdffsdurzyjd",
+              "color": "#06b6d4",
+              "direct_url": "https://hubcloud.mov/drive/s7dsdffsdurzyjd"
             },
             {
               "quality": "1080p Full HD",
@@ -9880,7 +9874,7 @@
       "imdb_id": "tt0268093",
       "tmdb_id": "1990",
       "createdAt": "2026-12-17T14:46:39.584094+00:00",
-      "updatedAt": "2026-12-22T00:54:21.068181+00:00",
+      "updatedAt": "2026-12-23T06:21:59.277607+00:00",
       "lastHarvestAttemptAt": "2026-12-20T16:36:21.011507+00:00"
     },
     {
@@ -10442,18 +10436,12 @@
           ],
           "downloads": [
             {
-              "quality": "1080p Full HD",
-              "size": "6.4GB",
-              "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/file/6487912632",
-              "color": "#10b981"
-            },
-            {
               "quality": "4K Ultra HD",
               "size": "23.9GB",
               "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/file/17522459564",
-              "color": "#8b5cf6"
+              "url": "https://hubcloud.mov/drive/zz6jdzdzdiazwao",
+              "color": "#8b5cf6",
+              "direct_url": "https://hubcloud.mov/drive/zz6jdzdzdiazwao"
             }
           ],
           "episodes": []
@@ -10472,7 +10460,7 @@
       "imdb_id": "tt27972462",
       "tmdb_id": "237890",
       "createdAt": "2026-12-16T20:39:10.511893+00:00",
-      "updatedAt": "2026-12-20T05:27:13.265051+00:00",
+      "updatedAt": "2026-12-23T06:21:45.451517+00:00",
       "lastHarvestAttemptAt": "2026-12-23T04:16:01.778591+00:00"
     },
     {
@@ -11910,8 +11898,9 @@
               "quality": "4K Ultra HD",
               "size": "12.8GB",
               "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/file/9750489635",
-              "color": "#8b5cf6"
+              "url": "https://hubcloud.mov/drive/xpg0ekvaf01ahkz",
+              "color": "#8b5cf6",
+              "direct_url": "https://hubcloud.mov/drive/xpg0ekvaf01ahkz"
             }
           ],
           "episodes": []
@@ -11930,7 +11919,7 @@
       "imdb_id": "tt9502308",
       "tmdb_id": "",
       "createdAt": "2026-12-11T09:56:27.877363+00:00",
-      "updatedAt": "2026-12-22T23:25:43.891350+00:00",
+      "updatedAt": "2026-12-23T06:21:58.830866+00:00",
       "lastHarvestAttemptAt": "2026-12-21T11:25:24.881020+00:00"
     },
     {
@@ -36035,17 +36024,7 @@
           "url": "https://www.2embed.cc/embed/tt38999812"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "350MB",
-          "server": "Fast Cloud",
-          "url": "https://hubcdn.club/file/HLP2yPz16PF312yvYvaw2U1qg",
-          "color": "#ffd70f",
-          "filename": "The.Birthday.Gift.2026.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/HLP2yPz16PF312yvYvaw2U1qg"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=The+Birthday+Gift+2026+trailer",
       "description": "The Birthday Gift (2026) starring Enzo Brumm, Sogol Faghani.",
@@ -36060,7 +36039,7 @@
       "imdb_id": "tt38999812",
       "tmdb_id": "1789549",
       "createdAt": "2026-10-30T17:32:14.404936+00:00",
-      "updatedAt": "2026-12-09T17:27:25.232033+00:00"
+      "updatedAt": "2026-12-23T06:21:37.455712+00:00"
     },
     {
       "id": "1793381530052",
@@ -40978,17 +40957,7 @@
           "url": "https://www.2embed.cc/embed/tt40855841"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "470MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.club/file/QmLBgP948V4SYZyhFEWMcN1UF",
-          "color": "#ffd70f",
-          "filename": "Nayi.Naveli.2026.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/QmLBgP948V4SYZyhFEWMcN1UF"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Nayi+Naveli+2026+trailer",
       "description": "Nayi Naveli (2026) starring Yami Gautam, Sunita Rajwar.",
@@ -41003,7 +40972,7 @@
       "imdb_id": "tt40855841",
       "tmdb_id": "1654581",
       "createdAt": "2026-10-16T22:21:47.629022+00:00",
-      "updatedAt": "2026-12-09T17:27:25.247209+00:00"
+      "updatedAt": "2026-12-23T06:22:03.294353+00:00"
     },
     {
       "id": "1792189309321",
@@ -45226,11 +45195,11 @@
         {
           "quality": "480p SD",
           "size": "520MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/44lB4yr9LCPh4nbgMGvgV2jLl",
+          "server": "R2 Direct CDN",
+          "url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/8bd344059fd82ed21d6f24105b5b4b94",
           "color": "#ffd70f",
           "filename": "Star.Wars.The.Mandalorian.and.Grogu.2026.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/44lB4yr9LCPh4nbgMGvgV2jLl"
+          "direct_url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/8bd344059fd82ed21d6f24105b5b4b94"
         }
       ],
       "seasons": [],
@@ -45247,7 +45216,7 @@
       "imdb_id": "tt30825738",
       "tmdb_id": "11",
       "createdAt": "2026-10-12T03:35:22.718062+00:00",
-      "updatedAt": "2026-11-09T08:28:51.790105+00:00",
+      "updatedAt": "2026-12-23T06:21:57.969984+00:00",
       "torrent": {
         "name": "Star Wars: Episode I - The Phantom Menace (1999) 1080p BrRip x26",
         "seeders": 725,
@@ -58827,17 +58796,7 @@
           "url": "https://autoembed.co/movie/imdb/tt23461428"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "510MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/IHkxFzMHa6kqsyL8ijAfRSnAw",
-          "color": "#ffd70f",
-          "filename": "Lal.Salaam.2024.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/IHkxFzMHa6kqsyL8ijAfRSnAw"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Lal+Salaam+2024+trailer",
       "description": "Lal Salaam (2024) starring Rajinikanth, Ananthika Sanilkumar.",
@@ -58852,7 +58811,7 @@
       "imdb_id": "tt23461428",
       "tmdb_id": "1044552",
       "createdAt": "2026-10-10T20:23:32.740192+00:00",
-      "updatedAt": "2026-11-09T08:28:51.794865+00:00"
+      "updatedAt": "2026-12-23T06:22:01.200649+00:00"
     },
     {
       "id": "1791663816414",
@@ -70083,17 +70042,6 @@
           "url": "https://hubcloud.mov/drive/utgqjkl6hnivhvl",
           "color": "#38bdf8",
           "filename": "Mark.Antony.2023.720p.WEB.DL.mkv"
-        },
-        {
-          "quality": "480p SD",
-          "size": "570MB",
-          "codec": "WEB-DL Clean",
-          "server": "R2 Direct CDN",
-          "direct_url": "https://hubcdn.wiki/file/GJhUTJslhK86uiHfz0kiipRzL",
-          "multi_url": "https://hubcdn.wiki/file/GJhUTJslhK86uiHfz0kiipRzL",
-          "url": "https://hubcdn.wiki/file/GJhUTJslhK86uiHfz0kiipRzL",
-          "color": "#fbbf24",
-          "filename": "Mark.Antony.2023.480p.WEB.DL.mkv"
         }
       ],
       "seasons": [],
@@ -70110,7 +70058,7 @@
       "imdb_id": "tt23052532",
       "tmdb_id": "922087",
       "createdAt": "2026-10-09T23:44:50.230030+00:00",
-      "updatedAt": "2026-12-10T07:47:10.082875+00:00",
+      "updatedAt": "2026-12-23T06:22:04.408835+00:00",
       "lastHarvestAttemptAt": "2026-12-10T07:47:10.082875+00:00"
     },
     {
@@ -71377,17 +71325,7 @@
           "url": "https://autoembed.co/movie/imdb/tt0254481"
         }
       ],
-      "downloads": [
-        {
-          "quality": "1080p Full HD",
-          "size": "410MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/XHq10DLYK1oIP9QpKyLewDYMD",
-          "color": "#10b981",
-          "filename": "Koi.Mil.Gaya.2003.1080p.Full.HD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/XHq10DLYK1oIP9QpKyLewDYMD"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Koi...+Mil+Gaya+2003+trailer",
       "description": "Koi... Mil Gaya (2003) starring Rekha, Hrithik Roshan.",
@@ -71402,7 +71340,7 @@
       "imdb_id": "tt0254481",
       "tmdb_id": "25516",
       "createdAt": "2026-10-09T17:48:13.057908+00:00",
-      "updatedAt": "2026-11-09T08:28:51.798918+00:00"
+      "updatedAt": "2026-12-23T06:22:16.222142+00:00"
     },
     {
       "id": "1791568100044",
@@ -77120,17 +77058,7 @@
           "url": "https://www.2embed.cc/embedtv/tt26750072&s=1&e=1"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "430MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/L8Lj4dPRskDhy0aJglrYdCHAq",
-          "color": "#ffd70f",
-          "filename": "SK.Sir.Ki.Class.2023.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/L8Lj4dPRskDhy0aJglrYdCHAq"
-        }
-      ],
+      "downloads": [],
       "seasons": [
         {
           "seasonNumber": 1,
@@ -77213,7 +77141,7 @@
       "imdb_id": "tt26750072",
       "tmdb_id": "220842",
       "createdAt": "2026-10-08T20:57:17.279556+00:00",
-      "updatedAt": "2026-10-08T20:57:17.279556+00:00",
+      "updatedAt": "2026-12-23T06:21:43.440532+00:00",
       "lastHarvestAttemptAt": "2026-12-22T15:28:44.853970+00:00"
     },
     {
@@ -77354,19 +77282,7 @@
           "url": "https://autoembed.co/movie/imdb/tt13918776"
         }
       ],
-      "downloads": [
-        {
-          "quality": "720p HD",
-          "size": "Cloud Fast",
-          "codec": "WEB-DL Clean",
-          "server": "R2 Direct CDN",
-          "direct_url": "https://hubcdn.wiki/file/zo5J7rUW69fDh5Ii2aU8qTkmN",
-          "multi_url": "https://hubcdn.wiki/file/zo5J7rUW69fDh5Ii2aU8qTkmN",
-          "url": "https://hubcdn.wiki/file/zo5J7rUW69fDh5Ii2aU8qTkmN",
-          "color": "#38bdf8",
-          "filename": "The.Night.Agent.2023.720p.WEB.DL.mkv"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=The+Night+Agent+2023+trailer",
       "description": "The Night Agent (2023) starring Gabriel Basso, Fola Evans-Akingbola.",
@@ -77381,7 +77297,7 @@
       "imdb_id": "tt13918776",
       "tmdb_id": "129552",
       "createdAt": "2026-10-08T20:57:15.726522+00:00",
-      "updatedAt": "2026-12-21T05:59:40.893364+00:00",
+      "updatedAt": "2026-12-23T06:21:46.952878+00:00",
       "lastHarvestAttemptAt": "2026-12-20T22:59:42.511739+00:00"
     },
     {
@@ -78664,17 +78580,7 @@
           "url": "https://autoembed.co/movie/imdb/tt15816190"
         }
       ],
-      "downloads": [
-        {
-          "quality": "720p HD",
-          "size": "750MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/KcoMw5czoPAM3YBuyb0EZBGnk",
-          "color": "#06b6d4",
-          "filename": "Ravanasura.2023.720p.HD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/KcoMw5czoPAM3YBuyb0EZBGnk"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Ravanasura+2023+trailer",
       "description": "Ravanasura (2023) starring Ravi Teja, Jayaram.",
@@ -78689,7 +78595,7 @@
       "imdb_id": "tt15816190",
       "tmdb_id": "892269",
       "createdAt": "2026-10-08T15:06:17.398155+00:00",
-      "updatedAt": "2026-10-08T15:06:17.398155+00:00"
+      "updatedAt": "2026-12-23T06:21:41.306030+00:00"
     },
     {
       "id": "1791471983341",
@@ -98008,7 +97914,7 @@
       "tmdb_id": "100911",
       "createdAt": "2026-10-07T18:08:02.352776+00:00",
       "updatedAt": "2026-12-10T07:47:54.628923+00:00",
-      "lastHarvestAttemptAt": "2026-12-20T05:27:01.159668+00:00"
+      "lastHarvestAttemptAt": "2026-12-23T06:21:24.703631+00:00"
     },
     {
       "id": "1791396489483",
@@ -99529,7 +99435,7 @@
       "tmdb_id": "111188",
       "createdAt": "2026-10-07T18:07:56.474684+00:00",
       "updatedAt": "2026-11-30T00:40:15.622220+00:00",
-      "lastHarvestAttemptAt": "2026-12-20T05:27:02.979893+00:00"
+      "lastHarvestAttemptAt": "2026-12-23T06:21:27.086283+00:00"
     },
     {
       "id": "1791396479113",
@@ -101830,7 +101736,7 @@
       "tmdb_id": "66465",
       "createdAt": "2026-10-07T18:07:52.357170+00:00",
       "updatedAt": "2026-12-01T06:03:03.958996+00:00",
-      "lastHarvestAttemptAt": "2026-12-20T05:27:03.964698+00:00"
+      "lastHarvestAttemptAt": "2026-12-23T06:21:28.177446+00:00"
     },
     {
       "id": "1791396458589",
@@ -103562,11 +103468,11 @@
         {
           "quality": "480p SD",
           "size": "640MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.club/file/rY9j0F9tGD6Z1Qy9kKoWyvfGx",
+          "server": "R2 Direct CDN",
+          "url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/e7e0915d7c9dbfd95cca7f6d73150030",
           "color": "#ffd70f",
           "filename": "Jailer.2.2026.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/rY9j0F9tGD6Z1Qy9kKoWyvfGx"
+          "direct_url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/e7e0915d7c9dbfd95cca7f6d73150030"
         },
         {
           "quality": "720p HD",
@@ -103592,7 +103498,7 @@
       "imdb_id": "tt33318732",
       "tmdb_id": "1234139",
       "createdAt": "2026-10-07T18:06:09.425912+00:00",
-      "updatedAt": "2026-11-09T08:28:51.806317+00:00",
+      "updatedAt": "2026-12-23T06:21:44.545667+00:00",
       "playdrive_url": "https://playdrive.vip/e/AQH8Z0wACVYgvg"
     },
     {
@@ -104269,7 +104175,7 @@
       "tmdb_id": "300507",
       "createdAt": "2026-10-07T18:04:53.535039+00:00",
       "updatedAt": "2026-11-30T14:12:27.994954+00:00",
-      "lastHarvestAttemptAt": "2026-12-20T05:27:04.936096+00:00"
+      "lastHarvestAttemptAt": "2026-12-23T06:21:29.421070+00:00"
     },
     {
       "id": "1791396300360",
@@ -104869,7 +104775,7 @@
       "tmdb_id": "55808",
       "createdAt": "2026-10-07T18:03:48.779153+00:00",
       "updatedAt": "2026-10-07T18:03:48.779153+00:00",
-      "lastHarvestAttemptAt": "2026-12-20T05:27:05.877782+00:00"
+      "lastHarvestAttemptAt": "2026-12-23T06:21:30.524729+00:00"
     },
     {
       "id": "1791396222136",
@@ -105532,7 +105438,7 @@
       "createdAt": "2026-10-06T22:22:36.915549+00:00",
       "updatedAt": "2026-10-06T22:22:36.915549+00:00",
       "category": "series",
-      "lastHarvestAttemptAt": "2026-12-20T05:27:06.917012+00:00"
+      "lastHarvestAttemptAt": "2026-12-23T06:21:32.492570+00:00"
     },
     {
       "id": "1791324201294",
@@ -108670,7 +108576,7 @@
       "industry": "Bollywood",
       "tmdb_id": "1127384",
       "imdb_id": "tt29516222",
-      "lastHarvestAttemptAt": "2026-12-20T05:27:07.941403+00:00"
+      "lastHarvestAttemptAt": "2026-12-23T06:21:33.495980+00:00"
     },
     {
       "id": "1788719836145",
@@ -108894,11 +108800,11 @@
         {
           "quality": "480p SD",
           "size": "360MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/DbZWWcIrlE9w5RFnF8w6Is9Lz",
+          "server": "R2 Direct CDN",
+          "url": "https://pub-0be00833ff0b4efbae63822bdf570da8.r2.dev/9d12aa9fa03aa08802439a3769fe5957",
           "color": "#ffd70f",
           "filename": "The.Runner.2026.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/DbZWWcIrlE9w5RFnF8w6Is9Lz"
+          "direct_url": "https://pub-0be00833ff0b4efbae63822bdf570da8.r2.dev/9d12aa9fa03aa08802439a3769fe5957"
         },
         {
           "quality": "720p HD",
@@ -108922,7 +108828,7 @@
       "ratingCount": 0,
       "ratingSum": 0,
       "createdAt": "2026-09-05T17:36:29.957Z",
-      "updatedAt": "2026-11-11T01:21:02.742984+00:00",
+      "updatedAt": "2026-12-23T06:22:17.660603+00:00",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "tmdb_id": "213938",
@@ -109433,7 +109339,7 @@
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
     "totalMovies": 597,
-    "lastUpdated": "2026-12-23T04:15:37.989524+00:00",
+    "lastUpdated": "2026-12-23T06:22:19.877586+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -109473,7 +109379,7 @@
       "baseTorrents": 3200,
       "suffix": "+"
     },
-    "lastHealthAudit": "2026-12-22T23:26:05.567478+00:00",
+    "lastHealthAudit": "2026-12-23T06:22:19.877565+00:00",
     "catalogHealthScore": "100.0%"
   }
 }
