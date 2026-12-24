@@ -1,6 +1,236 @@
 {
   "movies": [
     {
+      "id": "1798145903076",
+      "type": "movie",
+      "title": "Lambodhara 2.0",
+      "genre": "Feature",
+      "year": 2026,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "TRENDING",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BODgyMjY2ZDYtNDNmNy00NGYxLTk1ZGQtZmU2Nzk0MzQ3YTI0XkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BODgyMjY2ZDYtNDNmNy00NGYxLTk1ZGQtZmU2Nzk0MzQ3YTI0XkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt39379564?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt39379564?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/1805816"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.me/movie/imdb/tt39379564"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt39379564"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "480p SD",
+          "size": "530MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/2150571725",
+          "multi_url": "https://hubdrive.blog/file/2150571725",
+          "url": "https://hubdrive.blog/file/2150571725",
+          "filename": "Lambodhara.2.0.2026.480p.mkv",
+          "color": "#ffd70f"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "7.4GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/7213427130",
+          "multi_url": "https://hubdrive.blog/file/7213427130",
+          "url": "https://hubdrive.blog/file/7213427130",
+          "filename": "Lambodhara.2.0.2026.1080p.mkv",
+          "color": "#10b981"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=Lambodhara+2.0+2026+trailer",
+      "description": "Lambodhara 2.0 (2026) starring Anil Shetty, Kunal Kapoor.",
+      "featured": false,
+      "trending": true,
+      "heroSlide": true,
+      "status": "published",
+      "active": true,
+      "views": 70222,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt39379564",
+      "tmdb_id": "1805816",
+      "createdAt": "2026-12-24T20:58:13.102539+00:00",
+      "updatedAt": "2026-12-24T20:58:13.102539+00:00"
+    },
+    {
+      "id": "1798145896412",
+      "type": "movie",
+      "title": "Cosmic Samson",
+      "genre": "Feature",
+      "year": 2026,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "TRENDING",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BOTUyMDY2YmMtMzQ3Yy00ZjkzLTk5ZDItMjc1ZDNiOGI4NDBlXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BOTUyMDY2YmMtMzQ3Yy00ZjkzLTk5ZDItMjc1ZDNiOGI4NDBlXkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt39139918?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt39139918?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/1179380"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.me/movie/imdb/tt39139918"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt39139918"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "480p SD",
+          "size": "460MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/2094819787",
+          "multi_url": "https://hubdrive.blog/file/2094819787",
+          "url": "https://hubdrive.blog/file/2094819787",
+          "filename": "Cosmic.Samson.2026.480p.mkv",
+          "color": "#ffd70f"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "6.8GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/7366799661",
+          "multi_url": "https://hubdrive.blog/file/7366799661",
+          "url": "https://hubdrive.blog/file/7366799661",
+          "filename": "Cosmic.Samson.2026.1080p.mkv",
+          "color": "#10b981"
+        },
+        {
+          "quality": "4K Ultra HD",
+          "size": "16.4GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/16742163168",
+          "multi_url": "https://hubdrive.blog/file/16742163168",
+          "url": "https://hubdrive.blog/file/16742163168",
+          "filename": "Cosmic.Samson.2026.2160p.mkv",
+          "color": "#8b5cf6"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=Cosmic+Samson+2026+trailer",
+      "description": "Cosmic Samson (2026) starring Riyaa Jithu, Sandeep Pradeep.",
+      "featured": false,
+      "trending": true,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 62230,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt39139918",
+      "tmdb_id": "1179380",
+      "createdAt": "2026-12-24T20:58:10.355855+00:00",
+      "updatedAt": "2026-12-24T20:58:10.355855+00:00"
+    },
+    {
+      "id": "1798145876228",
+      "type": "movie",
+      "title": "Aakasamlo Oka Tara",
+      "genre": "Feature",
+      "year": 2026,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "TRENDING",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BODMzMjM5ZDctZDI2NC00OTdjLTk5MjQtZDliNzAzYzc3MzAxXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BODMzMjM5ZDctZDI2NC00OTdjLTk5MjQtZDliNzAzYzc3MzAxXkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt33044571?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt33044571?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/1322273"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.me/movie/imdb/tt33044571"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt33044571"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "480p SD",
+          "size": "610MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/2238214481",
+          "multi_url": "https://hubdrive.blog/file/2238214481",
+          "url": "https://hubdrive.blog/file/2238214481",
+          "filename": "Aakasamlo.Oka.Tara.2026.480p.mkv",
+          "color": "#ffd70f"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "8.9GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/4073402310",
+          "multi_url": "https://hubdrive.blog/file/4073402310",
+          "url": "https://hubdrive.blog/file/4073402310",
+          "filename": "Aakasamlo.Oka.Tara.2026.1080p.mkv",
+          "color": "#10b981"
+        },
+        {
+          "quality": "4K Ultra HD",
+          "size": "19.6GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/7025851833",
+          "multi_url": "https://hubdrive.blog/file/7025851833",
+          "url": "https://hubdrive.blog/file/7025851833",
+          "filename": "Aakasamlo.Oka.Tara.2026.2160p.mkv",
+          "color": "#8b5cf6"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=Aakasamlo+Oka+Tara+2026+trailer",
+      "description": "Aakasamlo Oka Tara (2026) starring Dulquer Salmaan, Satvika Veeravalli.",
+      "featured": false,
+      "trending": true,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 45829,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt33044571",
+      "tmdb_id": "1322273",
+      "createdAt": "2026-12-24T20:57:48.391747+00:00",
+      "updatedAt": "2026-12-24T20:57:48.391747+00:00"
+    },
+    {
       "id": "1798039450108",
       "type": "series",
       "title": "The Substitute",
@@ -19041,7 +19271,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "4K",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BZmJhNzk4OGMtOTlmNC00ODAxLWFkYjYtY2RhYWVmNDg5YmViXkEyXkFqcGc@._V1_.jpg",
@@ -19111,7 +19341,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=The+Cat+in+the+Hat+2026+trailer",
       "description": "The Cat in the Hat (2026) starring Bill Hader, Mayabella Sage Mccrillis.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -23826,7 +24056,7 @@
       "tmdb_id": "5920",
       "createdAt": "2026-12-21T16:13:55.601466+00:00",
       "updatedAt": "2026-12-21T16:13:55.601466+00:00",
-      "lastHarvestAttemptAt": "2026-12-21T20:40:00.340042+00:00",
+      "lastHarvestAttemptAt": "2026-12-24T20:58:33.802882+00:00",
       "torrent": {
         "name": "The Mentalist (2008) - S01E01 - Pilot (1080p BluRay x265 RZeroX).mkv",
         "seeders": 295,
@@ -26458,7 +26688,7 @@
       "description": "The Twelve Dates 'Til Christmas (2025) starring Mae Whitman, Julian Morris.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 71073,
@@ -34358,7 +34588,7 @@
       "description": "Oh My Ghost Clients (2025) starring Jung Kyung-ho, Seol In-ah.",
       "featured": false,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 25571,
@@ -35583,7 +35813,7 @@
       "description": "Pride and Prejudice (2026) starring Emma Corrin, Olivia Colman.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 28515,
@@ -37262,7 +37492,7 @@
       "description": "Trinity (2026) starring Gugu Mbatha-Raw, Richard Madden.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 18004,
@@ -37506,8 +37736,8 @@
       "trailerLink": "https://www.youtube.com/results?search_query=In+a+Holidaze+2026+trailer",
       "description": "In a Holidaze (2026) starring Rob Lowe, Patton Oswalt.",
       "featured": false,
-      "trending": true,
-      "heroSlide": true,
+      "trending": false,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 16459,
@@ -49046,7 +49276,7 @@
       "description": "Kankaan De Ohle (2026) starring Gurpreet Ghuggi, Parminder Gill.",
       "featured": false,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 15984,
@@ -55640,7 +55870,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Don't+Trouble+the+Trouble+2026+trailer",
       "description": "Don't Trouble the Trouble (2026) starring Fahadh Faasil, Ssara Palekar.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -56933,7 +57163,7 @@
       "tmdb_id": "296721",
       "createdAt": "2026-10-23T16:12:27.059040+00:00",
       "updatedAt": "2026-12-07T21:01:30.908099+00:00",
-      "lastHarvestAttemptAt": "2026-12-21T20:40:02.346472+00:00",
+      "lastHarvestAttemptAt": "2026-12-24T20:58:36.419743+00:00",
       "torrent": {
         "name": "www.1TamilMV.solar - Madam Inspector S01E01 Episode 1 1080p AVC WEB-DL (DD+ 5.1 - 192Kbps) [Tam + Tel + Hin] ESub.mkv",
         "seeders": 10,
@@ -57921,7 +58151,7 @@
       "tmdb_id": "335535",
       "createdAt": "2026-10-23T16:12:23.355927+00:00",
       "updatedAt": "2026-11-09T08:28:51.788593+00:00",
-      "lastHarvestAttemptAt": "2026-12-21T20:40:03.629795+00:00",
+      "lastHarvestAttemptAt": "2026-12-24T20:58:37.345208+00:00",
       "torrent": {
         "name": "fading.grandeur.s01e01.1080p.web.h264-9minus5in[EZTVx.to].mkv",
         "seeders": 8,
@@ -58101,7 +58331,7 @@
       "description": "The Invite (2026) starring Seth Rogen, Olivia Wilde.",
       "featured": false,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 21443,
@@ -62028,7 +62258,7 @@
         "magnet": "magnet:?xt=urn:btih:898591EC671379048AF17CB019FA89C22A175421&dn=Private%20Eyes%20West%20Coast%20S01E01%201080p%20HEVC%20x265-MeGusta&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "898591EC671379048AF17CB019FA89C22A175421"
       },
-      "lastHarvestAttemptAt": "2026-12-21T20:40:05.001411+00:00"
+      "lastHarvestAttemptAt": "2026-12-24T20:58:38.245744+00:00"
     },
     {
       "id": "1792139939618",
@@ -62644,7 +62874,7 @@
         "magnet": "magnet:?xt=urn:btih:3BAFF473F5CB5FC1742512279B67EE9899DACAAC&dn=The%20Diplomat%20US%20S04E02%201080p%20WEB%20H264-CAKES&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "3BAFF473F5CB5FC1742512279B67EE9899DACAAC"
       },
-      "lastHarvestAttemptAt": "2026-12-21T20:40:05.700958+00:00"
+      "lastHarvestAttemptAt": "2026-12-24T20:58:38.798230+00:00"
     },
     {
       "id": "1792018459444",
@@ -63461,7 +63691,7 @@
         "magnet": "magnet:?xt=urn:btih:B66FD8C9CFF3FE7F1424C0BC84BF7A11C2E80675&dn=The.Parent.Trap.1998.1080p.BluRay.x265-RARBn&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "B66FD8C9CFF3FE7F1424C0BC84BF7A11C2E80675"
       },
-      "lastHarvestAttemptAt": "2026-12-21T20:40:08.383211+00:00"
+      "lastHarvestAttemptAt": "2026-12-24T20:58:40.570149+00:00"
     },
     {
       "id": "1791804696142",
@@ -65414,7 +65644,7 @@
       "description": "Star Wars: The Mandalorian and Grogu (2026) starring Pedro Pascal, Brendan Wayne.",
       "featured": false,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 16326,
@@ -126495,7 +126725,7 @@
       "description": "Jailer 2 (2026) starring Vijay Sethupathi, Hrithik Roshan.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 5883,
@@ -132257,7 +132487,7 @@
       "description": "Maia Marten, a brilliant London lawyer, has her life shattered by a single call on her morning run: her son has been taken. To get him back, she must keep running, obey every ruthless command, and trust no one-each second a test of how far a mother will go to save her child.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 0,
@@ -132564,7 +132794,7 @@
       "description": "Haunted by a childhood romance and recollections of love lost during the 1947 Partition of India, 95-year-old Ishar Singh Grewal shares his story with his grandson Nirvair, the past unfolding through memories of migration, longing, and a romance that endures across generations.",
       "featured": true,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 0,
@@ -132830,8 +133060,8 @@
   "settings": {
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
-    "totalMovies": 609,
-    "lastUpdated": "2026-12-24T19:02:41.117827+00:00",
+    "totalMovies": 612,
+    "lastUpdated": "2026-12-24T20:58:33.177458+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -132864,7 +133094,7 @@
       "buttonText": "📩 Request on Telegram"
     },
     "totalSeries": 177,
-    "totalTitles": 786,
+    "totalTitles": 789,
     "stats": {
       "baseTotal": 5000,
       "base4K": 1800,
