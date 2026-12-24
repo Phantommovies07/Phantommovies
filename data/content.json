@@ -93,13 +93,6 @@
               "server": "Fast Cloud",
               "url": "https://hubdrive.blog/packs/aodilwmo",
               "color": "#10b981"
-            },
-            {
-              "quality": "480p SD",
-              "size": "",
-              "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/packs/omnfwplu",
-              "color": "#ffd70f"
             }
           ],
           "episodes": [
@@ -399,7 +392,7 @@
       "imdb_id": "tt50164002",
       "tmdb_id": "303552",
       "createdAt": "2026-12-23T15:24:09.065940+00:00",
-      "updatedAt": "2026-12-24T15:17:32.604975+00:00",
+      "updatedAt": "2026-12-24T19:02:39.087092+00:00",
       "lastHarvestAttemptAt": "2026-12-23T15:25:00.281956+00:00"
     },
     {
@@ -25076,8 +25069,9 @@
               "quality": "4K Ultra HD",
               "size": "38.4GB",
               "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/file/13353846025",
-              "color": "#8b5cf6"
+              "url": "https://hubcloud.mov/drive/vffbovqcb42xjje",
+              "color": "#8b5cf6",
+              "direct_url": "https://hubcloud.mov/drive/vffbovqcb42xjje"
             }
           ],
           "episodes": [
@@ -25321,7 +25315,7 @@
       "imdb_id": "tt21908964",
       "tmdb_id": "238108",
       "createdAt": "2026-12-18T17:11:38.914005+00:00",
-      "updatedAt": "2026-12-22T00:54:09.953929+00:00"
+      "updatedAt": "2026-12-24T19:02:33.910654+00:00"
     },
     {
       "id": "1797697210473",
@@ -28428,8 +28422,9 @@
               "quality": "1080p Full HD",
               "size": "2.6GB",
               "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/file/2859243313",
-              "color": "#10b981"
+              "url": "https://hubcloud.mov/drive/4b004y4mogmwmae",
+              "color": "#10b981",
+              "direct_url": "https://hubcloud.mov/drive/4b004y4mogmwmae"
             },
             {
               "quality": "4K Ultra HD",
@@ -28456,7 +28451,7 @@
       "imdb_id": "tt0268093",
       "tmdb_id": "1990",
       "createdAt": "2026-12-17T14:46:39.584094+00:00",
-      "updatedAt": "2026-12-23T06:21:59.277607+00:00",
+      "updatedAt": "2026-12-24T19:02:25.596302+00:00",
       "lastHarvestAttemptAt": "2026-12-23T21:00:12.795322+00:00"
     },
     {
@@ -32291,16 +32286,6 @@
       ],
       "downloads": [
         {
-          "quality": "480p SD",
-          "size": "510MB",
-          "server": "Fast Cloud",
-          "direct_url": "https://hubcdn.club/file/3IdkFuauV6CIVCQM69aq6r01J",
-          "multi_url": "https://hubcdn.club/file/3IdkFuauV6CIVCQM69aq6r01J",
-          "url": "https://hubcdn.club/file/3IdkFuauV6CIVCQM69aq6r01J",
-          "filename": "Orijinal.480p.SD.mkv",
-          "color": "#ffd70f"
-        },
-        {
           "quality": "720p HD",
           "size": "830MB",
           "server": "Fast Cloud",
@@ -32345,7 +32330,7 @@
       "imdb_id": "tt43986787",
       "tmdb_id": "1740967",
       "createdAt": "2026-12-05T16:43:38.019202+00:00",
-      "updatedAt": "2026-12-22T23:25:29.631418+00:00"
+      "updatedAt": "2026-12-24T19:02:22.882570+00:00"
     },
     {
       "id": "1796489020315",
@@ -49490,15 +49475,6 @@
       ],
       "downloads": [
         {
-          "quality": "480p SD",
-          "size": "650MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.club/file/xapsXnPmpDCqFqFfrywzzRlyh",
-          "color": "#ffd70f",
-          "filename": "I.m.Her.Most.Dangerous.Obsession.2025.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/xapsXnPmpDCqFqFfrywzzRlyh"
-        },
-        {
           "quality": "720p HD",
           "size": "1.4GB",
           "server": "Fast Cloud Mirror",
@@ -49599,7 +49575,7 @@
       "imdb_id": "tt39098898",
       "tmdb_id": "",
       "createdAt": "2026-11-05T21:48:17.145496+00:00",
-      "updatedAt": "2026-12-07T21:01:30.905524+00:00",
+      "updatedAt": "2026-12-24T19:02:25.046829+00:00",
       "lastHarvestAttemptAt": "2026-12-24T15:18:34.310173+00:00"
     },
     {
@@ -113005,30 +112981,7 @@
           "url": "https://autoembed.co/movie/imdb/tt4052886"
         }
       ],
-      "downloads": [
-        {
-          "quality": "1080p Full HD",
-          "size": "Cloud Fast",
-          "codec": "10-Bit HEVC x265",
-          "server": "R2 Direct CDN",
-          "direct_url": "https://hubcdn.wiki/file/X2baaA5mOTKi3MTKOGNMgF192",
-          "multi_url": "https://hubcdn.wiki/file/X2baaA5mOTKi3MTKOGNMgF192",
-          "url": "https://hubcdn.wiki/file/X2baaA5mOTKi3MTKOGNMgF192",
-          "color": "#34d399",
-          "filename": "Lucifer.2016.1080p.WEB.DL.mkv"
-        },
-        {
-          "quality": "720p HD",
-          "size": "Cloud Fast",
-          "codec": "WEB-DL Clean",
-          "server": "R2 Direct CDN",
-          "direct_url": "https://hubcdn.wiki/file/NqLWwlUBN1UBeezqpGHMoSNRR",
-          "multi_url": "https://hubcdn.wiki/file/NqLWwlUBN1UBeezqpGHMoSNRR",
-          "url": "https://hubcdn.wiki/file/NqLWwlUBN1UBeezqpGHMoSNRR",
-          "color": "#38bdf8",
-          "filename": "Lucifer.2016.720p.WEB.DL.mkv"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Lucifer+2016+trailer",
       "description": "Lucifer (2016) starring Tom Ellis, Lauren German.",
@@ -113043,7 +112996,7 @@
       "imdb_id": "tt4052886",
       "tmdb_id": "63174",
       "createdAt": "2026-10-07T19:35:19.313415+00:00",
-      "updatedAt": "2026-12-24T04:22:32.571340+00:00",
+      "updatedAt": "2026-12-24T19:02:27.348812+00:00",
       "lastHarvestAttemptAt": "2026-12-24T04:22:32.571340+00:00"
     },
     {
@@ -127326,17 +127279,7 @@
           "url": "https://www.2embed.cc/embedtv/tt17524566&s=1&e=1"
         }
       ],
-      "downloads": [
-        {
-          "quality": "720p HD",
-          "size": "1.9GB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/vPKcMtXtCkbHzQyjmVyMnUg7f",
-          "color": "#06b6d4",
-          "filename": "Guns.Gulaabs.2023.720p.HD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/vPKcMtXtCkbHzQyjmVyMnUg7f"
-        }
-      ],
+      "downloads": [],
       "seasons": [
         {
           "seasonNumber": 1,
@@ -127401,7 +127344,7 @@
       "ratingCount": 0,
       "ratingSum": 0,
       "createdAt": "2026-09-11T07:35:22.817Z",
-      "updatedAt": "2026-12-07T21:01:30.954694+00:00",
+      "updatedAt": "2026-12-24T19:02:29.417752+00:00",
       "category": "series",
       "tmdb_id": "156714",
       "imdb_id": "tt17524566",
@@ -128214,7 +128157,7 @@
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
     "totalMovies": 609,
-    "lastUpdated": "2026-12-24T15:17:51.288682+00:00",
+    "lastUpdated": "2026-12-24T19:02:41.117827+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -128254,7 +128197,7 @@
       "baseTorrents": 3200,
       "suffix": "+"
     },
-    "lastHealthAudit": "2026-12-24T06:31:04.422993+00:00",
+    "lastHealthAudit": "2026-12-24T19:02:41.117805+00:00",
     "catalogHealthScore": "100.0%"
   }
 }
