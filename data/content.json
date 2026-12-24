@@ -15883,13 +15883,6 @@
           "color": "#ffd70f"
         },
         {
-          "quality": "720p HD",
-          "size": "",
-          "server": "Fast Cloud",
-          "url": "https://hubdrive.blog/packs/rkdvbemi",
-          "color": "#06b6d4"
-        },
-        {
           "quality": "1080p Full HD",
           "size": "",
           "server": "Fast Cloud",
@@ -15925,13 +15918,6 @@
             }
           ],
           "downloads": [
-            {
-              "quality": "480p SD",
-              "size": "",
-              "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/packs/omnfwplu",
-              "color": "#ffd70f"
-            },
             {
               "quality": "720p HD",
               "size": "",
@@ -16244,7 +16230,7 @@
       "imdb_id": "tt50164002",
       "tmdb_id": "303552",
       "createdAt": "2026-12-23T15:24:09.065940+00:00",
-      "updatedAt": "2026-12-23T15:24:09.065940+00:00",
+      "updatedAt": "2026-12-24T06:30:50.418741+00:00",
       "lastHarvestAttemptAt": "2026-12-23T15:25:00.281956+00:00"
     },
     {
@@ -28128,13 +28114,6 @@
       ],
       "downloads": [
         {
-          "quality": "480p SD",
-          "size": "490MB",
-          "server": "Fast Cloud",
-          "url": "https://hubcdn.club/file/wvyZpI7cAM36RmvWkSinrAM3o",
-          "color": "#ffd70f"
-        },
-        {
           "quality": "720p HD",
           "size": "980MB",
           "server": "Fast Cloud",
@@ -28232,7 +28211,7 @@
       "imdb_id": "tt9502308",
       "tmdb_id": "",
       "createdAt": "2026-12-11T09:56:27.877363+00:00",
-      "updatedAt": "2026-12-23T06:21:58.830866+00:00",
+      "updatedAt": "2026-12-24T06:30:55.494984+00:00",
       "lastHarvestAttemptAt": "2026-12-21T11:25:24.881020+00:00"
     },
     {
@@ -54269,12 +54248,12 @@
         {
           "quality": "480p SD",
           "size": "460MB",
-          "server": "Fast Direct Cloud",
-          "url": "https://hubcdn.club/file/y09pXvcCyRB5L1vydgzHuYLiP",
+          "server": "R2 Direct CDN",
+          "url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/3c0e9c9bc190d331b002266c3fa0dedf",
           "color": "#ffd70f",
           "label": "Download (480p SD)",
           "filename": "Udta.Teer.2026.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/y09pXvcCyRB5L1vydgzHuYLiP"
+          "direct_url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/3c0e9c9bc190d331b002266c3fa0dedf"
         }
       ],
       "seasons": [],
@@ -54291,7 +54270,7 @@
       "imdb_id": "tt31806773",
       "tmdb_id": "1375156",
       "createdAt": "2026-10-23T16:12:22.021787+00:00",
-      "updatedAt": "2026-11-09T08:28:51.788593+00:00"
+      "updatedAt": "2026-12-24T06:30:44.014098+00:00"
     },
     {
       "id": "1792771950154",
@@ -61247,7 +61226,7 @@
         "magnet": "magnet:?xt=urn:btih:8419372EC6A48BC91E04CD8CD3AF869C74141AEB&dn=NBA.2016.FINALS.G2.%2805%20jun%29.CLE.Cavaliers.v.GS.Warriors.720p.60f&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "8419372EC6A48BC91E04CD8CD3AF869C74141AEB"
       },
-      "lastHarvestAttemptAt": "2026-12-21T05:59:15.330959+00:00"
+      "lastHarvestAttemptAt": "2026-12-24T06:30:32.052454+00:00"
     },
     {
       "id": "1791776136437",
@@ -62236,17 +62215,7 @@
           "url": "https://autoembed.co/movie/imdb/tt27922706"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "540MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/JqB4OZvHmz1wmBTUVn9G31YKm",
-          "color": "#ffd70f",
-          "filename": "Chhaava.2025.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/JqB4OZvHmz1wmBTUVn9G31YKm"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Chhaava+2025+trailer",
       "description": "Chhaava (2025) starring Vicky Kaushal, Akshaye Khanna.",
@@ -62261,7 +62230,7 @@
       "imdb_id": "tt27922706",
       "tmdb_id": "1196943",
       "createdAt": "2026-10-11T23:21:03.105883+00:00",
-      "updatedAt": "2026-12-18T05:42:30.651326+00:00",
+      "updatedAt": "2026-12-24T06:30:52.841098+00:00",
       "torrent": {
         "name": "Chhaava 2025 1080p HEVC Hindi WEB-DL 5 1 HC-ESub X265-HDHub4u",
         "seeders": 27,
@@ -101877,17 +101846,7 @@
           "url": "https://autoembed.co/movie/imdb/tt8672856"
         }
       ],
-      "downloads": [
-        {
-          "quality": "720p HD",
-          "size": "840MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/HasFuzcMQQN2WUCoHzzFSzhf9",
-          "color": "#06b6d4",
-          "filename": "Tu.Jhoothi.Main.Makkaar.2023.720p.HD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/HasFuzcMQQN2WUCoHzzFSzhf9"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Tu+Jhoothi+Main+Makkaar+2023+trailer",
       "description": "Tu Jhoothi Main Makkaar (2023) starring Ranbir Kapoor, Shraddha Kapoor.",
@@ -101902,7 +101861,7 @@
       "imdb_id": "tt8672856",
       "tmdb_id": "611359",
       "createdAt": "2026-10-07T19:39:58.141128+00:00",
-      "updatedAt": "2026-10-07T19:39:58.141128+00:00"
+      "updatedAt": "2026-12-24T06:30:38.616936+00:00"
     },
     {
       "id": "1791402006103",
@@ -120107,12 +120066,12 @@
         {
           "quality": "480p SD",
           "size": "440MB",
-          "server": "Fast Direct Cloud",
-          "url": "https://hubcdn.club/file/NcHAQIrPiL54mEBNaBZnSa74q",
+          "server": "R2 Direct CDN",
+          "url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/4c22b680dc4a18d28761f20ab821f166",
           "color": "#ffd70f",
           "label": "Download (480p SD)",
           "filename": "Leo.2023.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/NcHAQIrPiL54mEBNaBZnSa74q"
+          "direct_url": "https://pub-49bc80d5bfe4414dade93b4212e38c77.r2.dev/4c22b680dc4a18d28761f20ab821f166"
         }
       ],
       "seasons": [],
@@ -120129,7 +120088,7 @@
       "imdb_id": "tt5755238",
       "tmdb_id": "1075794",
       "createdAt": "2026-10-07T18:06:08.605541+00:00",
-      "updatedAt": "2026-11-09T08:28:51.806317+00:00"
+      "updatedAt": "2026-12-24T06:30:48.857444+00:00"
     },
     {
       "id": "1791396372901",
@@ -125913,7 +125872,7 @@
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
     "totalMovies": 605,
-    "lastUpdated": "2026-12-24T04:22:26.941517+00:00",
+    "lastUpdated": "2026-12-24T06:31:04.423013+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -125953,7 +125912,7 @@
       "baseTorrents": 3200,
       "suffix": "+"
     },
-    "lastHealthAudit": "2026-12-23T23:22:50.221658+00:00",
+    "lastHealthAudit": "2026-12-24T06:31:04.422993+00:00",
     "catalogHealthScore": "100.0%"
   }
 }
