@@ -291,6 +291,7 @@ async function loadLiveMirrors() {
     } catch (err) {
         console.warn('[Mirrors] Using default stream providers:', err);
         await window.PhantomSanitizer?.probeWorker?.(null);
+        window.PhantomTorrent?.configureTorrentBackend?.(null);
     }
 }
 
@@ -299,6 +300,7 @@ const dynamicStreamHosts = new Set();
 async function applyLiveMirrors(data) {
     if (!data) return;
     await window.PhantomSanitizer?.probeWorker?.(data);
+    window.PhantomTorrent?.configureTorrentBackend?.(data);
     const provs = data.streaming?.providers || [];
     provs.forEach(p => {
         (p.domains || []).forEach(dom => {
@@ -406,6 +408,14 @@ function normalizeStreams(movie) {
             result.push(streamMap.get(label));
         }
     });
+
+    const tBackend = window.PhantomTorrent?.getTorrentBackend?.();
+    if (tBackend && (imdb || (movie.torrent && movie.torrent.magnet))) {
+        const tLabel = tBackend.label || 'Server 7 (Torrent HD)';
+        if (!result.some((s) => s.name === tLabel)) {
+            result.push({ name: tLabel, url: '', isTorrentStream: true });
+        }
+    }
 
     return result.length ? result : Array.from(streamMap.values());
 }
@@ -692,6 +702,50 @@ function mountMovieStream(streamObj) {
     currentPlayerController = null;
     if (!player || !streamObj || !currentMovie) return;
 
+    if (streamObj.isTorrentStream && window.PhantomTorrent) {
+        player.innerHTML = `<div class="stream-placeholder"><div>▶</div><p>Finding best Torrent HD stream...</p></div>`;
+        refreshMovieFailoverBar();
+        (async () => {
+            const resolved = await window.PhantomTorrent.resolveTorrentPlayableOptions({
+                imdbId: currentMovie.imdb_id || '',
+                title: currentMovie.title || 'Movie',
+                year: currentMovie.year || '',
+                torrent: currentMovie.torrent || null
+            });
+            if (!isPlaybackStarted || !currentMovie || currentStreams[currentStreamIndex] !== streamObj) return;
+            if (!resolved?.hasStreams || !resolved.defaultOption) {
+                showToast('No active torrent peers found — switching server...', 'info');
+                if (currentStreams.length > 1) autoFailoverNext('auto');
+                else player.innerHTML = `<div class="stream-placeholder"><div>▶</div><p>No active torrent streams available right now.</p></div>`;
+                return;
+            }
+            streamObj.qualities = resolved.options;
+            streamObj.activeQualityIndex = resolved.defaultIndex;
+            streamObj.url = resolved.defaultOption.streamUrl || '';
+            currentPlayerController = await window.PhantomTorrent.mountTorrentPlayer({
+                container: player,
+                option: resolved.options[streamObj.activeQualityIndex || 0] || resolved.defaultOption,
+                poster: currentMovie.banner || currentMovie.poster || '',
+                title: currentMovie.title,
+                progressKey: 'movie:' + currentMovie.id,
+                progressMeta: { type: 'movie', id: currentMovie.id },
+                onProgressTick: (timeSec, durSec) => {
+                    if (durSec > 0) setWatchProgress(currentMovie.id, (timeSec / durSec) * 100, { title: currentMovie.title, type: 'movie' });
+                },
+                onCodecFallback: () => {
+                    showToast('Switching to backup stream server...', 'info');
+                    autoFailoverNext('auto');
+                }
+            });
+            if (currentPlayerController && currentSubtitles.length && activeMovieSubLang) {
+                const tr = currentSubtitles.find((s) => s.lang === activeMovieSubLang) || currentSubtitles[0];
+                if (tr) currentPlayerController.attachSubtitleTrack(tr, true);
+            }
+            refreshMovieFailoverBar();
+        })();
+        return;
+    }
+
     if ((streamObj.isDirectNative || isDirectVideo(streamObj.url)) && window.PhantomPlayer) {
         const opt = streamObj.qualities?.[streamObj.activeQualityIndex || 0];
         const srcUrl = opt?.streamUrl || streamObj.url;
@@ -879,17 +933,13 @@ function renderDownloads(movie) {
     const downloads = normalizeDownloads(movie);
 
     if (!downloads.length && !movie.torrent) {
-        const titleQ = cleanTitleForQuery(movie.title || '');
         return `
             <div class="download-empty" style="text-align:center; padding: 24px 16px; color: #94a3b8; font-size: 14px; background: rgba(255,255,255,0.03); border-radius: 12px; border: 1px dashed rgba(255,255,255,0.15); line-height: 1.6;">
                 <strong style="color: #f8fafc; font-size: 15px;">No Direct Downloads Available</strong><br>
-                You can watch this title using the stream servers above or search torrent mirrors.<br>
+                You can watch this title using the stream servers above.<br>
                 <div style="margin-top: 14px; display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
                     <a href="#mainNav" onclick="window.scrollTo({top:0, behavior:'smooth'}); return false;" class="btn-dl-action btn-dl-direct q-1080p" style="max-width:240px; padding: 10px 18px; text-decoration: none;">
                         <span>Watch Above</span>
-                    </a>
-                    <a href="https://thepiratebay0.org/search/${encodeURIComponent(titleQ)}/1/99/0" target="_blank" rel="noopener noreferrer" class="btn-dl-action btn-dl-multi" style="max-width:240px; padding: 10px 18px; text-decoration: none;">
-                        <span>Search Torrents</span>
                     </a>
                 </div>
             </div>
@@ -939,10 +989,6 @@ function renderDownloads(movie) {
 
         // Multi Download Link Resolution
         let finalMultiUrl = multiUrl || finalDirectUrl;
-        if (!finalMultiUrl) {
-            const titleQ = cleanTitleForQuery(movie.title || '');
-            finalMultiUrl = `https://thepiratebay0.org/search/${encodeURIComponent(titleQ)}/1/99/0`;
-        }
 
         return `
             <div class="dl-quality-card" style="--card-accent:${qMeta.accent}; --card-glow:${qMeta.glow};">
@@ -957,9 +1003,7 @@ function renderDownloads(movie) {
                     <a class="btn-dl-action btn-dl-direct ${qClass}" href="${escapeHTML(directLinkHref)}" target="${directTarget}" rel="noopener noreferrer" ${dlAttr} ${directOnClick} data-filename="${escapeHTML(cleanFilename)}" title="Direct Download (${escapeHTML(cleanFilename)})">
                         <span>Direct Download</span>
                     </a>
-                    <a class="btn-dl-action btn-dl-multi" href="${escapeHTML(finalMultiUrl)}" target="_blank" rel="noopener noreferrer" title="Other Mirrors">
-                        <span>Other Mirrors</span>
-                    </a>
+                    ${finalMultiUrl ? `<a class="btn-dl-action btn-dl-multi" href="${escapeHTML(finalMultiUrl)}" target="_blank" rel="noopener noreferrer" title="Other Mirrors"><span>Other Mirrors</span></a>` : ''}
                 </div>
             </div>
         `;
@@ -968,7 +1012,6 @@ function renderDownloads(movie) {
     if (movie.torrent && movie.torrent.magnet) {
         const t = movie.torrent;
         const seedersText = t.seeders ? `${t.seeders} seeders` : 'Magnet link';
-        const titleQ = cleanTitleForQuery(movie.title || '');
         cards.push(`
             <div class="dl-quality-card" style="--card-accent:#a855f7; --card-glow:rgba(168, 85, 247, 0.3);">
                 <div class="dl-card-header">
@@ -979,11 +1022,8 @@ function renderDownloads(movie) {
                     <span class="dl-codec-info">${escapeHTML(seedersText)}</span>
                 </div>
                 <div class="dl-actions-row">
-                    <a class="btn-dl-action btn-dl-direct q-4k" href="${escapeHTML(t.magnet)}" target="_self" title="Open in Torrent Client">
+                    <a class="btn-dl-action btn-dl-direct q-4k" href="${escapeHTML(t.magnet)}" target="_self" title="Open Magnet">
                         <span>Open Magnet</span>
-                    </a>
-                    <a class="btn-dl-action btn-dl-multi" href="https://thepiratebay0.org/search/${encodeURIComponent(titleQ)}/1/99/0" target="_blank" rel="noopener noreferrer" title="Search Torrents">
-                        <span>Search Torrents</span>
                     </a>
                 </div>
             </div>

@@ -1492,11 +1492,85 @@ async function loadMirrorHealth() {
             `;
         });
 
-        html += '</div>';
+        html += `
+            </div>
+            <h3 style="font-size:16px; margin: 28px 0 10px; color:var(--primary); font-weight:700;">Torrent Streaming Backend (No Visitor Keys)</h3>
+            <div class="mirror-card" style="max-width:720px;">
+                <p style="font-size:13px; color:var(--muted); margin:0 0 12px;">Configure your own <strong>TorrServer</strong> or self-hosted <strong>Webtor</strong> HTTPS server in <code>data/mirrors.json</code> to enable in-browser Torrent HD streaming for all visitors without asking for keys.</p>
+                <div style="display:grid; gap:10px;">
+                    <label style="display:flex; align-items:center; gap:8px; font-size:13px; cursor:pointer;">
+                        <input type="checkbox" id="torrentBackendEnabled" ${mirrorsData.torrentServer?.enabled ? 'checked' : ''}>
+                        <span>Enable Torrent Streaming Server on Movie & Series pages</span>
+                    </label>
+                    <div style="display:grid; grid-template-columns:1fr 2fr; gap:10px;">
+                        <div>
+                            <label style="font-size:12px; color:var(--muted); display:block; margin-bottom:4px;">Backend Engine</label>
+                            <select id="torrentBackendType" style="width:100%; padding:8px; border-radius:8px; background:var(--surface-2, #111827); color:var(--text, #f8fafc); border:1px solid var(--border, #334155);">
+                                <option value="torrserver" ${(mirrorsData.torrentServer?.type || 'torrserver') === 'torrserver' ? 'selected' : ''}>TorrServer (HTTP Stream)</option>
+                                <option value="webtor" ${mirrorsData.torrentServer?.type === 'webtor' ? 'selected' : ''}>Self-Hosted Webtor (Embed SDK)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label style="font-size:12px; color:var(--muted); display:block; margin-bottom:4px;">Server Base URL (HTTPS)</label>
+                            <input type="url" id="torrentBackendUrl" value="${escapeAttr(mirrorsData.torrentServer?.url || '')}" placeholder="https://torrent.yourdomain.com" style="width:100%; padding:8px; border-radius:8px; background:var(--surface-2, #111827); color:var(--text, #f8fafc); border:1px solid var(--border, #334155);">
+                        </div>
+                    </div>
+                    <div>
+                        <label style="font-size:12px; color:var(--muted); display:block; margin-bottom:4px;">Player Server Label</label>
+                        <input type="text" id="torrentBackendLabel" value="${escapeAttr(mirrorsData.torrentServer?.label || 'Server 7 (Torrent HD)')}" placeholder="Server 7 (Torrent HD)" style="width:100%; padding:8px; border-radius:8px; background:var(--surface-2, #111827); color:var(--text, #f8fafc); border:1px solid var(--border, #334155);">
+                    </div>
+                    <div style="display:flex; align-items:center; gap:10px; margin-top:4px;">
+                        <button type="button" class="btn-small btn-primary" onclick="saveTorrentBackendSettings()">Save Torrent Backend to mirrors.json</button>
+                        <span id="torrentBackendSaveStatus" style="font-size:12px; color:var(--muted);"></span>
+                    </div>
+                </div>
+            </div>
+        `;
         container.innerHTML = html;
 
     } catch (err) {
         container.innerHTML = `<div class="alert alert-error show">❌ Failed to inspect mirrors: ${escapeAttr(err.message)}</div>`;
+    }
+}
+
+async function saveTorrentBackendSettings() {
+    const statusEl = document.getElementById('torrentBackendSaveStatus');
+    const enabled = Boolean(document.getElementById('torrentBackendEnabled')?.checked);
+    const type = (document.getElementById('torrentBackendType')?.value || 'torrserver').trim().toLowerCase();
+    const rawUrl = (document.getElementById('torrentBackendUrl')?.value || '').trim().replace(/\/+$/, '');
+    const label = (document.getElementById('torrentBackendLabel')?.value || '').trim() || 'Server 7 (Torrent HD)';
+
+    if (enabled && (!rawUrl || !/^https?:\/\//i.test(rawUrl))) {
+        if (statusEl) statusEl.textContent = 'Enter a valid http(s) backend URL before enabling.';
+        return;
+    }
+    if (!githubAPI.username || !githubAPI.token) {
+        if (statusEl) statusEl.textContent = 'Connect GitHub credentials first to save mirrors.json.';
+        return;
+    }
+
+    if (statusEl) statusEl.textContent = 'Saving mirrors.json...';
+    try {
+        const file = await githubAPI.getFile('data/mirrors.json');
+        const currentText = file?.rawContent || (file?.content ? githubAPI.base64ToUtf8(file.content) : '');
+        const parsed = currentText ? JSON.parse(currentText) : {};
+        parsed.torrentServer = {
+            ...(parsed.torrentServer || {}),
+            enabled,
+            type: type === 'webtor' ? 'webtor' : 'torrserver',
+            url: rawUrl,
+            label
+        };
+        parsed.updatedAt = new Date().toISOString();
+        await githubAPI.updateFile(
+            'data/mirrors.json',
+            JSON.stringify(parsed, null, 2),
+            'chore(mirrors): update admin-configured torrentServer backend',
+            file?.sha || null
+        );
+        if (statusEl) statusEl.textContent = 'Saved to GitHub! Pages will update shortly.';
+    } catch (err) {
+        if (statusEl) statusEl.textContent = 'Save failed: ' + (err?.message || err);
     }
 }
 

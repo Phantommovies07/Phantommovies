@@ -611,6 +611,312 @@
         }
     }
 
+    // ─── TORRENT BACKEND ENGINE (Admin-Configured TorrServer / Self-Hosted Webtor) ───
+    const TORRENT_CACHE = new Map();
+    const DEFAULT_TRACKERS = [
+        'udp://tracker.opentrackr.org:1337/announce',
+        'udp://open.demonii.com:1337/announce',
+        'udp://open.stealth.si:80/announce',
+        'udp://tracker.torrent.eu.org:451/announce',
+        'udp://explodie.org:6969/announce'
+    ];
+    let _torrentBackend = { enabled: false, type: 'torrserver', url: '', label: 'Server 7 (Torrent HD)' };
+    let _webtorScriptPromise = null;
+
+    function configureTorrentBackend(mirrorsConfig) {
+        const cfg = mirrorsConfig?.torrentServer;
+        if (!cfg || !cfg.enabled || !cfg.url || typeof cfg.url !== 'string') {
+            _torrentBackend = {
+                enabled: false,
+                type: (cfg?.type === 'webtor') ? 'webtor' : 'torrserver',
+                url: '',
+                label: (cfg?.label || 'Server 7 (Torrent HD)').trim() || 'Server 7 (Torrent HD)'
+            };
+            return _torrentBackend;
+        }
+        let cleanUrl = '';
+        try {
+            const u = new URL(cfg.url.trim());
+            if (u.protocol === 'https:' || u.protocol === 'http:') {
+                cleanUrl = u.toString().replace(/\/+$/, '');
+            }
+        } catch (_) {}
+        _torrentBackend = {
+            enabled: Boolean(cleanUrl),
+            type: cfg.type === 'webtor' ? 'webtor' : 'torrserver',
+            url: cleanUrl,
+            label: (cfg.label || 'Server 7 (Torrent HD)').trim() || 'Server 7 (Torrent HD)'
+        };
+        return _torrentBackend;
+    }
+
+    function getTorrentBackend() {
+        return (_torrentBackend && _torrentBackend.enabled && _torrentBackend.url) ? _torrentBackend : null;
+    }
+
+    function isTorrentBackendReady() {
+        return Boolean(getTorrentBackend());
+    }
+
+    function extractInfoHash(raw) {
+        if (!raw || typeof raw !== 'string') return '';
+        const clean = raw.trim();
+        if (/^[a-f0-9]{40}$/i.test(clean)) return clean.toLowerCase();
+        if (/^[a-z2-7]{32}$/i.test(clean)) return clean.toUpperCase();
+        const m = clean.match(/xt=urn:btih:([a-f0-9]{40}|[a-z2-7]{32})/i);
+        return m ? m[1].toLowerCase() : '';
+    }
+
+    function buildMagnetUri(infoHash, title = 'PhantomMovies', sources = []) {
+        const hash = extractInfoHash(infoHash);
+        if (!hash) return '';
+        const trackers = [];
+        const seenTr = new Set();
+        const pushTr = (tr) => {
+            const clean = String(tr || '').trim();
+            if (!clean || seenTr.has(clean)) return;
+            seenTr.add(clean);
+            trackers.push(clean);
+        };
+        if (Array.isArray(sources)) {
+            sources.forEach((s) => {
+                if (typeof s === 'string' && s.startsWith('tracker:')) {
+                    pushTr(s.slice(8));
+                }
+            });
+        }
+        DEFAULT_TRACKERS.forEach(pushTr);
+        const trParams = trackers.slice(0, 8).map((t) => `tr=${encodeURIComponent(t)}`).join('&');
+        return `magnet:?xt=urn:btih:${hash}&dn=${encodeURIComponent(title || 'PhantomMovies')}${trParams ? '&' + trParams : ''}`;
+    }
+
+    function buildTorrServerStreamUrl(backendUrl, { magnet, infoHash, fileIdx = 0, filename = 'video.mp4' }) {
+        const base = String(backendUrl || '').trim().replace(/\/+$/, '');
+        const link = magnet || buildMagnetUri(infoHash, filename);
+        if (!base || !link) return '';
+        const safeName = encodeURIComponent(String(filename || 'video.mp4').replace(/[^\w.\-]+/g, '.'));
+        const idx = Number.isInteger(Number(fileIdx)) && Number(fileIdx) >= 0 ? Number(fileIdx) : 0;
+        return `${base}/stream/${safeName}?link=${encodeURIComponent(link)}&index=${idx}&play`;
+    }
+
+    function parseTorrentioStream(rawStream, fallbackTitle = 'Movie') {
+        if (!rawStream || typeof rawStream !== 'object') return null;
+        const hash = extractInfoHash(rawStream.infoHash || '');
+        if (!hash) return null;
+        const titleStr = String(rawStream.title || '');
+        const nameStr = String(rawStream.name || '');
+        const fnHint = String(rawStream.behaviorHints?.filename || '');
+        if (/\.(zip|rar|7z|iso|exe)(\s|$)/i.test(fnHint || titleStr)) return null;
+
+        const seedMatch = titleStr.match(/👤\s*(\d+)/);
+        const seeders = seedMatch ? parseInt(seedMatch[1], 10) : 0;
+        const sizeMatch = titleStr.match(/💾\s*([0-9.]+\s*(?:GB|MB|KB))/i);
+        const size = sizeMatch ? sizeMatch[1].toUpperCase() : '';
+        const shortLabel = _shortQualityLabel(`${nameStr} ${titleStr} ${fnHint}`);
+        const isCam = /\b(cam|hdcam|hdts|telesync|telecine|workprint)\b/i.test(`${nameStr} ${titleStr}`);
+        const fileIdx = Number.isInteger(rawStream.fileIdx) ? rawStream.fileIdx : 0;
+        const dn = fnHint || fallbackTitle;
+        const magnet = buildMagnetUri(hash, dn, rawStream.sources || []);
+
+        return {
+            infoHash: hash,
+            fileIdx,
+            quality: shortLabel,
+            shortLabel,
+            size: size || 'P2P Stream',
+            codec: seeders > 0 ? `${seeders} peers` : 'Torrent HD',
+            seeders,
+            isCam,
+            magnet,
+            filename: dn
+        };
+    }
+
+    async function fetchTorrentioStreams({ imdbId, season = null, episode = null }) {
+        if (!imdbId || !String(imdbId).startsWith('tt') || typeof fetch !== 'function') return [];
+        const cleanImdb = String(imdbId).trim();
+        const isSeries = season !== null && season !== undefined && episode !== null && episode !== undefined;
+        const cacheKey = isSeries ? `ts:${cleanImdb}:${season}:${episode}` : `tm:${cleanImdb}`;
+        if (TORRENT_CACHE.has(cacheKey)) return TORRENT_CACHE.get(cacheKey);
+
+        const endpoint = isSeries
+            ? `https://torrentio.strem.fun/stream/series/${encodeURIComponent(cleanImdb)}:${encodeURIComponent(season)}:${encodeURIComponent(episode)}.json`
+            : `https://torrentio.strem.fun/stream/movie/${encodeURIComponent(cleanImdb)}.json`;
+
+        try {
+            const ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+            const tid = ctrl ? setTimeout(() => ctrl.abort(), 5000) : null;
+            const resp = await fetch(endpoint, ctrl ? { signal: ctrl.signal } : {});
+            if (tid) clearTimeout(tid);
+            if (!resp.ok) {
+                TORRENT_CACHE.set(cacheKey, []);
+                return [];
+            }
+            const json = await resp.json().catch(() => null);
+            const rawList = Array.isArray(json?.streams) ? json.streams : [];
+            TORRENT_CACHE.set(cacheKey, rawList);
+            return rawList;
+        } catch (_) {
+            TORRENT_CACHE.set(cacheKey, []);
+            return [];
+        }
+    }
+
+    async function resolveTorrentPlayableOptions({ imdbId = '', season = null, episode = null, title = 'Movie', year = '', torrent = null } = {}) {
+        const backend = getTorrentBackend();
+        const rawStreams = imdbId ? await fetchTorrentioStreams({ imdbId, season, episode }) : [];
+        const parsed = [];
+
+        rawStreams.forEach((raw) => {
+            const p = parseTorrentioStream(raw, title);
+            if (p) parsed.push(p);
+        });
+
+        const hasNonCam = parsed.some((p) => !p.isCam);
+        const filtered = hasNonCam ? parsed.filter((p) => !p.isCam) : parsed;
+
+        if (torrent && torrent.magnet) {
+            const fallbackHash = extractInfoHash(torrent.infoHash || torrent.magnet);
+            if (fallbackHash && !filtered.some((p) => p.infoHash === fallbackHash)) {
+                filtered.push({
+                    infoHash: fallbackHash,
+                    fileIdx: 0,
+                    quality: _shortQualityLabel(torrent.name || '1080p'),
+                    shortLabel: _shortQualityLabel(torrent.name || '1080p'),
+                    size: torrent.size || 'P2P Stream',
+                    codec: torrent.seeders ? `${torrent.seeders} peers` : 'Torrent HD',
+                    seeders: Number(torrent.seeders || 0),
+                    isCam: false,
+                    magnet: torrent.magnet,
+                    filename: torrent.name || title
+                });
+            }
+        }
+
+        if (!filtered.length) {
+            return { hasStreams: false, options: [], defaultOption: null, defaultIndex: 0 };
+        }
+
+        // Keep highest-seeder torrent per quality tier
+        filtered.sort((a, b) => (b.seeders || 0) - (a.seeders || 0));
+        const byQuality = new Map();
+        const ps = window.PhantomSanitizer;
+
+        filtered.forEach((cand) => {
+            if (byQuality.has(cand.shortLabel)) return;
+            const cleanFn = ps?.cleanFilename
+                ? ps.cleanFilename(cand.filename || '', { title, year, s: season, ep: episode, quality: cand.shortLabel })
+                : `${title}.${cand.shortLabel}.mp4`;
+            const streamUrl = backend
+                ? (backend.type === 'torrserver'
+                    ? buildTorrServerStreamUrl(backend.url, { magnet: cand.magnet, infoHash: cand.infoHash, fileIdx: cand.fileIdx, filename: cleanFn })
+                    : cand.magnet)
+                : '';
+            byQuality.set(cand.shortLabel, {
+                ...cand,
+                downloadName: cleanFn,
+                streamUrl,
+                priority: _qualityStreamPriority(cand.shortLabel)
+            });
+        });
+
+        const options = Array.from(byQuality.values());
+        const resOrder = { '4K UHD': 4, '1080p': 3, '720p': 2, '480p': 1, '360p': 0 };
+        options.sort((a, b) => (resOrder[b.shortLabel] ?? 0) - (resOrder[a.shortLabel] ?? 0));
+
+        let defaultIndex = 0;
+        let bestPrio = -1;
+        options.forEach((opt, idx) => {
+            if (opt.priority > bestPrio) {
+                bestPrio = opt.priority;
+                defaultIndex = idx;
+            }
+        });
+
+        return {
+            hasStreams: true,
+            options,
+            defaultIndex,
+            defaultOption: options[defaultIndex]
+        };
+    }
+
+    function _loadWebtorSdkOnce() {
+        if (window.webtor) return Promise.resolve();
+        if (_webtorScriptPromise) return _webtorScriptPromise;
+        _webtorScriptPromise = new Promise((resolve, reject) => {
+            if (typeof document === 'undefined') return reject(new Error('No document'));
+            const s = document.createElement('script');
+            s.src = 'https://cdn.jsdelivr.net/npm/@webtor/embed-sdk-js/dist/index.min.js';
+            s.async = true;
+            s.charset = 'utf-8';
+            s.onload = () => resolve();
+            s.onerror = () => reject(new Error('Failed to load Webtor SDK'));
+            document.head.appendChild(s);
+        });
+        return _webtorScriptPromise;
+    }
+
+    async function mountTorrentPlayer({
+        container,
+        option,
+        poster = '',
+        title = 'Movie',
+        progressKey = '',
+        progressMeta = {},
+        onCodecFallback = null,
+        onEnded = null,
+        onProgressTick = null
+    }) {
+        const backend = getTorrentBackend();
+        if (!container || !backend || !option) {
+            if (onCodecFallback) onCodecFallback('unavailable');
+            return null;
+        }
+
+        if (backend.type === 'torrserver') {
+            if (!option.streamUrl) {
+                if (onCodecFallback) onCodecFallback('unavailable');
+                return null;
+            }
+            return mountNativePlayer({
+                container,
+                sourceUrl: option.streamUrl,
+                poster,
+                title,
+                progressKey,
+                progressMeta,
+                autoplay: true,
+                onCodecFallback,
+                onEnded,
+                onProgressTick
+            });
+        }
+
+        // Self-hosted Webtor SDK embed
+        const cfg = JSON.stringify({ baseUrl: backend.url });
+        container.innerHTML = `<video class="stream-frame" controls playsinline poster="${escapeHtml(poster)}" src="${escapeHtml(option.magnet)}" data-title="${escapeHtml(title)}" data-config='${escapeHtml(cfg)}'></video>`;
+        try {
+            await _loadWebtorSdkOnce();
+        } catch (_) {
+            if (onCodecFallback) onCodecFallback('sdk_error');
+        }
+        return null;
+    }
+
+    window.PhantomTorrent = {
+        configureTorrentBackend,
+        getTorrentBackend,
+        isBackendReady: isTorrentBackendReady,
+        extractInfoHash,
+        buildMagnetUri,
+        buildTorrServerStreamUrl,
+        parseTorrentioStream,
+        fetchTorrentioStreams,
+        resolveTorrentPlayableOptions,
+        mountTorrentPlayer
+    };
+
     window.PhantomPlayer = {
         formatClockTime,
         getSavedTime,

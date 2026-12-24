@@ -12,6 +12,7 @@ from scripts.catalog_core import (
     deduplicate_catalog_items,
     is_stream_url_broken,
 )
+from scripts.enrich_torrents import _pick_best_torrentio, NSFW_BLOCK_RE
 
 
 class ScraperUnitTests(unittest.TestCase):
@@ -88,6 +89,18 @@ class ScraperUnitTests(unittest.TestCase):
         self.assertEqual(len(dups), 1)
         self.assertEqual(dups[0]['tmdb_id'], '999')
         self.assertEqual(len(dups[0]['downloads']), 2)
+
+    def test_torrentio_picker_and_junk_filter(self):
+        self.assertTrue(bool(NSFW_BLOCK_RE.search('DNA Season 2 Episode 2-TENOKE')))
+        self.assertFalse(bool(NSFW_BLOCK_RE.search('Oppenheimer.2023.1080p.WEB-DL.mkv')))
+        picked = _pick_best_torrentio([
+            {'infoHash': 'a' * 40, 'name': 'Torrentio\n4k', 'title': 'Movie.2025.2160p.CAM.mkv\n👤 900 💾 3.0 GB'},
+            {'infoHash': 'b' * 40, 'name': 'Torrentio\n1080p', 'title': 'Movie.2025.1080p.WEB-DL.Hindi.mkv\n👤 120 💾 1.8 GB', 'sources': ['tracker:udp://t.example:1337']},
+            {'infoHash': 'c' * 40, 'name': 'Torrentio\n1080p', 'title': 'Movie.2025.1080p.zip\n👤 500 💾 1.9 GB'},
+        ], 'Movie')
+        self.assertIsNotNone(picked)
+        self.assertEqual(picked['info_hash'], 'b' * 40)
+        self.assertEqual(picked['source'], 'torrentio')
 
 
 if __name__ == '__main__':

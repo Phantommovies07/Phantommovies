@@ -192,4 +192,51 @@ assert.equal(suspAction.isWorker, false);
 assert.equal(suspAction.target, '_blank');
 assert.equal(suspAction.href, 'https://hubcloud.mov/drive/i4iyd3pin40yzy4');
 
+// PhantomTorrent Admin-Configured Backend & Torrentio Parser Tests
+const pt = sandbox.window.PhantomTorrent;
+assert.ok(pt, 'PhantomTorrent must attach to window');
+assert.ok(mirrorsCfg.torrentServer && typeof mirrorsCfg.torrentServer.enabled === 'boolean', 'mirrors.json must define torrentServer config');
+pt.configureTorrentBackend({ torrentServer: { enabled: false, type: 'torrserver', url: '' } });
+assert.equal(pt.isBackendReady(), false);
+
+pt.configureTorrentBackend({ torrentServer: { enabled: true, type: 'torrserver', url: 'https://torrent.example.com/', label: 'Server 7 (Torrent HD)' } });
+assert.equal(pt.isBackendReady(), true);
+assert.equal(pt.getTorrentBackend().type, 'torrserver');
+assert.equal(pt.getTorrentBackend().url, 'https://torrent.example.com');
+
+const parsedHash = pt.extractInfoHash('magnet:?xt=urn:btih:61065EA115B7CC3E8DB9FB5AB1F6F327F08BD1C9&dn=Matrix');
+assert.equal(parsedHash, '61065ea115b7cc3e8db9fb5ab1f6f327f08bd1c9');
+const builtStreamUrl = pt.buildTorrServerStreamUrl('https://torrent.example.com', {
+  infoHash: parsedHash,
+  fileIdx: 2,
+  filename: 'Matrix.1999.1080p.mp4'
+});
+assert.ok(builtStreamUrl.startsWith('https://torrent.example.com/stream/Matrix.1999.1080p.mp4?link='));
+assert.ok(builtStreamUrl.includes('&index=2&play'));
+
+sandbox.fetch = async (url) => {
+  if (String(url).includes('torrentio.strem.fun/stream/series/tt22297290:1:2.json')) {
+    return {
+      ok: true,
+      async json() {
+        return {
+          streams: [
+            { name: 'Torrentio\n4k', title: 'Killer.Soup.S01E02.2160p.mkv\n👤 12 💾 3.1 GB', infoHash: 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa', fileIdx: 1 },
+            { name: 'Torrentio\n720p', title: 'Killer.Soup.S01E02.720p.mkv\n👤 85 💾 450 MB', infoHash: 'bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb', fileIdx: 1 },
+            { name: 'Torrentio\n1080p', title: 'Killer.Soup.S01E02.1080p.zip\n👤 200 💾 1.5 GB', infoHash: 'cccccccccccccccccccccccccccccccccccccccc', fileIdx: 0 }
+          ]
+        };
+      }
+    };
+  }
+  return { ok: false, async json() { return null; } };
+};
+const tioOpts = await pt.resolveTorrentPlayableOptions({ imdbId: 'tt22297290', season: 1, episode: 2, title: 'Killer Soup' });
+assert.equal(tioOpts.hasStreams, true);
+assert.equal(tioOpts.options.length, 2, 'Must filter .zip archives and keep 4K & 720p');
+assert.equal(tioOpts.defaultOption.shortLabel, '720p');
+assert.ok(tioOpts.defaultOption.streamUrl.includes('&index=1&play'));
+pt.configureTorrentBackend(null);
+assert.equal(pt.isBackendReady(), false);
+
 console.log('[PASS] Frontend PhantomSanitizer, PhantomPlayer, mirrors config & dual-worker routing unit tests passed!');

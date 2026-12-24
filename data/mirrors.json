@@ -13,6 +13,13 @@
     "healthUrl": "https://phantom-gateway-dl.vercel.app/api/dl?health=1",
     "note": "Vercel HubCloud/HubDrive/HubCDN resolver with 302 handoff to Cloudflare /api/d1."
   },
+  "torrentServer": {
+    "enabled": false,
+    "type": "torrserver",
+    "url": "",
+    "label": "Server 7 (Torrent HD)",
+    "note": "Admin-configured TorrServer or self-hosted Webtor VPS base URL. Visitors never need keys; enable and set url to activate in-browser Torrent HD streaming."
+  },
   "scrapers": {
     "hdhub4u": {
       "active": "https://new10.hdhub4u.cl",

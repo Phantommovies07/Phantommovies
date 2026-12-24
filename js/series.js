@@ -392,6 +392,7 @@ async function loadLiveMirrors() {
     } catch (err) {
         console.warn('[Mirrors] Using default series providers:', err);
         await window.PhantomSanitizer?.probeWorker?.(null);
+        window.PhantomTorrent?.configureTorrentBackend?.(null);
     }
 }
 
@@ -400,6 +401,7 @@ const dynamicStreamHosts = new Set();
 async function applyLiveMirrors(data) {
     if (!data) return;
     await window.PhantomSanitizer?.probeWorker?.(data);
+    window.PhantomTorrent?.configureTorrentBackend?.(data);
     const provs = data.streaming?.providers || [];
     provs.forEach(p => {
         (p.domains || []).forEach(dom => {
@@ -548,6 +550,14 @@ function normalizeStreams(episode) {
             result.push(val);
         }
     });
+
+    const tBackend = window.PhantomTorrent?.getTorrentBackend?.();
+    if (tBackend && (imdb || (currentSeries?.torrent && currentSeries.torrent.magnet))) {
+        const tLabel = tBackend.label || 'Server 7 (Torrent HD)';
+        if (!result.some((s) => s.name === tLabel)) {
+            result.push({ name: tLabel, url: '', isTorrentStream: true, season: sNum, episode: eNum });
+        }
+    }
 
     return result.length ? result : Array.from(streamMap.values());
 }
@@ -1254,6 +1264,67 @@ function mountSeriesStream(streamObj, episode, season) {
     const title = (episode?.title) ||
         (season?.combined ? (season.title || 'Season') + ' — Combined' : currentSeries?.title);
 
+    if (streamObj.isTorrentStream && window.PhantomTorrent) {
+        player.innerHTML = `<div class="stream-placeholder"><div>▶</div><p>Finding best Torrent HD stream for S${String(sNum).padStart(2, '0')}E${String(epNum).padStart(2, '0')}...</p></div>`;
+        renderSeriesFailoverBar();
+        (async () => {
+            const resolved = await window.PhantomTorrent.resolveTorrentPlayableOptions({
+                imdbId: currentSeries.imdb_id || '',
+                season: sNum,
+                episode: epNum,
+                title: currentSeries.title || 'Series',
+                year: currentSeries.year || '',
+                torrent: currentSeries.torrent || null
+            });
+            if (!isSeriesPlaying || !currentSeries || currentStreams[currentSeriesStreamIndex] !== streamObj) return;
+            if (!resolved?.hasStreams || !resolved.defaultOption) {
+                showToast('No active torrent peers found — switching server...', 'info');
+                if (currentStreams.length > 1) autoFailoverSeriesNext('auto');
+                else player.innerHTML = `<div class="stream-placeholder"><div>▶</div><p>No active torrent streams available for this episode.</p></div>`;
+                return;
+            }
+            streamObj.qualities = resolved.options;
+            streamObj.activeQualityIndex = resolved.defaultIndex;
+            streamObj.url = resolved.defaultOption.streamUrl || '';
+            const seasons = getSeasons();
+            const episodes = season?.episodes || [];
+            const hasNextSameSeason = currentEpisodeIndex + 1 < episodes.length;
+            const nextSeasonIdx = hasNextSameSeason ? currentSeasonIndex : (currentSeasonIndex + 1 < seasons.length ? currentSeasonIndex + 1 : -1);
+            const nextEpIdx = hasNextSameSeason ? currentEpisodeIndex + 1 : 0;
+
+            currentSeriesPlayerController = await window.PhantomTorrent.mountTorrentPlayer({
+                container: player,
+                option: resolved.options[streamObj.activeQualityIndex || 0] || resolved.defaultOption,
+                poster: currentSeries?.banner || currentSeries?.poster || '',
+                title: `${currentSeries.title} S${String(sNum).padStart(2, '0')}E${String(epNum).padStart(2, '0')}`,
+                progressKey: `series:${currentSeries.id}:s${sNum}:e${epNum}`,
+                progressMeta: { type: 'series', id: currentSeries.id, season: sNum, episode: epNum },
+                onCodecFallback: () => {
+                    if (currentStreams && currentStreams.length > 1) {
+                        showToast('Switching to backup server...', 'info');
+                        autoFailoverSeriesNext('auto');
+                    } else {
+                        showToast('Torrent stream unavailable.', 'info');
+                    }
+                },
+                onEnded: () => {
+                    if (nextSeasonIdx >= 0 && seasons[nextSeasonIdx]?.episodes?.[nextEpIdx]) {
+                        showToast('Playing next episode...');
+                        setTimeout(() => {
+                            if (isSeriesPlaying) playNextEpisode(nextSeasonIdx, nextEpIdx);
+                        }, 2000);
+                    }
+                }
+            });
+            if (currentSeriesPlayerController && currentEpisodeSubtitles.length && activeSeriesSubLang) {
+                const tr = currentEpisodeSubtitles.find((s) => s.lang === activeSeriesSubLang) || currentEpisodeSubtitles[0];
+                if (tr) currentSeriesPlayerController.attachSubtitleTrack(tr, true);
+            }
+            renderSeriesFailoverBar();
+        })();
+        return;
+    }
+
     if ((streamObj.isDirectNative || isDirectVideo(streamObj.url)) && window.PhantomPlayer) {
         const opt = streamObj.qualities?.[streamObj.activeQualityIndex || 0];
         const srcUrl = opt?.streamUrl || streamObj.url;
@@ -1619,9 +1690,6 @@ function renderEpisodeDownloads() {
                     <a href="#seriesPlayerBox" onclick="window.scrollTo({top:0, behavior:'smooth'}); return false;" class="btn-dl-action btn-dl-direct q-1080p" style="max-width:220px; padding: 10px 18px; text-decoration: none;">
                         <span>Stream Above</span>
                     </a>
-                    <a href="https://thepiratebay0.org/search/${encodeURIComponent(titleQ)}/1/99/0" target="_blank" rel="noopener noreferrer" class="btn-dl-action btn-dl-multi" style="max-width:220px; padding: 10px 18px; text-decoration: none;">
-                        <span>Search Torrents</span>
-                    </a>
                 </div>
             </div>
         `;
@@ -1673,9 +1741,6 @@ function renderEpisodeDownloads() {
 
         // Multi Download Link Resolution
         let finalMultiUrl = multiUrl || finalDirectUrl;
-        if (!finalMultiUrl) {
-            finalMultiUrl = `https://thepiratebay0.org/search/${encodeURIComponent(titleQ)}/1/99/0`;
-        }
 
         return `
             <div class="dl-quality-card" style="--card-accent:${qMeta.accent}; --card-glow:${qMeta.glow};">
@@ -1690,9 +1755,7 @@ function renderEpisodeDownloads() {
                     <a class="btn-dl-action btn-dl-direct ${qClass}" href="${escapeHTML(directLinkHref)}" target="${directTarget}" rel="noopener noreferrer" ${dlAttr} ${directOnClick} data-filename="${escapeHTML(cleanFilename)}" title="Download (${escapeHTML(cleanFilename)})">
                         <span>Direct Download</span>
                     </a>
-                    <a class="btn-dl-action btn-dl-multi" href="${escapeHTML(finalMultiUrl)}" target="_blank" rel="noopener noreferrer" title="Open mirror link">
-                        <span>Other Mirrors</span>
-                    </a>
+                    ${finalMultiUrl ? `<a class="btn-dl-action btn-dl-multi" href="${escapeHTML(finalMultiUrl)}" target="_blank" rel="noopener noreferrer" title="Open mirror link"><span>Other Mirrors</span></a>` : ''}
                 </div>
             </div>
         `;
@@ -1713,9 +1776,6 @@ function renderEpisodeDownloads() {
                 <div class="dl-actions-row">
                     <a class="btn-dl-action btn-dl-direct q-4k" href="${escapeHTML(t.magnet)}" target="_self" title="Open in torrent client">
                         <span>Open Magnet</span>
-                    </a>
-                    <a class="btn-dl-action btn-dl-multi" href="https://thepiratebay0.org/search/${encodeURIComponent(titleQ)}/1/99/0" target="_blank" rel="noopener noreferrer" title="Search torrents">
-                        <span>Search Torrents</span>
                     </a>
                 </div>
             </div>
