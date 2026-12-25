@@ -1,6 +1,66 @@
 {
   "movies": [
     {
+      "id": "1798232455237",
+      "type": "movie",
+      "title": "Ghost Soldier",
+      "genre": "Feature",
+      "year": 2026,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "TRENDING",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZDM4MzMxZGUtZjE3Yi00YzE3LTlkNDktNWQ1MmEwMmZiZDEyXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BZDM4MzMxZGUtZjE3Yi00YzE3LTlkNDktNWQ1MmEwMmZiZDEyXkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt38686316?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt38686316?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/1562642"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.me/movie/imdb/tt38686316"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt38686316"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "6.3GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/5504264093",
+          "multi_url": "https://hubdrive.blog/file/5504264093",
+          "url": "https://hubdrive.blog/file/5504264093",
+          "filename": "Ghost.Soldier.2026.1080p.mkv",
+          "color": "#10b981"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=Ghost+Soldier+2026+trailer",
+      "description": "Ghost Soldier (2026) starring Jim Caviezel, Cameron Gayden.",
+      "featured": false,
+      "trending": true,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 80463,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt38686316",
+      "tmdb_id": "1562642",
+      "createdAt": "2026-12-25T21:00:47.936174+00:00",
+      "updatedAt": "2026-12-25T21:00:47.936174+00:00"
+    },
+    {
       "id": "1798212167487",
       "type": "movie",
       "title": "Mission: Cross 2",
@@ -438,7 +498,7 @@
       "description": "Vrushakarma (2026) starring Sparsh Shrivastava, Naga Chaitanya Akkineni.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 57400,
@@ -508,7 +568,7 @@
       "description": "Lambodhara 2.0 (2026) starring Anil Shetty, Kunal Kapoor.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 70222,
@@ -1154,7 +1214,7 @@
       "description": "I Play Rocky (2026) starring Anthony Ippolito, AnnaSophia Robb.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 91196,
@@ -19039,7 +19099,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BYzE5OTJkOGMtYWFiNi00NTlkLWE3ZWItY2ZlNjkyOWVhMjMyXkEyXkFqcGc@._V1_.jpg",
@@ -19079,7 +19139,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=GOAT+2026+trailer",
       "description": "GOAT (2026) starring Caleb McLaughlin, Gabrielle Union.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -19442,7 +19502,7 @@
       "description": "Sengkolo: The Catastrophe of One Suro (2026) starring Aulia Sarah, Agla Artalidia.",
       "featured": false,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 48646,
@@ -27134,7 +27194,7 @@
       "tmdb_id": "288586",
       "createdAt": "2026-12-19T09:46:36.256375+00:00",
       "updatedAt": "2026-12-25T06:38:34.711411+00:00",
-      "lastHarvestAttemptAt": "2026-12-22T15:28:40.316290+00:00",
+      "lastHarvestAttemptAt": "2026-12-25T21:01:24.051422+00:00",
       "torrent": {
         "name": "Doce citas antes de Navidad [HDTV 1080p][Cap.101].mkv",
         "seeders": 4,
@@ -30327,7 +30387,7 @@
       "tmdb_id": "64840",
       "createdAt": "2026-12-12T23:34:04.590299+00:00",
       "updatedAt": "2026-12-25T18:54:27.040610+00:00",
-      "lastHarvestAttemptAt": "2026-12-22T15:28:41.333963+00:00",
+      "lastHarvestAttemptAt": "2026-12-25T21:01:25.028340+00:00",
       "torrent": {
         "name": "Signal (2016) - S01E01 - You're Doomed (1080p BluRay x265 Silence).mkv",
         "seeders": 62,
@@ -33335,7 +33395,7 @@
       "description": "All the Love Our Hearts Carry (2026) starring Fawad Khan, Mahira Khan.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 29328,
@@ -36242,7 +36302,7 @@
       "description": "Pride and Prejudice (2026) starring Emma Corrin, Olivia Colman.",
       "featured": false,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 28515,
@@ -38264,7 +38324,7 @@
       "description": "The Man with the Bag (2026) starring Arnold Schwarzenegger, Alan Ritchson.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 22736,
@@ -39343,7 +39403,7 @@
       "description": "Pradhama Drishtiya Kuttakkar (2026) starring Parvathy Thiruvothu, Vinay Forrt.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 22493,
@@ -51377,7 +51437,7 @@
       "description": "I'm Her Most Dangerous Obsession (2025) starring Kateryna Belinska, Li Berlinskaya.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 20499,
@@ -52024,7 +52084,7 @@
       "description": "The Punisher: One Last Kill (2026) starring Jon Bernthal, Judith Light.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 24747,
@@ -56300,7 +56360,7 @@
       "description": "Don't Trouble the Trouble (2026) starring Fahadh Faasil, Ssara Palekar.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 10135,
@@ -61750,7 +61810,7 @@
       "description": "Nayi Naveli (2026) starring Yami Gautam, Sunita Rajwar.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 21836,
@@ -77848,7 +77908,7 @@
       "tmdb_id": "241606",
       "createdAt": "2026-10-10T20:25:02.184227+00:00",
       "updatedAt": "2026-10-10T20:25:02.184227+00:00",
-      "lastHarvestAttemptAt": "2026-12-22T05:00:41.686483+00:00",
+      "lastHarvestAttemptAt": "2026-12-25T21:01:11.615483+00:00",
       "torrent": {
         "name": "Karmma.Calling.S01E01.Karm.1080p.HS.WEB-DL.DDP5.1.x264--KIN.mkv",
         "seeders": 1,
@@ -78063,7 +78123,7 @@
         "magnet": "magnet:?xt=urn:btih:4D61CD127701F527EF1D0C3210E5CDE62B8E3857&dn=Chamak%20%282023%29%20S01%20EP01-06%201080p%20%28AAC%202.0%29%20%5BTam%2BTel%2BHindi%2BMal%2BKan%5D%20ESub&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "4D61CD127701F527EF1D0C3210E5CDE62B8E3857"
       },
-      "lastHarvestAttemptAt": "2026-12-22T05:00:42.241395+00:00"
+      "lastHarvestAttemptAt": "2026-12-25T21:01:12.193541+00:00"
     },
     {
       "id": "1791663897740",
@@ -78207,7 +78267,7 @@
         "magnet": "magnet:?xt=urn:btih:60FDADFAC9C311C8E40A0B614476625924A46667&dn=The.Village.2004.1080p.WEBRip.DDP5.1.x265.10bit-GalaxyRG265&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "60FDADFAC9C311C8E40A0B614476625924A46667"
       },
-      "lastHarvestAttemptAt": "2026-12-22T05:00:43.201058+00:00"
+      "lastHarvestAttemptAt": "2026-12-25T21:01:13.178097+00:00"
     },
     {
       "id": "1791663896297",
@@ -78351,7 +78411,7 @@
         "magnet": "magnet:?xt=urn:btih:30CCF9498C8320F50862A860A8C4EFC982EBDCE2&dn=P%20I%20Meena%20S01E07%20The%20Boat%20Called%20Ujaan%201080p%20HEVC%20x265-MeGusta&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "30CCF9498C8320F50862A860A8C4EFC982EBDCE2"
       },
-      "lastHarvestAttemptAt": "2026-12-22T05:00:43.782246+00:00"
+      "lastHarvestAttemptAt": "2026-12-25T21:01:13.796621+00:00"
     },
     {
       "id": "1791663896437",
@@ -82615,7 +82675,7 @@
       "tmdb_id": "230418",
       "createdAt": "2026-10-10T20:09:55.110691+00:00",
       "updatedAt": "2026-10-10T20:09:55.110691+00:00",
-      "lastHarvestAttemptAt": "2026-12-22T05:00:44.355402+00:00",
+      "lastHarvestAttemptAt": "2026-12-25T21:01:14.374449+00:00",
       "torrent": {
         "name": "Choona.S01E01.Sleep.with.the.Fishes.1080p.NF.WEB-DL.DDP5.1.Atmos.HDR.H.265-REL1VIN.mkv",
         "seeders": 5,
@@ -85424,7 +85484,7 @@
       "tmdb_id": "288673",
       "createdAt": "2026-10-07T18:03:15.327599+00:00",
       "updatedAt": "2026-11-27T01:53:25.735055+00:00",
-      "lastHarvestAttemptAt": "2026-12-22T05:00:44.943401+00:00",
+      "lastHarvestAttemptAt": "2026-12-25T21:01:15.087974+00:00",
       "torrent": {
         "name": "Carrie S01 E01.mkv",
         "seeders": 486,
@@ -85599,7 +85659,7 @@
       "tmdb_id": "337653",
       "createdAt": "2026-10-07T18:03:12.602469+00:00",
       "updatedAt": "2026-11-27T01:53:26.748733+00:00",
-      "lastHarvestAttemptAt": "2026-12-22T05:00:45.717064+00:00",
+      "lastHarvestAttemptAt": "2026-12-25T21:01:15.877941+00:00",
       "torrent": {
         "name": "Ishqa.Ishqa.S01E01.1080p.WEB-DL.Hindi.AAC5.1.SDR.H.264-Extraflix.Pw.mkv",
         "seeders": 2,
@@ -85736,7 +85796,7 @@
       "tmdb_id": "285322",
       "createdAt": "2026-10-08T15:05:59.909862+00:00",
       "updatedAt": "2026-12-18T22:16:17.589655+00:00",
-      "lastHarvestAttemptAt": "2026-12-22T05:00:46.513064+00:00",
+      "lastHarvestAttemptAt": "2026-12-25T21:01:16.635671+00:00",
       "torrent": {
         "name": "Below.S01E01.Come.Home.Year.1080p.NF.WEB-DL.H.264-EniaHD.mkv",
         "seeders": 396,
@@ -86657,7 +86717,7 @@
       "tmdb_id": "203202",
       "createdAt": "2026-10-10T16:42:22.406524+00:00",
       "updatedAt": "2026-12-07T21:01:30.931328+00:00",
-      "lastHarvestAttemptAt": "2026-12-22T05:00:47.252148+00:00",
+      "lastHarvestAttemptAt": "2026-12-25T21:01:17.430710+00:00",
       "torrent": {
         "name": "Rana Naidu S01e01 Hes Back 1080p FiberMovies.com.mkv",
         "seeders": 1,
@@ -88250,7 +88310,7 @@
       "tmdb_id": "200946",
       "createdAt": "2026-10-10T10:19:51.010457+00:00",
       "updatedAt": "2026-10-10T10:19:51.010457+00:00",
-      "lastHarvestAttemptAt": "2026-12-22T05:00:48.227728+00:00",
+      "lastHarvestAttemptAt": "2026-12-25T21:01:18.408102+00:00",
       "torrent": {
         "name": "Dhootha_S01E01_The Puzzle.mp4",
         "seeders": 1,
@@ -88775,7 +88835,7 @@
       "tmdb_id": "200881",
       "createdAt": "2026-10-10T10:19:48.864224+00:00",
       "updatedAt": "2026-12-07T21:01:30.932457+00:00",
-      "lastHarvestAttemptAt": "2026-12-22T15:28:35.408465+00:00",
+      "lastHarvestAttemptAt": "2026-12-25T21:01:19.155034+00:00",
       "torrent": {
         "name": "Vadhandhi - The Fable of Velonie S01E01 720p 10bit DS4K AMZN WEBRip x265 HEVC Hindi AAC 2.0 ESub ~ Immortal.mkv",
         "seeders": 3,
@@ -90547,7 +90607,7 @@
       "tmdb_id": "218539",
       "createdAt": "2026-10-10T03:38:59.748319+00:00",
       "updatedAt": "2026-11-27T12:53:25.695520+00:00",
-      "lastHarvestAttemptAt": "2026-12-22T15:28:36.412631+00:00",
+      "lastHarvestAttemptAt": "2026-12-25T21:01:20.111703+00:00",
       "torrent": {
         "name": "My Demon (2023) S01E01 1080p 10bit NF WEBRip x265 HEVC [ Hindi DDP 2.0 – Korean AAC 2.0 ] ESub ~ TheAvi ~ PSA [ProtonMovies].mkv",
         "seeders": 13,
@@ -91040,7 +91100,7 @@
       "tmdb_id": "253960",
       "createdAt": "2026-10-10T03:38:57.383324+00:00",
       "updatedAt": "2026-11-27T12:53:32.509775+00:00",
-      "lastHarvestAttemptAt": "2026-12-22T15:28:36.995261+00:00",
+      "lastHarvestAttemptAt": "2026-12-25T21:01:20.706054+00:00",
       "torrent": {
         "name": "Human Vapor - S01E01 - The Interview.mkv",
         "seeders": 64,
@@ -91927,7 +91987,7 @@
       "tmdb_id": "127862",
       "createdAt": "2026-10-09T23:44:49.008373+00:00",
       "updatedAt": "2026-10-09T23:44:49.008373+00:00",
-      "lastHarvestAttemptAt": "2026-12-22T15:28:37.803593+00:00",
+      "lastHarvestAttemptAt": "2026-12-25T21:01:21.509547+00:00",
       "torrent": {
         "name": "Eclipse [HDTV 1080p][Cap.101].mkv",
         "seeders": 3,
@@ -92406,7 +92466,7 @@
       "tmdb_id": "126098",
       "createdAt": "2026-10-09T23:44:46.832859+00:00",
       "updatedAt": "2026-12-07T21:01:30.934200+00:00",
-      "lastHarvestAttemptAt": "2026-12-22T15:28:38.353680+00:00",
+      "lastHarvestAttemptAt": "2026-12-25T21:01:22.101532+00:00",
       "torrent": {
         "name": "Maharani S01E01 Hindi 720p WEBRip AAC ESubs x264 - LOKiHD - Telly.mkv",
         "seeders": 7,
@@ -92957,7 +93017,7 @@
       "tmdb_id": "105759",
       "createdAt": "2026-10-09T23:44:44.577605+00:00",
       "updatedAt": "2026-12-07T21:01:30.934422+00:00",
-      "lastHarvestAttemptAt": "2026-12-22T15:28:39.348703+00:00",
+      "lastHarvestAttemptAt": "2026-12-25T21:01:23.068476+00:00",
       "torrent": {
         "name": "Undekhi 2020 S01 Hindi 720p WEBRip x264 AAC ESubs - LOKiHD - Tel",
         "seeders": 5,
@@ -98199,7 +98259,7 @@
       "tmdb_id": "230020",
       "createdAt": "2026-10-09T03:54:44.723261+00:00",
       "updatedAt": "2026-12-07T21:01:30.937092+00:00",
-      "lastHarvestAttemptAt": "2026-12-22T15:28:42.328568+00:00",
+      "lastHarvestAttemptAt": "2026-12-25T21:01:25.975312+00:00",
       "torrent": {
         "name": "Half.CA.2023.S01E01.CA.Kyun.Karna.Hai.1080p.AMZN.WEB-DL.AAC2.0.H.265-FunnYMiKA3LS0N.mkv",
         "seeders": 3,
@@ -98829,7 +98889,7 @@
       "tmdb_id": "96312",
       "createdAt": "2026-10-09T03:54:41.984294+00:00",
       "updatedAt": "2026-12-07T21:01:30.937399+00:00",
-      "lastHarvestAttemptAt": "2026-12-22T15:28:43.307879+00:00",
+      "lastHarvestAttemptAt": "2026-12-25T21:01:26.911451+00:00",
       "torrent": {
         "name": "Cubicles - S01E01 - Access Denied.mkv",
         "seeders": 1,
@@ -99145,7 +99205,52 @@
           "url": "https://www.2embed.cc/embedtv/tt26750072&s=1&e=1"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD Pack",
+          "size": "4.1 GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "Season Pack Cloud",
+          "direct_url": "https://hubcloud.mov/drive/1ol34zgossvsa1a",
+          "multi_url": "https://hubcloud.mov/drive/1ol34zgossvsa1a",
+          "url": "https://hubcloud.mov/drive/1ol34zgossvsa1a",
+          "color": "#c084fc",
+          "filename": "SK.Sir.Ki.Class.(2023).S01.[E01-03].2160p.SDR.YT.UHD.WEB-DL.Hindi.DD2.0.VP9.AtishMKV.zip"
+        },
+        {
+          "quality": "1080p Full HD Pack",
+          "size": "950 MB",
+          "codec": "10-Bit HEVC x265",
+          "server": "Season Pack Cloud",
+          "direct_url": "https://hubcloud.mov/drive/q661icydw6tuiui",
+          "multi_url": "https://hubcloud.mov/drive/q661icydw6tuiui",
+          "url": "https://hubcloud.mov/drive/q661icydw6tuiui",
+          "color": "#34d399",
+          "filename": "SK.Sir.Ki.Class.(2023).S01.[E01-03].1080p.YT.WEB-DL.Hindi.DD2.0.x264.AtishMKV.zip"
+        },
+        {
+          "quality": "720p HD Pack",
+          "size": "580 MB",
+          "codec": "WEB-DL Clean",
+          "server": "Season Pack Cloud",
+          "direct_url": "https://hubcloud.mov/drive/jlcwlueaaco1dud",
+          "multi_url": "https://hubcloud.mov/drive/jlcwlueaaco1dud",
+          "url": "https://hubcloud.mov/drive/jlcwlueaaco1dud",
+          "color": "#38bdf8",
+          "filename": "SK.Sir.Ki.Class.(2023).S01.[E01-03].720p.YT.WEBRip.Hindi.DD2.0.x264.AtishMKV.zip"
+        },
+        {
+          "quality": "480p SD Pack",
+          "size": "248 MB",
+          "codec": "WEB-DL Clean",
+          "server": "Season Pack Cloud",
+          "direct_url": "https://hubcloud.mov/drive/wlttbuxh39ubmvl",
+          "multi_url": "https://hubcloud.mov/drive/wlttbuxh39ubmvl",
+          "url": "https://hubcloud.mov/drive/wlttbuxh39ubmvl",
+          "color": "#fbbf24",
+          "filename": "SK.Sir.Ki.Class.(2023).S01.[E01-03].480p.YT.WEBRip.Hindi.DD2.0.x264.AtishMKV.zip"
+        }
+      ],
       "seasons": [
         {
           "seasonNumber": 1,
@@ -99229,7 +99334,7 @@
       "tmdb_id": "220842",
       "createdAt": "2026-10-08T20:57:17.279556+00:00",
       "updatedAt": "2026-12-23T06:21:43.440532+00:00",
-      "lastHarvestAttemptAt": "2026-12-22T15:28:44.853970+00:00"
+      "lastHarvestAttemptAt": "2026-12-25T21:01:28.508987+00:00"
     },
     {
       "id": "1791493045111",
@@ -99322,7 +99427,41 @@
           "url": "https://autoembed.co/movie/imdb/tt0195231"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "12 GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/wuuwstxso1ynulo",
+          "multi_url": "https://hubcloud.mov/drive/wuuwstxso1ynulo",
+          "url": "https://hubcloud.mov/drive/wuuwstxso1ynulo",
+          "color": "#34d399",
+          "filename": "Satya.1998.BluRay.1080p.Hindi.FLAC.+.DD.5.1.x264.ZINKMOVIES.ZINKMOVIES.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "1.5 GB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/lip3dc30bjw1njx",
+          "multi_url": "https://hubcloud.mov/drive/lip3dc30bjw1njx",
+          "url": "https://hubcloud.mov/drive/lip3dc30bjw1njx",
+          "color": "#38bdf8",
+          "filename": "Satya.1998.BluRay.720p.Hindi.AAC.5.1.x264.ZINKMOVIES.ZINKMOVIES.mkv"
+        },
+        {
+          "quality": "480p SD",
+          "size": "1.6 GB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/pbcliocpvut1iuk",
+          "multi_url": "https://hubcloud.mov/drive/pbcliocpvut1iuk",
+          "url": "https://hubcloud.mov/drive/pbcliocpvut1iuk",
+          "color": "#fbbf24",
+          "filename": "Satya.(1998).Hindi.DVD.480p.AVC.AAC.2.0.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Satya+1998+trailer",
       "description": "Satya (1998) starring J.D. Chakravarthi, Manoj Bajpayee.",
@@ -99337,7 +99476,7 @@
       "imdb_id": "tt0195231",
       "tmdb_id": "21502",
       "createdAt": "2026-10-08T20:57:16.157861+00:00",
-      "updatedAt": "2026-12-25T18:54:30.999600+00:00",
+      "updatedAt": "2026-12-25T21:01:09.304974+00:00",
       "torrent": {
         "name": "Satya (1998) (1080p BDRip Hybrid x265 10bit EAC3 5.1 - timesuck).mkv",
         "seeders": 2,
@@ -99345,7 +99484,8 @@
         "magnet": "magnet:?xt=urn:btih:fe60cbc90de8d96785b8c4add8cc2025dd8cad19&dn=Satya%20%281998%29%20%281080p%20BDRip%20Hybrid%20x265%2010bit%20EAC3%205.1%20-%20timesuck%29.mkv&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "fe60cbc90de8d96785b8c4add8cc2025dd8cad19",
         "source": "torrentio"
-      }
+      },
+      "lastHarvestAttemptAt": "2026-12-25T21:01:09.304974+00:00"
     },
     {
       "id": "1791493045147",
@@ -100420,7 +100560,7 @@
       "tmdb_id": "275204",
       "createdAt": "2026-10-08T20:57:11.870423+00:00",
       "updatedAt": "2026-11-27T23:41:58.887577+00:00",
-      "lastHarvestAttemptAt": "2026-12-22T15:28:45.409659+00:00",
+      "lastHarvestAttemptAt": "2026-12-25T21:01:29.075015+00:00",
       "torrent": {
         "name": "Dhindora - S01E01 - Lag Gayi 1080p SDR [hin].mkv",
         "seeders": 13,
@@ -104241,7 +104381,7 @@
       "tmdb_id": "69710",
       "createdAt": "2026-10-08T04:31:02.053422+00:00",
       "updatedAt": "2026-11-28T08:15:40.403787+00:00",
-      "lastHarvestAttemptAt": "2026-12-22T15:28:45.982180+00:00",
+      "lastHarvestAttemptAt": "2026-12-25T21:01:29.635461+00:00",
       "torrent": {
         "name": "tvf.tripling.S01E01.x265[GreatIndiaRipper]",
         "seeders": 1,
@@ -109343,7 +109483,7 @@
       "tmdb_id": "248259",
       "createdAt": "2026-10-07T19:38:58.848973+00:00",
       "updatedAt": "2026-11-28T17:49:11.404924+00:00",
-      "lastHarvestAttemptAt": "2026-12-22T15:28:46.913348+00:00",
+      "lastHarvestAttemptAt": "2026-12-25T21:01:30.636094+00:00",
       "torrent": {
         "name": "Lootere.S01E01.Welcome.to.Somalia.2160p.HS.WEB-DL.Hindi.DDP5.1.Atmos.H.265-Archie.mkv",
         "seeders": 0,
@@ -133510,8 +133650,8 @@
   "settings": {
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
-    "totalMovies": 614,
-    "lastUpdated": "2026-12-25T18:54:38.725469+00:00",
+    "totalMovies": 615,
+    "lastUpdated": "2026-12-25T21:01:08.908839+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -133544,7 +133684,7 @@
       "buttonText": "📩 Request on Telegram"
     },
     "totalSeries": 178,
-    "totalTitles": 792,
+    "totalTitles": 793,
     "stats": {
       "baseTotal": 5000,
       "base4K": 1800,
