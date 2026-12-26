@@ -648,7 +648,7 @@
       "description": "Cosmic Samson (2026) starring Riyaa Jithu, Sandeep Pradeep.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 62230,
@@ -1100,7 +1100,7 @@
       "description": "The Substitute (2026) starring Bae Hyun-Sung, Cha Kang-Yoon.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 113159,
@@ -3606,7 +3606,7 @@
       "description": "Tony (2026) starring Dominic Sessa, Antonio Banderas.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 71569,
@@ -18989,7 +18989,7 @@
       "description": "Project Hail Mary (2026) starring Ryan Gosling, Sandra Hüller.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 89837,
@@ -19057,7 +19057,7 @@
       "description": "Doosra (2026) starring Plabita Borthakur, Ankur Vikal.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 52178,
@@ -19311,7 +19311,7 @@
       "description": "The Further Mis-Adventures of Cliff Booth (2026) starring Brad Pitt, Elizabeth Debicki.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 71552,
@@ -30061,7 +30061,7 @@
       "tmdb_id": "237890",
       "createdAt": "2026-12-16T20:39:10.511893+00:00",
       "updatedAt": "2026-12-23T06:21:45.451517+00:00",
-      "lastHarvestAttemptAt": "2026-12-23T04:16:01.778591+00:00",
+      "lastHarvestAttemptAt": "2026-12-26T10:52:03.707688+00:00",
       "torrent": {
         "name": "messis.world.cup.the.rise.of.a.legend.s01e01.1080p.web.h264-successfulcrab[EZTVx.to].mkv",
         "seeders": 4,
@@ -33537,7 +33537,7 @@
       "description": "Orijinal (2026) starring Sreenath Bhasi, Abhiram Radhakrishnan.",
       "featured": false,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 14995,
@@ -33635,7 +33635,7 @@
       "description": "Clayface (2026) starring Tom Rhys Harries, Tim Faraday.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 5084,
@@ -33918,7 +33918,7 @@
       "description": "O Saathi Re (2026) starring Aditi Rao Hydari, Arjun Rampal.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 9475,
@@ -37803,7 +37803,7 @@
       "description": "Final Table (2026) starring Ahn Hyo-seop, Lee Jun-young.",
       "featured": false,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 18250,
@@ -38901,7 +38901,7 @@
       "tmdb_id": "295261",
       "createdAt": "2026-11-30T05:28:16.116271+00:00",
       "updatedAt": "2026-12-07T21:01:30.899430+00:00",
-      "lastHarvestAttemptAt": "2026-12-23T04:15:58.617540+00:00",
+      "lastHarvestAttemptAt": "2026-12-26T10:52:01.093918+00:00",
       "torrent": {
         "name": "Human 2025 S01E01 Origins 1080p AMZN WEB-DL DDP2 0 H 264-RAWR[EZTVx.to].mkv",
         "seeders": 10,
@@ -51422,7 +51422,7 @@
       "description": "I'm Her Most Dangerous Obsession (2025) starring Kateryna Belinska, Li Berlinskaya.",
       "featured": false,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 20499,
@@ -54897,7 +54897,7 @@
       "tmdb_id": "314939",
       "createdAt": "2026-10-31T22:57:13.247246+00:00",
       "updatedAt": "2026-12-07T21:01:30.906704+00:00",
-      "lastHarvestAttemptAt": "2026-12-23T04:15:59.991783+00:00",
+      "lastHarvestAttemptAt": "2026-12-26T10:52:02.229675+00:00",
       "torrent": {
         "name": "A.Love.Other.Than.Yours.S01E01.1080p.WEB-DL.Hindi-Korean.AAC2.0.SDR.H.264-Extraflix.Pw.mkv",
         "seeders": 7,
@@ -58643,7 +58643,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BMzBhMmZiMjktYTdmZS00ZTJjLTk1ZTEtMGMzNjlhNmZiYjhmXkEyXkFqcGc@._V1_.jpg",
@@ -58679,8 +58679,8 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Udta+Teer+2026+trailer",
       "description": "Udta Teer (2026) starring Ayushmann Khurrana, Raghubir Yadav.",
       "featured": false,
-      "trending": false,
-      "heroSlide": false,
+      "trending": true,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 15888,
@@ -66096,7 +66096,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "south_new",
       "industry": "South",
       "poster": "https://m.media-amazon.com/images/M/MV5BYjRkYzAzNjktZmRhMy00NjRiLWE0OTMtYmRmMTE5NDkzY2NlXkEyXkFqcGc@._V1_.jpg",
@@ -66131,7 +66131,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Star+Wars:+The+Mandalorian+and+Grogu+2026+trailer",
       "description": "Star Wars: The Mandalorian and Grogu (2026) starring Pedro Pascal, Brendan Wayne.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -72480,7 +72480,41 @@
           "url": "https://autoembed.co/movie/imdb/tt29330913"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "4K Ultra HD",
+          "size": "12.6GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/3do8hw3ndeh2ib7",
+          "multi_url": "https://hubdrive.blog/file/2785008014",
+          "url": "https://hubcloud.mov/drive/3do8hw3ndeh2ib7",
+          "color": "#c084fc",
+          "filename": "Vicky.Vidya.Ka.Woh.Wala.Video.2024.2160p.WEB.DL.mkv"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "1.7GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/qgsnllhaqjsgedw",
+          "multi_url": "https://hubdrive.blog/file/2311917403",
+          "url": "https://hubcloud.mov/drive/qgsnllhaqjsgedw",
+          "color": "#34d399",
+          "filename": "Vicky.Vidya.Ka.Woh.Wala.Video.2024.1080p.WEB.DL.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "800MB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/ewju81vfhgqen0i",
+          "multi_url": "https://hubdrive.blog/file/1813691136",
+          "url": "https://hubcloud.mov/drive/ewju81vfhgqen0i",
+          "color": "#38bdf8",
+          "filename": "Vicky.Vidya.Ka.Woh.Wala.Video.2024.720p.WEB.DL.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Vicky+Vidya+Ka+Woh+Wala+Video+2024+trailer",
       "description": "Vicky Vidya Ka Woh Wala Video (2024) starring Rajkummar Rao, Triptii Dimri.",
@@ -72495,14 +72529,15 @@
       "imdb_id": "tt29330913",
       "tmdb_id": "1213712",
       "createdAt": "2026-10-11T03:12:02.817862+00:00",
-      "updatedAt": "2026-12-26T06:22:18.452392+00:00",
+      "updatedAt": "2026-12-26T10:51:51.818549+00:00",
       "torrent": {
         "name": "Vicky Vidya Ka Woh Wala Video (2024) Hindi TRUE WEB-DL - 1080p - AVC - UNTOUCHED",
         "seeders": 3,
         "size": "2.9 GB",
         "magnet": "magnet:?xt=urn:btih:54380BB21B09EE0AD23C1B6D035A87D599FAF3C0&dn=Vicky%20Vidya%20Ka%20Woh%20Wala%20Video%20%282024%29%20Hindi%20TRUE%20WEB-DL%20-%201080p%20-%20AVC%20-%20UNTOUCHED&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "54380BB21B09EE0AD23C1B6D035A87D599FAF3C0"
-      }
+      },
+      "lastHarvestAttemptAt": "2026-12-26T10:51:51.818549+00:00"
     },
     {
       "id": "1791688329878",
@@ -88555,7 +88590,30 @@
           "url": "https://autoembed.co/movie/imdb/tt6950476"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "2.2 GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/vdzpvyey4buej4s",
+          "multi_url": "https://hubcloud.mov/drive/vdzpvyey4buej4s",
+          "url": "https://hubcloud.mov/drive/vdzpvyey4buej4s",
+          "color": "#34d399",
+          "filename": "Tejas.2023.1080p.Hindi.WEB-DL.5.1.x264.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "956 MB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/fcf6zf2euqr68fh",
+          "multi_url": "https://hubcloud.mov/drive/fcf6zf2euqr68fh",
+          "url": "https://hubcloud.mov/drive/fcf6zf2euqr68fh",
+          "color": "#38bdf8",
+          "filename": "Tejas.2023.720p.Hindi.WEB-DL.5.1.x264.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Tejas+2023+trailer",
       "description": "Tejas (2023) starring Kangana Ranaut, Anshul Chauhan.",
@@ -88570,7 +88628,7 @@
       "imdb_id": "tt6950476",
       "tmdb_id": "737370",
       "createdAt": "2026-10-10T10:19:49.253829+00:00",
-      "updatedAt": "2026-12-26T06:22:14.726551+00:00",
+      "updatedAt": "2026-12-26T10:51:57.755714+00:00",
       "torrent": {
         "name": "Tejas.2023.1080p.Zee5.WEB-DL.HINDI.DDP5.1.H.264-GOPIHD.mkv",
         "seeders": 2,
@@ -88578,7 +88636,8 @@
         "magnet": "magnet:?xt=urn:btih:1bafe7fa12fba48ac424294016898e4df929e5aa&dn=Tejas.2023.1080p.Zee5.WEB-DL.HINDI.DDP5.1.H.264-GOPIHD.mkv&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "1bafe7fa12fba48ac424294016898e4df929e5aa",
         "source": "torrentio"
-      }
+      },
+      "lastHarvestAttemptAt": "2026-12-26T10:51:57.755714+00:00"
     },
     {
       "id": "1791627596982",
@@ -110909,7 +110968,7 @@
       "tmdb_id": "235356",
       "createdAt": "2026-10-07T19:38:51.276019+00:00",
       "updatedAt": "2026-11-28T23:54:52.391373+00:00",
-      "lastHarvestAttemptAt": "2026-12-23T04:16:02.477559+00:00",
+      "lastHarvestAttemptAt": "2026-12-26T10:52:04.326586+00:00",
       "torrent": {
         "name": "Kaala Paani S01 E01.mkv",
         "seeders": 5,
@@ -112013,7 +112072,7 @@
       "tmdb_id": "88177",
       "createdAt": "2026-10-07T19:38:47.687927+00:00",
       "updatedAt": "2026-11-28T23:54:54.309052+00:00",
-      "lastHarvestAttemptAt": "2026-12-23T04:16:03.148714+00:00",
+      "lastHarvestAttemptAt": "2026-12-26T10:52:04.903646+00:00",
       "torrent": {
         "name": "Criminal Justice S01E01 Once Upon A Night 1080p WEB-DL H264 AAC ESub-DusIcTv.mkv",
         "seeders": 11,
@@ -114523,7 +114582,7 @@
       "tmdb_id": "124411",
       "createdAt": "2026-10-07T19:38:39.808065+00:00",
       "updatedAt": "2026-12-07T21:01:30.946176+00:00",
-      "lastHarvestAttemptAt": "2026-12-23T04:16:04.372095+00:00",
+      "lastHarvestAttemptAt": "2026-12-26T10:52:05.972493+00:00",
       "torrent": {
         "name": "Aspirants - S01E01 - UPSC - Optional Me Kya Hai 1080p SDR [hin].mkv",
         "seeders": 1,
@@ -114731,7 +114790,7 @@
       "tmdb_id": "203832",
       "createdAt": "2026-10-07T19:38:38.528915+00:00",
       "updatedAt": "2026-12-07T21:01:30.946289+00:00",
-      "lastHarvestAttemptAt": "2026-12-23T04:16:05.810356+00:00",
+      "lastHarvestAttemptAt": "2026-12-26T10:52:07.181562+00:00",
       "torrent": {
         "name": "Taaza Khabar 2023 Hindi S01E01 1080p DSNP WEB-DL DDP5.1.H.265 HEVC ESUB-[Elton].mkv",
         "seeders": 4,
@@ -115913,7 +115972,7 @@
       "tmdb_id": "100612",
       "createdAt": "2026-10-07T19:38:34.580824+00:00",
       "updatedAt": "2026-12-07T21:01:30.947003+00:00",
-      "lastHarvestAttemptAt": "2026-12-23T04:16:06.993407+00:00",
+      "lastHarvestAttemptAt": "2026-12-26T10:52:08.169870+00:00",
       "torrent": {
         "name": "Special.Ops.1.5.S01E01.Aandhi.1080p.DSNP.WEB-DL.Hindi.DD+5.1.x264-Telly.mkv",
         "seeders": 4,
@@ -116087,7 +116146,7 @@
       "tmdb_id": "138211",
       "createdAt": "2026-10-07T19:38:32.844891+00:00",
       "updatedAt": "2026-12-07T21:01:30.947104+00:00",
-      "lastHarvestAttemptAt": "2026-12-23T04:16:08.178578+00:00",
+      "lastHarvestAttemptAt": "2026-12-26T10:52:09.106455+00:00",
       "torrent": {
         "name": "Rocket Boys (2022) S01 EP01-08 1080p ESub(AAC 2.0)[Tam + Tel + Hin + Mal + Kan]",
         "seeders": 5,
@@ -116232,7 +116291,7 @@
       "tmdb_id": "90966",
       "createdAt": "2026-10-07T19:38:31.616284+00:00",
       "updatedAt": "2026-11-28T23:55:26.378754+00:00",
-      "lastHarvestAttemptAt": "2026-12-23T04:16:09.358434+00:00",
+      "lastHarvestAttemptAt": "2026-12-26T10:52:10.069018+00:00",
       "torrent": {
         "name": "Gullak.S01E01.1080p.WEB-DL.Hindi-Kannada.AAC2.0.SDR.H.264-Extraflix.Pw.mkv",
         "seeders": 6,
@@ -124147,7 +124206,7 @@
       "tmdb_id": "79352",
       "createdAt": "2026-10-07T18:07:53.789764+00:00",
       "updatedAt": "2026-12-07T21:01:30.950749+00:00",
-      "lastHarvestAttemptAt": "2026-12-23T04:16:10.279463+00:00",
+      "lastHarvestAttemptAt": "2026-12-26T10:52:10.831465+00:00",
       "torrent": {
         "name": "Sacred Games 2019 Hindi S01E01 1080p NF WEBRip x264 DD 5.1 MSubs - LOKiHD - Telly.mkv",
         "seeders": 4,
@@ -127227,7 +127286,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "south_new",
       "industry": "South",
       "poster": "https://m.media-amazon.com/images/M/MV5BZjUwNzM2MmMtYjZmNS00N2QwLWJhYWUtODFkOTgzM2M2ZTc3XkEyXkFqcGc@._V1_.jpg",
@@ -127279,7 +127338,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Jailer+2+2026+trailer",
       "description": "Jailer 2 (2026) starring Vijay Sethupathi, Hrithik Roshan.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -129376,7 +129435,7 @@
       "createdAt": "2026-10-06T22:22:36.311212+00:00",
       "updatedAt": "2026-10-06T22:22:36.311212+00:00",
       "category": "series",
-      "lastHarvestAttemptAt": "2026-12-23T04:16:11.838740+00:00",
+      "lastHarvestAttemptAt": "2026-12-26T10:52:11.855973+00:00",
       "torrent": {
         "name": "Red.Queen.S01E01.1080p.LATINO.ENG.HINDI.TAMIL.TELUGU.DDP5.1.MKV-BEN.THE.MEN.mkv",
         "seeders": 1,
@@ -129574,7 +129633,7 @@
       "createdAt": "2026-10-06T22:03:19.588457+00:00",
       "updatedAt": "2026-11-10T21:22:47.597557+00:00",
       "category": "series",
-      "lastHarvestAttemptAt": "2026-12-23T04:16:13.020993+00:00",
+      "lastHarvestAttemptAt": "2026-12-26T10:52:12.798973+00:00",
       "torrent": {
         "name": "lanterns.2026.s01e01.1080p.web.h264-cakes[EZTVx.to].mkv",
         "seeders": 656,
@@ -131982,7 +132041,7 @@
       "category": "series",
       "imdb_id": "tt40617568",
       "tmdb_id": "335332",
-      "lastHarvestAttemptAt": "2026-12-23T04:16:14.132863+00:00",
+      "lastHarvestAttemptAt": "2026-12-26T10:52:13.549314+00:00",
       "torrent": {
         "name": "Waiting Hai S01E01 720p 10bit DS4K AMZN WEBRip x265 HEVC Hindi DDP 5.1 ESub - Immortal.mkv",
         "seeders": 23,
@@ -132156,7 +132215,7 @@
       "category": "series",
       "tmdb_id": "283657",
       "imdb_id": "tt0097441",
-      "lastHarvestAttemptAt": "2026-12-23T04:16:15.059724+00:00"
+      "lastHarvestAttemptAt": "2026-12-26T10:52:14.337017+00:00"
     },
     {
       "id": "1789665325987",
@@ -132606,7 +132665,7 @@
       "category": "series",
       "tmdb_id": "259837",
       "imdb_id": "tt34440854",
-      "lastHarvestAttemptAt": "2026-12-23T04:16:16.002055+00:00",
+      "lastHarvestAttemptAt": "2026-12-26T10:52:15.079248+00:00",
       "torrent": {
         "name": "The.Wonderfools.S01E01.1080p.WEB-DL.Hindi-English.AAC5.1.SDR.H.264-Extraflix.Pw.mkv",
         "seeders": 2,
@@ -133306,7 +133365,7 @@
       "year": 2026,
       "duration": "2h 47m",
       "rating": 6.7,
-      "badge": "",
+      "badge": "TRENDING",
       "poster": "https://image.tmdb.org/t/p/w500/wHTNsZxvlfRAndc52hGlbdCUXKS.jpg",
       "banner": "https://image.tmdb.org/t/p/w1280/bWw9PuPH6vFXlezBoHZ6D9XBhQW.jpg",
       "streamLink": "https://vidlink.pro/movie/tt37333137?primaryColor=0284c7&autoplay=false",
@@ -133348,7 +133407,7 @@
       "trailerLink": "",
       "description": "Haunted by a childhood romance and recollections of love lost during the 1947 Partition of India, 95-year-old Ishar Singh Grewal shares his story with his grandson Nirvair, the past unfolding through memories of migration, longing, and a romance that endures across generations.",
       "featured": true,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -133616,7 +133675,7 @@
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
     "totalMovies": 615,
-    "lastUpdated": "2026-12-26T06:22:39.824490+00:00",
+    "lastUpdated": "2026-12-26T10:51:51.277507+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
