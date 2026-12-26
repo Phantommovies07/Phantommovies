@@ -803,15 +803,7 @@
               "url": "https://www.2embed.cc/embedtv/tt50164002&s=1&e=1"
             }
           ],
-          "downloads": [
-            {
-              "quality": "1080p Full HD",
-              "size": "",
-              "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/packs/aodilwmo",
-              "color": "#10b981"
-            }
-          ],
+          "downloads": [],
           "episodes": [
             {
               "episodeNumber": 1,
@@ -1109,7 +1101,7 @@
       "imdb_id": "tt50164002",
       "tmdb_id": "303552",
       "createdAt": "2026-12-23T15:24:09.065940+00:00",
-      "updatedAt": "2026-12-26T06:22:37.711274+00:00",
+      "updatedAt": "2026-12-26T13:31:23.812707+00:00",
       "lastHarvestAttemptAt": "2026-12-23T15:25:00.281956+00:00",
       "torrent": {
         "name": "The.Substitute.S01E01.1080p.VIKI.WEB-DL.AAC2.0.H.264-CHIOS.mkv",
@@ -35138,9 +35130,9 @@
           "quality": "1080p Full HD",
           "size": "1.7GB",
           "server": "Fast Cloud",
-          "direct_url": "https://hubdrive.blog/file/2217239781",
+          "direct_url": "https://hubcloud.mov/drive/vybrukj1qpjqv1v",
           "multi_url": "https://hubdrive.blog/file/2217239781",
-          "url": "https://hubdrive.blog/file/2217239781",
+          "url": "https://hubcloud.mov/drive/vybrukj1qpjqv1v",
           "filename": "Bluey.1080p.Full.HD.mkv",
           "color": "#10b981"
         },
@@ -35169,7 +35161,7 @@
       "imdb_id": "tt7678620",
       "tmdb_id": "82728",
       "createdAt": "2026-12-03T17:41:57.058872+00:00",
-      "updatedAt": "2026-12-22T00:54:18.244748+00:00",
+      "updatedAt": "2026-12-26T13:31:23.395507+00:00",
       "torrent": {
         "name": "Bluey (2018) - S01E24 - Wagon Ride (1080p DSNP WEB-DL x265 Garshasp).mkv",
         "seeders": 309,
@@ -79610,17 +79602,7 @@
           "url": "https://autoembed.co/movie/imdb/tt11301886"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "500MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/qlyFmMjn3ivUu8xX6NJIIhBtN",
-          "color": "#ffd70f",
-          "filename": "Rebel.Ridge.2024.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/qlyFmMjn3ivUu8xX6NJIIhBtN"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Rebel+Ridge+2024+trailer",
       "description": "Rebel Ridge (2024) starring Aaron Pierre, Don Johnson.",
@@ -79635,7 +79617,7 @@
       "imdb_id": "tt11301886",
       "tmdb_id": "646097",
       "createdAt": "2026-10-10T20:23:45.156290+00:00",
-      "updatedAt": "2026-10-10T20:23:45.156290+00:00",
+      "updatedAt": "2026-12-26T13:31:20.058554+00:00",
       "torrent": {
         "name": "Rebel.Ridge.2024.1080p.NF.WEBRip.1600MB.DD5.1.x264-GalaxyRG",
         "seeders": 138,
@@ -94073,17 +94055,6 @@
           "filename": "Neeyat.2023.1080p.HIndi.WEB-DL.5.1.ESub.x264.mkv"
         },
         {
-          "quality": "720p HD",
-          "size": "500MB",
-          "codec": "WEB-DL Clean",
-          "server": "R2 Direct CDN",
-          "direct_url": "https://hubcdn.wiki/file/869r2DgkFv3vTaTv6TRQJDMF2",
-          "multi_url": "https://hubcdn.wiki/file/869r2DgkFv3vTaTv6TRQJDMF2",
-          "url": "https://hubcdn.wiki/file/869r2DgkFv3vTaTv6TRQJDMF2",
-          "color": "#38bdf8",
-          "filename": "Neeyat.2023.720p.WEB.DL.mkv"
-        },
-        {
           "quality": "480p SD",
           "size": "411 MB",
           "codec": "WEB-DL Clean",
@@ -94109,7 +94080,7 @@
       "imdb_id": "tt21908676",
       "tmdb_id": "968748",
       "createdAt": "2026-10-09T17:48:09.902342+00:00",
-      "updatedAt": "2026-10-09T17:48:09.902342+00:00",
+      "updatedAt": "2026-12-26T13:31:28.940429+00:00",
       "torrent": {
         "name": "Neeyat.2023.Hindi.1080p.DS4K.SDR.10bit.AMZN.WEBRip.DDP.5.1.x265.HEVC-OlaM.SHADOW.mkv",
         "seeders": 2,
@@ -97014,19 +96985,7 @@
           "url": "https://autoembed.co/movie/imdb/tt15073166"
         }
       ],
-      "downloads": [
-        {
-          "quality": "720p HD",
-          "size": "730MB",
-          "codec": "WEB-DL Clean",
-          "server": "R2 Direct CDN",
-          "direct_url": "https://hubcdn.wiki/file/E6K817E9EppkzsFxY3wtAdpyd",
-          "multi_url": "https://hubcdn.wiki/file/E6K817E9EppkzsFxY3wtAdpyd",
-          "url": "https://hubcdn.wiki/file/E6K817E9EppkzsFxY3wtAdpyd",
-          "color": "#38bdf8",
-          "filename": "IB.71.2023.720p.WEB.DL.mkv"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=IB+71+2023+trailer",
       "description": "IB 71 (2023) starring Vidyut Jammwal, Anupam Kher.",
@@ -97041,7 +97000,7 @@
       "imdb_id": "tt15073166",
       "tmdb_id": "1114114",
       "createdAt": "2026-10-09T03:54:47.548723+00:00",
-      "updatedAt": "2026-12-14T03:55:07.680659+00:00",
+      "updatedAt": "2026-12-26T13:31:36.808733+00:00",
       "torrent": {
         "name": "IB 71 (2023) 1080p Hindi WEBRip 5 1-WORLD",
         "seeders": 3,
@@ -116329,17 +116288,7 @@
           "url": "https://autoembed.co/movie/imdb/tt10214826"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/CtyTeKYQbIdZGrIQrsy1zUcKv",
-          "color": "#ffd70f",
-          "filename": "Agent.Sai.Srinivasa.Athreya.2019.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/CtyTeKYQbIdZGrIQrsy1zUcKv"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Agent+Sai+Srinivasa+Athreya+2019+trailer",
       "description": "Agent Sai Srinivasa Athreya (2019) starring Naveen Polishetty, Shruti Sharma.",
@@ -116354,7 +116303,7 @@
       "imdb_id": "tt10214826",
       "tmdb_id": "610482",
       "createdAt": "2026-10-07T19:35:38.190133+00:00",
-      "updatedAt": "2026-10-07T19:35:38.190133+00:00",
+      "updatedAt": "2026-12-26T13:31:27.060704+00:00",
       "torrent": {
         "name": "Agent Sai Srinivasa Athreya 2019 1080p AMZN WEB-DL DDP2 0 H 264-HDSWEB",
         "seeders": 5,
@@ -133675,7 +133624,7 @@
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
     "totalMovies": 615,
-    "lastUpdated": "2026-12-26T10:51:51.277507+00:00",
+    "lastUpdated": "2026-12-26T13:31:39.243359+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -133715,7 +133664,7 @@
       "baseTorrents": 3200,
       "suffix": "+"
     },
-    "lastHealthAudit": "2026-12-26T06:22:39.824465+00:00",
+    "lastHealthAudit": "2026-12-26T13:31:39.243344+00:00",
     "catalogHealthScore": "100.0%"
   }
 }
