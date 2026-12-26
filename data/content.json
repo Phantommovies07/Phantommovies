@@ -543,16 +543,6 @@
       ],
       "downloads": [
         {
-          "quality": "480p SD",
-          "size": "530MB",
-          "server": "Fast Cloud",
-          "direct_url": "https://hubdrive.blog/file/2150571725",
-          "multi_url": "https://hubdrive.blog/file/2150571725",
-          "url": "https://hubdrive.blog/file/2150571725",
-          "filename": "Lambodhara.2.0.2026.480p.mkv",
-          "color": "#ffd70f"
-        },
-        {
           "quality": "1080p Full HD",
           "size": "7.4GB",
           "server": "Fast Cloud",
@@ -577,7 +567,7 @@
       "imdb_id": "tt39379564",
       "tmdb_id": "1805816",
       "createdAt": "2026-12-24T20:58:13.102539+00:00",
-      "updatedAt": "2026-12-24T20:58:13.102539+00:00"
+      "updatedAt": "2026-12-26T22:12:25.096925+00:00"
     },
     {
       "id": "1798145896412",
@@ -61094,17 +61084,7 @@
           "url": "https://autoembed.co/movie/imdb/tt29714073"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "400MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.club/file/fBs2U8vdXeHED304KLi71iIhk",
-          "color": "#ffd70f",
-          "filename": "Bad.Apples.2025.480p.SD.mkv",
-          "direct_url": "https://hubcdn.club/file/fBs2U8vdXeHED304KLi71iIhk"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Bad+Apples+2025+trailer",
       "description": "Bad Apples (2025) starring Eddie Waller, Sean Gilder.",
@@ -61119,7 +61099,7 @@
       "imdb_id": "tt29714073",
       "tmdb_id": "1198654",
       "createdAt": "2026-10-19T09:28:31.320588+00:00",
-      "updatedAt": "2026-11-09T08:28:51.790105+00:00",
+      "updatedAt": "2026-12-26T22:12:22.570003+00:00",
       "torrent": {
         "name": "Bad Apples 2025 1080p WEB-DL HEVC x265 5.1 BONE",
         "seeders": 1479,
@@ -88530,17 +88510,6 @@
           "filename": "Jigarthanda.Double.X.2023.Hindi.www.us.1080p.HDRip.ESubs.mkv"
         },
         {
-          "quality": "720p HD",
-          "size": "930MB",
-          "codec": "WEB-DL Clean",
-          "server": "R2 Direct CDN",
-          "direct_url": "https://hubcdn.wiki/file/JQR41QQfFz2qDZbwk7VezBxB5",
-          "multi_url": "https://hubcdn.wiki/file/JQR41QQfFz2qDZbwk7VezBxB5",
-          "url": "https://hubcdn.wiki/file/JQR41QQfFz2qDZbwk7VezBxB5",
-          "color": "#38bdf8",
-          "filename": "Jigarthanda.Double.X.2023.720p.WEB.DL.mkv"
-        },
-        {
           "quality": "480p SD",
           "size": "490 MB",
           "codec": "WEB-DL Clean",
@@ -88566,7 +88535,7 @@
       "imdb_id": "tt24226474",
       "tmdb_id": "1007074",
       "createdAt": "2026-10-10T10:19:49.893842+00:00",
-      "updatedAt": "2026-10-10T10:19:49.893842+00:00"
+      "updatedAt": "2026-12-26T22:12:24.809741+00:00"
     },
     {
       "id": "1791627598100",
@@ -133718,7 +133687,7 @@
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
     "totalMovies": 615,
-    "lastUpdated": "2026-12-26T17:11:45.337325+00:00",
+    "lastUpdated": "2026-12-26T22:12:29.703838+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -133758,7 +133727,7 @@
       "baseTorrents": 3200,
       "suffix": "+"
     },
-    "lastHealthAudit": "2026-12-26T13:31:39.243344+00:00",
+    "lastHealthAudit": "2026-12-26T22:12:29.703811+00:00",
     "catalogHealthScore": "100.0%"
   }
 }
