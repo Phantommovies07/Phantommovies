@@ -55,6 +55,18 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://phantommovies.online/series.html?id=1794227020621</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://phantommovies.online/movie.html?id=1798393209673</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://phantommovies.online/movie.html?id=1798232455237</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
@@ -117,8 +129,8 @@
   <url>
     <loc>https://phantommovies.online/movie.html?id=1798125448883</loc>
     <lastmod>2026-12-24</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://phantommovies.online/movie.html?id=1798125448119</loc>
@@ -388,12 +400,6 @@
     <loc>https://phantommovies.online/movie.html?id=1797217212501</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://phantommovies.online/series.html?id=1794227020621</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
@@ -1047,8 +1053,8 @@
   <url>
     <loc>https://phantommovies.online/series.html?id=1793915306509</loc>
     <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://phantommovies.online/movie.html?id=1793915301706</loc>
