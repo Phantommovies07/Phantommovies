@@ -141,8 +141,8 @@
   <url>
     <loc>https://phantommovies.online/movie.html?id=1798086123856</loc>
     <lastmod>2026-12-24</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://phantommovies.online/series.html?id=1798059595709</loc>
@@ -639,8 +639,8 @@
   <url>
     <loc>https://phantommovies.online/series.html?id=1796217941064</loc>
     <lastmod>2026-12-21</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://phantommovies.online/movie.html?id=1796217934979</loc>
@@ -843,8 +843,8 @@
   <url>
     <loc>https://phantommovies.online/movie.html?id=1794606287824</loc>
     <lastmod>2026-12-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://phantommovies.online/movie.html?id=1794584990398</loc>
@@ -1089,8 +1089,8 @@
   <url>
     <loc>https://phantommovies.online/series.html?id=1793853044058</loc>
     <lastmod>2026-12-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://phantommovies.online/series.html?id=1793828337309</loc>
@@ -1185,8 +1185,8 @@
   <url>
     <loc>https://phantommovies.online/series.html?id=1793372602795</loc>
     <lastmod>2026-12-20</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://phantommovies.online/movie.html?id=1793464618735</loc>
@@ -1928,7 +1928,7 @@
   </url>
   <url>
     <loc>https://phantommovies.online/movie.html?id=1791738514061</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>

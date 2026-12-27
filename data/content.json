@@ -69035,17 +69035,7 @@
           "url": "https://www.2embed.cc/embed/tt11469744"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "520MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/eI9s3be4maunMKPoaOUGYqpJT",
-          "color": "#ffd70f",
-          "filename": "Mathu.Vadalara.2019.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/eI9s3be4maunMKPoaOUGYqpJT"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Mathu+Vadalara+2019+trailer",
       "description": "Mathu Vadalara (2019) starring Sri Simha Koduri, Satya.",
@@ -69060,7 +69050,7 @@
       "imdb_id": "tt11469744",
       "tmdb_id": "657853",
       "createdAt": "2026-10-11T17:08:25.935911+00:00",
-      "updatedAt": "2026-12-09T17:27:25.268611+00:00",
+      "updatedAt": "2026-12-27T13:45:46.694570+00:00",
       "torrent": {
         "name": "Mathu Vadalara 2 (2024) 1080p WEBRip 5.1-WORLD",
         "seeders": 1,
@@ -99562,17 +99552,6 @@
           "url": "https://hubcdn.wiki/file/TyO6OQKwevGPcSUfXQJAeaDok",
           "color": "#34d399",
           "filename": "The.Night.Agent.2023.1080p.WEB.DL.mkv"
-        },
-        {
-          "quality": "720p HD",
-          "size": "Cloud Fast",
-          "codec": "WEB-DL Clean",
-          "server": "R2 Direct CDN",
-          "direct_url": "https://hubcdn.wiki/file/I9f0SYy7QZZf3DDiXI3B2lGV0",
-          "multi_url": "https://hubcdn.wiki/file/I9f0SYy7QZZf3DDiXI3B2lGV0",
-          "url": "https://hubcdn.wiki/file/I9f0SYy7QZZf3DDiXI3B2lGV0",
-          "color": "#38bdf8",
-          "filename": "The.Night.Agent.2023.720p.WEB.DL.mkv"
         }
       ],
       "seasons": [],
@@ -99589,7 +99568,7 @@
       "imdb_id": "tt13918776",
       "tmdb_id": "129552",
       "createdAt": "2026-10-08T20:57:15.726522+00:00",
-      "updatedAt": "2026-12-27T03:42:28.901102+00:00",
+      "updatedAt": "2026-12-27T13:45:43.125208+00:00",
       "lastHarvestAttemptAt": "2026-12-27T03:42:28.901102+00:00",
       "torrent": {
         "name": "The.Night.Agent.S03E01.1080p.WEB.h264-ETHEL[EZTVx.to].mkv",
@@ -133747,7 +133726,7 @@
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
     "totalMovies": 615,
-    "lastUpdated": "2026-12-27T10:52:33.158251+00:00",
+    "lastUpdated": "2026-12-27T13:45:54.211543+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -133787,7 +133766,7 @@
       "baseTorrents": 3200,
       "suffix": "+"
     },
-    "lastHealthAudit": "2026-12-27T06:12:35.543604+00:00",
+    "lastHealthAudit": "2026-12-27T13:45:54.211526+00:00",
     "catalogHealthScore": "100.0%"
   }
 }
