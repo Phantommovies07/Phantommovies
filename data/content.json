@@ -26456,13 +26456,6 @@
           ],
           "downloads": [
             {
-              "quality": "1080p Full HD",
-              "size": "",
-              "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/packs/wyyfotjn",
-              "color": "#10b981"
-            },
-            {
               "quality": "4K Ultra HD",
               "size": "38.4GB",
               "server": "Fast Cloud",
@@ -26712,7 +26705,7 @@
       "imdb_id": "tt21908964",
       "tmdb_id": "238108",
       "createdAt": "2026-12-18T17:11:38.914005+00:00",
-      "updatedAt": "2026-12-24T19:02:33.910654+00:00",
+      "updatedAt": "2026-12-27T22:32:38.829216+00:00",
       "torrent": {
         "name": "Call.Me.Bae.S01E01.1080p.WEB.h264-EDITH.mkv",
         "seeders": 8,
@@ -99688,19 +99681,7 @@
           "url": "https://autoembed.co/movie/imdb/tt13918776"
         }
       ],
-      "downloads": [
-        {
-          "quality": "1080p Full HD",
-          "size": "Cloud Fast",
-          "codec": "10-Bit HEVC x265",
-          "server": "R2 Direct CDN",
-          "direct_url": "https://hubcdn.wiki/file/TyO6OQKwevGPcSUfXQJAeaDok",
-          "multi_url": "https://hubcdn.wiki/file/TyO6OQKwevGPcSUfXQJAeaDok",
-          "url": "https://hubcdn.wiki/file/TyO6OQKwevGPcSUfXQJAeaDok",
-          "color": "#34d399",
-          "filename": "The.Night.Agent.2023.1080p.WEB.DL.mkv"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=The+Night+Agent+2023+trailer",
       "description": "The Night Agent (2023) starring Gabriel Basso, Fola Evans-Akingbola.",
@@ -99715,7 +99696,7 @@
       "imdb_id": "tt13918776",
       "tmdb_id": "129552",
       "createdAt": "2026-10-08T20:57:15.726522+00:00",
-      "updatedAt": "2026-12-27T13:45:43.125208+00:00",
+      "updatedAt": "2026-12-27T22:32:37.510683+00:00",
       "lastHarvestAttemptAt": "2026-12-27T03:42:28.901102+00:00",
       "torrent": {
         "name": "The.Night.Agent.S03E01.1080p.WEB.h264-ETHEL[EZTVx.to].mkv",
@@ -116580,15 +116561,6 @@
       ],
       "downloads": [
         {
-          "quality": "480p SD",
-          "size": "500MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/VPfy25wrirQsERYJv6dXX1pkb",
-          "color": "#ffd70f",
-          "filename": "C.o.Kancharapalem.2018.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/VPfy25wrirQsERYJv6dXX1pkb"
-        },
-        {
           "quality": "720p HD",
           "size": "980MB",
           "server": "Fast Cloud Mirror",
@@ -116612,7 +116584,7 @@
       "imdb_id": "tt7391996",
       "tmdb_id": "544795",
       "createdAt": "2026-10-07T19:35:37.130455+00:00",
-      "updatedAt": "2026-10-07T19:35:37.130455+00:00",
+      "updatedAt": "2026-12-27T22:32:41.333286+00:00",
       "torrent": {
         "name": "Care.of.Kancharapalem.2018.1080p.NF.WEB-DL.DDP5.1.x264-Daredevil.mkv",
         "seeders": 16,
@@ -133873,7 +133845,7 @@
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
     "totalMovies": 616,
-    "lastUpdated": "2026-12-27T17:40:22.670875+00:00",
+    "lastUpdated": "2026-12-27T22:32:44.656387+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -133913,7 +133885,7 @@
       "baseTorrents": 3200,
       "suffix": "+"
     },
-    "lastHealthAudit": "2026-12-27T13:45:54.211526+00:00",
+    "lastHealthAudit": "2026-12-27T22:32:44.656371+00:00",
     "catalogHealthScore": "100.0%"
   }
 }
