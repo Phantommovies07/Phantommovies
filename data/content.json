@@ -38246,16 +38246,6 @@
       ],
       "downloads": [
         {
-          "quality": "480p SD",
-          "size": "430MB",
-          "server": "Fast Cloud",
-          "direct_url": "https://hubcdn.club/file/8mOweayGyWs0N8ph6I7Kv477W",
-          "multi_url": "https://hubcdn.club/file/8mOweayGyWs0N8ph6I7Kv477W",
-          "url": "https://hubcdn.club/file/8mOweayGyWs0N8ph6I7Kv477W",
-          "filename": "The.Man.with.the.Bag.480p.SD.mkv",
-          "color": "#ffd70f"
-        },
-        {
           "quality": "720p HD",
           "size": "860MB",
           "server": "Fast Cloud",
@@ -38300,7 +38290,7 @@
       "imdb_id": "tt16995302",
       "tmdb_id": "1137888",
       "createdAt": "2026-12-02T13:25:30.184369+00:00",
-      "updatedAt": "2026-12-23T23:21:59.654449+00:00",
+      "updatedAt": "2026-12-27T06:12:33.100662+00:00",
       "torrent": {
         "name": "The Man with the Bag 2026 1080p WEB-DL HEVC x265 5.1 BONE.mkv",
         "seeders": 1661,
@@ -117411,7 +117401,19 @@
           "url": "https://autoembed.co/movie/imdb/tt4052886"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "Cloud Fast",
+          "codec": "10-Bit HEVC x265",
+          "server": "R2 Direct CDN",
+          "direct_url": "https://hubcdn.wiki/file/FqDPQLX1QorcLcmyJvzDlroHu",
+          "multi_url": "https://hubcdn.wiki/file/FqDPQLX1QorcLcmyJvzDlroHu",
+          "url": "https://hubcdn.wiki/file/FqDPQLX1QorcLcmyJvzDlroHu",
+          "color": "#34d399",
+          "filename": "Lucifer.2016.1080p.WEB.DL.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Lucifer+2016+trailer",
       "description": "Lucifer (2016) starring Tom Ellis, Lauren German.",
@@ -117426,8 +117428,8 @@
       "imdb_id": "tt4052886",
       "tmdb_id": "63174",
       "createdAt": "2026-10-07T19:35:19.313415+00:00",
-      "updatedAt": "2026-12-24T19:02:27.348812+00:00",
-      "lastHarvestAttemptAt": "2026-12-24T04:22:32.571340+00:00",
+      "updatedAt": "2026-12-27T06:12:33.710437+00:00",
+      "lastHarvestAttemptAt": "2026-12-27T06:11:23.331115+00:00",
       "torrent": {
         "name": "Lucifer (2016) - S03E14 - My Brother's Keeper (1080p BluRay x265 Ghost).mkv",
         "seeders": 120,
@@ -133745,7 +133747,7 @@
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
     "totalMovies": 615,
-    "lastUpdated": "2026-12-27T03:42:28.201301+00:00",
+    "lastUpdated": "2026-12-27T06:12:35.543623+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -133785,7 +133787,7 @@
       "baseTorrents": 3200,
       "suffix": "+"
     },
-    "lastHealthAudit": "2026-12-26T22:12:29.703811+00:00",
+    "lastHealthAudit": "2026-12-27T06:12:35.543604+00:00",
     "catalogHealthScore": "100.0%"
   }
 }
