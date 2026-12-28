@@ -389,13 +389,6 @@
               "server": "Fast Cloud",
               "url": "https://hubdrive.blog/file/5893565391",
               "color": "#10b981"
-            },
-            {
-              "quality": "4K Ultra HD",
-              "size": "66.1GB",
-              "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/packs/hkvnjnjq",
-              "color": "#8b5cf6"
             }
           ],
           "episodes": []
@@ -414,7 +407,7 @@
       "imdb_id": "tt5753856",
       "tmdb_id": "70523",
       "createdAt": "2026-11-09T12:23:31.029107+00:00",
-      "updatedAt": "2026-12-28T18:22:25.171646+00:00",
+      "updatedAt": "2026-12-28T22:49:29.190403+00:00",
       "torrent": {
         "name": "Dark.S01E01.Secrets.DUAL-AUDIO.GER-ENG.1080p.10bit.WEBRip.6CH.x265.HEVC-PSA.mkv",
         "seeders": 445,
@@ -57454,7 +57447,7 @@
       "tmdb_id": "1578488",
       "createdAt": "2026-10-30T14:59:58.561277+00:00",
       "updatedAt": "2026-12-22T14:28:01.457743+00:00",
-      "lastHarvestAttemptAt": "2026-12-25T18:54:23.373169+00:00",
+      "lastHarvestAttemptAt": "2026-12-28T22:49:22.767205+00:00",
       "torrent": {
         "name": "Merry.Christmas.Aubrey.Flint.2026.1080p.WEBRip.x264.AAC5.1-[YTS.GG - YTS.BZ].mp4",
         "seeders": 93,
@@ -95561,7 +95554,7 @@
       "tmdb_id": "1414413",
       "createdAt": "2026-10-09T11:03:44.002247+00:00",
       "updatedAt": "2026-12-22T14:27:49.384815+00:00",
-      "lastHarvestAttemptAt": "2026-12-25T18:54:24.962391+00:00",
+      "lastHarvestAttemptAt": "2026-12-28T22:49:24.999118+00:00",
       "torrent": {
         "name": "Brothers.2026.S01E01.On.the.Road.1080p.WEBRip.10Bit.DDP5.1.x265-NeoNoir.mkv",
         "seeders": 154,
@@ -134108,7 +134101,7 @@
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
     "totalMovies": 619,
-    "lastUpdated": "2026-12-28T18:22:45.870596+00:00",
+    "lastUpdated": "2026-12-28T22:49:36.961590+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -134148,7 +134141,7 @@
       "baseTorrents": 3200,
       "suffix": "+"
     },
-    "lastHealthAudit": "2026-12-28T07:07:44.013133+00:00",
+    "lastHealthAudit": "2026-12-28T22:49:36.961573+00:00",
     "catalogHealthScore": "100.0%"
   }
 }
