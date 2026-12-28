@@ -1,6 +1,78 @@
 {
   "movies": [
     {
+      "id": "1798430723092",
+      "type": "movie",
+      "title": "Million Dollar Baby",
+      "genre": "Feature",
+      "year": 2004,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "south_new",
+      "industry": "South",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTkxNzA1NDQxOV5BMl5BanBnXkFtZTcwNTkyMTIzMw@@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BMTkxNzA1NDQxOV5BMl5BanBnXkFtZTcwNTkyMTIzMw@@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt0405159?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt0405159?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/70"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.me/movie/imdb/tt0405159"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt0405159"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "2.5 GB",
+          "codec": "10-Bit HEVC x265",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/5vbjgk66r5oz1pt",
+          "multi_url": "https://hubcloud.mov/drive/5vbjgk66r5oz1pt",
+          "url": "https://hubcloud.mov/drive/5vbjgk66r5oz1pt",
+          "color": "#34d399",
+          "filename": "Million.Dollar.Baby(2004)www.Dual.Audio.1080p.BluRay.x264.ESubs.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "1.1 GB",
+          "codec": "WEB-DL Clean",
+          "server": "VIP Cloud Direct",
+          "direct_url": "https://hubcloud.mov/drive/lte6pl8at86zc6p",
+          "multi_url": "https://hubcloud.mov/drive/lte6pl8at86zc6p",
+          "url": "https://hubcloud.mov/drive/lte6pl8at86zc6p",
+          "color": "#38bdf8",
+          "filename": "Million.Dollar.Baby(2004)www.Dual.Audio.720p.BluRay.x264.ESubs.mkv"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=Million+Dollar+Baby+2004+trailer",
+      "description": "Million Dollar Baby (2004) starring Hilary Swank, Clint Eastwood.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 12549,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt0405159",
+      "tmdb_id": "70",
+      "createdAt": "2026-12-28T04:05:15.262997+00:00",
+      "updatedAt": "2026-12-28T04:05:33.756007+00:00"
+    },
+    {
       "id": "1794227020621",
       "type": "series",
       "title": "Dark",
@@ -503,7 +575,7 @@
       "description": "Ebenezer (2026) starring Johnny Depp, Rupert Grint.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 52263,
@@ -1783,7 +1855,7 @@
       "description": "Adhure Hum Adhure Tum (2026) starring Gurfateh Pirzada, Imran Khan.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 77971,
@@ -1810,7 +1882,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BOTM1NDJkODAtMjE1NC00M2RlLWI1YjgtNDEyZDU2MTg4NDUxXkEyXkFqcGc@._V1_.jpg",
@@ -1870,8 +1942,8 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Lockbox+2026+trailer",
       "description": "Lockbox (2026) starring Carla Gugino, Lou Taylor Pucci.",
       "featured": false,
-      "trending": false,
-      "heroSlide": false,
+      "trending": true,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 88792,
@@ -19484,7 +19556,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Project+Hail+Mary+2026+trailer",
       "description": "Project Hail Mary (2026) starring Ryan Gosling, Sandra Hüller.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -19553,7 +19625,7 @@
       "description": "Doosra (2026) starring Plabita Borthakur, Ankur Vikal.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 52178,
@@ -19580,7 +19652,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BYzE5OTJkOGMtYWFiNi00NTlkLWE3ZWItY2ZlNjkyOWVhMjMyXkEyXkFqcGc@._V1_.jpg",
@@ -19620,8 +19692,8 @@
       "trailerLink": "https://www.youtube.com/results?search_query=GOAT+2026+trailer",
       "description": "GOAT (2026) starring Caleb McLaughlin, Gabrielle Union.",
       "featured": false,
-      "trending": true,
-      "heroSlide": false,
+      "trending": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 67136,
@@ -19806,7 +19878,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=The+Further+Mis-Adventures+of+Cliff+Booth+2026+trailer",
       "description": "The Further Mis-Adventures of Cliff Booth (2026) starring Brad Pitt, Elizabeth Debicki.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -20325,7 +20397,7 @@
       "description": "The Cat in the Hat (2026) starring Bill Hader, Mayabella Sage Mccrillis.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 91490,
@@ -32109,7 +32181,7 @@
       "description": "The Murder of JonBenét Ramsey (2026) starring Melissa McCarthy, Clive Owen.",
       "featured": false,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 25082,
@@ -35149,7 +35221,7 @@
       "description": "Oh My Ghost Clients (2025) starring Jung Kyung-ho, Seol In-ah.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 25571,
@@ -37629,7 +37701,7 @@
       "description": "Sense and Sensibility (2026) starring Daisy Edgar-Jones, Esmé Creed-Miles.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 9501,
@@ -46448,7 +46520,7 @@
       "description": "Lenin Pandiyan (2026) starring Gangai Amaran, VJ Archana.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 14458,
@@ -52146,7 +52218,7 @@
       "description": "The Punisher: One Last Kill (2026) starring Jon Bernthal, Judith Light.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 24747,
@@ -61351,7 +61423,7 @@
         "magnet": "magnet:?xt=urn:btih:1158F6A69A383AA3C11DC2F221B302522C1F9E96&dn=Merry%20Christmas%20Ted%20Cooper%202025%201080p%20WEB-DL%20HEVC%20x265%20BONE&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "1158F6A69A383AA3C11DC2F221B302522C1F9E96"
       },
-      "lastHarvestAttemptAt": "2026-12-25T04:01:20.982346+00:00"
+      "lastHarvestAttemptAt": "2026-12-28T04:05:30.519413+00:00"
     },
     {
       "id": "1792377515827",
@@ -132374,7 +132446,7 @@
       "description": "In a small-town boxing hub, two brothers investigate a shocking murder while navigating a troubled reunion with their father, a renowned coach.",
       "featured": false,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 0,
@@ -133844,8 +133916,8 @@
   "settings": {
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
-    "totalMovies": 616,
-    "lastUpdated": "2026-12-27T23:24:44.579338+00:00",
+    "totalMovies": 617,
+    "lastUpdated": "2026-12-28T04:05:33.899231+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -133878,14 +133950,14 @@
       "buttonText": "📩 Request on Telegram"
     },
     "totalSeries": 178,
-    "totalTitles": 794,
+    "totalTitles": 795,
     "stats": {
       "baseTotal": 5000,
       "base4K": 1800,
       "baseTorrents": 3200,
       "suffix": "+"
     },
-    "lastHealthAudit": "2026-12-27T22:32:44.656371+00:00",
+    "lastHealthAudit": "2026-12-28T04:05:33.899209+00:00",
     "catalogHealthScore": "100.0%"
   }
 }
