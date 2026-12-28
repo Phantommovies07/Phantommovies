@@ -461,13 +461,6 @@
               "server": "Fast Cloud",
               "url": "https://hubdrive.blog/file/5893565391",
               "color": "#10b981"
-            },
-            {
-              "quality": "4K Ultra HD",
-              "size": "66.1GB",
-              "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/packs/hkvnjnjq",
-              "color": "#8b5cf6"
             }
           ],
           "episodes": []
@@ -486,7 +479,7 @@
       "imdb_id": "tt5753856",
       "tmdb_id": "70523",
       "createdAt": "2026-11-09T12:23:31.029107+00:00",
-      "updatedAt": "2026-12-27T17:40:06.613318+00:00",
+      "updatedAt": "2026-12-28T07:07:42.067477+00:00",
       "torrent": {
         "name": "Dark.S01E01.Secrets.DUAL-AUDIO.GER-ENG.1080p.10bit.WEBRip.6CH.x265.HEVC-PSA.mkv",
         "seeders": 445,
@@ -66525,7 +66518,7 @@
         "magnet": "magnet:?xt=urn:btih:DF461C373B851EA6B166018D2DF742A0166DBEB0&dn=Merry.Christmas.Mr.Lawrence.1983.1080p.BluRay.x264.AAC-ETRG&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "DF461C373B851EA6B166018D2DF742A0166DBEB0"
       },
-      "lastHarvestAttemptAt": "2026-12-25T06:38:19.531690+00:00"
+      "lastHarvestAttemptAt": "2026-12-28T07:07:24.346176+00:00"
     },
     {
       "id": "1791776112908",
@@ -70739,17 +70732,7 @@
           "url": "https://autoembed.co/movie/imdb/tt9420648"
         }
       ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "470MB",
-          "server": "Fast Cloud Mirror",
-          "url": "https://hubcdn.wiki/file/oLdgbYBSElZtk5fKkpPTbgrQW",
-          "color": "#ffd70f",
-          "filename": "Bala.2019.480p.SD.mkv",
-          "direct_url": "https://hubcdn.wiki/file/oLdgbYBSElZtk5fKkpPTbgrQW"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Bala+2019+trailer",
       "description": "Bala (2019) starring Ayushmann Khurrana, Bhumi Satish Pednekkar.",
@@ -70764,7 +70747,7 @@
       "imdb_id": "tt9420648",
       "tmdb_id": "579230",
       "createdAt": "2026-10-11T10:28:57.800856+00:00",
-      "updatedAt": "2026-11-09T08:28:51.792113+00:00"
+      "updatedAt": "2026-12-28T07:07:31.520410+00:00"
     },
     {
       "id": "1791714543546",
@@ -117571,19 +117554,7 @@
           "url": "https://autoembed.co/movie/imdb/tt4052886"
         }
       ],
-      "downloads": [
-        {
-          "quality": "1080p Full HD",
-          "size": "Cloud Fast",
-          "codec": "10-Bit HEVC x265",
-          "server": "R2 Direct CDN",
-          "direct_url": "https://hubcdn.wiki/file/FqDPQLX1QorcLcmyJvzDlroHu",
-          "multi_url": "https://hubcdn.wiki/file/FqDPQLX1QorcLcmyJvzDlroHu",
-          "url": "https://hubcdn.wiki/file/FqDPQLX1QorcLcmyJvzDlroHu",
-          "color": "#34d399",
-          "filename": "Lucifer.2016.1080p.WEB.DL.mkv"
-        }
-      ],
+      "downloads": [],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Lucifer+2016+trailer",
       "description": "Lucifer (2016) starring Tom Ellis, Lauren German.",
@@ -117598,7 +117569,7 @@
       "imdb_id": "tt4052886",
       "tmdb_id": "63174",
       "createdAt": "2026-10-07T19:35:19.313415+00:00",
-      "updatedAt": "2026-12-27T06:12:33.710437+00:00",
+      "updatedAt": "2026-12-28T07:07:41.467116+00:00",
       "lastHarvestAttemptAt": "2026-12-27T06:11:23.331115+00:00",
       "torrent": {
         "name": "Lucifer (2016) - S03E14 - My Brother's Keeper (1080p BluRay x265 Ghost).mkv",
@@ -133917,7 +133888,7 @@
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
     "totalMovies": 617,
-    "lastUpdated": "2026-12-28T04:05:33.899231+00:00",
+    "lastUpdated": "2026-12-28T07:07:44.013151+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -133957,7 +133928,7 @@
       "baseTorrents": 3200,
       "suffix": "+"
     },
-    "lastHealthAudit": "2026-12-28T04:05:33.899209+00:00",
+    "lastHealthAudit": "2026-12-28T07:07:44.013133+00:00",
     "catalogHealthScore": "100.0%"
   }
 }
