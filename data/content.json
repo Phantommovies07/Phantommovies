@@ -786,8 +786,9 @@
               "quality": "1080p Full HD",
               "size": "29GB",
               "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/file/17654155909",
-              "color": "#10b981"
+              "url": "https://hubcloud.mov/drive/mui61chcyovi61m",
+              "color": "#10b981",
+              "direct_url": "https://hubcloud.mov/drive/mui61chcyovi61m"
             }
           ],
           "episodes": []
@@ -806,7 +807,7 @@
       "imdb_id": "tt5332206",
       "tmdb_id": "64840",
       "createdAt": "2026-12-12T23:34:04.590299+00:00",
-      "updatedAt": "2026-12-28T18:22:20.579766+00:00",
+      "updatedAt": "2026-12-29T20:15:40.754567+00:00",
       "lastHarvestAttemptAt": "2026-12-29T02:44:10.428069+00:00",
       "torrent": {
         "name": "Signal (2016) - S01E01 - You're Doomed (1080p BluRay x265 Silence).mkv",
@@ -134258,7 +134259,7 @@
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
     "totalMovies": 621,
-    "lastUpdated": "2026-12-29T19:28:47.853975+00:00",
+    "lastUpdated": "2026-12-29T20:15:45.778558+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -134298,7 +134299,7 @@
       "baseTorrents": 3200,
       "suffix": "+"
     },
-    "lastHealthAudit": "2026-12-29T07:30:24.152175+00:00",
+    "lastHealthAudit": "2026-12-29T20:15:45.778534+00:00",
     "catalogHealthScore": "100.0%"
   }
 }
