@@ -1,86 +1,6 @@
 {
   "movies": [
     {
-      "id": "1798512188225",
-      "type": "movie",
-      "title": "Big Brother Uncut",
-      "genre": "Tv Series",
-      "year": 2001,
-      "duration": "0h 45m",
-      "rating": 7.5,
-      "badge": "HD",
-      "category": "bollywood_new",
-      "industry": "Bollywood",
-      "poster": "https://m.media-amazon.com/images/M/MV5BMzZlOWY4NWQtZGE3OS00NzYyLTkwNWQtMmM1ZGY5NGQ5MzY5XkEyXkFqcGc@._V1_.jpg",
-      "banner": "https://m.media-amazon.com/images/M/MV5BMzZlOWY4NWQtZGE3OS00NzYyLTkwNWQtMmM1ZGY5NGQ5MzY5XkEyXkFqcGc@._V1_.jpg",
-      "streamLink": "https://vidlink.pro/movie/tt0284702?primaryColor=0284c7&autoplay=false",
-      "streams": [
-        {
-          "name": "Server 1 (VIP Ultra HD)",
-          "url": "https://vidlink.pro/movie/tt0284702?primaryColor=0284c7&autoplay=false"
-        },
-        {
-          "name": "Server 2 (High Speed HD)",
-          "url": "https://cinesrc.st/embed/movie/tt0284702"
-        },
-        {
-          "name": "Server 3 (Backup Server)",
-          "url": "https://autoembed.me/movie/imdb/tt0284702"
-        },
-        {
-          "name": "Server 4 (Global Mirror)",
-          "url": "https://www.2embed.cc/embed/tt0284702"
-        }
-      ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "530MB",
-          "server": "Fast Cloud",
-          "direct_url": "https://hubdrive.blog/file/1906143349",
-          "multi_url": "https://hubdrive.blog/file/1906143349",
-          "url": "https://hubdrive.blog/file/1906143349",
-          "filename": "Big.Brother.Uncut.2001.480p.mkv",
-          "color": "#ffd70f"
-        },
-        {
-          "quality": "720p HD",
-          "size": "850MB",
-          "server": "Fast Cloud",
-          "direct_url": "https://hubdrive.blog/file/2130544359",
-          "multi_url": "https://hubdrive.blog/file/2130544359",
-          "url": "https://hubdrive.blog/file/2130544359",
-          "filename": "Big.Brother.Uncut.2001.720p.mkv",
-          "color": "#06b6d4"
-        },
-        {
-          "quality": "4K Ultra HD",
-          "size": "3.3GB",
-          "server": "Fast Cloud",
-          "direct_url": "https://hubdrive.blog/file/3811913469",
-          "multi_url": "https://hubdrive.blog/file/3811913469",
-          "url": "https://hubdrive.blog/file/3811913469",
-          "filename": "Big.Brother.Uncut.2001.2160p.mkv",
-          "color": "#8b5cf6"
-        }
-      ],
-      "seasons": [],
-      "trailerLink": "https://www.youtube.com/results?search_query=Big+Brother+Uncut+2001+trailer",
-      "description": "Big Brother Uncut (2001) starring Gretel Killeen, Michael Goldman.",
-      "featured": false,
-      "trending": false,
-      "heroSlide": false,
-      "status": "published",
-      "active": true,
-      "views": 16458,
-      "ratingCount": 0,
-      "ratingSum": 0,
-      "imdb_id": "tt0284702",
-      "tmdb_id": "",
-      "createdAt": "2026-12-29T02:43:07.713800+00:00",
-      "updatedAt": "2026-12-29T02:43:07.713800+00:00"
-    },
-    {
       "id": "1794227020621",
       "type": "series",
       "title": "Dark",
@@ -469,6 +389,13 @@
               "server": "Fast Cloud",
               "url": "https://hubdrive.blog/file/5893565391",
               "color": "#10b981"
+            },
+            {
+              "quality": "4K Ultra HD",
+              "size": "66.1GB",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/packs/hkvnjnjq",
+              "color": "#8b5cf6"
             }
           ],
           "episodes": []
@@ -487,7 +414,7 @@
       "imdb_id": "tt5753856",
       "tmdb_id": "70523",
       "createdAt": "2026-11-09T12:23:31.029107+00:00",
-      "updatedAt": "2026-12-29T07:30:17.503168+00:00",
+      "updatedAt": "2026-12-29T11:53:51.001799+00:00",
       "torrent": {
         "name": "Dark.S01E01.Secrets.DUAL-AUDIO.GER-ENG.1080p.10bit.WEBRip.6CH.x265.HEVC-PSA.mkv",
         "seeders": 445,
@@ -496,6 +423,86 @@
         "info_hash": "219c284787cc22a1eeb129c3857eb26fb4ac0e1c",
         "source": "torrentio"
       }
+    },
+    {
+      "id": "1798512188225",
+      "type": "movie",
+      "title": "Big Brother Uncut",
+      "genre": "Tv Series",
+      "year": 2001,
+      "duration": "0h 45m",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMzZlOWY4NWQtZGE3OS00NzYyLTkwNWQtMmM1ZGY5NGQ5MzY5XkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BMzZlOWY4NWQtZGE3OS00NzYyLTkwNWQtMmM1ZGY5NGQ5MzY5XkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt0284702?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt0284702?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/tt0284702"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.me/movie/imdb/tt0284702"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt0284702"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "480p SD",
+          "size": "530MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/1906143349",
+          "multi_url": "https://hubdrive.blog/file/1906143349",
+          "url": "https://hubdrive.blog/file/1906143349",
+          "filename": "Big.Brother.Uncut.2001.480p.mkv",
+          "color": "#ffd70f"
+        },
+        {
+          "quality": "720p HD",
+          "size": "850MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/2130544359",
+          "multi_url": "https://hubdrive.blog/file/2130544359",
+          "url": "https://hubdrive.blog/file/2130544359",
+          "filename": "Big.Brother.Uncut.2001.720p.mkv",
+          "color": "#06b6d4"
+        },
+        {
+          "quality": "4K Ultra HD",
+          "size": "3.3GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/3811913469",
+          "multi_url": "https://hubdrive.blog/file/3811913469",
+          "url": "https://hubdrive.blog/file/3811913469",
+          "filename": "Big.Brother.Uncut.2001.2160p.mkv",
+          "color": "#8b5cf6"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=Big+Brother+Uncut+2001+trailer",
+      "description": "Big Brother Uncut (2001) starring Gretel Killeen, Michael Goldman.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 16458,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt0284702",
+      "tmdb_id": "",
+      "createdAt": "2026-12-29T02:43:07.713800+00:00",
+      "updatedAt": "2026-12-29T02:43:07.713800+00:00"
     },
     {
       "id": "1798482153037",
@@ -576,7 +583,7 @@
       "description": "The Hunger Games: Sunrise on the Reaping (2026) starring Joseph Zada, Jesse Plemons.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 49824,
@@ -809,7 +816,7 @@
       "description": "Digger (2026) starring Tom Cruise, Riz Ahmed.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 69882,
@@ -971,7 +978,7 @@
       "description": "Ebenezer (2026) starring Johnny Depp, Rupert Grint.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 52263,
@@ -1699,7 +1706,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Aakasamlo+Oka+Tara+2026+trailer",
       "description": "Aakasamlo Oka Tara (2026) starring Dulquer Salmaan, Satvika Veeravalli.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -2064,7 +2071,7 @@
       "description": "The Substitute (2026) starring Bae Hyun-Sung, Cha Kang-Yoon.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 113159,
@@ -2163,7 +2170,7 @@
       "description": "I Play Rocky (2026) starring Anthony Ippolito, AnnaSophia Robb.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 91196,
@@ -4569,7 +4576,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Tony+2026+trailer",
       "description": "Tony (2026) starring Dominic Sessa, Antonio Banderas.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -19953,7 +19960,7 @@
       "description": "Project Hail Mary (2026) starring Ryan Gosling, Sandra Hüller.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 89837,
@@ -27498,7 +27505,7 @@
       "description": "Unaccustomed Earth (2026) starring Freida Pinto, Siddharth.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 59355,
@@ -27508,7 +27515,7 @@
       "tmdb_id": "289729",
       "createdAt": "2026-12-19T16:20:05.403996+00:00",
       "updatedAt": "2026-12-25T06:38:42.603575+00:00",
-      "lastHarvestAttemptAt": "2026-12-26T04:00:05.328302+00:00",
+      "lastHarvestAttemptAt": "2026-12-29T11:54:32.701087+00:00",
       "torrent": {
         "name": "Unaccustomed.Earth.S01E01.MULTi.1080p.NF.WEB-DL.H264.DDP5.1.Atmos-K83.mkv",
         "seeders": 94,
@@ -31018,7 +31025,7 @@
       "tmdb_id": "237890",
       "createdAt": "2026-12-16T20:39:10.511893+00:00",
       "updatedAt": "2026-12-23T06:21:45.451517+00:00",
-      "lastHarvestAttemptAt": "2026-12-26T10:52:03.707688+00:00",
+      "lastHarvestAttemptAt": "2026-12-29T11:54:33.406003+00:00",
       "torrent": {
         "name": "messis.world.cup.the.rise.of.a.legend.s01e01.1080p.web.h264-successfulcrab[EZTVx.to].mkv",
         "seeders": 4,
@@ -34044,7 +34051,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Clayface+2026+trailer",
       "description": "Clayface (2026) starring Tom Rhys Harries, Tim Faraday.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -34328,7 +34335,7 @@
       "description": "O Saathi Re (2026) starring Aditi Rao Hydari, Arjun Rampal.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 9475,
@@ -39301,7 +39308,7 @@
       "tmdb_id": "295261",
       "createdAt": "2026-11-30T05:28:16.116271+00:00",
       "updatedAt": "2026-12-07T21:01:30.899430+00:00",
-      "lastHarvestAttemptAt": "2026-12-26T10:52:01.093918+00:00",
+      "lastHarvestAttemptAt": "2026-12-29T11:54:28.346777+00:00",
       "torrent": {
         "name": "Human 2025 S01E01 Origins 1080p AMZN WEB-DL DDP2 0 H 264-RAWR[EZTVx.to].mkv",
         "seeders": 10,
@@ -46704,7 +46711,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "4K",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BMDkwMGE4MDctZDUxNS00MTYwLWFjNTQtNDZhMmMzYTg2OTViXkEyXkFqcGc@._V1_.jpg",
@@ -46770,7 +46777,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Lenin+Pandiyan+2026+trailer",
       "description": "Lenin Pandiyan (2026) starring Gangai Amaran, VJ Archana.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -55297,7 +55304,7 @@
       "tmdb_id": "314939",
       "createdAt": "2026-10-31T22:57:13.247246+00:00",
       "updatedAt": "2026-12-07T21:01:30.906704+00:00",
-      "lastHarvestAttemptAt": "2026-12-26T10:52:02.229675+00:00",
+      "lastHarvestAttemptAt": "2026-12-29T11:54:29.528180+00:00",
       "torrent": {
         "name": "A.Love.Other.Than.Yours.S01E01.1080p.WEB-DL.Hindi-Korean.AAC2.0.SDR.H.264-Extraflix.Pw.mkv",
         "seeders": 7,
@@ -110651,7 +110658,7 @@
       "tmdb_id": "216636",
       "createdAt": "2026-10-07T19:38:56.171258+00:00",
       "updatedAt": "2026-10-07T19:38:56.171258+00:00",
-      "lastHarvestAttemptAt": "2026-12-26T04:00:03.920354+00:00",
+      "lastHarvestAttemptAt": "2026-12-29T11:54:31.353161+00:00",
       "torrent": {
         "name": "Poacher.S01E01.The.Confessor.1080p.AMZN.WEB-D.LMal+HinL.DDP5.1.x264-KIN.mkv",
         "seeders": 2,
@@ -111313,7 +111320,7 @@
       "tmdb_id": "226531",
       "createdAt": "2026-10-07T19:38:52.377715+00:00",
       "updatedAt": "2026-12-21T15:54:30.064630+00:00",
-      "lastHarvestAttemptAt": "2026-12-26T04:00:04.604458+00:00",
+      "lastHarvestAttemptAt": "2026-12-29T11:54:32.030728+00:00",
       "torrent": {
         "name": "Scoop S01 E01.mkv",
         "seeders": 4,
@@ -111458,7 +111465,7 @@
       "tmdb_id": "235356",
       "createdAt": "2026-10-07T19:38:51.276019+00:00",
       "updatedAt": "2026-11-28T23:54:52.391373+00:00",
-      "lastHarvestAttemptAt": "2026-12-26T10:52:04.326586+00:00",
+      "lastHarvestAttemptAt": "2026-12-29T11:54:34.088026+00:00",
       "torrent": {
         "name": "Kaala Paani S01 E01.mkv",
         "seeders": 5,
@@ -112562,7 +112569,7 @@
       "tmdb_id": "88177",
       "createdAt": "2026-10-07T19:38:47.687927+00:00",
       "updatedAt": "2026-11-28T23:54:54.309052+00:00",
-      "lastHarvestAttemptAt": "2026-12-26T10:52:04.903646+00:00",
+      "lastHarvestAttemptAt": "2026-12-29T11:54:34.752270+00:00",
       "torrent": {
         "name": "Criminal Justice S01E01 Once Upon A Night 1080p WEB-DL H264 AAC ESub-DusIcTv.mkv",
         "seeders": 11,
@@ -115072,7 +115079,7 @@
       "tmdb_id": "124411",
       "createdAt": "2026-10-07T19:38:39.808065+00:00",
       "updatedAt": "2026-12-07T21:01:30.946176+00:00",
-      "lastHarvestAttemptAt": "2026-12-26T10:52:05.972493+00:00",
+      "lastHarvestAttemptAt": "2026-12-29T11:54:35.884021+00:00",
       "torrent": {
         "name": "Aspirants - S01E01 - UPSC - Optional Me Kya Hai 1080p SDR [hin].mkv",
         "seeders": 1,
@@ -115280,7 +115287,7 @@
       "tmdb_id": "203832",
       "createdAt": "2026-10-07T19:38:38.528915+00:00",
       "updatedAt": "2026-12-07T21:01:30.946289+00:00",
-      "lastHarvestAttemptAt": "2026-12-26T10:52:07.181562+00:00",
+      "lastHarvestAttemptAt": "2026-12-29T11:54:37.253273+00:00",
       "torrent": {
         "name": "Taaza Khabar 2023 Hindi S01E01 1080p DSNP WEB-DL DDP5.1.H.265 HEVC ESUB-[Elton].mkv",
         "seeders": 4,
@@ -116462,7 +116469,7 @@
       "tmdb_id": "100612",
       "createdAt": "2026-10-07T19:38:34.580824+00:00",
       "updatedAt": "2026-12-07T21:01:30.947003+00:00",
-      "lastHarvestAttemptAt": "2026-12-26T10:52:08.169870+00:00",
+      "lastHarvestAttemptAt": "2026-12-29T11:54:38.388702+00:00",
       "torrent": {
         "name": "Special.Ops.1.5.S01E01.Aandhi.1080p.DSNP.WEB-DL.Hindi.DD+5.1.x264-Telly.mkv",
         "seeders": 4,
@@ -116636,7 +116643,7 @@
       "tmdb_id": "138211",
       "createdAt": "2026-10-07T19:38:32.844891+00:00",
       "updatedAt": "2026-12-07T21:01:30.947104+00:00",
-      "lastHarvestAttemptAt": "2026-12-26T10:52:09.106455+00:00",
+      "lastHarvestAttemptAt": "2026-12-29T11:54:39.581233+00:00",
       "torrent": {
         "name": "Rocket Boys (2022) S01 EP01-08 1080p ESub(AAC 2.0)[Tam + Tel + Hin + Mal + Kan]",
         "seeders": 5,
@@ -116781,7 +116788,7 @@
       "tmdb_id": "90966",
       "createdAt": "2026-10-07T19:38:31.616284+00:00",
       "updatedAt": "2026-11-28T23:55:26.378754+00:00",
-      "lastHarvestAttemptAt": "2026-12-26T10:52:10.069018+00:00",
+      "lastHarvestAttemptAt": "2026-12-29T11:54:40.732323+00:00",
       "torrent": {
         "name": "Gullak.S01E01.1080p.WEB-DL.Hindi-Kannada.AAC2.0.SDR.H.264-Extraflix.Pw.mkv",
         "seeders": 6,
@@ -122030,7 +122037,7 @@
       "tmdb_id": "100911",
       "createdAt": "2026-10-07T18:08:02.352776+00:00",
       "updatedAt": "2026-12-10T07:47:54.628923+00:00",
-      "lastHarvestAttemptAt": "2026-12-26T06:22:04.763847+00:00",
+      "lastHarvestAttemptAt": "2026-12-29T11:54:19.409322+00:00",
       "torrent": {
         "name": "Asur Season01 Episode01.mp4",
         "seeders": 7,
@@ -123583,7 +123590,7 @@
       "tmdb_id": "111188",
       "createdAt": "2026-10-07T18:07:56.474684+00:00",
       "updatedAt": "2026-11-30T00:40:15.622220+00:00",
-      "lastHarvestAttemptAt": "2026-12-26T06:22:05.942795+00:00",
+      "lastHarvestAttemptAt": "2026-12-29T11:54:20.672451+00:00",
       "torrent": {
         "name": "Scam.1992.The.Harshad.Mehta.Story.S01E01.WEBRip.1080p.HEVC.10bit-[Musafirboy].mkv",
         "seeders": 38,
@@ -124712,7 +124719,7 @@
       "tmdb_id": "79352",
       "createdAt": "2026-10-07T18:07:53.789764+00:00",
       "updatedAt": "2026-12-07T21:01:30.950749+00:00",
-      "lastHarvestAttemptAt": "2026-12-26T10:52:10.831465+00:00",
+      "lastHarvestAttemptAt": "2026-12-29T11:54:41.629439+00:00",
       "torrent": {
         "name": "Sacred Games 2019 Hindi S01E01 1080p NF WEBRip x264 DD 5.1 MSubs - LOKiHD - Telly.mkv",
         "seeders": 4,
@@ -125916,7 +125923,7 @@
       "tmdb_id": "66465",
       "createdAt": "2026-10-07T18:07:52.357170+00:00",
       "updatedAt": "2026-12-01T06:03:03.958996+00:00",
-      "lastHarvestAttemptAt": "2026-12-26T06:22:06.936759+00:00",
+      "lastHarvestAttemptAt": "2026-12-29T11:54:22.168364+00:00",
       "torrent": {
         "name": "The Kapil Sharma Show–Episode 1–दी कपिल शर्मा शो -FAN Special with Shah Rukh Khan - 23rd April 2016.mp4",
         "seeders": 0,
@@ -128619,7 +128626,7 @@
       "tmdb_id": "300507",
       "createdAt": "2026-10-07T18:04:53.535039+00:00",
       "updatedAt": "2026-11-30T14:12:27.994954+00:00",
-      "lastHarvestAttemptAt": "2026-12-26T06:22:07.924927+00:00",
+      "lastHarvestAttemptAt": "2026-12-29T11:54:23.518180+00:00",
       "torrent": {
         "name": "Crew.Girl.S01E05.1080p.10bit.WEBRip.6CH.x265.HEVC-PSA.mkv",
         "seeders": 55,
@@ -129291,7 +129298,7 @@
       "tmdb_id": "55808",
       "createdAt": "2026-10-07T18:03:48.779153+00:00",
       "updatedAt": "2026-10-07T18:03:48.779153+00:00",
-      "lastHarvestAttemptAt": "2026-12-26T06:22:08.860971+00:00",
+      "lastHarvestAttemptAt": "2026-12-29T11:54:24.821906+00:00",
       "torrent": {
         "name": "Rakta Charitra 2 2010 AMZN WebDL 1080p Hindi AVC DDP 5.1 - mkvCinemas [Telly].mkv",
         "seeders": 4,
@@ -129941,7 +129948,7 @@
       "createdAt": "2026-10-06T22:22:36.311212+00:00",
       "updatedAt": "2026-10-06T22:22:36.311212+00:00",
       "category": "series",
-      "lastHarvestAttemptAt": "2026-12-26T10:52:11.855973+00:00",
+      "lastHarvestAttemptAt": "2026-12-29T11:54:42.794440+00:00",
       "torrent": {
         "name": "Red.Queen.S01E01.1080p.LATINO.ENG.HINDI.TAMIL.TELUGU.DDP5.1.MKV-BEN.THE.MEN.mkv",
         "seeders": 1,
@@ -130018,7 +130025,7 @@
       "createdAt": "2026-10-06T22:22:36.915549+00:00",
       "updatedAt": "2026-10-06T22:22:36.915549+00:00",
       "category": "series",
-      "lastHarvestAttemptAt": "2026-12-26T06:22:09.819101+00:00",
+      "lastHarvestAttemptAt": "2026-12-29T11:54:25.971944+00:00",
       "torrent": {
         "name": "I.Would.Rather.Die.S01E01.1080p.WEB-DL.Hindi-English.AAC5.1.SDR.H.264-Extraflix.Pw.mkv",
         "seeders": 2,
@@ -130139,7 +130146,7 @@
       "createdAt": "2026-10-06T22:03:19.588457+00:00",
       "updatedAt": "2026-11-10T21:22:47.597557+00:00",
       "category": "series",
-      "lastHarvestAttemptAt": "2026-12-26T10:52:12.798973+00:00",
+      "lastHarvestAttemptAt": "2026-12-29T11:54:43.934945+00:00",
       "torrent": {
         "name": "lanterns.2026.s01e01.1080p.web.h264-cakes[EZTVx.to].mkv",
         "seeders": 656,
@@ -132547,7 +132554,7 @@
       "category": "series",
       "imdb_id": "tt40617568",
       "tmdb_id": "335332",
-      "lastHarvestAttemptAt": "2026-12-26T10:52:13.549314+00:00",
+      "lastHarvestAttemptAt": "2026-12-29T11:54:44.852896+00:00",
       "torrent": {
         "name": "Waiting Hai S01E01 720p 10bit DS4K AMZN WEBRip x265 HEVC Hindi DDP 5.1 ESub - Immortal.mkv",
         "seeders": 23,
@@ -132765,7 +132772,7 @@
       "description": "A small woodland creature and a majestic bird, two natural sworn enemies of the Valley, magically trade places and set off on an adventure of a lifetime to switch back. Their journey soon uncovers a greater threat—one that could endanger not only their species, but the entire valley they call home.",
       "featured": true,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 0,
@@ -133160,7 +133167,7 @@
       "description": "A goofy group of townies stumbles into superpowers and fights rising evil as doomsday panic grows in this wild, turn-of-the-century action comedy.",
       "featured": true,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 0,
@@ -133276,7 +133283,7 @@
       "category": "series",
       "tmdb_id": "156714",
       "imdb_id": "tt17524566",
-      "lastHarvestAttemptAt": "2026-12-26T06:22:03.209388+00:00",
+      "lastHarvestAttemptAt": "2026-12-29T11:54:17.632196+00:00",
       "torrent": {
         "name": "Guns.and.Gulaabs.S01E01.HINDI.1080p.10bit.WEBRip.6CH.x265.HEVC-PSA.mkv",
         "seeders": 4,
@@ -133330,7 +133337,7 @@
       "industry": "Bollywood",
       "tmdb_id": "1127384",
       "imdb_id": "tt29516222",
-      "lastHarvestAttemptAt": "2026-12-26T06:22:10.801268+00:00",
+      "lastHarvestAttemptAt": "2026-12-29T11:54:27.190911+00:00",
       "torrent": {
         "name": "Deep.Water.2026.1080p.WEBRip.10Bit.DDP5.1.x265-NeoNoir.mkv",
         "seeders": 114,
@@ -133607,7 +133614,7 @@
       "description": "Maia Marten, a brilliant London lawyer, has her life shattered by a single call on her morning run: her son has been taken. To get him back, she must keep running, obey every ruthless command, and trust no one-each second a test of how far a mother will go to save her child.",
       "featured": false,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 0,
@@ -133914,7 +133921,7 @@
       "description": "Haunted by a childhood romance and recollections of love lost during the 1947 Partition of India, 95-year-old Ishar Singh Grewal shares his story with his grandson Nirvair, the past unfolding through memories of migration, longing, and a romance that endures across generations.",
       "featured": true,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 0,
@@ -134181,7 +134188,7 @@
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
     "totalMovies": 620,
-    "lastUpdated": "2026-12-29T07:30:24.152193+00:00",
+    "lastUpdated": "2026-12-29T11:54:16.961709+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
