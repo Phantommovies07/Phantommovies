@@ -1,9 +1,9 @@
 {
   "movies": [
     {
-      "id": "1798572509117",
+      "id": "1798630069184",
       "type": "movie",
-      "title": "Irandu Vaanam",
+      "title": "Modern Missamma",
       "genre": "Feature",
       "year": 2026,
       "duration": "2h 00m",
@@ -11,64 +11,74 @@
       "badge": "TRENDING",
       "category": "bollywood_new",
       "industry": "Bollywood",
-      "poster": "https://m.media-amazon.com/images/M/MV5BNzgzZWQ1NTAtZTkzNi00NGVlLWEyNzQtOTQzZDZjYWFkYTI1XkEyXkFqcGc@._V1_.jpg",
-      "banner": "https://m.media-amazon.com/images/M/MV5BNzgzZWQ1NTAtZTkzNi00NGVlLWEyNzQtOTQzZDZjYWFkYTI1XkEyXkFqcGc@._V1_.jpg",
-      "streamLink": "https://vidlink.pro/movie/tt26439541?primaryColor=0284c7&autoplay=false",
+      "poster": "https://m.media-amazon.com/images/M/MV5BOTVmOWMwNWQtZDY5YS00MmFjLThkNTYtZDBmYjQxNjhjYWI2XkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BOTVmOWMwNWQtZDY5YS00MmFjLThkNTYtZDBmYjQxNjhjYWI2XkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt52803314?primaryColor=0284c7&autoplay=false",
       "streams": [
         {
           "name": "Server 1 (VIP Ultra HD)",
-          "url": "https://vidlink.pro/movie/tt26439541?primaryColor=0284c7&autoplay=false"
+          "url": "https://vidlink.pro/movie/tt52803314?primaryColor=0284c7&autoplay=false"
         },
         {
           "name": "Server 2 (High Speed HD)",
-          "url": "https://cinesrc.st/embed/movie/1318314"
+          "url": "https://cinesrc.st/embed/movie/1859873"
         },
         {
           "name": "Server 3 (Backup Server)",
-          "url": "https://autoembed.me/movie/imdb/tt26439541"
+          "url": "https://autoembed.me/movie/imdb/tt52803314"
         },
         {
           "name": "Server 4 (Global Mirror)",
-          "url": "https://www.2embed.cc/embed/tt26439541"
+          "url": "https://www.2embed.cc/embed/tt52803314"
         }
       ],
       "downloads": [
         {
           "quality": "480p SD",
-          "size": "560MB",
+          "size": "460MB",
           "server": "Fast Cloud",
-          "direct_url": "https://hubdrive.blog/file/2007756216",
-          "multi_url": "https://hubdrive.blog/file/2007756216",
-          "url": "https://hubdrive.blog/file/2007756216",
-          "filename": "Irandu.Vaanam.2026.480p.mkv",
+          "direct_url": "https://hubdrive.blog/file/1904862668",
+          "multi_url": "https://hubdrive.blog/file/1904862668",
+          "url": "https://hubdrive.blog/file/1904862668",
+          "filename": "Modern.Missamma.2026.480p.mkv",
           "color": "#ffd70f"
         },
         {
-          "quality": "1080p Full HD",
-          "size": "6.9GB",
+          "quality": "720p HD",
+          "size": "810MB",
           "server": "Fast Cloud",
-          "direct_url": "https://hubdrive.blog/file/6907816124",
-          "multi_url": "https://hubdrive.blog/file/6907816124",
-          "url": "https://hubdrive.blog/file/6907816124",
-          "filename": "Irandu.Vaanam.2026.1080p.mkv",
+          "direct_url": "https://hubdrive.blog/file/2593669034",
+          "multi_url": "https://hubdrive.blog/file/2593669034",
+          "url": "https://hubdrive.blog/file/2593669034",
+          "filename": "Modern.Missamma.2026.720p.mkv",
+          "color": "#06b6d4"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "1.8GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/2124126135",
+          "multi_url": "https://hubdrive.blog/file/2124126135",
+          "url": "https://hubdrive.blog/file/2124126135",
+          "filename": "Modern.Missamma.2026.1080p.mkv",
           "color": "#10b981"
         }
       ],
       "seasons": [],
-      "trailerLink": "https://www.youtube.com/results?search_query=Irandu+Vaanam+2026+trailer",
-      "description": "Irandu Vaanam (2026) starring Vishnu Vishal, Mamitha Baiju.",
+      "trailerLink": "https://www.youtube.com/results?search_query=Modern+Missamma+2026+trailer",
+      "description": "Modern Missamma (2026) starring Shiju A R, Badhram.",
       "featured": false,
       "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
-      "views": 88384,
+      "views": 81525,
       "ratingCount": 0,
       "ratingSum": 0,
-      "imdb_id": "tt26439541",
-      "tmdb_id": "1318314",
-      "createdAt": "2026-12-29T19:28:23.692436+00:00",
-      "updatedAt": "2026-12-29T19:28:23.692436+00:00"
+      "imdb_id": "tt52803314",
+      "tmdb_id": "1859873",
+      "createdAt": "2026-12-30T11:27:47.408056+00:00",
+      "updatedAt": "2026-12-30T11:27:47.408056+00:00"
     },
     {
       "id": "1794227020621",
@@ -469,6 +479,35 @@
             }
           ],
           "episodes": []
+        },
+        {
+          "seasonNumber": 3,
+          "title": "Season 3",
+          "combined": false,
+          "streams": [
+            {
+              "name": "Server 1 (VIP Ultra HD)",
+              "url": "https://cinesrc.st/embed/tv/70523?s=3&e=1"
+            },
+            {
+              "name": "Server 2 (High Speed HD)",
+              "url": "https://vidlink.pro/tv/70523/3/1?primaryColor=0284c7&autoplay=false"
+            },
+            {
+              "name": "Server 3 (VidSrc HD Mirror)",
+              "url": "https://vidsrc.sh/embed/tv?tmdb=70523&season=3&episode=1"
+            },
+            {
+              "name": "Server 4 (Backup Server)",
+              "url": "https://autoembed.me/tv/imdb/tt5753856-3-1"
+            },
+            {
+              "name": "Server 5 (Global Mirror)",
+              "url": "https://www.2embed.cc/embedtv/tt5753856&s=3&e=1"
+            }
+          ],
+          "downloads": [],
+          "episodes": []
         }
       ],
       "trailerLink": "https://www.youtube.com/results?search_query=Dark+2017+trailer",
@@ -484,7 +523,7 @@
       "imdb_id": "tt5753856",
       "tmdb_id": "70523",
       "createdAt": "2026-11-09T12:23:31.029107+00:00",
-      "updatedAt": "2026-12-29T11:53:51.001799+00:00",
+      "updatedAt": "2026-12-30T11:27:45.906480+00:00",
       "torrent": {
         "name": "Dark.S01E01.Secrets.DUAL-AUDIO.GER-ENG.1080p.10bit.WEBRip.6CH.x265.HEVC-PSA.mkv",
         "seeders": 445,
@@ -493,6 +532,76 @@
         "info_hash": "219c284787cc22a1eeb129c3857eb26fb4ac0e1c",
         "source": "torrentio"
       }
+    },
+    {
+      "id": "1798572509117",
+      "type": "movie",
+      "title": "Irandu Vaanam",
+      "genre": "Feature",
+      "year": 2026,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "TRENDING",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNzgzZWQ1NTAtZTkzNi00NGVlLWEyNzQtOTQzZDZjYWFkYTI1XkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BNzgzZWQ1NTAtZTkzNi00NGVlLWEyNzQtOTQzZDZjYWFkYTI1XkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt26439541?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt26439541?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/1318314"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.me/movie/imdb/tt26439541"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt26439541"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "480p SD",
+          "size": "560MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/2007756216",
+          "multi_url": "https://hubdrive.blog/file/2007756216",
+          "url": "https://hubdrive.blog/file/2007756216",
+          "filename": "Irandu.Vaanam.2026.480p.mkv",
+          "color": "#ffd70f"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "6.9GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/6907816124",
+          "multi_url": "https://hubdrive.blog/file/6907816124",
+          "url": "https://hubdrive.blog/file/6907816124",
+          "filename": "Irandu.Vaanam.2026.1080p.mkv",
+          "color": "#10b981"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=Irandu+Vaanam+2026+trailer",
+      "description": "Irandu Vaanam (2026) starring Vishnu Vishal, Mamitha Baiju.",
+      "featured": false,
+      "trending": true,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 88384,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt26439541",
+      "tmdb_id": "1318314",
+      "createdAt": "2026-12-29T19:28:23.692436+00:00",
+      "updatedAt": "2026-12-29T19:28:23.692436+00:00"
     },
     {
       "id": "1798512188225",
@@ -1179,7 +1288,7 @@
       "description": "Mission: Cross 2 (2026) starring Hwang Jung-min, Yum Jung-ah.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 49359,
@@ -1487,7 +1596,7 @@
       "description": "Harry Potter (2026) starring Arabella Stanton, Dominic McLaughlin.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 71524,
@@ -1778,7 +1887,7 @@
       "description": "Aakasamlo Oka Tara (2026) starring Dulquer Salmaan, Satvika Veeravalli.",
       "featured": false,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 45829,
@@ -2241,7 +2350,7 @@
       "description": "I Play Rocky (2026) starring Anthony Ippolito, AnnaSophia Robb.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 91196,
@@ -4648,7 +4757,7 @@
       "description": "Tony (2026) starring Dominic Sessa, Antonio Banderas.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 71569,
@@ -20031,7 +20140,7 @@
       "description": "Project Hail Mary (2026) starring Ryan Gosling, Sandra Hüller.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 89837,
@@ -20353,7 +20462,7 @@
       "description": "The Further Mis-Adventures of Cliff Booth (2026) starring Brad Pitt, Elizabeth Debicki.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 71552,
@@ -28204,7 +28313,7 @@
       "description": "The Twelve Dates 'Til Christmas (2025) starring Mae Whitman, Julian Morris.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 71073,
@@ -29640,7 +29749,7 @@
       "tmdb_id": "",
       "createdAt": "2026-12-17T20:12:09.655316+00:00",
       "updatedAt": "2026-12-22T23:25:33.227378+00:00",
-      "lastHarvestAttemptAt": "2026-12-27T10:52:36.433938+00:00"
+      "lastHarvestAttemptAt": "2026-12-30T11:28:16.559182+00:00"
     },
     {
       "id": "1797538332725",
@@ -38786,7 +38895,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=The+Man+with+the+Bag+2026+trailer",
       "description": "The Man with the Bag (2026) starring Arnold Schwarzenegger, Alan Ritchson.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -52557,7 +52666,7 @@
       "tmdb_id": "",
       "createdAt": "2026-11-05T04:30:38.920576+00:00",
       "updatedAt": "2026-12-20T21:50:48.457382+00:00",
-      "lastHarvestAttemptAt": "2026-12-27T10:52:35.307202+00:00"
+      "lastHarvestAttemptAt": "2026-12-30T11:28:15.173912+00:00"
     },
     {
       "id": "1793828337309",
@@ -57166,7 +57275,7 @@
       "description": "The Birthday Gift (2026) starring Enzo Brumm, Sogol Faghani.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 21664,
@@ -66266,7 +66375,7 @@
         "magnet": "magnet:?xt=urn:btih:8419372EC6A48BC91E04CD8CD3AF869C74141AEB&dn=NBA.2016.FINALS.G2.%2805%20jun%29.CLE.Cavaliers.v.GS.Warriors.720p.60f&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "8419372EC6A48BC91E04CD8CD3AF869C74141AEB"
       },
-      "lastHarvestAttemptAt": "2026-12-27T10:52:33.546425+00:00"
+      "lastHarvestAttemptAt": "2026-12-30T11:28:13.110967+00:00"
     },
     {
       "id": "1791776136437",
@@ -133515,7 +133624,7 @@
       "description": "Follows a Rayalaseema youth named Kanakaraju whose life upends when a vessel from Korea brings a spirit that possesses him, transforming him into Korean Kanakaraju.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 0,
@@ -134304,8 +134413,8 @@
   "settings": {
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
-    "totalMovies": 621,
-    "lastUpdated": "2026-12-30T06:58:20.381969+00:00",
+    "totalMovies": 622,
+    "lastUpdated": "2026-12-30T11:28:12.351361+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -134338,7 +134447,7 @@
       "buttonText": "📩 Request on Telegram"
     },
     "totalSeries": 178,
-    "totalTitles": 799,
+    "totalTitles": 800,
     "stats": {
       "baseTotal": 5000,
       "base4K": 1800,
