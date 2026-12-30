@@ -599,13 +599,6 @@
               "server": "Fast Cloud",
               "url": "https://hubdrive.blog/file/5893565391",
               "color": "#10b981"
-            },
-            {
-              "quality": "4K Ultra HD",
-              "size": "66.1GB",
-              "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/packs/hkvnjnjq",
-              "color": "#8b5cf6"
             }
           ],
           "episodes": []
@@ -653,7 +646,7 @@
       "imdb_id": "tt5753856",
       "tmdb_id": "70523",
       "createdAt": "2026-11-09T12:23:31.029107+00:00",
-      "updatedAt": "2026-12-30T11:27:45.906480+00:00",
+      "updatedAt": "2026-12-30T19:47:22.667496+00:00",
       "torrent": {
         "name": "Dark.S01E01.Secrets.DUAL-AUDIO.GER-ENG.1080p.10bit.WEBRip.6CH.x265.HEVC-PSA.mkv",
         "seeders": 445,
@@ -134544,7 +134537,7 @@
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
     "totalMovies": 624,
-    "lastUpdated": "2026-12-30T18:55:05.304397+00:00",
+    "lastUpdated": "2026-12-30T19:47:24.855098+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -134584,7 +134577,7 @@
       "baseTorrents": 3200,
       "suffix": "+"
     },
-    "lastHealthAudit": "2026-12-30T06:58:20.381948+00:00",
+    "lastHealthAudit": "2026-12-30T19:47:24.855079+00:00",
     "catalogHealthScore": "100.0%"
   }
 }
