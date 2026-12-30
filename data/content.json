@@ -100107,7 +100107,30 @@
           "url": "https://autoembed.co/movie/imdb/tt13918776"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "Cloud Fast",
+          "codec": "10-Bit HEVC x265",
+          "server": "R2 Direct CDN",
+          "direct_url": "https://hubcdn.wiki/file/Lb6XOXht07L7UW9WVdXYPJboE",
+          "multi_url": "https://hubcdn.wiki/file/Lb6XOXht07L7UW9WVdXYPJboE",
+          "url": "https://hubcdn.wiki/file/Lb6XOXht07L7UW9WVdXYPJboE",
+          "color": "#34d399",
+          "filename": "The.Night.Agent.2023.1080p.WEB.DL.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "Cloud Fast",
+          "codec": "WEB-DL Clean",
+          "server": "R2 Direct CDN",
+          "direct_url": "https://hubcdn.wiki/file/vph0iZYk0dYMgU9OH92Wl0dNQ",
+          "multi_url": "https://hubcdn.wiki/file/vph0iZYk0dYMgU9OH92Wl0dNQ",
+          "url": "https://hubcdn.wiki/file/vph0iZYk0dYMgU9OH92Wl0dNQ",
+          "color": "#38bdf8",
+          "filename": "The.Night.Agent.2023.720p.WEB.DL.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=The+Night+Agent+2023+trailer",
       "description": "The Night Agent (2023) starring Gabriel Basso, Fola Evans-Akingbola.",
@@ -100122,8 +100145,8 @@
       "imdb_id": "tt13918776",
       "tmdb_id": "129552",
       "createdAt": "2026-10-08T20:57:15.726522+00:00",
-      "updatedAt": "2026-12-27T22:32:37.510683+00:00",
-      "lastHarvestAttemptAt": "2026-12-27T03:42:28.901102+00:00",
+      "updatedAt": "2026-12-30T06:56:29.147654+00:00",
+      "lastHarvestAttemptAt": "2026-12-30T06:56:29.147654+00:00",
       "torrent": {
         "name": "The.Night.Agent.S03E01.1080p.WEB.h264-ETHEL[EZTVx.to].mkv",
         "seeders": 102,
@@ -117925,7 +117948,30 @@
           "url": "https://autoembed.co/movie/imdb/tt4052886"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "Cloud Fast",
+          "codec": "10-Bit HEVC x265",
+          "server": "R2 Direct CDN",
+          "direct_url": "https://hubcdn.wiki/file/FqDPQLX1QorcLcmyJvzDlroHu",
+          "multi_url": "https://hubcdn.wiki/file/FqDPQLX1QorcLcmyJvzDlroHu",
+          "url": "https://hubcdn.wiki/file/FqDPQLX1QorcLcmyJvzDlroHu",
+          "color": "#34d399",
+          "filename": "Lucifer.2016.1080p.WEB.DL.mkv"
+        },
+        {
+          "quality": "720p HD",
+          "size": "Cloud Fast",
+          "codec": "WEB-DL Clean",
+          "server": "R2 Direct CDN",
+          "direct_url": "https://hubcdn.wiki/file/xcrFKonVetaIiJZUg2ZAzM3EN",
+          "multi_url": "https://hubcdn.wiki/file/xcrFKonVetaIiJZUg2ZAzM3EN",
+          "url": "https://hubcdn.wiki/file/xcrFKonVetaIiJZUg2ZAzM3EN",
+          "color": "#38bdf8",
+          "filename": "Lucifer.2016.720p.WEB.DL.mkv"
+        }
+      ],
       "seasons": [],
       "trailerLink": "https://www.youtube.com/results?search_query=Lucifer+2016+trailer",
       "description": "Lucifer (2016) starring Tom Ellis, Lauren German.",
@@ -117940,8 +117986,8 @@
       "imdb_id": "tt4052886",
       "tmdb_id": "63174",
       "createdAt": "2026-10-07T19:35:19.313415+00:00",
-      "updatedAt": "2026-12-28T07:07:41.467116+00:00",
-      "lastHarvestAttemptAt": "2026-12-27T06:11:23.331115+00:00",
+      "updatedAt": "2026-12-30T06:57:23.265208+00:00",
+      "lastHarvestAttemptAt": "2026-12-30T06:57:23.265208+00:00",
       "torrent": {
         "name": "Lucifer (2016) - S03E14 - My Brother's Keeper (1080p BluRay x265 Ghost).mkv",
         "seeders": 120,
@@ -134259,7 +134305,7 @@
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
     "totalMovies": 621,
-    "lastUpdated": "2026-12-30T01:03:40.471562+00:00",
+    "lastUpdated": "2026-12-30T06:58:20.381969+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -134299,7 +134345,7 @@
       "baseTorrents": 3200,
       "suffix": "+"
     },
-    "lastHealthAudit": "2026-12-29T20:15:45.778534+00:00",
+    "lastHealthAudit": "2026-12-30T06:58:20.381948+00:00",
     "catalogHealthScore": "100.0%"
   }
 }
