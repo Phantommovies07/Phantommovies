@@ -1,6 +1,136 @@
 {
   "movies": [
     {
+      "id": "1798656885773",
+      "type": "movie",
+      "title": "Alias Rukmini",
+      "genre": "Feature",
+      "year": 2026,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "TRENDING",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMmQ5ZjJjYjAtMGM3ZC00ZDlmLTk0MWQtYzRiYTJkNzljZjMxXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BMmQ5ZjJjYjAtMGM3ZC00ZDlmLTk0MWQtYzRiYTJkNzljZjMxXkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt43731538?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt43731538?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/1713050"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.me/movie/imdb/tt43731538"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt43731538"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "8GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/7746638271",
+          "multi_url": "https://hubdrive.blog/file/7746638271",
+          "url": "https://hubdrive.blog/file/7746638271",
+          "filename": "Alias.Rukmini.2026.1080p.mkv",
+          "color": "#10b981"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=Alias+Rukmini+2026+trailer",
+      "description": "Alias Rukmini (2026) starring Nithiin, Aafiya Sayed.",
+      "featured": false,
+      "trending": true,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 72624,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt43731538",
+      "tmdb_id": "1713050",
+      "createdAt": "2026-12-30T18:54:45.395164+00:00",
+      "updatedAt": "2026-12-30T18:54:45.395164+00:00"
+    },
+    {
+      "id": "1798656886472",
+      "type": "movie",
+      "title": "Hello Kadhal",
+      "genre": "Feature",
+      "year": 2026,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "TRENDING",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYTQxYTEzMTktZGY2ZS00OGYwLWE1ZmEtMGIwODM0MDhiMTNiXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BYTQxYTEzMTktZGY2ZS00OGYwLWE1ZmEtMGIwODM0MDhiMTNiXkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt39164868?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt39164868?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/1596658"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.me/movie/imdb/tt39164868"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt39164868"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "2.4GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/2304412826",
+          "multi_url": "https://hubdrive.blog/file/2304412826",
+          "url": "https://hubdrive.blog/file/2304412826",
+          "filename": "Hello.Kadhal.2026.1080p.mkv",
+          "color": "#10b981"
+        },
+        {
+          "quality": "4K Ultra HD",
+          "size": "5.9GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/7775746723",
+          "multi_url": "https://hubdrive.blog/file/7775746723",
+          "url": "https://hubdrive.blog/file/7775746723",
+          "filename": "Hello.Kadhal.2026.2160p.mkv",
+          "color": "#8b5cf6"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=Hello+Kadhal+2026+trailer",
+      "description": "Hello Kadhal (2026) starring Arya, Nikhila Vimal.",
+      "featured": false,
+      "trending": true,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 50548,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt39164868",
+      "tmdb_id": "1596658",
+      "createdAt": "2026-12-30T18:54:43.890551+00:00",
+      "updatedAt": "2026-12-30T18:54:43.890551+00:00"
+    },
+    {
       "id": "1798630069184",
       "type": "movie",
       "title": "Modern Missamma",
@@ -69,7 +199,7 @@
       "description": "Modern Missamma (2026) starring Shiju A R, Badhram.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 81525,
@@ -1288,7 +1418,7 @@
       "description": "Mission: Cross 2 (2026) starring Hwang Jung-min, Yum Jung-ah.",
       "featured": false,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 49359,
@@ -1686,7 +1816,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BODgyMjY2ZDYtNDNmNy00NGYxLTk1ZGQtZmU2Nzk0MzQ3YTI0XkEyXkFqcGc@._V1_.jpg",
@@ -1726,7 +1856,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Lambodhara+2.0+2026+trailer",
       "description": "Lambodhara 2.0 (2026) starring Anil Shetty, Kunal Kapoor.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -20167,7 +20297,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BMDdiNzY2YTEtMzEwYS00MWM3LWEwODYtNzljZTFhMmY1ODY0XkEyXkFqcGc@._V1_.jpg",
@@ -20207,7 +20337,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Doosra+2026+trailer",
       "description": "Doosra (2026) starring Plabita Borthakur, Ankur Vikal.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -20235,7 +20365,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BYzE5OTJkOGMtYWFiNi00NTlkLWE3ZWItY2ZlNjkyOWVhMjMyXkEyXkFqcGc@._V1_.jpg",
@@ -20275,7 +20405,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=GOAT+2026+trailer",
       "description": "GOAT (2026) starring Caleb McLaughlin, Gabrielle Union.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -20461,8 +20591,8 @@
       "trailerLink": "https://www.youtube.com/results?search_query=The+Further+Mis-Adventures+of+Cliff+Booth+2026+trailer",
       "description": "The Further Mis-Adventures of Cliff Booth (2026) starring Brad Pitt, Elizabeth Debicki.",
       "featured": false,
-      "trending": true,
-      "heroSlide": true,
+      "trending": false,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 71552,
@@ -28313,7 +28443,7 @@
       "description": "The Twelve Dates 'Til Christmas (2025) starring Mae Whitman, Julian Morris.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 71073,
@@ -28876,7 +29006,7 @@
       "tmdb_id": "",
       "createdAt": "2026-12-18T10:13:03.872138+00:00",
       "updatedAt": "2026-12-22T14:27:41.467268+00:00",
-      "lastHarvestAttemptAt": "2026-12-27T17:40:24.927931+00:00"
+      "lastHarvestAttemptAt": "2026-12-30T18:55:08.560900+00:00"
     },
     {
       "id": "1797588783295",
@@ -29631,7 +29761,7 @@
       "tmdb_id": "85201",
       "createdAt": "2026-12-18T10:13:00.297578+00:00",
       "updatedAt": "2026-12-19T12:37:16.896456+00:00",
-      "lastHarvestAttemptAt": "2026-12-27T17:40:31.281046+00:00",
+      "lastHarvestAttemptAt": "2026-12-30T18:55:45.508421+00:00",
       "torrent": {
         "name": "Rangbaaz.S01E01.1080p.WEB-DL.Hindi.AAC5.1.SDR.H.264-Extraflix.Pw.mkv",
         "seeders": 1,
@@ -32199,7 +32329,7 @@
       "tmdb_id": "",
       "createdAt": "2026-12-11T09:56:27.877363+00:00",
       "updatedAt": "2026-12-24T06:30:55.494984+00:00",
-      "lastHarvestAttemptAt": "2026-12-27T17:40:25.173438+00:00"
+      "lastHarvestAttemptAt": "2026-12-30T18:55:09.277842+00:00"
     },
     {
       "id": "1796982992665",
@@ -33977,7 +34107,7 @@
       "description": "All the Love Our Hearts Carry (2026) starring Fawad Khan, Mahira Khan.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 29328,
@@ -34134,7 +34264,7 @@
       "description": "Orijinal (2026) starring Sreenath Bhasi, Abhiram Radhakrishnan.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 14995,
@@ -34425,7 +34555,7 @@
       "year": 2026,
       "duration": "",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "series",
       "poster": "https://m.media-amazon.com/images/M/MV5BOWY3YzZiNWEtN2YzMS00NmZhLTg1MzItYmFiNzVlYjg1MzQ0XkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BOWY3YzZiNWEtN2YzMS00NmZhLTg1MzItYmFiNzVlYjg1MzQ0XkEyXkFqcGc@._V1_.jpg",
@@ -34514,7 +34644,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=O+Saathi+Re+2026+trailer",
       "description": "O Saathi Re (2026) starring Aditi Rao Hydari, Arjun Rampal.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -35872,7 +36002,7 @@
       "year": 2026,
       "duration": "",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "series",
       "poster": "https://m.media-amazon.com/images/M/MV5BNjE5NmZhZGUtOTIxMC00NzE0LTg1NDYtMTMxM2ZjMzdiODk5XkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BNjE5NmZhZGUtOTIxMC00NzE0LTg1NDYtMTMxM2ZjMzdiODk5XkEyXkFqcGc@._V1_.jpg",
@@ -36883,8 +37013,8 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Pride+and+Prejudice+2026+trailer",
       "description": "Pride and Prejudice (2026) starring Emma Corrin, Olivia Colman.",
       "featured": false,
-      "trending": true,
-      "heroSlide": false,
+      "trending": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 28515,
@@ -38562,7 +38692,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Trinity+2026+trailer",
       "description": "Trinity (2026) starring Gugu Mbatha-Raw, Richard Madden.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -39909,7 +40039,7 @@
       "year": 2026,
       "duration": "",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "movie",
       "poster": "https://m.media-amazon.com/images/M/MV5BZmViMzIwM2ItZGUxNi00MmM5LTk0Y2EtNWI5ZWY0MjA2YmZjXkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BZmViMzIwM2ItZGUxNi00MmM5LTk0Y2EtNWI5ZWY0MjA2YmZjXkEyXkFqcGc@._V1_.jpg",
@@ -39974,7 +40104,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Pradhama+Drishtiya+Kuttakkar+2026+trailer",
       "description": "Pradhama Drishtiya Kuttakkar (2026) starring Parvathy Thiruvothu, Vinay Forrt.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -45787,7 +45917,7 @@
       "tmdb_id": "11436",
       "createdAt": "2026-10-30T17:32:09.993463+00:00",
       "updatedAt": "2026-12-07T21:01:30.903128+00:00",
-      "lastHarvestAttemptAt": "2026-12-27T17:40:25.414171+00:00",
+      "lastHarvestAttemptAt": "2026-12-30T18:55:10.209002+00:00",
       "torrent": {
         "name": "Bigg Boss (Telugu) - Season 1 - EP.01 - 720p",
         "seeders": 1,
@@ -46520,7 +46650,7 @@
       "tmdb_id": "334412",
       "createdAt": "2026-11-16T04:04:05.847525+00:00",
       "updatedAt": "2026-12-07T21:01:30.903421+00:00",
-      "lastHarvestAttemptAt": "2026-12-27T17:40:25.769499+00:00",
+      "lastHarvestAttemptAt": "2026-12-30T18:55:13.425378+00:00",
       "torrent": {
         "name": "Student.Of.The.Year.After.Dark.S01E01.1080p.WEB-DL.Hindi-Tamil.AAC5.1.SDR.H.264-Extraflix.Pw.mkv",
         "seeders": 3,
@@ -46632,7 +46762,7 @@
       "tmdb_id": "115690",
       "createdAt": "2026-11-11T19:04:32.523507+00:00",
       "updatedAt": "2026-12-07T21:01:30.903448+00:00",
-      "lastHarvestAttemptAt": "2026-12-27T17:40:26.073127+00:00",
+      "lastHarvestAttemptAt": "2026-12-30T18:55:15.810896+00:00",
       "torrent": {
         "name": "Trailer.Park.Boys.Jail.S01E01.720p.WEBRip.x264-GalaxyTV.mkv",
         "seeders": 23,
@@ -46881,7 +47011,7 @@
       "tmdb_id": "",
       "createdAt": "2026-11-14T04:20:22.079950+00:00",
       "updatedAt": "2026-12-07T21:01:30.903604+00:00",
-      "lastHarvestAttemptAt": "2026-12-27T17:40:26.322659+00:00"
+      "lastHarvestAttemptAt": "2026-12-30T18:55:16.505199+00:00"
     },
     {
       "id": "1794606287824",
@@ -46957,7 +47087,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Lenin+Pandiyan+2026+trailer",
       "description": "Lenin Pandiyan (2026) starring Gangai Amaran, VJ Archana.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -47483,7 +47613,7 @@
       "tmdb_id": "233347",
       "createdAt": "2026-11-12T12:00:33.749426+00:00",
       "updatedAt": "2026-12-07T21:01:30.903864+00:00",
-      "lastHarvestAttemptAt": "2026-12-27T17:40:26.599805+00:00",
+      "lastHarvestAttemptAt": "2026-12-30T18:55:17.455047+00:00",
       "torrent": {
         "name": "Study.Group.S01E01.1080p.WEB-DL.Hindi-Korean.AAC2.0.SDR.H.264-Extraflix.Pw.mkv",
         "seeders": 6,
@@ -47787,7 +47917,7 @@
       "tmdb_id": "291507",
       "createdAt": "2026-11-11T19:04:33.538695+00:00",
       "updatedAt": "2026-12-07T21:01:30.903950+00:00",
-      "lastHarvestAttemptAt": "2026-12-27T17:40:26.905110+00:00",
+      "lastHarvestAttemptAt": "2026-12-30T18:55:19.527338+00:00",
       "torrent": {
         "name": "The.Body.2026.S01E01.Slutty.God.1080p.ITA-ENG.MULTI.WEBRip.x265.AAC-V3SP4EV3R.mkv",
         "seeders": 767,
@@ -48351,7 +48481,7 @@
       "tmdb_id": "213562",
       "createdAt": "2026-11-09T12:23:31.819210+00:00",
       "updatedAt": "2026-12-07T21:01:30.904152+00:00",
-      "lastHarvestAttemptAt": "2026-12-27T17:40:27.268263+00:00",
+      "lastHarvestAttemptAt": "2026-12-30T18:55:22.221860+00:00",
       "torrent": {
         "name": "Crystal Lake - S01E01 - Camp Crystal.mkv",
         "seeders": 379,
@@ -48863,7 +48993,7 @@
       "tmdb_id": "290856",
       "createdAt": "2026-11-08T23:20:28.039096+00:00",
       "updatedAt": "2026-12-07T21:01:30.904414+00:00",
-      "lastHarvestAttemptAt": "2026-12-27T17:40:27.528739+00:00",
+      "lastHarvestAttemptAt": "2026-12-30T18:55:23.650965+00:00",
       "torrent": {
         "name": "Marshals (2026) - S01E01 - Piya Wiconi (1080p BluRay x265 Ghost).mkv",
         "seeders": 144,
@@ -49568,7 +49698,7 @@
       "tmdb_id": "303044",
       "createdAt": "2026-11-08T10:56:48.791223+00:00",
       "updatedAt": "2026-12-07T21:01:30.904597+00:00",
-      "lastHarvestAttemptAt": "2026-12-27T17:40:27.870939+00:00",
+      "lastHarvestAttemptAt": "2026-12-30T18:55:26.375963+00:00",
       "torrent": {
         "name": "Campus.Drivers.S01E01.1080p.WEB-DL.Hindi-English.AAC5.1.SDR.H.264-Extraflix.Pw.mkv",
         "seeders": 6,
@@ -49837,7 +49967,7 @@
       "tmdb_id": "222759",
       "createdAt": "2026-11-08T03:41:01.232842+00:00",
       "updatedAt": "2026-12-16T02:30:22.753071+00:00",
-      "lastHarvestAttemptAt": "2026-12-27T17:40:28.192707+00:00"
+      "lastHarvestAttemptAt": "2026-12-30T18:55:28.568374+00:00"
     },
     {
       "id": "1794093433782",
@@ -50144,7 +50274,7 @@
       "tmdb_id": "225385",
       "createdAt": "2026-11-07T17:13:49.063714+00:00",
       "updatedAt": "2026-12-07T21:01:30.904773+00:00",
-      "lastHarvestAttemptAt": "2026-12-27T17:40:28.530253+00:00",
+      "lastHarvestAttemptAt": "2026-12-30T18:55:30.255346+00:00",
       "torrent": {
         "name": "Black.Doves.S01E01.To.Love.Then.1080p.NF.WEB-DL.DDP5.1.Atmos.H.264-FLUX.mkv",
         "seeders": 267,
@@ -50263,7 +50393,7 @@
       "tmdb_id": "",
       "createdAt": "2026-11-07T10:50:47.750349+00:00",
       "updatedAt": "2026-12-23T14:09:41.684530+00:00",
-      "lastHarvestAttemptAt": "2026-12-27T17:40:28.815412+00:00"
+      "lastHarvestAttemptAt": "2026-12-30T18:55:31.922449+00:00"
     },
     {
       "id": "1793979023321",
@@ -50644,7 +50774,7 @@
       "tmdb_id": "48866",
       "createdAt": "2026-11-06T15:30:16.876729+00:00",
       "updatedAt": "2026-12-21T11:25:41.705693+00:00",
-      "lastHarvestAttemptAt": "2026-12-27T17:40:29.089497+00:00",
+      "lastHarvestAttemptAt": "2026-12-30T18:55:33.702969+00:00",
       "torrent": {
         "name": "The 100 (2014) - S01E01 - Pilot (1080p BluRay x265 Celdra).mkv",
         "seeders": 87,
@@ -52019,7 +52149,7 @@
       "tmdb_id": "",
       "createdAt": "2026-11-05T21:48:17.145496+00:00",
       "updatedAt": "2026-12-24T19:02:25.046829+00:00",
-      "lastHarvestAttemptAt": "2026-12-27T17:40:29.401758+00:00"
+      "lastHarvestAttemptAt": "2026-12-30T18:55:35.165054+00:00"
     },
     {
       "id": "1793915301706",
@@ -52504,7 +52634,7 @@
       "year": 2026,
       "duration": "",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "series",
       "poster": "https://m.media-amazon.com/images/M/MV5BZGJlZWJhYmYtNjcwOS00OGMxLWJhODMtMGQ5ODQ5MDE0OTFmXkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BZGJlZWJhYmYtNjcwOS00OGMxLWJhODMtMGQ5ODQ5MDE0OTFmXkEyXkFqcGc@._V1_.jpg",
@@ -52655,7 +52785,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=The+Punisher:+One+Last+Kill+2026+trailer",
       "description": "The Punisher: One Last Kill (2026) starring Jon Bernthal, Judith Light.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -54261,7 +54391,7 @@
       "tmdb_id": "336241",
       "createdAt": "2026-11-02T11:53:58.718317+00:00",
       "updatedAt": "2026-12-07T21:01:30.906288+00:00",
-      "lastHarvestAttemptAt": "2026-12-27T17:40:29.683234+00:00",
+      "lastHarvestAttemptAt": "2026-12-30T18:55:36.112244+00:00",
       "torrent": {
         "name": "How to Ruin Diwali S01E03 1080p WEB h264-GRACE",
         "seeders": 16,
@@ -55727,7 +55857,7 @@
       "tmdb_id": "337054",
       "createdAt": "2026-11-01T17:27:32.302535+00:00",
       "updatedAt": "2026-12-07T21:01:30.906764+00:00",
-      "lastHarvestAttemptAt": "2026-12-27T17:40:30.035027+00:00",
+      "lastHarvestAttemptAt": "2026-12-30T18:55:37.786990+00:00",
       "torrent": {
         "name": "Love.Always.S01E01.1080p.WEB-DL.Hindi-Tamil.AAC5.1.SDR.H.264-Extraflix.Pw.mkv",
         "seeders": 3,
@@ -56136,7 +56266,7 @@
       "tmdb_id": "289517",
       "createdAt": "2026-10-30T15:03:19.458340+00:00",
       "updatedAt": "2026-12-20T12:43:53.892590+00:00",
-      "lastHarvestAttemptAt": "2026-12-27T17:40:30.340069+00:00",
+      "lastHarvestAttemptAt": "2026-12-30T18:55:40.418504+00:00",
       "torrent": {
         "name": "Dead-End Job - S01E01 - Convenience Store Rules.mkv",
         "seeders": 186,
@@ -56555,7 +56685,7 @@
       "tmdb_id": "243555",
       "createdAt": "2026-10-30T17:32:08.515985+00:00",
       "updatedAt": "2026-12-07T21:01:30.907017+00:00",
-      "lastHarvestAttemptAt": "2026-12-27T17:40:30.679231+00:00",
+      "lastHarvestAttemptAt": "2026-12-30T18:55:43.125327+00:00",
       "torrent": {
         "name": "akka.the.protectors.s01e01.1080p.web.h264-9minus5in.mkv",
         "seeders": 4,
@@ -57275,7 +57405,7 @@
       "description": "The Birthday Gift (2026) starring Enzo Brumm, Sogol Faghani.",
       "featured": false,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 21664,
@@ -58048,7 +58178,7 @@
         "magnet": "magnet:?xt=urn:btih:7CEF4FBC4FA1430E514D1EFCC5E32DB9D0741A85&dn=The%20Punisher%20One%20Last%20Kill%20%282026%29%20%5B2160p%5D%20%5BWEBRip%5D%20%5Bx265%5D%20%5B10bit%5D%20%5B5.1%5D&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "7CEF4FBC4FA1430E514D1EFCC5E32DB9D0741A85"
       },
-      "lastHarvestAttemptAt": "2026-12-27T17:40:30.996752+00:00"
+      "lastHarvestAttemptAt": "2026-12-30T18:55:44.317227+00:00"
     },
     {
       "id": "1792771948987",
@@ -86472,7 +86602,7 @@
       "description": "Below (2026) starring Josh Hartnett, Mackenzie Davis.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 29285,
@@ -120359,7 +120489,7 @@
       "tmdb_id": "129412",
       "createdAt": "2026-10-07T19:04:24.702148+00:00",
       "updatedAt": "2026-12-21T05:59:25.877302+00:00",
-      "lastHarvestAttemptAt": "2026-12-27T17:40:23.774798+00:00",
+      "lastHarvestAttemptAt": "2026-12-30T18:55:05.969024+00:00",
       "torrent": {
         "name": "Game Changer S08E10 Last Talent Standing 1080p DRPO WEB-DL H 264-SUNSTONE.mkv",
         "seeders": 216,
@@ -133912,7 +134042,7 @@
       "description": "Rebel Devadas joins forces with Chandra in a dangerous world where passion and peril collide. Their turbulent alliance demands bloodshed and tests loyalties as survival becomes the ultimate stake in their fight.",
       "featured": true,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 0,
@@ -134413,8 +134543,8 @@
   "settings": {
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
-    "totalMovies": 622,
-    "lastUpdated": "2026-12-30T11:28:12.351361+00:00",
+    "totalMovies": 624,
+    "lastUpdated": "2026-12-30T18:55:05.304397+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -134447,7 +134577,7 @@
       "buttonText": "📩 Request on Telegram"
     },
     "totalSeries": 178,
-    "totalTitles": 800,
+    "totalTitles": 802,
     "stats": {
       "baseTotal": 5000,
       "base4K": 1800,
