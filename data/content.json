@@ -1,216 +1,6 @@
 {
   "movies": [
     {
-      "id": "1798656885773",
-      "type": "movie",
-      "title": "Alias Rukmini",
-      "genre": "Feature",
-      "year": 2026,
-      "duration": "2h 00m",
-      "rating": 7.5,
-      "badge": "TRENDING",
-      "category": "bollywood_new",
-      "industry": "Bollywood",
-      "poster": "https://m.media-amazon.com/images/M/MV5BMmQ5ZjJjYjAtMGM3ZC00ZDlmLTk0MWQtYzRiYTJkNzljZjMxXkEyXkFqcGc@._V1_.jpg",
-      "banner": "https://m.media-amazon.com/images/M/MV5BMmQ5ZjJjYjAtMGM3ZC00ZDlmLTk0MWQtYzRiYTJkNzljZjMxXkEyXkFqcGc@._V1_.jpg",
-      "streamLink": "https://vidlink.pro/movie/tt43731538?primaryColor=0284c7&autoplay=false",
-      "streams": [
-        {
-          "name": "Server 1 (VIP Ultra HD)",
-          "url": "https://vidlink.pro/movie/tt43731538?primaryColor=0284c7&autoplay=false"
-        },
-        {
-          "name": "Server 2 (High Speed HD)",
-          "url": "https://cinesrc.st/embed/movie/1713050"
-        },
-        {
-          "name": "Server 3 (Backup Server)",
-          "url": "https://autoembed.me/movie/imdb/tt43731538"
-        },
-        {
-          "name": "Server 4 (Global Mirror)",
-          "url": "https://www.2embed.cc/embed/tt43731538"
-        }
-      ],
-      "downloads": [
-        {
-          "quality": "1080p Full HD",
-          "size": "8GB",
-          "server": "Fast Cloud",
-          "direct_url": "https://hubdrive.blog/file/7746638271",
-          "multi_url": "https://hubdrive.blog/file/7746638271",
-          "url": "https://hubdrive.blog/file/7746638271",
-          "filename": "Alias.Rukmini.2026.1080p.mkv",
-          "color": "#10b981"
-        }
-      ],
-      "seasons": [],
-      "trailerLink": "https://www.youtube.com/results?search_query=Alias+Rukmini+2026+trailer",
-      "description": "Alias Rukmini (2026) starring Nithiin, Aafiya Sayed.",
-      "featured": false,
-      "trending": true,
-      "heroSlide": false,
-      "status": "published",
-      "active": true,
-      "views": 72624,
-      "ratingCount": 0,
-      "ratingSum": 0,
-      "imdb_id": "tt43731538",
-      "tmdb_id": "1713050",
-      "createdAt": "2026-12-30T18:54:45.395164+00:00",
-      "updatedAt": "2026-12-30T18:54:45.395164+00:00"
-    },
-    {
-      "id": "1798656886472",
-      "type": "movie",
-      "title": "Hello Kadhal",
-      "genre": "Feature",
-      "year": 2026,
-      "duration": "2h 00m",
-      "rating": 7.5,
-      "badge": "TRENDING",
-      "category": "bollywood_new",
-      "industry": "Bollywood",
-      "poster": "https://m.media-amazon.com/images/M/MV5BYTQxYTEzMTktZGY2ZS00OGYwLWE1ZmEtMGIwODM0MDhiMTNiXkEyXkFqcGc@._V1_.jpg",
-      "banner": "https://m.media-amazon.com/images/M/MV5BYTQxYTEzMTktZGY2ZS00OGYwLWE1ZmEtMGIwODM0MDhiMTNiXkEyXkFqcGc@._V1_.jpg",
-      "streamLink": "https://vidlink.pro/movie/tt39164868?primaryColor=0284c7&autoplay=false",
-      "streams": [
-        {
-          "name": "Server 1 (VIP Ultra HD)",
-          "url": "https://vidlink.pro/movie/tt39164868?primaryColor=0284c7&autoplay=false"
-        },
-        {
-          "name": "Server 2 (High Speed HD)",
-          "url": "https://cinesrc.st/embed/movie/1596658"
-        },
-        {
-          "name": "Server 3 (Backup Server)",
-          "url": "https://autoembed.me/movie/imdb/tt39164868"
-        },
-        {
-          "name": "Server 4 (Global Mirror)",
-          "url": "https://www.2embed.cc/embed/tt39164868"
-        }
-      ],
-      "downloads": [
-        {
-          "quality": "1080p Full HD",
-          "size": "2.4GB",
-          "server": "Fast Cloud",
-          "direct_url": "https://hubdrive.blog/file/2304412826",
-          "multi_url": "https://hubdrive.blog/file/2304412826",
-          "url": "https://hubdrive.blog/file/2304412826",
-          "filename": "Hello.Kadhal.2026.1080p.mkv",
-          "color": "#10b981"
-        },
-        {
-          "quality": "4K Ultra HD",
-          "size": "5.9GB",
-          "server": "Fast Cloud",
-          "direct_url": "https://hubdrive.blog/file/7775746723",
-          "multi_url": "https://hubdrive.blog/file/7775746723",
-          "url": "https://hubdrive.blog/file/7775746723",
-          "filename": "Hello.Kadhal.2026.2160p.mkv",
-          "color": "#8b5cf6"
-        }
-      ],
-      "seasons": [],
-      "trailerLink": "https://www.youtube.com/results?search_query=Hello+Kadhal+2026+trailer",
-      "description": "Hello Kadhal (2026) starring Arya, Nikhila Vimal.",
-      "featured": false,
-      "trending": true,
-      "heroSlide": false,
-      "status": "published",
-      "active": true,
-      "views": 50548,
-      "ratingCount": 0,
-      "ratingSum": 0,
-      "imdb_id": "tt39164868",
-      "tmdb_id": "1596658",
-      "createdAt": "2026-12-30T18:54:43.890551+00:00",
-      "updatedAt": "2026-12-30T18:54:43.890551+00:00"
-    },
-    {
-      "id": "1798630069184",
-      "type": "movie",
-      "title": "Modern Missamma",
-      "genre": "Feature",
-      "year": 2026,
-      "duration": "2h 00m",
-      "rating": 7.5,
-      "badge": "TRENDING",
-      "category": "bollywood_new",
-      "industry": "Bollywood",
-      "poster": "https://m.media-amazon.com/images/M/MV5BOTVmOWMwNWQtZDY5YS00MmFjLThkNTYtZDBmYjQxNjhjYWI2XkEyXkFqcGc@._V1_.jpg",
-      "banner": "https://m.media-amazon.com/images/M/MV5BOTVmOWMwNWQtZDY5YS00MmFjLThkNTYtZDBmYjQxNjhjYWI2XkEyXkFqcGc@._V1_.jpg",
-      "streamLink": "https://vidlink.pro/movie/tt52803314?primaryColor=0284c7&autoplay=false",
-      "streams": [
-        {
-          "name": "Server 1 (VIP Ultra HD)",
-          "url": "https://vidlink.pro/movie/tt52803314?primaryColor=0284c7&autoplay=false"
-        },
-        {
-          "name": "Server 2 (High Speed HD)",
-          "url": "https://cinesrc.st/embed/movie/1859873"
-        },
-        {
-          "name": "Server 3 (Backup Server)",
-          "url": "https://autoembed.me/movie/imdb/tt52803314"
-        },
-        {
-          "name": "Server 4 (Global Mirror)",
-          "url": "https://www.2embed.cc/embed/tt52803314"
-        }
-      ],
-      "downloads": [
-        {
-          "quality": "480p SD",
-          "size": "460MB",
-          "server": "Fast Cloud",
-          "direct_url": "https://hubdrive.blog/file/1904862668",
-          "multi_url": "https://hubdrive.blog/file/1904862668",
-          "url": "https://hubdrive.blog/file/1904862668",
-          "filename": "Modern.Missamma.2026.480p.mkv",
-          "color": "#ffd70f"
-        },
-        {
-          "quality": "720p HD",
-          "size": "810MB",
-          "server": "Fast Cloud",
-          "direct_url": "https://hubdrive.blog/file/2593669034",
-          "multi_url": "https://hubdrive.blog/file/2593669034",
-          "url": "https://hubdrive.blog/file/2593669034",
-          "filename": "Modern.Missamma.2026.720p.mkv",
-          "color": "#06b6d4"
-        },
-        {
-          "quality": "1080p Full HD",
-          "size": "1.8GB",
-          "server": "Fast Cloud",
-          "direct_url": "https://hubdrive.blog/file/2124126135",
-          "multi_url": "https://hubdrive.blog/file/2124126135",
-          "url": "https://hubdrive.blog/file/2124126135",
-          "filename": "Modern.Missamma.2026.1080p.mkv",
-          "color": "#10b981"
-        }
-      ],
-      "seasons": [],
-      "trailerLink": "https://www.youtube.com/results?search_query=Modern+Missamma+2026+trailer",
-      "description": "Modern Missamma (2026) starring Shiju A R, Badhram.",
-      "featured": false,
-      "trending": true,
-      "heroSlide": true,
-      "status": "published",
-      "active": true,
-      "views": 81525,
-      "ratingCount": 0,
-      "ratingSum": 0,
-      "imdb_id": "tt52803314",
-      "tmdb_id": "1859873",
-      "createdAt": "2026-12-30T11:27:47.408056+00:00",
-      "updatedAt": "2026-12-30T11:27:47.408056+00:00"
-    },
-    {
       "id": "1794227020621",
       "type": "series",
       "title": "Dark",
@@ -599,6 +389,13 @@
               "server": "Fast Cloud",
               "url": "https://hubdrive.blog/file/5893565391",
               "color": "#10b981"
+            },
+            {
+              "quality": "4K Ultra HD",
+              "size": "66.1GB",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/packs/hkvnjnjq",
+              "color": "#8b5cf6"
             }
           ],
           "episodes": []
@@ -646,7 +443,7 @@
       "imdb_id": "tt5753856",
       "tmdb_id": "70523",
       "createdAt": "2026-11-09T12:23:31.029107+00:00",
-      "updatedAt": "2026-12-30T19:47:22.667496+00:00",
+      "updatedAt": "2026-12-31T00:46:43.372536+00:00",
       "torrent": {
         "name": "Dark.S01E01.Secrets.DUAL-AUDIO.GER-ENG.1080p.10bit.WEBRip.6CH.x265.HEVC-PSA.mkv",
         "seeders": 445,
@@ -655,6 +452,296 @@
         "info_hash": "219c284787cc22a1eeb129c3857eb26fb4ac0e1c",
         "source": "torrentio"
       }
+    },
+    {
+      "id": "1798678008178",
+      "type": "movie",
+      "title": "One Last Shot",
+      "genre": "Feature",
+      "year": 2026,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "TRENDING",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYWQ5NzhmYWUtMWE3MS00MmI0LThjZjEtN2ZkZDk2MGIyMzM1XkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BYWQ5NzhmYWUtMWE3MS00MmI0LThjZjEtN2ZkZDk2MGIyMzM1XkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt37971717?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt37971717?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/1607127"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.me/movie/imdb/tt37971717"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt37971717"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "480p SD",
+          "size": "380MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/1978339873",
+          "multi_url": "https://hubdrive.blog/file/1978339873",
+          "url": "https://hubdrive.blog/file/1978339873",
+          "filename": "One.Last.Shot.2026.480p.mkv",
+          "color": "#ffd70f"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "5.1GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/3764951996",
+          "multi_url": "https://hubdrive.blog/file/3764951996",
+          "url": "https://hubdrive.blog/file/3764951996",
+          "filename": "One.Last.Shot.2026.1080p.mkv",
+          "color": "#10b981"
+        },
+        {
+          "quality": "4K Ultra HD",
+          "size": "18.6GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/15261403886",
+          "multi_url": "https://hubdrive.blog/file/15261403886",
+          "url": "https://hubdrive.blog/file/15261403886",
+          "filename": "One.Last.Shot.2026.2160p.mkv",
+          "color": "#8b5cf6"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=One+Last+Shot+2026+trailer",
+      "description": "One Last Shot (2026) starring Scott Adkins, Steven Cree.",
+      "featured": false,
+      "trending": true,
+      "heroSlide": true,
+      "status": "published",
+      "active": true,
+      "views": 83312,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt37971717",
+      "tmdb_id": "1607127",
+      "createdAt": "2026-12-31T00:46:40.927721+00:00",
+      "updatedAt": "2026-12-31T00:46:40.927721+00:00"
+    },
+    {
+      "id": "1798656885773",
+      "type": "movie",
+      "title": "Alias Rukmini",
+      "genre": "Feature",
+      "year": 2026,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "TRENDING",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMmQ5ZjJjYjAtMGM3ZC00ZDlmLTk0MWQtYzRiYTJkNzljZjMxXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BMmQ5ZjJjYjAtMGM3ZC00ZDlmLTk0MWQtYzRiYTJkNzljZjMxXkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt43731538?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt43731538?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/1713050"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.me/movie/imdb/tt43731538"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt43731538"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "8GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/7746638271",
+          "multi_url": "https://hubdrive.blog/file/7746638271",
+          "url": "https://hubdrive.blog/file/7746638271",
+          "filename": "Alias.Rukmini.2026.1080p.mkv",
+          "color": "#10b981"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=Alias+Rukmini+2026+trailer",
+      "description": "Alias Rukmini (2026) starring Nithiin, Aafiya Sayed.",
+      "featured": false,
+      "trending": true,
+      "heroSlide": true,
+      "status": "published",
+      "active": true,
+      "views": 72624,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt43731538",
+      "tmdb_id": "1713050",
+      "createdAt": "2026-12-30T18:54:45.395164+00:00",
+      "updatedAt": "2026-12-30T18:54:45.395164+00:00"
+    },
+    {
+      "id": "1798656886472",
+      "type": "movie",
+      "title": "Hello Kadhal",
+      "genre": "Feature",
+      "year": 2026,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "TRENDING",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYTQxYTEzMTktZGY2ZS00OGYwLWE1ZmEtMGIwODM0MDhiMTNiXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BYTQxYTEzMTktZGY2ZS00OGYwLWE1ZmEtMGIwODM0MDhiMTNiXkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt39164868?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt39164868?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/1596658"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.me/movie/imdb/tt39164868"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt39164868"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "2.4GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/2304412826",
+          "multi_url": "https://hubdrive.blog/file/2304412826",
+          "url": "https://hubdrive.blog/file/2304412826",
+          "filename": "Hello.Kadhal.2026.1080p.mkv",
+          "color": "#10b981"
+        },
+        {
+          "quality": "4K Ultra HD",
+          "size": "5.9GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/7775746723",
+          "multi_url": "https://hubdrive.blog/file/7775746723",
+          "url": "https://hubdrive.blog/file/7775746723",
+          "filename": "Hello.Kadhal.2026.2160p.mkv",
+          "color": "#8b5cf6"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=Hello+Kadhal+2026+trailer",
+      "description": "Hello Kadhal (2026) starring Arya, Nikhila Vimal.",
+      "featured": false,
+      "trending": true,
+      "heroSlide": true,
+      "status": "published",
+      "active": true,
+      "views": 50548,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt39164868",
+      "tmdb_id": "1596658",
+      "createdAt": "2026-12-30T18:54:43.890551+00:00",
+      "updatedAt": "2026-12-30T18:54:43.890551+00:00"
+    },
+    {
+      "id": "1798630069184",
+      "type": "movie",
+      "title": "Modern Missamma",
+      "genre": "Feature",
+      "year": 2026,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "TRENDING",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BOTVmOWMwNWQtZDY5YS00MmFjLThkNTYtZDBmYjQxNjhjYWI2XkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BOTVmOWMwNWQtZDY5YS00MmFjLThkNTYtZDBmYjQxNjhjYWI2XkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt52803314?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt52803314?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/1859873"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.me/movie/imdb/tt52803314"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt52803314"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "480p SD",
+          "size": "460MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/1904862668",
+          "multi_url": "https://hubdrive.blog/file/1904862668",
+          "url": "https://hubdrive.blog/file/1904862668",
+          "filename": "Modern.Missamma.2026.480p.mkv",
+          "color": "#ffd70f"
+        },
+        {
+          "quality": "720p HD",
+          "size": "810MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/2593669034",
+          "multi_url": "https://hubdrive.blog/file/2593669034",
+          "url": "https://hubdrive.blog/file/2593669034",
+          "filename": "Modern.Missamma.2026.720p.mkv",
+          "color": "#06b6d4"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "1.8GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/2124126135",
+          "multi_url": "https://hubdrive.blog/file/2124126135",
+          "url": "https://hubdrive.blog/file/2124126135",
+          "filename": "Modern.Missamma.2026.1080p.mkv",
+          "color": "#10b981"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=Modern+Missamma+2026+trailer",
+      "description": "Modern Missamma (2026) starring Shiju A R, Badhram.",
+      "featured": false,
+      "trending": true,
+      "heroSlide": true,
+      "status": "published",
+      "active": true,
+      "views": 81525,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt52803314",
+      "tmdb_id": "1859873",
+      "createdAt": "2026-12-30T11:27:47.408056+00:00",
+      "updatedAt": "2026-12-30T11:27:47.408056+00:00"
     },
     {
       "id": "1798572509117",
@@ -1210,7 +1297,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "4K",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BY2Y0NWM2N2EtMjdkMS00NTc0LTg4NDctZmUyYTA4YWZlY2EwXkEyXkFqcGc@._V1_.jpg",
@@ -1280,7 +1367,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Ebenezer+2026+trailer",
       "description": "Ebenezer (2026) starring Johnny Depp, Rupert Grint.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -1341,7 +1428,7 @@
       "description": "Ghost Soldier (2026) starring Jim Caviezel, Cameron Gayden.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 80463,
@@ -1360,7 +1447,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BNmMyYzk5ZGUtODg2NC00NWM0LTljY2MtN2IzMDRhMDA2YmU0XkEyXkFqcGc@._V1_.jpg",
@@ -1410,7 +1497,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Mission:+Cross+2+2026+trailer",
       "description": "Mission: Cross 2 (2026) starring Hwang Jung-min, Yum Jung-ah.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -1809,7 +1896,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BODgyMjY2ZDYtNDNmNy00NGYxLTk1ZGQtZmU2Nzk0MzQ3YTI0XkEyXkFqcGc@._V1_.jpg",
@@ -1849,7 +1936,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Lambodhara+2.0+2026+trailer",
       "description": "Lambodhara 2.0 (2026) starring Anil Shetty, Kunal Kapoor.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -1929,7 +2016,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Cosmic+Samson+2026+trailer",
       "description": "Cosmic Samson (2026) starring Riyaa Jithu, Sandeep Pradeep.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -2009,7 +2096,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Aakasamlo+Oka+Tara+2026+trailer",
       "description": "Aakasamlo Oka Tara (2026) starring Dulquer Salmaan, Satvika Veeravalli.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -4879,7 +4966,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Tony+2026+trailer",
       "description": "Tony (2026) starring Dominic Sessa, Antonio Banderas.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -20262,7 +20349,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Project+Hail+Mary+2026+trailer",
       "description": "Project Hail Mary (2026) starring Ryan Gosling, Sandra Hüller.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -20290,7 +20377,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BMDdiNzY2YTEtMzEwYS00MWM3LWEwODYtNzljZTFhMmY1ODY0XkEyXkFqcGc@._V1_.jpg",
@@ -20330,7 +20417,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Doosra+2026+trailer",
       "description": "Doosra (2026) starring Plabita Borthakur, Ankur Vikal.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -25817,7 +25904,7 @@
       "tmdb_id": "5920",
       "createdAt": "2026-12-21T16:13:55.601466+00:00",
       "updatedAt": "2026-12-21T16:13:55.601466+00:00",
-      "lastHarvestAttemptAt": "2026-12-27T23:24:45.136513+00:00",
+      "lastHarvestAttemptAt": "2026-12-31T00:47:02.395065+00:00",
       "torrent": {
         "name": "The Mentalist (2008) - S01E01 - Pilot (1080p BluRay x265 RZeroX).mkv",
         "seeders": 295,
@@ -32741,7 +32828,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=The+Murder+of+JonBenét+Ramsey+2026+trailer",
       "description": "The Murder of JonBenét Ramsey (2026) starring Melissa McCarthy, Clive Owen.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -34099,7 +34186,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=All+the+Love+Our+Hearts+Carry+2026+trailer",
       "description": "All the Love Our Hearts Carry (2026) starring Fawad Khan, Mahira Khan.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -34257,7 +34344,7 @@
       "description": "Orijinal (2026) starring Sreenath Bhasi, Abhiram Radhakrishnan.",
       "featured": false,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 14995,
@@ -47080,7 +47167,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Lenin+Pandiyan+2026+trailer",
       "description": "Lenin Pandiyan (2026) starring Gangai Amaran, VJ Archana.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -58347,7 +58434,7 @@
       "tmdb_id": "296721",
       "createdAt": "2026-10-23T16:12:27.059040+00:00",
       "updatedAt": "2026-12-07T21:01:30.908099+00:00",
-      "lastHarvestAttemptAt": "2026-12-27T23:24:48.097174+00:00",
+      "lastHarvestAttemptAt": "2026-12-31T00:47:05.337283+00:00",
       "torrent": {
         "name": "www.1TamilMV.solar - Madam Inspector S01E01 Episode 1 1080p AVC WEB-DL (DD+ 5.1 - 192Kbps) [Tam + Tel + Hin] ESub.mkv",
         "seeders": 10,
@@ -59335,7 +59422,7 @@
       "tmdb_id": "335535",
       "createdAt": "2026-10-23T16:12:23.355927+00:00",
       "updatedAt": "2026-11-09T08:28:51.788593+00:00",
-      "lastHarvestAttemptAt": "2026-12-27T23:24:48.993835+00:00",
+      "lastHarvestAttemptAt": "2026-12-31T00:47:06.514355+00:00",
       "torrent": {
         "name": "fading.grandeur.s01e01.1080p.web.h264-9minus5in[EZTVx.to].mkv",
         "seeders": 8,
@@ -63467,7 +63554,7 @@
         "magnet": "magnet:?xt=urn:btih:898591EC671379048AF17CB019FA89C22A175421&dn=Private%20Eyes%20West%20Coast%20S01E01%201080p%20HEVC%20x265-MeGusta&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "898591EC671379048AF17CB019FA89C22A175421"
       },
-      "lastHarvestAttemptAt": "2026-12-27T23:24:49.992821+00:00"
+      "lastHarvestAttemptAt": "2026-12-31T00:47:07.679599+00:00"
     },
     {
       "id": "1792139939618",
@@ -64097,7 +64184,7 @@
         "magnet": "magnet:?xt=urn:btih:3BAFF473F5CB5FC1742512279B67EE9899DACAAC&dn=The%20Diplomat%20US%20S04E02%201080p%20WEB%20H264-CAKES&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "3BAFF473F5CB5FC1742512279B67EE9899DACAAC"
       },
-      "lastHarvestAttemptAt": "2026-12-27T23:24:50.531074+00:00"
+      "lastHarvestAttemptAt": "2026-12-31T00:47:08.377559+00:00"
     },
     {
       "id": "1792018459444",
@@ -64914,7 +65001,7 @@
         "magnet": "magnet:?xt=urn:btih:B66FD8C9CFF3FE7F1424C0BC84BF7A11C2E80675&dn=The.Parent.Trap.1998.1080p.BluRay.x265-RARBn&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "B66FD8C9CFF3FE7F1424C0BC84BF7A11C2E80675"
       },
-      "lastHarvestAttemptAt": "2026-12-27T23:24:52.359105+00:00"
+      "lastHarvestAttemptAt": "2026-12-31T00:47:10.704594+00:00"
     },
     {
       "id": "1791804696142",
@@ -133121,7 +133208,7 @@
       "description": "A small woodland creature and a majestic bird, two natural sworn enemies of the Valley, magically trade places and set off on an adventure of a lifetime to switch back. Their journey soon uncovers a greater threat—one that could endanger not only their species, but the entire valley they call home.",
       "featured": true,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 0,
@@ -133747,7 +133834,7 @@
       "description": "Follows a Rayalaseema youth named Kanakaraju whose life upends when a vessel from Korea brings a spirit that possesses him, transforming him into Korean Kanakaraju.",
       "featured": false,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 0,
@@ -134035,7 +134122,7 @@
       "description": "Rebel Devadas joins forces with Chandra in a dangerous world where passion and peril collide. Their turbulent alliance demands bloodshed and tests loyalties as survival becomes the ultimate stake in their fight.",
       "featured": true,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 0,
@@ -134536,8 +134623,8 @@
   "settings": {
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
-    "totalMovies": 624,
-    "lastUpdated": "2026-12-30T19:47:24.855098+00:00",
+    "totalMovies": 625,
+    "lastUpdated": "2026-12-31T00:47:01.808101+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -134570,7 +134657,7 @@
       "buttonText": "📩 Request on Telegram"
     },
     "totalSeries": 178,
-    "totalTitles": 802,
+    "totalTitles": 803,
     "stats": {
       "baseTotal": 5000,
       "base4K": 1800,
