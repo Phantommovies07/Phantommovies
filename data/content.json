@@ -389,6 +389,13 @@
               "server": "Fast Cloud",
               "url": "https://hubdrive.blog/file/5893565391",
               "color": "#10b981"
+            },
+            {
+              "quality": "4K Ultra HD",
+              "size": "66.1GB",
+              "server": "Fast Cloud",
+              "url": "https://hubdrive.blog/packs/hkvnjnjq",
+              "color": "#8b5cf6"
             }
           ],
           "episodes": []
@@ -436,7 +443,7 @@
       "imdb_id": "tt5753856",
       "tmdb_id": "70523",
       "createdAt": "2026-11-09T12:23:31.029107+00:00",
-      "updatedAt": "2026-12-31T06:59:06.952431+00:00",
+      "updatedAt": "2026-12-31T11:48:09.165920+00:00",
       "torrent": {
         "name": "Dark.S01E01.Secrets.DUAL-AUDIO.GER-ENG.1080p.10bit.WEBRip.6CH.x265.HEVC-PSA.mkv",
         "seeders": 445,
@@ -445,6 +452,76 @@
         "info_hash": "219c284787cc22a1eeb129c3857eb26fb4ac0e1c",
         "source": "torrentio"
       }
+    },
+    {
+      "id": "1798717696110",
+      "type": "movie",
+      "title": "Goreyan Naal Lagdi Zameen Jatt Di",
+      "genre": "Feature",
+      "year": 2024,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "HD",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMjI0ZTE1ZWYtOWQ3OS00NjYyLWI1NGQtZTMzNzZlMzRhMmZiXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BMjI0ZTE1ZWYtOWQ3OS00NjYyLWI1NGQtZTMzNzZlMzRhMmZiXkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt33049498?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt33049498?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/1352147"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.me/movie/imdb/tt33049498"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt33049498"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "5.58GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/4538771166",
+          "multi_url": "https://hubdrive.blog/file/4538771166",
+          "url": "https://hubdrive.blog/file/4538771166",
+          "filename": "Goreyan.Naal.Lagdi.Zameen.Jatt.Di.2024.1080p.mkv",
+          "color": "#10b981"
+        },
+        {
+          "quality": "4K Ultra HD",
+          "size": "11.68GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/9857927348",
+          "multi_url": "https://hubdrive.blog/file/9857927348",
+          "url": "https://hubdrive.blog/file/9857927348",
+          "filename": "Goreyan.Naal.Lagdi.Zameen.Jatt.Di.2024.2160p.mkv",
+          "color": "#8b5cf6"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=Goreyan+Naal+Lagdi+Zameen+Jatt+Di+2024+trailer",
+      "description": "Goreyan Naal Lagdi Zameen Jatt Di (2024) starring Armaan Bedil, Preet Aujla.",
+      "featured": false,
+      "trending": false,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 23421,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt33049498",
+      "tmdb_id": "1352147",
+      "createdAt": "2026-12-31T11:48:06.977577+00:00",
+      "updatedAt": "2026-12-31T11:48:06.977577+00:00"
     },
     {
       "id": "1798678008178",
@@ -575,7 +652,7 @@
       "description": "Alias Rukmini (2026) starring Nithiin, Aafiya Sayed.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 72624,
@@ -1199,7 +1276,7 @@
       "description": "Digger (2026) starring Tom Cruise, Riz Ahmed.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 69882,
@@ -34718,7 +34795,7 @@
       "description": "O Saathi Re (2026) starring Aditi Rao Hydari, Arjun Rampal.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 9475,
@@ -37087,7 +37164,7 @@
       "description": "Pride and Prejudice (2026) starring Emma Corrin, Olivia Colman.",
       "featured": false,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 28515,
@@ -38766,7 +38843,7 @@
       "description": "Trinity (2026) starring Gugu Mbatha-Raw, Richard Madden.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 18004,
@@ -67166,7 +67243,7 @@
         "magnet": "magnet:?xt=urn:btih:DF461C373B851EA6B166018D2DF742A0166DBEB0&dn=Merry.Christmas.Mr.Lawrence.1983.1080p.BluRay.x264.AAC-ETRG&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "DF461C373B851EA6B166018D2DF742A0166DBEB0"
       },
-      "lastHarvestAttemptAt": "2026-12-28T07:07:24.346176+00:00"
+      "lastHarvestAttemptAt": "2026-12-31T11:48:29.508144+00:00"
     },
     {
       "id": "1791776112908",
@@ -86675,7 +86752,7 @@
       "description": "Below (2026) starring Josh Hartnett, Mackenzie Davis.",
       "featured": false,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 29285,
@@ -133201,7 +133278,7 @@
       "description": "A small woodland creature and a majestic bird, two natural sworn enemies of the Valley, magically trade places and set off on an adventure of a lifetime to switch back. Their journey soon uncovers a greater threat—one that could endanger not only their species, but the entire valley they call home.",
       "featured": true,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 0,
@@ -134043,7 +134120,7 @@
       "description": "Maia Marten, a brilliant London lawyer, has her life shattered by a single call on her morning run: her son has been taken. To get him back, she must keep running, obey every ruthless command, and trust no one-each second a test of how far a mother will go to save her child.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 0,
@@ -134616,8 +134693,8 @@
   "settings": {
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
-    "totalMovies": 625,
-    "lastUpdated": "2026-12-31T06:59:08.950803+00:00",
+    "totalMovies": 626,
+    "lastUpdated": "2026-12-31T11:48:28.898924+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -134650,7 +134727,7 @@
       "buttonText": "📩 Request on Telegram"
     },
     "totalSeries": 178,
-    "totalTitles": 803,
+    "totalTitles": 804,
     "stats": {
       "baseTotal": 5000,
       "base4K": 1800,
