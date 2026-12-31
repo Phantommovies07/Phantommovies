@@ -1,6 +1,156 @@
 {
   "movies": [
     {
+      "id": "1798744742800",
+      "type": "movie",
+      "title": "Jumanji: Open World",
+      "genre": "Feature",
+      "year": 2026,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "TRENDING",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTkxNTFlMzktMmE4MS00MzE1LWIzYTEtYTY1OWVjZDRiZDdkXkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BMTkxNTFlMzktMmE4MS00MzE1LWIzYTEtYTY1OWVjZDRiZDdkXkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt26735127?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt26735127?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/1260649"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.me/movie/imdb/tt26735127"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt26735127"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "480p SD",
+          "size": "550MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/2116025262",
+          "multi_url": "https://hubdrive.blog/file/2116025262",
+          "url": "https://hubdrive.blog/file/2116025262",
+          "filename": "Jumanji.Open.World.2026.480p.mkv",
+          "color": "#ffd70f"
+        },
+        {
+          "quality": "720p HD",
+          "size": "940MB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/2738448898",
+          "multi_url": "https://hubdrive.blog/file/2738448898",
+          "url": "https://hubdrive.blog/file/2738448898",
+          "filename": "Jumanji.Open.World.2026.720p.mkv",
+          "color": "#06b6d4"
+        },
+        {
+          "quality": "1080p Full HD",
+          "size": "2GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/3980158381",
+          "multi_url": "https://hubdrive.blog/file/3980158381",
+          "url": "https://hubdrive.blog/file/3980158381",
+          "filename": "Jumanji.Open.World.2026.1080p.mkv",
+          "color": "#10b981"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=Jumanji:+Open+World+2026+trailer",
+      "description": "Jumanji: Open World (2026) starring Dwayne Johnson, Kevin Hart.",
+      "featured": false,
+      "trending": true,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 73705,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt26735127",
+      "tmdb_id": "1260649",
+      "createdAt": "2026-12-31T19:18:54.447474+00:00",
+      "updatedAt": "2026-12-31T19:18:54.447474+00:00"
+    },
+    {
+      "id": "1798744733214",
+      "type": "movie",
+      "title": "Mayan: Chapter 1",
+      "genre": "Feature",
+      "year": 2026,
+      "duration": "2h 00m",
+      "rating": 7.5,
+      "badge": "TRENDING",
+      "category": "bollywood_new",
+      "industry": "Bollywood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BOTMzYWU1ZGYtZjVkMy00MTMzLWFlMTQtM2E2YzQ5MGY0MzY1XkEyXkFqcGc@._V1_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BOTMzYWU1ZGYtZjVkMy00MTMzLWFlMTQtM2E2YzQ5MGY0MzY1XkEyXkFqcGc@._V1_.jpg",
+      "streamLink": "https://vidlink.pro/movie/tt40919730?primaryColor=0284c7&autoplay=false",
+      "streams": [
+        {
+          "name": "Server 1 (VIP Ultra HD)",
+          "url": "https://vidlink.pro/movie/tt40919730?primaryColor=0284c7&autoplay=false"
+        },
+        {
+          "name": "Server 2 (High Speed HD)",
+          "url": "https://cinesrc.st/embed/movie/1654912"
+        },
+        {
+          "name": "Server 3 (Backup Server)",
+          "url": "https://autoembed.me/movie/imdb/tt40919730"
+        },
+        {
+          "name": "Server 4 (Global Mirror)",
+          "url": "https://www.2embed.cc/embed/tt40919730"
+        }
+      ],
+      "downloads": [
+        {
+          "quality": "1080p Full HD",
+          "size": "4.6GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/5816396672",
+          "multi_url": "https://hubdrive.blog/file/5816396672",
+          "url": "https://hubdrive.blog/file/5816396672",
+          "filename": "Mayan.Chapter.1.2026.1080p.mkv",
+          "color": "#10b981"
+        },
+        {
+          "quality": "4K Ultra HD",
+          "size": "13.4GB",
+          "server": "Fast Cloud",
+          "direct_url": "https://hubdrive.blog/file/9809625943",
+          "multi_url": "https://hubdrive.blog/file/9809625943",
+          "url": "https://hubdrive.blog/file/9809625943",
+          "filename": "Mayan.Chapter.1.2026.2160p.mkv",
+          "color": "#8b5cf6"
+        }
+      ],
+      "seasons": [],
+      "trailerLink": "https://www.youtube.com/results?search_query=Mayan:+Chapter+1+2026+trailer",
+      "description": "Mayan: Chapter 1 (2026) starring Aiswarya Raj, Jayasurya.",
+      "featured": false,
+      "trending": true,
+      "heroSlide": false,
+      "status": "published",
+      "active": true,
+      "views": 58261,
+      "ratingCount": 0,
+      "ratingSum": 0,
+      "imdb_id": "tt40919730",
+      "tmdb_id": "1654912",
+      "createdAt": "2026-12-31T19:18:52.756195+00:00",
+      "updatedAt": "2026-12-31T19:18:52.756195+00:00"
+    },
+    {
       "id": "1794227020621",
       "type": "series",
       "title": "Dark",
@@ -592,7 +742,7 @@
       "description": "One Last Shot (2026) starring Scott Adkins, Steven Cree.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 83312,
@@ -722,7 +872,7 @@
       "description": "Hello Kadhal (2026) starring Arya, Nikhila Vimal.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 50548,
@@ -802,7 +952,7 @@
       "description": "Modern Missamma (2026) starring Shiju A R, Badhram.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 81525,
@@ -971,7 +1121,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "4K",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BNjEzYTE2ODEtNzY5Zi00ZmVmLWEyYzEtYjdlZWU2NjcyYzMzXkEyXkFqcGc@._V1_.jpg",
@@ -1041,7 +1191,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=The+Hunger+Games:+Sunrise+on+the+Reaping+2026+trailer",
       "description": "The Hunger Games: Sunrise on the Reaping (2026) starring Joseph Zada, Jesse Plemons.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -1276,7 +1426,7 @@
       "description": "Digger (2026) starring Tom Cruise, Riz Ahmed.",
       "featured": false,
       "trending": true,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 69882,
@@ -1437,8 +1587,8 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Ebenezer+2026+trailer",
       "description": "Ebenezer (2026) starring Johnny Depp, Rupert Grint.",
       "featured": false,
-      "trending": false,
-      "heroSlide": false,
+      "trending": true,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 52263,
@@ -1498,7 +1648,7 @@
       "description": "Ghost Soldier (2026) starring Jim Caviezel, Cameron Gayden.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 80463,
@@ -1886,7 +2036,7 @@
       "tmdb_id": "224377",
       "createdAt": "2026-12-25T15:22:41.967070+00:00",
       "updatedAt": "2026-12-25T15:22:41.967070+00:00",
-      "lastHarvestAttemptAt": "2026-12-28T18:22:48.725841+00:00"
+      "lastHarvestAttemptAt": "2026-12-31T19:19:15.424869+00:00"
     },
     {
       "id": "1798212161588",
@@ -2167,7 +2317,7 @@
       "description": "Aakasamlo Oka Tara (2026) starring Dulquer Salmaan, Satvika Veeravalli.",
       "featured": false,
       "trending": true,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 45829,
@@ -2559,7 +2709,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "4K",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BZTk4NjRhZjgtODAxYS00OTE3LWFhZjEtNmIyNzhhZDE0NTA3XkEyXkFqcGc@._V1_.jpg",
@@ -2629,7 +2779,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=I+Play+Rocky+2026+trailer",
       "description": "I Play Rocky (2026) starring Anthony Ippolito, AnnaSophia Robb.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -2717,7 +2867,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Adhure+Hum+Adhure+Tum+2026+trailer",
       "description": "Adhure Hum Adhure Tum (2026) starring Gurfateh Pirzada, Imran Khan.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -2745,7 +2895,7 @@
       "year": 2026,
       "duration": "2h 00m",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "bollywood_new",
       "industry": "Bollywood",
       "poster": "https://m.media-amazon.com/images/M/MV5BOTM1NDJkODAtMjE1NC00M2RlLWI1YjgtNDEyZDU2MTg4NDUxXkEyXkFqcGc@._V1_.jpg",
@@ -2805,7 +2955,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Lockbox+2026+trailer",
       "description": "Lockbox (2026) starring Carla Gugino, Lou Taylor Pucci.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -27993,7 +28143,7 @@
       "year": 2026,
       "duration": "",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "series",
       "poster": "https://m.media-amazon.com/images/M/MV5BYTgzODVmNDYtOTkzYy00YTIwLWJjNmItYjliYTI5N2ZlYWUzXkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BYTgzODVmNDYtOTkzYy00YTIwLWJjNmItYjliYTI5N2ZlYWUzXkEyXkFqcGc@._V1_.jpg",
@@ -28281,7 +28431,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Frisco+King+2026+trailer",
       "description": "Frisco King (2026) starring Samuel L. Jackson, Asa Germann.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -28310,7 +28460,7 @@
       "year": 2025,
       "duration": "",
       "rating": 7.5,
-      "badge": "TRENDING",
+      "badge": "HD",
       "category": "series",
       "poster": "https://m.media-amazon.com/images/M/MV5BNjEyNTJkNzMtZmM5Zi00MmMxLTgyYWMtOTRmNTcyMmNjM2YyXkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BNjEyNTJkNzMtZmM5Zi00MmMxLTgyYWMtOTRmNTcyMmNjM2YyXkEyXkFqcGc@._V1_.jpg",
@@ -28592,7 +28742,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=The+Twelve+Dates+'Til+Christmas+2025+trailer",
       "description": "The Twelve Dates 'Til Christmas (2025) starring Mae Whitman, Julian Morris.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -32898,7 +33048,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=The+Murder+of+JonBenét+Ramsey+2026+trailer",
       "description": "The Murder of JonBenét Ramsey (2026) starring Melissa McCarthy, Clive Owen.",
       "featured": false,
-      "trending": true,
+      "trending": false,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -33187,7 +33337,7 @@
       "tmdb_id": "258862",
       "createdAt": "2026-12-09T08:50:46.371972+00:00",
       "updatedAt": "2026-12-09T08:51:53.722250+00:00",
-      "lastHarvestAttemptAt": "2026-12-28T18:22:49.836236+00:00",
+      "lastHarvestAttemptAt": "2026-12-31T19:19:17.187837+00:00",
       "torrent": {
         "name": "Sacred.Jewel.S01E01.1080p.HEVC.x265-MeGusta[EZTVx.to].mkv",
         "seeders": 95,
@@ -34795,7 +34945,7 @@
       "description": "O Saathi Re (2026) starring Aditi Rao Hydari, Arjun Rampal.",
       "featured": false,
       "trending": false,
-      "heroSlide": true,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 9475,
@@ -35083,7 +35233,7 @@
       "tmdb_id": "310209",
       "createdAt": "2026-12-04T10:03:44.512800+00:00",
       "updatedAt": "2026-12-08T04:33:35.186186+00:00",
-      "lastHarvestAttemptAt": "2026-12-28T18:22:50.942690+00:00",
+      "lastHarvestAttemptAt": "2026-12-31T19:19:18.223859+00:00",
       "torrent": {
         "name": "Nine to Six S01E01 Dual 1080p WEB-DL HEVC x265-RMTeam[EZTVx.to].mkv",
         "seeders": 19,
@@ -36152,7 +36302,7 @@
       "year": 2026,
       "duration": "",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "series",
       "poster": "https://m.media-amazon.com/images/M/MV5BNjE5NmZhZGUtOTIxMC00NzE0LTg1NDYtMTMxM2ZjMzdiODk5XkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BNjE5NmZhZGUtOTIxMC00NzE0LTg1NDYtMTMxM2ZjMzdiODk5XkEyXkFqcGc@._V1_.jpg",
@@ -37163,7 +37313,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Pride+and+Prejudice+2026+trailer",
       "description": "Pride and Prejudice (2026) starring Emma Corrin, Olivia Colman.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -38842,8 +38992,8 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Trinity+2026+trailer",
       "description": "Trinity (2026) starring Gugu Mbatha-Raw, Richard Madden.",
       "featured": false,
-      "trending": true,
-      "heroSlide": true,
+      "trending": false,
+      "heroSlide": false,
       "status": "published",
       "active": true,
       "views": 18004,
@@ -39175,7 +39325,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=The+Man+with+the+Bag+2026+trailer",
       "description": "The Man with the Bag (2026) starring Arnold Schwarzenegger, Alan Ritchson.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -46470,7 +46620,7 @@
       "tmdb_id": "1720086",
       "createdAt": "2026-11-16T04:04:22.367058+00:00",
       "updatedAt": "2026-12-09T16:56:55.182282+00:00",
-      "lastHarvestAttemptAt": "2026-12-28T18:22:51.604404+00:00"
+      "lastHarvestAttemptAt": "2026-12-31T19:19:18.860993+00:00"
     },
     {
       "id": "1794801866209",
@@ -46554,7 +46704,7 @@
       "tmdb_id": "7087",
       "createdAt": "2026-11-16T04:04:19.729667+00:00",
       "updatedAt": "2026-12-07T21:01:30.903348+00:00",
-      "lastHarvestAttemptAt": "2026-12-28T18:22:52.861693+00:00",
+      "lastHarvestAttemptAt": "2026-12-31T19:19:20.084974+00:00",
       "torrent": {
         "name": "Being Human (2008) - S01E01 - Flotsam and Jetsam (1080p BluRay x265 Ghost).mkv",
         "seeders": 12,
@@ -60327,7 +60477,7 @@
         "magnet": "magnet:?xt=urn:btih:B8A1C0A30535121F9C6EA641E9D7A6A7C1EDFB03&dn=The%20Sun%20Never%20Sets%202026%201080p%20WEB-DL%20HEVC%20x265-RMTeam&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "B8A1C0A30535121F9C6EA641E9D7A6A7C1EDFB03"
       },
-      "lastHarvestAttemptAt": "2026-12-28T18:22:53.521743+00:00"
+      "lastHarvestAttemptAt": "2026-12-31T19:19:20.694515+00:00"
     },
     {
       "id": "1792659835688",
@@ -60380,7 +60530,7 @@
         "magnet": "magnet:?xt=urn:btih:C82A7B459420F61C6593C172BC70E747BABFA633&dn=The.Weight.2026.1080p.SCREENER.WEB-DL.H264.AAC-II&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "C82A7B459420F61C6593C172BC70E747BABFA633"
       },
-      "lastHarvestAttemptAt": "2026-12-28T18:22:54.848741+00:00"
+      "lastHarvestAttemptAt": "2026-12-31T19:19:21.980025+00:00"
     },
     {
       "id": "1792659842665",
@@ -64825,7 +64975,7 @@
       "tmdb_id": "259688",
       "createdAt": "2026-10-13T15:28:04.318818+00:00",
       "updatedAt": "2026-11-09T08:28:51.790105+00:00",
-      "lastHarvestAttemptAt": "2026-12-28T18:22:55.863199+00:00",
+      "lastHarvestAttemptAt": "2026-12-31T19:19:22.994824+00:00",
       "torrent": {
         "name": "S01E08.mkv",
         "seeders": 36,
@@ -66708,7 +66858,7 @@
         "magnet": "magnet:?xt=urn:btih:38916AA94F8F247473B98788F00C4FBB2513A508&dn=Shubh%20Mangal%20Savdhan%20%282017%29%20Hindi%20720p%20WEBHD%20x264%20-%20RDLinks&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "38916AA94F8F247473B98788F00C4FBB2513A508"
       },
-      "lastHarvestAttemptAt": "2026-12-28T18:22:57.151195+00:00"
+      "lastHarvestAttemptAt": "2026-12-31T19:19:24.274643+00:00"
     },
     {
       "id": "1791776139668",
@@ -67428,7 +67578,7 @@
         "magnet": "magnet:?xt=urn:btih:6EEA37E9D9349CAA8C46931D44A697DCC298553D&dn=BBC%20Earth%20One%20Planet%20Many%20Lives%205of5%20Human%201080p%20x265%20AAC%20MVGroup&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "6EEA37E9D9349CAA8C46931D44A697DCC298553D"
       },
-      "lastHarvestAttemptAt": "2026-12-28T18:23:04.722139+00:00"
+      "lastHarvestAttemptAt": "2026-12-31T19:19:31.448107+00:00"
     },
     {
       "id": "1791776105105",
@@ -68093,7 +68243,7 @@
         "magnet": "magnet:?xt=urn:btih:84425F6B0469D4BF5E267240E711D134CD23B639&dn=High%20Potential%20S02E16%20Turn%20Up%20the%20Heat%201080p%20DSNP%20WEB-DL%20DDP5%201%20H%20264-FLUX&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "84425F6B0469D4BF5E267240E711D134CD23B639"
       },
-      "lastHarvestAttemptAt": "2026-12-28T18:22:58.163283+00:00"
+      "lastHarvestAttemptAt": "2026-12-31T19:19:25.255418+00:00"
     },
     {
       "id": "1791760863008",
@@ -69419,7 +69569,7 @@
         "magnet": "magnet:?xt=urn:btih:898591EC671379048AF17CB019FA89C22A175421&dn=Private%20Eyes%20West%20Coast%20S01E01%201080p%20HEVC%20x265-MeGusta&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "898591EC671379048AF17CB019FA89C22A175421"
       },
-      "lastHarvestAttemptAt": "2026-12-28T18:23:05.407500+00:00"
+      "lastHarvestAttemptAt": "2026-12-31T19:19:32.028646+00:00"
     },
     {
       "id": "1791738523295",
@@ -69896,7 +70046,7 @@
         "magnet": "magnet:?xt=urn:btih:6E074A298D473975C300E30B8B5100DCD3DD1BF5&dn=Bhaag%20Beanie%20Bhaag%20%282020%29%20720p%20HDRip%20Hindi%20%20S01%20%5BEP%201%20TO%206%5D%20x264&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "6E074A298D473975C300E30B8B5100DCD3DD1BF5"
       },
-      "lastHarvestAttemptAt": "2026-12-28T18:23:06.046715+00:00"
+      "lastHarvestAttemptAt": "2026-12-31T19:19:32.617499+00:00"
     },
     {
       "id": "1791738514061",
@@ -70459,7 +70609,7 @@
         "magnet": "magnet:?xt=urn:btih:07962F49A6AB11BB5D21050CE92D9ADED62E1451&dn=Masaba%20Masaba%20S02E02%20You%20Should%20See%20Me%20In%20A%20Crown%20XviD-AF&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "07962F49A6AB11BB5D21050CE92D9ADED62E1451"
       },
-      "lastHarvestAttemptAt": "2026-12-28T18:23:07.146942+00:00"
+      "lastHarvestAttemptAt": "2026-12-31T19:19:33.632101+00:00"
     },
     {
       "id": "1791738500149",
@@ -70516,7 +70666,7 @@
         "magnet": "magnet:?xt=urn:btih:125E11667F3BD987E90AF31A8BEF34098FAE1577&dn=Brochevarevarura%202019%20Telugu%26nbsp%3BHDRip%20720p%20x264DD%2B5.1%20224Kbps%20&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "125E11667F3BD987E90AF31A8BEF34098FAE1577"
       },
-      "lastHarvestAttemptAt": "2026-12-28T18:22:59.391596+00:00"
+      "lastHarvestAttemptAt": "2026-12-31T19:19:26.461427+00:00"
     },
     {
       "id": "1791738503146",
@@ -70791,7 +70941,7 @@
       "tmdb_id": "89545",
       "createdAt": "2026-10-11T17:08:11.097674+00:00",
       "updatedAt": "2026-12-15T02:22:41.522866+00:00",
-      "lastHarvestAttemptAt": "2026-12-28T18:23:07.973208+00:00"
+      "lastHarvestAttemptAt": "2026-12-31T19:19:34.419129+00:00"
     },
     {
       "id": "1791714552888",
@@ -71374,7 +71524,7 @@
         "magnet": "magnet:?xt=urn:btih:A309FE33F73AF4A30143FB13CEAAE60C02D0F501&dn=Taj%20Mahal%201989%20S01%20Hindi%20720p%20NF%20WEBRip%20x264%20AAC%20ESubs%20-%20LOKiHD%20&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "A309FE33F73AF4A30143FB13CEAAE60C02D0F501"
       },
-      "lastHarvestAttemptAt": "2026-12-28T18:23:08.610998+00:00"
+      "lastHarvestAttemptAt": "2026-12-31T19:19:35.037787+00:00"
     },
     {
       "id": "1791714541002",
@@ -71427,7 +71577,7 @@
         "magnet": "magnet:?xt=urn:btih:EB45D51AD69ED7DB477EB400290D9F65A279D419&dn=Shoorveer%202%20%28Okka%20Kshanam%29%20%282019%29%20720p%20HDRip%20Hindi%20Dubbed%20x264&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "EB45D51AD69ED7DB477EB400290D9F65A279D419"
       },
-      "lastHarvestAttemptAt": "2026-12-28T18:23:01.133195+00:00"
+      "lastHarvestAttemptAt": "2026-12-31T19:19:28.038180+00:00"
     },
     {
       "id": "1791714540456",
@@ -71661,7 +71811,7 @@
         "magnet": "magnet:?xt=urn:btih:E5F8EE7FBA55EB0A0B7124B8AABC35643BFBCC9B&dn=Widows%20Bay%20S01E09%20Emergency%20Shelter%201080p%20ATVP%20WEB-DL%20DDP5%201%20Atmos%20H%20264-RAWR&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "E5F8EE7FBA55EB0A0B7124B8AABC35643BFBCC9B"
       },
-      "lastHarvestAttemptAt": "2026-12-28T18:23:02.241793+00:00"
+      "lastHarvestAttemptAt": "2026-12-31T19:19:29.060624+00:00"
     },
     {
       "id": "1791714540158",
@@ -71793,7 +71943,7 @@
         "magnet": "magnet:?xt=urn:btih:DE8717AC1D4DF8A90A1C2FB0724F9FB0AA7563EB&dn=Badla.2019.Hindi.1080p.HDRip.x264.%5B1.7GB%5D.%5BMP4%5D&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "DE8717AC1D4DF8A90A1C2FB0724F9FB0AA7563EB"
       },
-      "lastHarvestAttemptAt": "2026-12-28T18:23:03.614583+00:00"
+      "lastHarvestAttemptAt": "2026-12-31T19:19:30.218825+00:00"
     },
     {
       "id": "1791714540069",
@@ -75790,7 +75940,7 @@
       "tmdb_id": "61374",
       "createdAt": "2026-10-10T20:25:30.777451+00:00",
       "updatedAt": "2026-11-26T03:42:02.188812+00:00",
-      "lastHarvestAttemptAt": "2026-12-28T18:23:09.214581+00:00",
+      "lastHarvestAttemptAt": "2026-12-31T19:19:35.650043+00:00",
       "torrent": {
         "name": "[Breeze] Tokyo Ghoul - S01E01 [1080p BD AV1][Dual Audio].mkv",
         "seeders": 135,
@@ -76861,7 +77011,7 @@
         "magnet": "magnet:?xt=urn:btih:CA25AAA04630198340723F04434622AAB86A1B1A&dn=Murder%20She%20Wrote%20S01E02%20Deadly%20Lady%201080p%20BluRay%20FLAC2%200%20H%20264-NTb&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "CA25AAA04630198340723F04434622AAB86A1B1A"
       },
-      "lastHarvestAttemptAt": "2026-12-28T18:23:10.432242+00:00"
+      "lastHarvestAttemptAt": "2026-12-31T19:19:36.647707+00:00"
     },
     {
       "id": "1791663918062",
@@ -86643,7 +86793,7 @@
       "year": 2026,
       "duration": "",
       "rating": 7.5,
-      "badge": "HD",
+      "badge": "TRENDING",
       "category": "series",
       "poster": "https://m.media-amazon.com/images/M/MV5BYzRjZjU3NTktOTY5My00YTEzLTliYjAtMDNjYjhiN2MyYjllXkEyXkFqcGc@._V1_.jpg",
       "banner": "https://m.media-amazon.com/images/M/MV5BYzRjZjU3NTktOTY5My00YTEzLTliYjAtMDNjYjhiN2MyYjllXkEyXkFqcGc@._V1_.jpg",
@@ -86751,7 +86901,7 @@
       "trailerLink": "https://www.youtube.com/results?search_query=Below+2026+trailer",
       "description": "Below (2026) starring Josh Hartnett, Mackenzie Davis.",
       "featured": false,
-      "trending": false,
+      "trending": true,
       "heroSlide": false,
       "status": "published",
       "active": true,
@@ -133223,7 +133373,7 @@
       "description": "In a small-town boxing hub, two brothers investigate a shocking murder while navigating a troubled reunion with their father, a renowned coach.",
       "featured": false,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 0,
@@ -133673,7 +133823,7 @@
       "description": "A goofy group of townies stumbles into superpowers and fights rising evil as doomsday panic grows in this wild, turn-of-the-century action comedy.",
       "featured": true,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 0,
@@ -134427,7 +134577,7 @@
       "description": "Haunted by a childhood romance and recollections of love lost during the 1947 Partition of India, 95-year-old Ishar Singh Grewal shares his story with his grandson Nirvair, the past unfolding through memories of migration, longing, and a romance that endures across generations.",
       "featured": true,
       "trending": false,
-      "heroSlide": false,
+      "heroSlide": true,
       "status": "published",
       "active": true,
       "views": 0,
@@ -134693,8 +134843,8 @@
   "settings": {
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
-    "totalMovies": 626,
-    "lastUpdated": "2026-12-31T11:48:28.898924+00:00",
+    "totalMovies": 628,
+    "lastUpdated": "2026-12-31T19:19:14.922094+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -134727,7 +134877,7 @@
       "buttonText": "📩 Request on Telegram"
     },
     "totalSeries": 178,
-    "totalTitles": 804,
+    "totalTitles": 806,
     "stats": {
       "baseTotal": 5000,
       "base4K": 1800,
