@@ -389,13 +389,6 @@
               "server": "Fast Cloud",
               "url": "https://hubdrive.blog/file/5893565391",
               "color": "#10b981"
-            },
-            {
-              "quality": "4K Ultra HD",
-              "size": "66.1GB",
-              "server": "Fast Cloud",
-              "url": "https://hubdrive.blog/packs/hkvnjnjq",
-              "color": "#8b5cf6"
             }
           ],
           "episodes": []
@@ -443,7 +436,7 @@
       "imdb_id": "tt5753856",
       "tmdb_id": "70523",
       "createdAt": "2026-11-09T12:23:31.029107+00:00",
-      "updatedAt": "2026-12-31T00:46:43.372536+00:00",
+      "updatedAt": "2026-12-31T06:59:06.952431+00:00",
       "torrent": {
         "name": "Dark.S01E01.Secrets.DUAL-AUDIO.GER-ENG.1080p.10bit.WEBRip.6CH.x265.HEVC-PSA.mkv",
         "seeders": 445,
@@ -62071,7 +62064,7 @@
         "magnet": "magnet:?xt=urn:btih:1158F6A69A383AA3C11DC2F221B302522C1F9E96&dn=Merry%20Christmas%20Ted%20Cooper%202025%201080p%20WEB-DL%20HEVC%20x265%20BONE&tr=udp%3A//tracker.opentrackr.org%3A1337/announce&tr=udp%3A//open.demonii.com%3A1337/announce&tr=udp%3A//open.stealth.si%3A80/announce&tr=udp%3A//tracker.torrent.eu.org%3A451/announce&tr=udp%3A//explodie.org%3A6969/announce&tr=udp%3A//tracker.coppersurfer.tk%3A6969/announce&tr=udp%3A//p4p.arenabg.com%3A1337/announce",
         "info_hash": "1158F6A69A383AA3C11DC2F221B302522C1F9E96"
       },
-      "lastHarvestAttemptAt": "2026-12-28T04:05:30.519413+00:00"
+      "lastHarvestAttemptAt": "2026-12-31T06:58:58.929096+00:00"
     },
     {
       "id": "1792377515827",
@@ -134624,7 +134617,7 @@
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
     "totalMovies": 625,
-    "lastUpdated": "2026-12-31T00:47:01.808101+00:00",
+    "lastUpdated": "2026-12-31T06:59:08.950803+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -134664,7 +134657,7 @@
       "baseTorrents": 3200,
       "suffix": "+"
     },
-    "lastHealthAudit": "2026-12-30T19:47:24.855079+00:00",
+    "lastHealthAudit": "2026-12-31T06:59:08.950782+00:00",
     "catalogHealthScore": "100.0%"
   }
 }
