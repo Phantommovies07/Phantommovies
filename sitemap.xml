@@ -55,6 +55,12 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://phantommovies.online/series.html?id=1798840493219</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://phantommovies.online/movie.html?id=1798765447801</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>daily</changefreq>
@@ -159,8 +165,8 @@
   <url>
     <loc>https://phantommovies.online/movie.html?id=1798232455237</loc>
     <lastmod>2026-12-25</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://phantommovies.online/movie.html?id=1798212167487</loc>
@@ -219,8 +225,8 @@
   <url>
     <loc>https://phantommovies.online/movie.html?id=1798125448883</loc>
     <lastmod>2026-12-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://phantommovies.online/movie.html?id=1798125448119</loc>
@@ -633,8 +639,8 @@
   <url>
     <loc>https://phantommovies.online/series.html?id=1796378623572</loc>
     <lastmod>2026-12-23</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://phantommovies.online/movie.html?id=1796414975499</loc>
@@ -693,8 +699,8 @@
   <url>
     <loc>https://phantommovies.online/series.html?id=1796319716949</loc>
     <lastmod>2026-12-18</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://phantommovies.online/series.html?id=1791396476642</loc>
@@ -1275,8 +1281,8 @@
   <url>
     <loc>https://phantommovies.online/series.html?id=1793372602795</loc>
     <lastmod>2026-12-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://phantommovies.online/movie.html?id=1793464618735</loc>
