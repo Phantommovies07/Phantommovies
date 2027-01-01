@@ -2831,7 +2831,7 @@
       "tmdb_id": "303552",
       "createdAt": "2026-12-23T15:24:09.065940+00:00",
       "updatedAt": "2026-12-26T13:31:23.812707+00:00",
-      "lastHarvestAttemptAt": "2026-12-29T19:28:51.463263+00:00",
+      "lastHarvestAttemptAt": "2027-01-01T20:12:31.013495+00:00",
       "torrent": {
         "name": "The.Substitute.S01E01.1080p.VIKI.WEB-DL.AAC2.0.H.264-CHIOS.mkv",
         "seeders": 6,
@@ -38980,7 +38980,7 @@
       "tmdb_id": "316702",
       "createdAt": "2026-12-02T13:25:35.871303+00:00",
       "updatedAt": "2026-12-20T12:43:27.079173+00:00",
-      "lastHarvestAttemptAt": "2026-12-29T19:28:48.296883+00:00",
+      "lastHarvestAttemptAt": "2027-01-01T20:12:29.582708+00:00",
       "torrent": {
         "name": "Final.Table.S01E01.1080p.WEB-DL.Hindi-Korean.AAC2.0.SDR.H.264-Extraflix.Pw.mkv",
         "seeders": 2,
@@ -100797,17 +100797,6 @@
           "url": "https://hubcdn.wiki/file/Lb6XOXht07L7UW9WVdXYPJboE",
           "color": "#34d399",
           "filename": "The.Night.Agent.2023.1080p.WEB.DL.mkv"
-        },
-        {
-          "quality": "720p HD",
-          "size": "Cloud Fast",
-          "codec": "WEB-DL Clean",
-          "server": "R2 Direct CDN",
-          "direct_url": "https://hubcdn.wiki/file/vph0iZYk0dYMgU9OH92Wl0dNQ",
-          "multi_url": "https://hubcdn.wiki/file/vph0iZYk0dYMgU9OH92Wl0dNQ",
-          "url": "https://hubcdn.wiki/file/vph0iZYk0dYMgU9OH92Wl0dNQ",
-          "color": "#38bdf8",
-          "filename": "The.Night.Agent.2023.720p.WEB.DL.mkv"
         }
       ],
       "seasons": [],
@@ -100824,7 +100813,7 @@
       "imdb_id": "tt13918776",
       "tmdb_id": "129552",
       "createdAt": "2026-10-08T20:57:15.726522+00:00",
-      "updatedAt": "2026-12-30T06:56:29.147654+00:00",
+      "updatedAt": "2027-01-01T20:12:39.639694+00:00",
       "lastHarvestAttemptAt": "2026-12-30T06:56:29.147654+00:00",
       "torrent": {
         "name": "The.Night.Agent.S03E01.1080p.WEB.h264-ETHEL[EZTVx.to].mkv",
@@ -118629,17 +118618,6 @@
       ],
       "downloads": [
         {
-          "quality": "1080p Full HD",
-          "size": "Cloud Fast",
-          "codec": "10-Bit HEVC x265",
-          "server": "R2 Direct CDN",
-          "direct_url": "https://hubcdn.wiki/file/FqDPQLX1QorcLcmyJvzDlroHu",
-          "multi_url": "https://hubcdn.wiki/file/FqDPQLX1QorcLcmyJvzDlroHu",
-          "url": "https://hubcdn.wiki/file/FqDPQLX1QorcLcmyJvzDlroHu",
-          "color": "#34d399",
-          "filename": "Lucifer.2016.1080p.WEB.DL.mkv"
-        },
-        {
           "quality": "720p HD",
           "size": "Cloud Fast",
           "codec": "WEB-DL Clean",
@@ -118665,7 +118643,7 @@
       "imdb_id": "tt4052886",
       "tmdb_id": "63174",
       "createdAt": "2026-10-07T19:35:19.313415+00:00",
-      "updatedAt": "2026-12-30T06:57:23.265208+00:00",
+      "updatedAt": "2027-01-01T20:12:35.708150+00:00",
       "lastHarvestAttemptAt": "2026-12-30T06:57:23.265208+00:00",
       "torrent": {
         "name": "Lucifer (2016) - S03E14 - My Brother's Keeper (1080p BluRay x265 Ghost).mkv",
@@ -134984,7 +134962,7 @@
     "siteName": "Phantom Movies",
     "siteDescription": "Stream unlimited movies & shows",
     "totalMovies": 630,
-    "lastUpdated": "2027-01-01T12:01:27.289080+00:00",
+    "lastUpdated": "2027-01-01T20:12:43.000116+00:00",
     "ads": {
       "enabled": false,
       "monetagHead": "",
@@ -135024,7 +135002,7 @@
       "baseTorrents": 3200,
       "suffix": "+"
     },
-    "lastHealthAudit": "2026-12-31T06:59:08.950782+00:00",
+    "lastHealthAudit": "2027-01-01T20:12:43.000103+00:00",
     "catalogHealthScore": "100.0%"
   }
 }
